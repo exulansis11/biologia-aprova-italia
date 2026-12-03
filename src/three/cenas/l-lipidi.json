@@ -1,0 +1,134 @@
+{
+  "id": "l-lipidi",
+  "titulo": "Membrana: componentes e formas",
+  "titulo_it": "La membrana: componenti e forme",
+  "secao": 1,
+  "percursos": {
+    "principale": {
+      "it": "Membrana e traffico",
+      "pt": "Membrana e tráfego",
+      "etapas": [
+        {
+          "id": "amphi",
+          "destaque": [
+            "lipid"
+          ],
+          "it": "La testa è polare. Le code apolari si raccolgono lontano dall’acqua.",
+          "pt": "O fosfolipídio (*fosfolipide*) tem cabeça polar e caudas apolares. A dobra no modelo representa uma dupla ligação cis."
+        },
+        {
+          "id": "shapes",
+          "destaque": [
+            "micelle",
+            "lipid"
+          ],
+          "it": "Confronta l’aggregato a una coda con il doppio strato favorito da fosfolipidi a due code.",
+          "pt": "A forma molecular favorece agregados diferentes. Compare micela à esquerda e bicamada à direita."
+        },
+        {
+          "id": "closed",
+          "destaque": [
+            "liposome"
+          ],
+          "it": "Un doppio strato chiuso delimita una cavità acquosa.",
+          "pt": "A bicamada fechada forma um lipossomo com água no interior."
+        },
+        {
+          "id": "sides",
+          "destaque": [
+            "glyco",
+            "chol",
+            "trans",
+            "peri"
+          ],
+          "it": "Nel modello la faccia superiore è quella esterna. I glicolipidi espongono lì i loro zuccheri.",
+          "pt": "A face de cima representa o exterior e exibe os açúcares dos glicolipídios."
+        },
+        {
+          "id": "ratios",
+          "destaque": [
+            "trans",
+            "lipid"
+          ],
+          "it": "I rapporti proteine/lipidi in massa variano: mielina 0,23; membrana mitocondriale interna 3,2.",
+          "pt": "À esquerda, a mielina tem razão proteína/lipídio de cerca de 0,23 em massa. À direita, a membrana mitocondrial interna chega a 3,2. O número de peças no modelo ilustra a diferença."
+        },
+        {
+          "id": "fusion",
+          "destaque": [
+            "vesicle",
+            "glyco"
+          ],
+          "it": "La vescicola si avvicina e si unisce alla membrana bersaglio con la faccia luminale rivolta verso il compartimento di destinazione.",
+          "pt": "O lúmen da vesícula (*vescicola*) abre para o compartimento de destino. A face citosólica mantém a orientação."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "lipid": {
+      "id": "lipid",
+      "secao": 1,
+      "it": "La testa interagisce con l’acqua; le due code restano nella zona apolare. Una delle code disegnate ha una piega cis.",
+      "pt": "A cabeça polar e as duas caudas têm afinidades distintas. Uma cauda faz uma dobra cis.",
+      "nome": "Fosfolipídio",
+      "nome_it": "Fosfolipide"
+    },
+    "chol": {
+      "id": "chol",
+      "secao": 1,
+      "it": "L’OH si orienta verso le teste, mentre la parte apolare si inserisce fra le catene.",
+      "pt": "A hidroxila fica perto da superfície. Anéis e cauda entram entre as cadeias.",
+      "nome": "Colesterol",
+      "nome_it": "Colesterolo"
+    },
+    "glyco": {
+      "id": "glyco",
+      "secao": 9,
+      "it": "Lo zucchero è visibile sulla faccia non citosolica.",
+      "pt": "O açúcar se projeta para fora na membrana plasmática.",
+      "nome": "Glicolipídio",
+      "nome_it": "Glicolipide"
+    },
+    "trans": {
+      "id": "trans",
+      "secao": 7,
+      "it": "Una regione inserita attraversa i due foglietti.",
+      "pt": "Uma região proteica cruza os dois folhetos da bicamada.",
+      "nome": "Proteína transmembrana",
+      "nome_it": "Proteina transmembrana"
+    },
+    "peri": {
+      "id": "peri",
+      "secao": 7,
+      "it": "Resta associata alla superficie senza attraversare il doppio strato.",
+      "pt": "A associação fica na superfície.",
+      "nome": "Proteína periférica",
+      "nome_it": "Proteina periferica"
+    },
+    "micelle": {
+      "id": "micelle",
+      "secao": 4,
+      "it": "Le teste circondano un centro occupato dalle code.",
+      "pt": "As caudas convergem para o interior apolar.",
+      "nome": "Micela",
+      "nome_it": "Micella"
+    },
+    "liposome": {
+      "id": "liposome",
+      "secao": 4,
+      "it": "La membrana chiusa protegge un lume acquoso.",
+      "pt": "Uma bicamada delimita a cavidade com água.",
+      "nome": "Lipossomo",
+      "nome_it": "Liposoma"
+    },
+    "vesicle": {
+      "id": "vesicle",
+      "secao": 12,
+      "it": "La fusione unisce il lume trasportato al compartimento bersaglio.",
+      "pt": "A vesícula entrega sua carga por fusão e conserva a orientação das faces.",
+      "nome": "Vesícula de transporte",
+      "nome_it": "Vescicola di trasporto"
+    }
+  }
+}

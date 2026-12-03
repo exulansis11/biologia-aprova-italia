@@ -1,0 +1,146 @@
+{
+  "id": "l-traduzione-destino",
+  "titulo": "Tradução no ribossomo",
+  "titulo_it": "Traduzione sul ribosoma",
+  "secao": 1,
+  "estruturas": {
+    "grande": {
+      "id": "grande",
+      "nome": "Subunidade 60S",
+      "nome_it": "Subunità 60S",
+      "secao": 1,
+      "pt": "Contém o centro catalítico que forma ligações peptídicas e promove hidrólise na terminação."
+    },
+    "pequena": {
+      "id": "pequena",
+      "nome": "Subunidade 40S",
+      "nome_it": "Subunità 40S",
+      "secao": 1,
+      "pt": "Posiciona o mRNA para decodificação."
+    },
+    "mrna": {
+      "id": "mrna",
+      "nome": "mRNA",
+      "nome_it": "mRNA",
+      "secao": 0,
+      "pt": "Carrega códons lidos no sentido 5′→3′."
+    },
+    "a": {
+      "id": "a",
+      "nome": "Sítio A",
+      "nome_it": "Sito A",
+      "secao": 1,
+      "pt": "Recebe aminoacil-tRNA ou fator de liberação diante de um stop."
+    },
+    "p": {
+      "id": "p",
+      "nome": "Sítio P",
+      "nome_it": "Sito P",
+      "secao": 1,
+      "pt": "Acomoda o tRNA iniciador e sustenta o peptidil-tRNA."
+    },
+    "e": {
+      "id": "e",
+      "nome": "Sítio E",
+      "nome_it": "Sito E",
+      "secao": 1,
+      "pt": "Saída do tRNA descarregado."
+    },
+    "iniciador": {
+      "id": "iniciador",
+      "nome": "tRNA iniciador",
+      "nome_it": "tRNA iniziatore",
+      "secao": 1,
+      "pt": "Associa AUG à metionina na iniciação eucariótica."
+    },
+    "trna": {
+      "id": "trna",
+      "nome": "tRNA de alongamento",
+      "nome_it": "tRNA di allungamento",
+      "secao": 2,
+      "pt": "O anticódon reconhece o códon; a outra ponta carrega um aminoácido."
+    },
+    "peptideo": {
+      "id": "peptideo",
+      "nome": "Cadeia peptídica",
+      "nome_it": "Catena peptidica",
+      "secao": 2,
+      "pt": "Cresce no sentido N-terminal para C-terminal."
+    },
+    "fator": {
+      "id": "fator",
+      "nome": "Fator de liberação",
+      "nome_it": "Fattore di rilascio",
+      "secao": 2,
+      "pt": "Reconhece stop no sítio A e favorece a hidrólise da cadeia ligada ao tRNA em P."
+    },
+    "stop": {
+      "id": "stop",
+      "nome": "Códon de parada",
+      "nome_it": "Codone di stop",
+      "secao": 2,
+      "pt": "UAA, UAG e UGA são sinais de parada no código padrão."
+    }
+  },
+  "percursos": {
+    "principal": {
+      "pt": "Tradução no ribossomo",
+      "it": "Traduzione sul ribosoma",
+      "etapas": [
+        {
+          "id": "inicio",
+          "destaque": [
+            "pequena",
+            "grande",
+            "p",
+            "iniciador",
+            "mrna"
+          ],
+          "pt": "AUG e o tRNA iniciador se emparelham em P. O 80S está montado.",
+          "it": "AUG e il tRNA iniziatore si appaiano in P. Il ribosoma 80S è assemblato."
+        },
+        {
+          "id": "entrada",
+          "destaque": [
+            "a",
+            "trna"
+          ],
+          "pt": "Um novo aminoacil-tRNA chega ao sítio A.",
+          "it": "Un nuovo amminoacil-tRNA raggiunge il sito A."
+        },
+        {
+          "id": "transferencia",
+          "destaque": [
+            "a",
+            "p",
+            "peptideo"
+          ],
+          "pt": "A cadeia passa do tRNA em P ao aminoácido em A.",
+          "it": "La catena passa dal tRNA in P all’amminoacido in A."
+        },
+        {
+          "id": "translocacao",
+          "destaque": [
+            "e",
+            "p",
+            "trna",
+            "peptideo"
+          ],
+          "pt": "A translocação leva peptidil-tRNA de A para P e tRNA descarregado de P para E.",
+          "it": "La traslocazione sposta il peptidil-tRNA da A a P e il tRNA scarico da P a E."
+        },
+        {
+          "id": "terminacao",
+          "destaque": [
+            "a",
+            "stop",
+            "fator",
+            "peptideo"
+          ],
+          "pt": "Um stop no sítio A recruta o fator de liberação. A hidrólise libera a cadeia.",
+          "it": "Uno stop nel sito A richiama il fattore di rilascio. L’idrolisi libera la catena."
+        }
+      ]
+    }
+  }
+}

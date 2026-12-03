@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 227" role="img" aria-label="Actina forma polímeros flexíveis, da ordem de 5 a 8 nm. Filamentos intermediários parecem cabos de 10 nm. Microtúbulos são cilindros ocos de 25 nm. Desenhos sem escala.">
+<title>Três famílias do citoesqueleto</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<text x="104" y="34" font-size="15" text-anchor="start" font-weight="650">Actina</text>
+<text x="104" y="54" font-size="14" text-anchor="start">5–8 nm · feixes e redes</text>
+<path d="M19 28q16 25 32 0t32 0M19 43q16-25 32 0t32 0" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<text x="104" y="105" font-size="15" text-anchor="start" font-weight="650">Filamento intermediário</text>
+<text x="104" y="125" font-size="14" text-anchor="start">10 nm · resistência à tensão</text>
+<path d="M18 98q16 17 32 0t32 0M18 106q16 17 32 0t32 0M18 114q16 17 32 0t32 0" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<text x="104" y="174" font-size="15" text-anchor="start" font-weight="650">Microtúbulo</text>
+<text x="104" y="194" font-size="14" text-anchor="start">25 nm · cilindro oco</text>
+<rect x="18" y="163" width="61" height="28" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="77" cy="177" r="14" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<circle cx="77" cy="177" r="8" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<text x="13" y="221" font-size="12" text-anchor="start">Esquemas sem escala</text>
+</g>
+</svg>

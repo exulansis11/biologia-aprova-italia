@@ -1,0 +1,677 @@
+{
+  "programa": "Preparatório Medicina em Italiano",
+  "materia": "Biologia",
+  "modulos": [
+    {
+      "id": "m-reta-finale",
+      "ordem": 0,
+      "titulo": "Reta finale: DNA, RNA, genetica e ciclo cellulare",
+      "titulo_pt": "Reta final: DNA, RNA, genética e ciclo celular",
+      "descricao_pt": "Revise os mecanismos moleculares e pratique o completamento em italiano.",
+      "licoes": [
+        {
+          "id": "l-genoma-cromatina",
+          "ordem": 1,
+          "titulo": "Genoma, cromatina ed epigenetica",
+          "titulo_pt": "Genoma, cromatina e epigenética",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 55,
+          "modelos": [
+            "l-genoma-cromatina"
+          ],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-replicazione-riparazione",
+          "ordem": 2,
+          "titulo": "Replicazione e riparazione del DNA",
+          "titulo_pt": "Replicação e reparo do DNA",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 65,
+          "modelos": [
+            "l-replicazione-riparazione"
+          ],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-trascrizione-maturazione",
+          "ordem": 3,
+          "titulo": "Trascrizione e maturazione degli RNA",
+          "titulo_pt": "Transcrição e maturação dos RNAs",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "vocabulario"
+          ],
+          "min": 60,
+          "modelos": [],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-traduzione-destino",
+          "ordem": 4,
+          "titulo": "Traduzione e destino delle proteine",
+          "titulo_pt": "Tradução e destino das proteínas",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 60,
+          "modelos": [
+            "l-traduzione-destino"
+          ],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-genetica",
+          "ordem": 5,
+          "titulo": "Genetica: dalle leggi di Mendel agli alberi genealogici",
+          "titulo_pt": "Genética: das leis de Mendel aos heredogramas",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "vocabulario"
+          ],
+          "min": 45,
+          "modelos": [],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-ciclo-morte",
+          "ordem": 6,
+          "titulo": "Ciclo cellulare, mitosi e morte cellulare",
+          "titulo_pt": "Ciclo celular, mitose e morte celular",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "vocabulario"
+          ],
+          "min": 55,
+          "modelos": [],
+          "fonte": "Reta final · conteúdo complementar"
+        },
+        {
+          "id": "l-procarioti-virus-segnali",
+          "ordem": 7,
+          "titulo": "Procarioti, virus e segnalazione",
+          "titulo_pt": "Procariotos, vírus e sinalização",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "vocabulario"
+          ],
+          "min": 50,
+          "modelos": [],
+          "fonte": "Reta final · conteúdo complementar"
+        }
+      ]
+    },
+    {
+      "id": "m-cellula",
+      "ordem": 1,
+      "titulo": "La cellula: caratteristiche generali",
+      "titulo_pt": "A célula e suas características gerais",
+      "descricao_pt": "O módulo percorre a diversidade da vida e a organização celular. O índice também inclui genética e vírus.",
+      "licoes": [
+        {
+          "id": "l-albero",
+          "ordem": 1,
+          "titulo": "L’albero della vita e le proprietà fondamentali della materia vivente",
+          "titulo_pt": "Árvore da vida e propriedades fundamentais da matéria viva",
+          "status": "aguardando",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-nutrizione",
+          "ordem": 2,
+          "titulo": "Classificazione nutrizionale: fonti di energia, elettroni e carbonio",
+          "titulo_pt": "Classificação nutricional por fontes de energia, elétrons e carbono",
+          "status": "aguardando",
+          "tem": [
+            "video"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-variabilita",
+          "ordem": 3,
+          "titulo": "Fonti di variabilità genetica",
+          "titulo_pt": "Fontes de variabilidade genética",
+          "status": "aguardando",
+          "tem": [
+            "video"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-geni",
+          "ordem": 4,
+          "titulo": "Geni ortologhi, paraloghi e omologhi",
+          "titulo_pt": "Genes ortólogos, parálogos e homólogos",
+          "status": "aguardando",
+          "tem": [
+            "video"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-teoria",
+          "ordem": 5,
+          "titulo": "Teoria cellulare",
+          "titulo_pt": "Teoria celular",
+          "status": "aguardando",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-endosimbiosi",
+          "ordem": 6,
+          "titulo": "Cellule procariotiche ed eucariotiche, trasferimento genico ed endosimbiosi",
+          "titulo_pt": "Procariontes e eucariontes, transferência gênica e endossimbiose",
+          "status": "aguardando",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-procarioti",
+          "ordem": 7,
+          "titulo": "Cellule procariotiche ed eucariotiche (BÔNUS)",
+          "titulo_pt": "Células procarióticas e eucarióticas (bônus)",
+          "status": "aguardando",
+          "tem": [
+            "video",
+            "guia",
+            "material",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-vegetale",
+          "ordem": 8,
+          "titulo": "Differenze tra cellula vegetale e animale (BÔNUS)",
+          "titulo_pt": "Diferenças entre células vegetais e animais (bônus)",
+          "status": "aguardando",
+          "tem": [
+            "video",
+            "guia",
+            "material",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-virus",
+          "ordem": 9,
+          "titulo": "Virus",
+          "titulo_pt": "Vírus",
+          "status": "aguardando",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        },
+        {
+          "id": "l-eclissi",
+          "ordem": 10,
+          "titulo": "Bonus: crescita virale e periodo di eclissi",
+          "titulo_pt": "Bônus sobre crescimento viral e período de eclipse",
+          "status": "aguardando",
+          "tem": [
+            "video",
+            "guia",
+            "flashcards"
+          ],
+          "min": 0,
+          "modelos": []
+        }
+      ]
+    },
+    {
+      "id": "m-organelli",
+      "titulo": "Organelli cellulari (Biology-M)",
+      "titulo_pt": "Organelas celulares (Biology-M)",
+      "descricao_pt": "Estruturas celulares, rotas intracelulares e origem de organelas, com exercícios do material Biology-M.",
+      "licoes": [
+        {
+          "id": "l-re-ribosomi",
+          "ordem": 1,
+          "titulo": "Reticolo endoplasmatico e ribosomi",
+          "titulo_pt": "Retículo endoplasmático e ribossomos",
+          "status": "pronta",
+          "min": 50,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-re-ribosomi"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-golgi",
+          "ordem": 2,
+          "titulo": "Apparato di Golgi",
+          "titulo_pt": "Complexo de Golgi",
+          "status": "pronta",
+          "min": 45,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-golgi"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-lisosomi-perossisomi",
+          "ordem": 3,
+          "titulo": "Lisosomi e perossisomi",
+          "titulo_pt": "Lisossomos e peroxissomos",
+          "status": "pronta",
+          "min": 50,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-lisosomi-perossisomi"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-mitocondri-struttura",
+          "ordem": 4,
+          "titulo": "Mitocondri: struttura, funzioni ed endosimbiosi",
+          "titulo_pt": "Mitocôndrias: estrutura, funções e endossimbiose",
+          "status": "pronta",
+          "min": 55,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-mitocondri-struttura"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-plastidi",
+          "ordem": 5,
+          "titulo": "Cloroplasti e plastidi",
+          "titulo_pt": "Cloroplastos e plastídios",
+          "status": "pronta",
+          "min": 55,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-plastidi"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-citoscheletro",
+          "ordem": 6,
+          "titulo": "Citoscheletro, centrosoma e centrioli",
+          "titulo_pt": "Citoesqueleto, centrossomo e centríolos",
+          "status": "pronta",
+          "min": 60,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-citoscheletro"
+          ],
+          "fonte": "Material Biology-M"
+        },
+        {
+          "id": "l-nucleo-involucro",
+          "ordem": 7,
+          "titulo": "Nucleo e involucro nucleare",
+          "titulo_pt": "Núcleo e envoltório nuclear",
+          "status": "pronta",
+          "min": 45,
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "modelos": [
+            "l-nucleo-involucro"
+          ],
+          "fonte": "Material Biology-M"
+        }
+      ],
+      "ordem": 2
+    },
+    {
+      "id": "m-membrane",
+      "ordem": 3,
+      "titulo": "Membrane biologiche",
+      "titulo_pt": "Membranas biológicas",
+      "descricao_pt": "Da composição da bicamada à distribuição de proteínas e açúcares nas duas faces da membrana.",
+      "licoes": [
+        {
+          "id": "l-lipidi",
+          "ordem": 1,
+          "titulo": "Composizione della membrana: lipidi e proteine",
+          "titulo_pt": "Composição da membrana: lipídios e proteínas",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 60,
+          "modelos": [
+            "l-lipidi"
+          ]
+        },
+        {
+          "id": "l-mosaico",
+          "ordem": 2,
+          "titulo": "Il modello a mosaico fluido e la glicosilazione",
+          "titulo_pt": "Mosaico fluido e glicosilação",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 45,
+          "modelos": [
+            "l-mosaico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-trasporto",
+      "ordem": 4,
+      "titulo": "Trasporto attraverso la membrana",
+      "titulo_pt": "Transporte através da membrana",
+      "licoes": [
+        {
+          "id": "l-diffusione",
+          "ordem": 1,
+          "titulo": "Principi del trasporto: diffusione e osmosi",
+          "titulo_pt": "Princípios do transporte: difusão e osmose",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 45,
+          "modelos": [
+            "l-diffusione"
+          ]
+        },
+        {
+          "id": "l-trasportatori",
+          "ordem": 2,
+          "titulo": "Trasportatori, pompe e canali ionici",
+          "titulo_pt": "Transportadores, bombas e canais iônicos",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 55,
+          "modelos": [
+            "l-trasportatori"
+          ]
+        },
+        {
+          "id": "l-potenziali",
+          "ordem": 3,
+          "titulo": "Potenziale di membrana, potenziale d’azione e sinapsi",
+          "titulo_pt": "Potencial de membrana, potencial de ação e sinapses",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 65,
+          "modelos": [
+            "l-potenziali"
+          ]
+        }
+      ],
+      "descricao_pt": ""
+    },
+    {
+      "id": "m-compartimentazione",
+      "ordem": 5,
+      "titulo": "Compartimentazione e smistamento delle proteine",
+      "titulo_pt": "Compartimentação e endereçamento de proteínas",
+      "descricao_pt": "Acompanhe o trânsito pelo poro nuclear e os trajetos de importação em mitocôndrias e peroxissomos.",
+      "licoes": [
+        {
+          "id": "l-compartimenti",
+          "ordem": 1,
+          "titulo": "Compartimenti intracellulari e smistamento delle proteine",
+          "titulo_pt": "Compartimentos intracelulares e endereçamento de proteínas",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 45,
+          "modelos": [
+            "l-compartimenti"
+          ]
+        },
+        {
+          "id": "l-nucleo",
+          "ordem": 2,
+          "titulo": "Trasporto tra nucleo e citoplasma",
+          "titulo_pt": "Transporte entre núcleo e citoplasma",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 60,
+          "modelos": [
+            "l-nucleo"
+          ]
+        },
+        {
+          "id": "l-mitocondri",
+          "ordem": 3,
+          "titulo": "Importazione delle proteine nei mitocondri",
+          "titulo_pt": "Importação de proteínas nas mitocôndrias",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 55,
+          "modelos": [
+            "l-mitocondri"
+          ]
+        },
+        {
+          "id": "l-perossisomi",
+          "ordem": 4,
+          "titulo": "I perossisomi",
+          "titulo_pt": "Peroxissomos",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 50,
+          "modelos": [
+            "l-perossisomi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-endomembrane",
+      "ordem": 6,
+      "titulo": "Sistema di endomembrane e traffico vescicolare",
+      "titulo_pt": "Sistema de endomembranas e tráfego vesicular",
+      "licoes": [
+        {
+          "id": "l-folding",
+          "ordem": 1,
+          "titulo": "Ripiegamento e controllo di qualità delle proteine",
+          "titulo_pt": "Dobramento e controle de qualidade de proteínas",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 60,
+          "modelos": [
+            "l-folding"
+          ]
+        },
+        {
+          "id": "l-traffico-golgi",
+          "ordem": 2,
+          "titulo": "Apparato di Golgi e traffico vescicolare",
+          "titulo_pt": "Complexo de Golgi e tráfego vesicular",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 55,
+          "modelos": [
+            "l-traffico-golgi"
+          ]
+        },
+        {
+          "id": "l-esocitosi",
+          "ordem": 3,
+          "titulo": "Esocitosi, endocitosi, lisosomi e autofagia",
+          "titulo_pt": "Exocitose, endocitose, lisossomos e autofagia",
+          "status": "pronta",
+          "tem": [
+            "guia",
+            "quiz",
+            "flashcards",
+            "3d",
+            "vocabulario"
+          ],
+          "min": 65,
+          "modelos": [
+            "l-esocitosi"
+          ]
+        }
+      ],
+      "descricao_pt": ""
+    }
+  ]
+}

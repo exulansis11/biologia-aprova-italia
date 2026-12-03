@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="Uniporte, simporte e antiporte">
+  <title>Uniporte, simporte e antiporte</title>
+  <desc>Uniporte move uma espécie. Simporte move duas espécies no mesmo sentido. Antiporte move duas espécies em sentidos opostos.</desc>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="currentColor">
+
+    <text x="170" y="26" text-anchor="middle" font-size="19" font-weight="700">Espécies e sentidos do fluxo</text>
+    <text x="15" y="60" font-size="13">Exterior</text>
+    <text x="15" y="168" font-size="13">Citosol</text>
+    <rect x="10" y="92" width="320" height="41" rx="7" fill="currentColor" opacity=".12"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M59 75v70m-6-6 6 6 6-6"/>
+      <path d="M159 75v70m-6-6 6 6 6-6 M180 75v70m-6-6 6 6 6-6"/>
+      <path d="M270 75v70m-6-6 6 6 6-6 M291 145V75m-6 6 6-6 6 6"/>
+    </g>
+    <g fill="currentColor">
+      <circle cx="59" cy="80" r="5"/><circle cx="159" cy="80" r="5"/><circle cx="270" cy="80" r="5"/>
+      <path d="M180 74l6 6-6 6-6-6z M291 132l6 6-6 6-6-6z"/>
+    </g>
+    <g text-anchor="middle" font-weight="600">
+      <text x="59" y="194">Uniporte</text><text x="170" y="194">Simporte</text><text x="281" y="194">Antiporte</text>
+    </g>
+  </g>
+</svg>

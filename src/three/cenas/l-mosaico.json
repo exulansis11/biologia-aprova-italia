@@ -1,0 +1,162 @@
+{
+  "id": "l-mosaico",
+  "titulo": "Mosaico fluido e ancoragens",
+  "titulo_it": "Mosaico fluido e ancoraggi",
+  "secao": 1,
+  "percursos": {
+    "principale": {
+      "it": "Diffusione e topologia",
+      "pt": "Difusão e topologia",
+      "etapas": [
+        {
+          "id": "diffusion",
+          "destaque": [
+            "lipid",
+            "single",
+            "cyto"
+          ],
+          "it": "Lipidi e proteine libere diffondono lateralmente. La proteina legata al citoscheletro resta ferma nel modello.",
+          "pt": "A proteína móvel acompanha a difusão lateral (*diffusione laterale*). A proteína presa ao citoesqueleto permanece parada no esquema."
+        },
+        {
+          "id": "trans",
+          "destaque": [
+            "single",
+            "multi",
+            "barrel"
+          ],
+          "it": "Confronta un’elica singola, più eliche e il barile β.",
+          "pt": "Compare hélice simples, múltiplas hélices e barril β."
+        },
+        {
+          "id": "anchors",
+          "destaque": [
+            "amphi",
+            "anchor",
+            "gpi",
+            "peri"
+          ],
+          "it": "Altre associazioni coinvolgono una sola faccia: controlla dove si trova ciascun ancoraggio.",
+          "pt": "Veja quais associações ficam no citosol e qual fica do lado externo."
+        },
+        {
+          "id": "topology",
+          "destaque": [
+            "coat",
+            "ss",
+            "gpi"
+          ],
+          "it": "La superficie esterna espone glicani e favorisce i legami S–S stabili.",
+          "pt": "A face superior é extracelular. Nela aparecem glicanos e pontes dissulfeto."
+        },
+        {
+          "id": "packing",
+          "destaque": [
+            "lipid",
+            "chol"
+          ],
+          "it": "Varia temperatura, pieghe cis e colesterolo per confrontare l’impacchettamento delle catene.",
+          "pt": "Compare caudas retas e caudas com dobras cis no frio. Observe como o colesterol (*colesterolo*) altera o empacotamento nas duas temperaturas."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "lipid": {
+      "id": "lipid",
+      "secao": 0,
+      "it": "Le pieghe cis ostacolano l’allineamento regolare delle code.",
+      "pt": "As dobras cis atrapalham o alinhamento das caudas.",
+      "nome": "Fosfolipídios",
+      "nome_it": "Fosfolipidi"
+    },
+    "chol": {
+      "id": "chol",
+      "secao": 0,
+      "it": "Al freddo contrasta l’ordine delle code. In una membrana già fluida ne limita parte del movimento.",
+      "pt": "O colesterol dificulta a compactação ordenada no frio e restringe parte da mobilidade quando a bicamada já está fluida.",
+      "nome": "Colesterol",
+      "nome_it": "Colesterolo"
+    },
+    "cyto": {
+      "id": "cyto",
+      "secao": 1,
+      "it": "Il collegamento al citoscheletro limita lo spostamento di certe proteine.",
+      "pt": "Proteínas ligadas ao citoesqueleto podem ter seu movimento limitado.",
+      "nome": "Citoesqueleto",
+      "nome_it": "Citoscheletro"
+    },
+    "single": {
+      "id": "single",
+      "secao": 3,
+      "it": "Un segmento elicoidale idrofobico attraversa la membrana una volta.",
+      "pt": "Uma hélice atravessa a bicamada uma vez.",
+      "nome": "Hélice α simples",
+      "nome_it": "α-elica singola"
+    },
+    "multi": {
+      "id": "multi",
+      "secao": 3,
+      "it": "Più segmenti elicoidali sono inseriti attraverso il doppio strato.",
+      "pt": "Várias hélices atravessam a bicamada.",
+      "nome": "Proteína multipasso",
+      "nome_it": "Proteina multipasso"
+    },
+    "barrel": {
+      "id": "barrel",
+      "secao": 3,
+      "it": "Un foglietto β si chiude a formare una struttura cilindrica inserita nel doppio strato.",
+      "pt": "A folha β se fecha em barril no interior da bicamada.",
+      "nome": "Barril β",
+      "nome_it": "Barile β"
+    },
+    "amphi": {
+      "id": "amphi",
+      "secao": 3,
+      "it": "La faccia apolare dell’elica entra nel foglietto citosolico.",
+      "pt": "A face apolar penetra no folheto citosólico.",
+      "nome": "Hélice anfipática",
+      "nome_it": "Elica anfipatica"
+    },
+    "anchor": {
+      "id": "anchor",
+      "secao": 3,
+      "it": "Il lipide di collegamento si inserisce nel lato citosolico.",
+      "pt": "A proteína fica presa por um lipídio do lado citosólico.",
+      "nome": "Âncora lipídica",
+      "nome_it": "Ancora lipidica"
+    },
+    "gpi": {
+      "id": "gpi",
+      "secao": 3,
+      "it": "Un collegamento con GPI sostiene la proteina sulla faccia esterna.",
+      "pt": "A GPI sustenta uma proteína na face não citosólica.",
+      "nome": "Âncora GPI",
+      "nome_it": "Ancora GPI"
+    },
+    "peri": {
+      "id": "peri",
+      "secao": 3,
+      "it": "Si associa con legami non covalenti a un’altra proteina o alla superficie lipidica.",
+      "pt": "A interação periférica pode ser com outra proteína ou com as cabeças polares.",
+      "nome": "Proteína periférica",
+      "nome_it": "Proteina periferica"
+    },
+    "coat": {
+      "id": "coat",
+      "secao": 5,
+      "it": "I carboidrati formano un rivestimento continuo sul versante extracellulare.",
+      "pt": "A cobertura externa reúne açúcares de glicoproteínas, glicolipídios e proteoglicanos.",
+      "nome": "Glicocálix",
+      "nome_it": "Glicocalice"
+    },
+    "ss": {
+      "id": "ss",
+      "secao": 4,
+      "it": "I ponti disolfuro stabili sono favoriti sul lato luminale o extracellulare.",
+      "pt": "O ambiente não citosólico favorece as pontes dissulfeto estáveis.",
+      "nome": "Pontes S–S",
+      "nome_it": "Ponti S–S"
+    }
+  }
+}

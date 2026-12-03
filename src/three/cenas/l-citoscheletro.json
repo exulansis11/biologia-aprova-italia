@@ -1,0 +1,98 @@
+{
+  "id": "l-citoscheletro",
+  "titulo": "Três redes do citoesqueleto",
+  "titulo_it": "Tre reti del citoscheletro",
+  "secao": 1,
+  "percursos": {
+    "reti": {
+      "it": "Famiglie di filamenti",
+      "pt": "Famílias de filamentos",
+      "etapas": [
+        {
+          "id": "actin",
+          "destaque": [
+            "act",
+            "projections"
+          ],
+          "it": "La rete sottocorticale di actina (circa 8 nm) si prolunga in microvilli e sostiene lamellipodi e filopodi.",
+          "pt": "A rede cortical de actina (cerca de 8 nm) se estende nos microvilos e sustenta lamelipódios e filopódios."
+        },
+        {
+          "id": "microtubules",
+          "destaque": [
+            "mt",
+            "cent"
+          ],
+          "it": "I microtubuli (25 nm) irradiano dal centrosoma, dove si distinguono due centrioli ad angolo retto.",
+          "pt": "Os microtúbulos (25 nm) irradiam da região do centrossomo. O material ao redor dos dois centríolos organiza essa rede."
+        },
+        {
+          "id": "intermediate",
+          "destaque": [
+            "if"
+          ],
+          "it": "I filamenti intermedi (circa 10 nm) formano reti di sostegno nel citoplasma e sotto l’involucro nucleare.",
+          "pt": "Os filamentos intermediários (cerca de 10 nm) dão suporte no citoplasma e sob o envoltório nuclear."
+        },
+        {
+          "id": "centrioles",
+          "destaque": [
+            "cent"
+          ],
+          "it": "Osserva i due cilindri perpendicolari. Le nove triplette di ciascuno sono costituite da microtubuli di circa 25 nm.",
+          "pt": "Observe os dois cilindros perpendiculares. As nove trincas de cada um são formadas por microtúbulos de cerca de 25 nm."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "cell": {
+      "id": "cell",
+      "secao": 0,
+      "it": "Il contorno permette di orientare corteccia e citoplasma.",
+      "pt": "O contorno ajuda a localizar o córtex e o citoplasma.",
+      "nome": "Contorno da célula",
+      "nome_it": "Contorno cellulare"
+    },
+    "act": {
+      "id": "act",
+      "secao": 1,
+      "it": "La figura indica 8 nm. I fasci si concentrano alla corteccia.",
+      "pt": "A figura indica 8 nm. Os feixes se concentram no córtex.",
+      "nome": "Microfilamentos de actina",
+      "nome_it": "Microfilamenti di actina"
+    },
+    "projections": {
+      "id": "projections",
+      "secao": 1,
+      "it": "Fasci o reti di actina sostengono microvilli, filopodi e lamellipodi.",
+      "pt": "Feixes ou redes de actina dão suporte a microvilos, filopódios e lamelipódios.",
+      "nome": "Projeções de actina",
+      "nome_it": "Proiezioni di actina"
+    },
+    "mt": {
+      "id": "mt",
+      "secao": 2,
+      "it": "Cilindri di 25 nm impiegati nel trasporto, nel fuso e in ciglia e flagelli.",
+      "pt": "Cilindros de 25 nm usados no transporte e presentes no fuso, nos cílios e nos flagelos.",
+      "nome": "Microtúbulos",
+      "nome_it": "Microtubuli"
+    },
+    "if": {
+      "id": "if",
+      "secao": 3,
+      "it": "Fibre di circa 10 nm che danno resistenza meccanica.",
+      "pt": "Fibras de cerca de 10 nm que conferem resistência mecânica.",
+      "nome": "Filamentos intermediários",
+      "nome_it": "Filamenti intermedi"
+    },
+    "cent": {
+      "id": "cent",
+      "secao": 4,
+      "it": "Due cilindri a nove triplette hanno assi perpendicolari nell’esempio illustrato.",
+      "pt": "No exemplo, dois cilindros com nove trincas cada têm eixos perpendiculares.",
+      "nome": "Centrossomo e centríolos",
+      "nome_it": "Centrosoma e centrioli"
+    }
+  }
+}

@@ -1,0 +1,1198 @@
+{
+  "id": "l-esocitosi",
+  "versao": 2,
+  "abertura": "Acompanhe o fluxo na superfície celular e nas estações internas para prever quando uma carga é secretada, reciclada ou degradada.",
+  "relacionadas": [
+    {
+      "id": "l-lisosomi-perossisomi",
+      "pt": "Estrutura dos lisossomos e outras vias de entrada"
+    },
+    {
+      "id": "l-traffico-golgi",
+      "pt": "Revestimentos e fusão de vesículas"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Golgi, exocitose e entrada pela superfície",
+      "titulo_it": "Golgi, esocitosi ed endocitosi",
+      "blocos": [
+        {
+          "texto": "Enzimas que modificam glicanos podem permanecer no Golgi por retenção e reciclagem entre cisternas. O motivo KKXX, na cauda C-terminal citosólica de certas proteínas de membrana, sinaliza recuperação para o RE. Na rede trans do Golgi (TGN), adaptadores ligam receptores de carga à **clatrina** (*clatrina*). A dinamina pode contribuir para a separação do transportador."
+        },
+        {
+          "texto": "A marca de **manose-6-fosfato** (*mannosio-6-fosfato*, M6P) começa a ser instalada no cis-Golgi sobre glicanos de muitas hidrolases. Receptores do TGN recolhem essas enzimas. O pH endossômico favorece a liberação e os receptores voltam ao Golgi, enquanto as enzimas seguem pela via lisossômica."
+        },
+        {
+          "texto": "Na **exocitose** (*esocitosi*), a vesícula funde com a membrana plasmática. O fluxo constitutivo abastece a superfície de forma contínua. Na secreção regulada, a fusão aumenta em resposta a um estímulo. Em terminais nervosos, canais pré-sinápticos deixam entrar Ca²⁺, que é detectado pela sinaptotagmina e favorece a fusão por SNAREs. Certos grânulos em excesso podem ser degradados em lisossomos."
+        },
+        {
+          "texto": "Na **endocitose** (*endocitosi*), a superfície fornece membrana para internalizar fluido ou concentrar ligantes específicos, como LDL. Caveolas participam de vias independentes de clatrina. Nas depressões revestidas, AP2 liga a seleção de carga à montagem da capa. Alguns receptores se concentram mesmo sem ligante. Em outros casos, a ligação favorece o recrutamento."
+        },
+        {
+          "prova": "Localize três eventos da via das hidrolases: marcação no cis-Golgi, captura pelo receptor no TGN e liberação no endossomo."
+        },
+        {
+          "complemento": "A fusão de uma vesícula descarrega sua carga solúvel e acrescenta membrana à superfície. A endocitose internaliza porções dessa membrana. Assim, os dois fluxos também participam da renovação da superfície."
+        },
+        {
+          "complemento": "Nas células β pancreáticas, a proinsulina segue do RE e do Golgi para grânulos, onde é processada. A subida da glicose sanguínea favorece a entrada de Ca²⁺ nessas células e a fusão de grânulos já prontos, com liberação de insulina e peptídeo C."
+        },
+        {
+          "figura": "l-esocitosi-clatrina"
+        },
+        {
+          "modelo": "l-esocitosi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Endossomos e corpos multivesiculares",
+      "titulo_it": "Endosomi e corpi multivescicolari",
+      "blocos": [
+        {
+          "texto": "Vesículas endocíticas sem revestimento entregam a carga ao **endossomo precoce** (*endosoma precoce*). No caso da LDL, o receptor de superfície entra com a partícula. A acidificação separa os dois e abre caminhos de reciclagem e degradação. A rede trans do Golgi também troca material com endossomos."
+        },
+        {
+          "texto": "Receptores internalizados podem voltar à superfície, ser degradados, ficar temporariamente retidos ou seguir a outro domínio celular. A reserva de transportadores GLUT4 em vesículas permite a mobilização rápida em resposta à insulina em músculo e tecido adiposo. A transcitose de IgG via FcRn é detalhada adiante."
+        },
+        {
+          "texto": "Endossomos podem deslocar-se sobre microtúbulos. Brotos para dentro de seu lúmen formam **vesículas intraluminais** (*vescicole intraluminali*, ILVs). Complexos ESCRT ajudam a triar carga e direcionar a gemação. O corpo multivesicular pode entregar as ILVs à degradação ou liberá-las como **exossomos** (*esosomi*) ao fundir com a membrana plasmática. Exossomos podem transportar proteínas e RNA."
+        },
+        {
+          "complemento": "A direção do brotamento explica onde a vesícula se encontra. Uma ILV fica cercada pelo lúmen do endossomo e só recebe o nome de exossomo após ser liberada ao exterior."
+        }
+      ]
+    },
+    {
+      "titulo": "Reciclagem no endossomo precoce",
+      "titulo_it": "Riciclo dagli endosomi precoci",
+      "blocos": [
+        {
+          "texto": "O endossomo precoce é uma estação de triagem. O pH moderadamente ácido altera a afinidade de muitos receptores pelos ligantes. A partícula de LDL se separa do receptor e segue ao sistema lisossômico, onde seus ésteres liberam colesterol. Receptores podem voltar à superfície, enquanto ligantes que permanecem ligados podem acompanhar seu destino."
+        },
+        {
+          "complemento": "Compare duas cargas que chegam juntas: a proteína receptora tem uma cauda de endereçamento na membrana, e a LDL fica no meio aquoso. Essa diferença permite separar as duas em domínios do mesmo endossomo."
+        },
+        {
+          "complemento": "Quando o receptor volta à superfície, pode iniciar outro ciclo de captação. Se o retorno desse receptor for bloqueado, os primeiros complexos ainda podem entrar, mas a superfície tende a perder receptores disponíveis para as próximas partículas de LDL."
+        },
+        {
+          "diagrama": "l-esocitosi-triagem"
+        }
+      ]
+    },
+    {
+      "titulo": "Fagocitose e reconhecimento de partículas",
+      "titulo_it": "Fagocitosi",
+      "blocos": [
+        {
+          "texto": "A **fagocitose** (*fagocitosi*) envolve partículas grandes e forma um fagossomo (*fagosoma*). Em protozoários, pode ser uma forma de alimentação. Em mamíferos, macrófagos e neutrófilos são fagócitos profissionais que eliminam partículas e células envelhecidas. Após maturação e fusão com compartimentos lisossômicos, o conteúdo pode ser digerido. Material resistente pode persistir em corpos residuais. A ingestão, por si só, não garante digestão."
+        },
+        {
+          "texto": "Anticorpos que revestem uma partícula atuam como **opsoninas**. Receptores Fc reconhecem esses anticorpos. Sinais de fosfoinositídeos e GTPases Rho ajudam a reorganizar a actina e a estender pseudópodes ao redor da carga. A PI 3-quinase pode converter PI(4,5)P₂ em PI(3,4,5)P₃ nesse processo. Receptores de complemento, de padrões e de fosfatidilserina também podem reconhecer alvos. A fosfatidilserina exposta serve como sinal para remover células apoptóticas. Receptores inibitórios podem recrutar fosfatases e frear a captura de células sadias."
+        },
+        {
+          "complemento": "Na fagocitose, uma partícula organiza localmente o avanço da membrana. Na macropinocitose, uma ondulação pode fechar-se sobre uma porção do fluido ao redor. Essa diferença ajuda a identificar cada via no desenho."
+        },
+        {
+          "complemento": "O revestimento de uma partícula por anticorpos pode facilitar sua captura. O fagócito reconhece a porção Fc que fica exposta, enquanto as regiões de ligação ao antígeno mantêm os anticorpos presos à partícula."
+        },
+        {
+          "figura": "l-esocitosi-fagocitose"
+        }
+      ]
+    },
+    {
+      "titulo": "Macropinocitose, LDL e transferrina",
+      "titulo_it": "Macropinocitosi ed endocitosi mediata da recettore",
+      "blocos": [
+        {
+          "texto": "A **macropinocitose** (*macropinocitosi*) usa ondulações da membrana sustentadas por actina para incorporar grandes volumes de fluido. Pode ocorrer continuamente ou em resposta a estímulos, como fatores de crescimento. Macropinossomos têm tamanho variável, podem acidificar e seguir para degradação ou devolver parte da membrana e dos receptores."
+        },
+        {
+          "texto": "Na via do receptor de LDL, adaptadores reconhecem sua cauda citosólica e o concentram em depressões revestidas de clatrina. O colesterol intracelular em excesso reduz a síntese de colesterol e de novos receptores. Variantes patogênicas de LDLR podem diminuir a expressão, a ligação de LDL ou a concentração do receptor nas depressões revestidas. A redução da captação contribui para hipercolesterolemia familiar e aumenta o risco de aterosclerose."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Carga endocitada",
+              "O que acontece no endossomo ácido",
+              "Destino no ciclo"
+            ],
+            "linhas": [
+              [
+                "LDL",
+                "A partícula se separa de LDLR.",
+                "LDLR recicla por túbulos. LDL segue à digestão, liberando colesterol."
+              ],
+              [
+                "Transferrina (*transferrina*)",
+                "O ferro se solta, mas a apotransferrina acompanha seu receptor.",
+                "O par retorna à superfície. No pH externo, a apotransferrina sai do receptor."
+              ]
+            ]
+          }
+        },
+        {
+          "prova": "LDL se separa do receptor no endossomo ácido. Apotransferrina perde a afinidade pelo receptor principalmente quando volta ao pH extracelular."
+        },
+        {
+          "complemento": "Túbulos estreitos concentram proporcionalmente mais membrana e menos lúmen. Essa geometria favorece a retirada de proteínas de membrana por reciclagem, deixando parte da carga solúvel no domínio vacuolar."
+        },
+        {
+          "complemento": "Na hipercolesterolemia familiar associada a variantes do gene LDLR, a captação hepática de LDL pode diminuir. Algumas variantes permitem a ligação à LDL na superfície, mas dificultam a internalização. Com a remoção hepática reduzida, mais LDL permanece no sangue."
+        }
+      ]
+    },
+    {
+      "titulo": "Destinos de receptores e transcitose",
+      "titulo_it": "Destini dei recettori e transcitosi",
+      "blocos": [
+        {
+          "texto": "Um receptor pode voltar ao domínio original, atravessar a célula em **transcitose** (*transcitosi*) ou seguir para degradação. No rato recém-nascido, a IgG materna liga FcRn no lado apical em meio ácido. O par entra por endocitose, trafega por endossomos e chega ao lado basolateral, onde o pH neutro facilita a liberação. Em humanos, a placenta é a principal via de transferência sistêmica de IgG materna. IgA do leite atua sobretudo nas mucosas."
+        },
+        {
+          "texto": "A célula regula a saída de reservas endossômicas e vesiculares. Em músculo e adipócitos, a insulina aumenta a quantidade de GLUT4 na superfície. No rim, sinais hormonais podem modular a inserção de aquaporinas e de ATPases de tipo V, com efeitos no transporte de água e no controle da acidez."
+        },
+        {
+          "complemento": "Reciclagem e transcitose podem usar uma estação interna semelhante. Observe onde a carga retorna ao exterior: a mesma face indica reciclagem e a face oposta indica transcitose."
+        }
+      ]
+    },
+    {
+      "titulo": "Sub-regulação do receptor de EGF",
+      "titulo_it": "Sottoregolazione dei recettori",
+      "blocos": [
+        {
+          "texto": "EGF ativa vias de sinalização e aumenta a internalização de seu receptor. Parte dos complexos entra na rota de degradação lisossômica. A proporção reciclada depende das condições. Ao degradar receptores, a célula diminui a disponibilidade para estímulos posteriores. Esse efeito é a **sub-regulação** (*sottoregolazione*)."
+        },
+        {
+          "complemento": "Uma queda rápida do receptor na superfície pode ser reversível por reciclagem. Se o receptor é degradado, repor a população de superfície passa a depender de outras reservas ou de síntese."
+        }
+      ]
+    },
+    {
+      "titulo": "Maturação endossômica e lisossomos",
+      "titulo_it": "Maturazione degli endosomi",
+      "blocos": [
+        {
+          "texto": "O endossomo precoce combina domínios tubulares de retorno e uma região vacuolar. Durante a maturação, os túbulos diminuem, cargas permanecem no domínio vacuolar e aumenta a presença de vesículas internas. Endossomos tardios tendem a localizar-se mais próximos do núcleo. A transição envolve Rab, fosfoinositídeos, SNAREs e transporte dependente de motores."
+        },
+        {
+          "texto": "A **ATPase de tipo V** bombeia H⁺ para o lúmen. O pH mais baixo favorece a atividade de hidrolases. Algumas proteases chegam como **zimogênios** (*zimogeni*) e amadurecem após clivagem de um propeptídeo. Capturar a cauda de um receptor no interior de uma ILV ajuda a interromper a comunicação com o citosol. O Golgi continua suprindo a via de degradação com novas enzimas."
+        },
+        {
+          "complemento": "Acidificação e maturação proteolítica são efeitos distintos. Uma protease produzida como zimogênio pode precisar do corte para amadurecer e depois atuar melhor em meio ácido."
+        },
+        {
+          "complemento": "Quando uma hidrolase é entregue ao compartimento certo, o meio ácido ainda pode ser necessário para que ela atue bem. Assim, um defeito na acidificação pode reduzir a digestão mesmo quando a triagem da enzima funcionou."
+        }
+      ]
+    },
+    {
+      "titulo": "Entrega polarizada na superfície epitelial",
+      "titulo_it": "Trasporto polarizzato dal trans-Golgi",
+      "blocos": [
+        {
+          "texto": "Células epiteliais têm um domínio **apical** (*apicale*) voltado para o lúmen e outro **basolateral** (*basolaterale*) voltado para os tecidos. Junções estreitas limitam a difusão lateral de componentes entre os domínios. Pode haver entrega seguida de estabilização seletiva, mas o direcionamento a partir do TGN costuma ter papel importante. No epitélio intestinal, enzimas e muco saem apicalmente, enquanto componentes da lâmina basal seguem ao lado basolateral."
+        },
+        {
+          "texto": "Glicoesfingolipídios e proteínas ancoradas em GPI são comuns no domínio apical. Domínios lipídicos do TGN podem favorecer esse encaminhamento em certos epitélios. Sinais na cauda citosólica de muitas proteínas basolaterais são lidos por adaptadores no TGN e também podem guiar a reciclagem endossômica."
+        },
+        {
+          "complemento": "Uma junção estreita ajuda a preservar uma distribuição já estabelecida. A triagem no TGN abastece seletivamente essa distribuição com novas proteínas."
+        },
+        {
+          "complemento": "No intestino, transportadores do domínio apical captam nutrientes do lúmen, enquanto outros no domínio basolateral permitem sua saída em direção aos tecidos. A entrega seletiva de proteínas sustenta esse fluxo de um lado ao outro."
+        }
+      ]
+    },
+    {
+      "titulo": "Autofagia e controle de qualidade",
+      "titulo_it": "Autofagia e degradazione di organelli",
+      "blocos": [
+        {
+          "texto": "A **autofagia** (*autofagia*) leva material da própria célula ao sistema lisossômico. Atua na renovação, diferenciação e resposta à escassez de nutrientes. A macroautofagia pode desmontar agregados e organelas, enquanto o proteassoma processa cadeias polipeptídicas compatíveis com seu canal."
+        },
+        {
+          "texto": "Na **macroautofagia** (*macroautofagia*), a escassez de nutrientes pode aliviar o freio de mTORC1. O **fagóforo** (*fagoforo*) se estende com contribuição de membranas contendo ATG9, proteína que facilita a redistribuição de lipídios entre os folhetos. O fechamento gera um **autofagossomo** de membrana dupla. SNAREs participam da fusão com o lisossomo. O **autolisossomo** digere o conteúdo e a membrana interna."
+        },
+        {
+          "texto": "A macroautofagia pode capturar regiões do citoplasma para recuperar metabólitos ou selecionar alvos. Adaptadores conectam cargas específicas ao fagóforo, muitas vezes após ubiquitinação. Mitofagia, pexofagia, reticulofagia e xenofagia ilustram essa seleção de mitocôndrias, peroxissomos, RE e material estranho internalizado. "
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Modalidade",
+              "Como a carga entra na via degradativa"
+            ],
+            "linhas": [
+              [
+                "Macroautofagia",
+                "Um fagóforo envolve a carga e se fecha em dupla membrana antes da fusão."
+              ],
+              [
+                "Microautofagia (*microautofagia*)",
+                "O lisossomo ou, em algumas formas, o endossomo tardio remodela sua própria membrana para incorporar carga."
+              ],
+              [
+                "Mediada por chaperona (*mediata da chaperone*)",
+                "Hsc70 reconhece uma proteína com motivo semelhante a KFERQ. O substrato se desenovela e cruza a membrana pelo canal formado por LAMP-2A."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "O autofagossomo pode se deslocar sobre microtúbulos antes de se fundir. Na mitofagia, a despolarização da membrana interna pode levar ao acúmulo de PINK1 na externa, ao recrutamento de Parkin e à ubiquitinação de proteínas externas. Variantes patogênicas bialélicas de PINK1 ou PRKN podem causar formas precoces hereditárias da doença de Parkinson."
+        },
+        {
+          "prova": "A dupla membrana identifica o autofagossomo na macroautofagia. A via mediada por chaperona seleciona proteínas solúveis para translocação."
+        },
+        {
+          "complemento": "Compare a origem da carga. A fagocitose traz material de fora. A macroautofagia é uma forma de entregar componentes do próprio citoplasma a um compartimento degradativo."
+        },
+        {
+          "complemento": "Durante o jejum, muitos tipos celulares podem aumentar a macroautofagia. A digestão de proteínas próprias no sistema lisossômico libera aminoácidos que a célula pode reaproveitar quando chegam menos nutrientes de fora."
+        },
+        {
+          "diagrama": "l-esocitosi-autofagia"
+        },
+        {
+          "modelo": "l-esocitosi",
+          "etapa": 6
+        }
+      ]
+    },
+    {
+      "titulo": "Doenças de depósito lisossômico",
+      "titulo_it": "Malattie da deposito lisosomiale",
+      "blocos": [
+        {
+          "texto": "Doenças de depósito (*malattie da deposito*) podem resultar de falhas na catálise ou na entrega de enzimas. Em Hurler, uma deficiência enzimática compromete a digestão de certos glicosaminoglicanos. Na mucolipidose II, também chamada doença das células de inclusão, um defeito autossômico recessivo na GlcNAc fosfotransferase prejudica o endereçamento de muitas hidrolases."
+        },
+        {
+          "texto": "Normalmente, a fosfotransferase acrescenta GlcNAc-1-fosfato a resíduos de manose no cis-Golgi. Um segundo passo expõe M6P. Com a marcação deficiente, muitas hidrolases escapam da captura pelo receptor no TGN e entram na secreção. Fibroblastos acumulam substratos não degradados. Certos tipos celulares, como hepatócitos, conservam melhor seu conjunto enzimático graças a vias alternativas. Proteínas de membrana lisossômica geralmente usam sinais distintos."
+        },
+        {
+          "prova": "Na mucolipidose II, o defeito primário está na **marcação de várias enzimas**. Em Hurler, o problema exemplificado é a deficiência de uma hidrolase específica."
+        },
+        {
+          "complemento": "Um laboratório pode encontrar pouca atividade dentro do lisossomo por dois motivos diferentes: a enzima chegou sem funcionar ou uma enzima funcional foi encaminhada ao destino errado."
+        },
+        {
+          "complemento": "Na doença de células I (mucolipidose II), muitas hidrolases sem manose-6-fosfato acabam secretadas. Em fibroblastos, isso pode produzir dois achados ao mesmo tempo: atividade elevada de várias dessas enzimas no meio extracelular e acúmulo de material dentro dos lisossomos."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A exocitose entrega membrana e carga à superfície. A endocitose leva carga ao sistema de triagem.",
+    "O endossomo precoce separa caminhos de retorno, transcitose e degradação.",
+    "Fagocitose e autofagia entregam cargas de origens diferentes ao sistema lisossômico.",
+    "As doenças de depósito podem resultar de falhas de atividade enzimática ou de endereçamento."
+  ],
+  "vocabulario": [
+    [
+      "esocitosi",
+      "exocitose"
+    ],
+    [
+      "endocitosi",
+      "endocitose"
+    ],
+    [
+      "secrezione costitutiva",
+      "secreção constitutiva"
+    ],
+    [
+      "secrezione regolata",
+      "secreção regulada"
+    ],
+    [
+      "fossetta rivestita",
+      "depressão revestida"
+    ],
+    [
+      "clatrina",
+      "clatrina"
+    ],
+    [
+      "mannosio-6-fosfato",
+      "manose-6-fosfato"
+    ],
+    [
+      "idrolasi acida",
+      "hidrolase ácida"
+    ],
+    [
+      "endosoma precoce",
+      "endossomo precoce"
+    ],
+    [
+      "riciclo",
+      "reciclagem"
+    ],
+    [
+      "corpo multivescicolare",
+      "corpo multivesicular"
+    ],
+    [
+      "vescicola intraluminale",
+      "vesícula intraluminal",
+      "Se liberada para fora, pode ser denominada exossomo."
+    ],
+    [
+      "fagocitosi",
+      "fagocitose"
+    ],
+    [
+      "opsonizzazione",
+      "opsonização"
+    ],
+    [
+      "macropinocitosi",
+      "macropinocitose"
+    ],
+    [
+      "transcitosi",
+      "transcitose"
+    ],
+    [
+      "sottoregolazione",
+      "sub-regulação"
+    ],
+    [
+      "giunzione stretta",
+      "junção estreita"
+    ],
+    [
+      "zimogeno",
+      "zimogênio"
+    ],
+    [
+      "fagoforo",
+      "fagóforo"
+    ],
+    [
+      "autofagosoma",
+      "autofagossomo"
+    ],
+    [
+      "autolisosoma",
+      "autolisossomo"
+    ],
+    [
+      "malattia da deposito",
+      "doença de depósito"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-esocitosi-clatrina",
+      "titulo": "File:Itrafig2.jpg",
+      "busca": "Grant Sato clathrin mediated endocytosis coated pit AP2",
+      "legenda": "A captação seletiva concentra receptores em uma depressão revestida. A vesícula perde a capa antes de entregar a carga ao endossomo.",
+      "alt": "Esquema da montagem e desmontagem do revestimento de clatrina na via endocítica.",
+      "secao": 0
+    },
+    {
+      "id": "l-esocitosi-fagocitose",
+      "titulo": "File:Phagocytosis in three steps.png",
+      "busca": "Graham Beards phagocytosis in three steps diagram",
+      "legenda": "A sequência mostra o envolvimento da partícula pela membrana, a formação do fagossomo e sua fusão com um compartimento lisossômico.",
+      "alt": "Três quadros mostram uma partícula sendo englobada e o fagossomo em contato com um lisossomo.",
+      "secao": 3
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-esocitosi-q01",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Onde começa a marcação de hidrolases com M6P e onde elas são recolhidas por seus receptores?",
+      "q_it": "Dove inizia la marcatura delle idrolasi con M6P e dove vengono captate dai loro recettori?",
+      "opts": [
+        "A marcação começa no cis-Golgi e a captura ocorre no TGN",
+        "A marcação começa no TGN e a captura ocorre no cis-Golgi",
+        "Marcação e captura ocorrem na superfície celular",
+        "A marcação ocorre no endossomo e a captura no RE",
+        "A marcação começa no lisossomo e a captura ocorre no TGN"
+      ],
+      "opts_it": [
+        "La marcatura inizia nel cis-Golgi e la cattura avviene nel TGN",
+        "La marcatura inizia nel TGN e la cattura avviene nel cis-Golgi",
+        "Marcatura e cattura avvengono sulla superficie cellulare",
+        "La marcatura avviene nell’endosoma e la cattura nel reticolo",
+        "La marcatura inizia nel lisosoma e la cattura avviene nel TGN"
+      ],
+      "ex": "O cis-Golgi inicia a construção da marca que será lida na rede trans.",
+      "exp": [
+        "A hidrolase entra no Golgi antes da marcação.",
+        "O receptor de M6P separa a carga no TGN.",
+        "O endossomo endereça a entrega e permite a liberação, enquanto o lisossomo é o destino funcional."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q02",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Qual resultado permite reconhecer um exemplo de secreção regulada?",
+      "q_it": "Quale risultato permette di riconoscere un esempio di secrezione regolata?",
+      "opts": [
+        "Vesículas acumuladas fundem rapidamente após um estímulo",
+        "A renovação da superfície ocorre continuamente sem estímulo agudo",
+        "A superfície sofre invaginação após ligação à LDL",
+        "Hidrolases se separam do receptor em meio ácido",
+        "Receptores retornam à superfície em túbulos"
+      ],
+      "opts_it": [
+        "Vescicole accumulate fondono rapidamente dopo uno stimolo",
+        "Il rinnovo della superficie continua senza uno stimolo acuto",
+        "La superficie si invagina dopo il legame con LDL",
+        "Le idrolasi si dissociano dal recettore in ambiente acido",
+        "I recettori tornano in superficie tramite tubuli"
+      ],
+      "ex": "A secreção regulada depende de um sinal que aumente a fusão.",
+      "exp": [
+        "A entrega contínua da membrana é constitutiva.",
+        "A secreção regulada pode usar vesículas preparadas em reserva.",
+        "A invaginação e os outros itens pertencem à via de internalização e triagem."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q03",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Quando as vesículas intraluminais de um corpo multivesicular podem virar exossomos?",
+      "q_it": "Quando le vescicole intraluminali di un corpo multivescicolare possono diventare esosomi?",
+      "opts": [
+        "Quando o corpo multivesicular funde com a membrana plasmática",
+        "Quando as vesículas são digeridas no lisossomo",
+        "Quando LDLR entra em túbulos de reciclagem",
+        "Quando a clatrina cobre a superfície externa do endossomo",
+        "Quando o fagóforo se fecha"
+      ],
+      "opts_it": [
+        "In seguito alla fusione del corpo multivescicolare con la membrana plasmatica",
+        "Quando le vescicole sono digerite nel lisosoma",
+        "Quando LDLR entra nei tubuli di riciclo",
+        "Quando la clatrina riveste la superficie esterna dell’endosoma",
+        "Quando il fagoforo si chiude"
+      ],
+      "ex": "A fusão com a superfície expõe o conteúdo endossômico ao exterior.",
+      "exp": [
+        "Vesículas se formam em direção ao lúmen com participação de ESCRT.",
+        "A fusão com lisossomo favorece digestão.",
+        "A fusão com a plasmática permite que ILVs saiam como exossomos."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q04",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Um receptor de LDL liga normalmente seu ligante, mas a acidificação endossômica é reduzida. Qual etapa tende a ser afetada de modo mais direto?",
+      "q_it": "Un recettore LDL lega normalmente il suo ligando, ma l’acidificazione endosomiale è ridotta. Quale tappa tende a risentirne più direttamente?",
+      "opts": [
+        "A separação entre LDL e seu receptor após internalização",
+        "O reconhecimento inicial de LDL na superfície",
+        "A formação do peptídeo sinal de LDLR no RE",
+        "A inserção de glicano por dolicol fosfato",
+        "A fusão regulada de grânulos por cálcio"
+      ],
+      "opts_it": [
+        "La separazione tra LDL e recettore dopo l’internalizzazione",
+        "Il riconoscimento iniziale delle LDL in superficie",
+        "La formazione del peptide segnale di LDLR nel reticolo",
+        "Il trasferimento di un glicano dal dolicolo fosfato",
+        "La fusione regolata di granuli attraverso il calcio"
+      ],
+      "ex": "O pH do endossomo favorece a dissociação do complexo LDL–LDLR.",
+      "exp": [
+        "O complexo se forma na superfície antes de encontrar o lúmen ácido.",
+        "A dissociação permite encaminhar ligante e receptor separadamente.",
+        "Síntese, glicosilação e exocitose regulada são processos distintos."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q05",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual evento favorece a fagocitose de uma partícula revestida por IgG?",
+      "q_it": "Quale evento favorisce la fagocitosi di una particella rivestita da IgG?",
+      "opts": [
+        "Reconhecimento da porção Fc por receptores do fagócito",
+        "Ligação de IgG à ATPase V do lisossomo",
+        "Captura das IgG por calnexina na superfície",
+        "Leitura do anticorpo pelo receptor de manose-6-fosfato",
+        "Reconhecimento do anticorpo por LDLR"
+      ],
+      "opts_it": [
+        "Riconoscimento della porzione Fc da parte dei recettori del fagocita",
+        "Legame delle IgG all’ATPasi V del lisosoma",
+        "Cattura delle IgG da parte della calnessina in superficie",
+        "Riconoscimento dell’anticorpo tramite il recettore del mannosio-6-fosfato",
+        "Riconoscimento dell’anticorpo da parte di LDLR"
+      ],
+      "ex": "O revestimento por IgG faz a ligação indireta entre a partícula e o fagócito.",
+      "exp": [
+        "O anticorpo ligado à partícula atua como opsonina.",
+        "O receptor do fagócito lê a região Fc e ativa reorganização de actina.",
+        "Os demais receptores ou enzimas se especializam em outras etapas."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q06",
+      "secao": 3,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Que mudança na superfície de uma célula apoptótica pode facilitar sua remoção?",
+      "q_it": "Quale cambiamento sulla superficie di una cellula apoptotica può facilitarne la rimozione?",
+      "opts": [
+        "Exposição de fosfatidilserina no folheto externo",
+        "Transferência de fosfatidilserina do folheto externo para o interno",
+        "Aumento da captura de LDL pela célula apoptótica",
+        "Retenção de todos os fosfolipídios no lúmen do Golgi",
+        "Produção de uma camada externa de clatrina na célula apoptótica"
+      ],
+      "opts_it": [
+        "Esposizione di fosfatidilserina nel foglietto esterno",
+        "Trasferimento della fosfatidilserina dal foglietto esterno a quello interno",
+        "Aumento della captazione di LDL nella cellula apoptotica",
+        "Ritenzione di tutti i fosfolipidi nel lume del Golgi",
+        "Produzione di un rivestimento esterno di clatrina sulla cellula apoptotica"
+      ],
+      "ex": "A exposição de fosfatidilserina fornece um sinal de reconhecimento para remoção.",
+      "exp": [
+        "Em células viáveis, esse lipídio se concentra no folheto interno.",
+        "A exposição externa torna a marca acessível ao fagócito.",
+        "Clatrina é uma capa citosólica associada a certas vesículas e LDLR promove captação de lipoproteína."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q07",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma variante de LDLR ainda liga LDL, mas não se concentra em depressões revestidas. Qual defeito explica melhor a observação?",
+      "q_it": "Una variante di LDLR lega ancora le LDL, ma non si concentra nelle fossette rivestite. Quale difetto spiega meglio il risultato?",
+      "opts": [
+        "Perda do sinal na cauda citosólica reconhecido por adaptadores",
+        "Perda do domínio extracelular de ligação à LDL",
+        "Acidificação aumentada no lisossomo",
+        "Maior ligação a apotransferrina em meio ácido",
+        "Exposição de fosfatidilserina na superfície"
+      ],
+      "opts_it": [
+        "Perdita del segnale nella coda citosolica riconosciuto dagli adattatori",
+        "Perdita del dominio extracellulare di legame con LDL",
+        "Acidificazione aumentata nel lisosoma",
+        "Maggiore legame all’apotransferrina in ambiente acido",
+        "Esposizione di fosfatidilserina in superficie"
+      ],
+      "ex": "A captura extracelular e o recrutamento para a depressão revestida usam regiões diferentes do receptor.",
+      "exp": [
+        "A LDL ainda se liga, segundo o enunciado.",
+        "O domínio citosólico é lido por adaptadores que conectam a carga ao revestimento.",
+        "A acidificação e a exposição de fosfatidilserina não explicam a falha de concentração na depressão."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q08",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "O que deixa o complexo transferrina–receptor no interior ácido do endossomo?",
+      "q_it": "Che cosa lascia il complesso transferrina–recettore nell’endosoma acido?",
+      "opts": [
+        "O ferro",
+        "A apotransferrina",
+        "O receptor de transferrina",
+        "O receptor e a apotransferrina juntos, para degradação",
+        "O glicano M6P"
+      ],
+      "opts_it": [
+        "Il ferro",
+        "L’apotransferrina",
+        "Il recettore della transferrina",
+        "Il recettore e l’apotransferrina insieme, per la degradazione",
+        "Il glicano M6P"
+      ],
+      "ex": "No endossomo, o ferro sai e a apotransferrina fica ligada ao receptor.",
+      "exp": [
+        "O pH ácido favorece a saída do ferro.",
+        "O complexo com apotransferrina segue para a superfície.",
+        "Em pH extracelular ocorre a dissociação. M6P é sinal de muitas hidrolases."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q09",
+      "secao": 5,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que resultado identifica a transcitose de IgG no epitélio intestinal do rato neonato?",
+      "q_it": "Quale risultato identifica la transcitosi delle IgG nell’epitelio intestinale del ratto neonato?",
+      "opts": [
+        "Captura apical e liberação basolateral",
+        "Captura apical e retorno imediato ao lúmen intestinal",
+        "Entrega da IgG ao lisossomo para digestão completa",
+        "Produção de IgG pelo enterócito e exportação pelo RE",
+        "Internalização pela face basolateral seguida de liberação apical"
+      ],
+      "opts_it": [
+        "Cattura apicale e rilascio basolaterale",
+        "Cattura apicale e ritorno immediato nel lume intestinale",
+        "Consegna delle IgG al lisosoma per la digestione completa",
+        "Produzione di IgG da parte dell’enterocita ed esportazione attraverso il reticolo",
+        "Internalizzazione dal lato basolaterale e rilascio apicale"
+      ],
+      "ex": "O anticorpo muda de lado da célula epitelial com auxílio de FcRn.",
+      "exp": [
+        "A captura ocorre no lado apical voltado para o leite ingerido.",
+        "A carga viaja intacta por endossomos.",
+        "A liberação basolateral em pH neutro distingue transcitose de retorno apical ou degradação."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q10",
+      "secao": 5,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "O que explica um aumento rápido da captação de glicose após ação da insulina em músculo?",
+      "q_it": "Che cosa spiega un rapido aumento della captazione del glucosio dopo l’azione dell’insulina nel muscolo?",
+      "opts": [
+        "Inserção de GLUT4 pré-formado na membrana plasmática",
+        "Degradação rápida de GLUT4 no lisossomo",
+        "Fusão de fagossomos com a superfície para liberar glicose",
+        "Mudança de LDLR para o domínio apical",
+        "Clivagem de GLUT4 pelo translocon"
+      ],
+      "opts_it": [
+        "Inserimento di GLUT4 preformato nella membrana plasmatica",
+        "Rapida degradazione di GLUT4 nel lisosoma",
+        "Fusione dei fagosomi con la superficie per rilasciare glucosio",
+        "Trasferimento di LDLR al dominio apicale",
+        "Taglio di GLUT4 da parte del traslocone"
+      ],
+      "ex": "A reserva vesicular fornece transportadores sem depender de nova tradução para o efeito imediato.",
+      "exp": [
+        "O sinal de insulina mobiliza vesículas com GLUT4.",
+        "A fusão aumenta os transportadores disponíveis na superfície.",
+        "Degradação teria o efeito oposto e LDLR transporta outra classe de carga."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q11",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que destino do receptor de EGF contribui para reduzir a sensibilidade a uma exposição posterior ao ligante?",
+      "q_it": "Quale destino del recettore dell’EGF contribuisce a ridurre la sensibilità a una successiva esposizione al ligando?",
+      "opts": [
+        "Degradação em lisossomos de parte dos receptores internalizados",
+        "Retorno rápido de todos os receptores à superfície",
+        "Transferência do receptor ao RE para glicosilar a LDL",
+        "Saída do EGF sem mudança de receptores disponíveis",
+        "Fusão de vesículas de GLUT4 com a superfície"
+      ],
+      "opts_it": [
+        "Degradazione lisosomiale di parte dei recettori internalizzati",
+        "Rapido ritorno in superficie di tutti i recettori",
+        "Trasferimento del recettore al reticolo per glicosilare LDL",
+        "Rilascio dell’EGF senza cambiamenti nei recettori disponibili",
+        "Fusione di vescicole di GLUT4 con la superficie"
+      ],
+      "ex": "A perda de receptores disponíveis limita novas respostas ao EGF.",
+      "exp": [
+        "A ligação pode ativar a via e aumentar a internalização.",
+        "Uma parte dos receptores é degradada e a população de superfície diminui.",
+        "Reciclagem completa preservaria receptores e GLUT4 participa da resposta à insulina."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q12",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual efeito é esperado ao reduzir a ação da ATPase V endossômica?",
+      "q_it": "Quale effetto è atteso riducendo l’azione dell’ATPasi V endosomiale?",
+      "opts": [
+        "O lúmen se torna menos ácido e a atividade de hidrolases ácidas pode diminuir",
+        "O lúmen se torna mais ácido por aumento direto do bombeamento",
+        "O pH permanece idêntico porque a ATPase remove H⁺ do lúmen",
+        "A acidificação passa a depender da clatrina",
+        "O pH cai por ação imediata de LAMP-2A"
+      ],
+      "opts_it": [
+        "Il lume diventa meno acido e l’attività delle idrolasi acide può diminuire",
+        "Il lume diventa più acido per aumento diretto del pompaggio",
+        "Il pH rimane identico perché l’ATPasi rimuove H⁺ dal lume",
+        "L’acidificazione passa a dipendere dalla clatrina",
+        "Il pH scende per azione immediata di LAMP-2A"
+      ],
+      "ex": "A bomba acumula prótons no lúmen e sustenta condições para a digestão.",
+      "exp": [
+        "Reduzir o bombeamento reduz o aporte de H⁺.",
+        "Um pH maior pode prejudicar hidrolases adaptadas a meio ácido.",
+        "Clatrina e LAMP-2A não substituem a bomba de prótons."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q13",
+      "secao": 8,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que característica pode orientar diretamente uma proteína integral para a superfície basolateral?",
+      "q_it": "Quale caratteristica può indirizzare direttamente una proteina integrale alla superficie basolaterale?",
+      "opts": [
+        "Um motivo na cauda citosólica lido por adaptadores",
+        "Um glicano M6P exposto no lúmen para capturar a proteína na face apical",
+        "O tamanho do núcleo após divisão",
+        "Um próton preso a uma hidrolase lisossômica",
+        "A clivagem de um zimogênio no lisossomo"
+      ],
+      "opts_it": [
+        "Un motivo nella coda citosolica letto da adattatori",
+        "Un glicano M6P esposto nel lume per catturare la proteina sul lato apicale",
+        "La dimensione del nucleo dopo la divisione",
+        "Un protone legato a un’idrolasi lisosomiale",
+        "Il taglio di uno zimogeno nel lisosoma"
+      ],
+      "ex": "Adaptadores podem ler sinais citosólicos para entregar ou reciclar proteínas basolaterais.",
+      "exp": [
+        "O TGN seleciona cargas antes da entrega polarizada.",
+        "Sinais na cauda também podem ser lidos em endossomos.",
+        "M6P, prótons e zimogênios atuam na via endolisossômica em outros papéis."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q14",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Como a autofagia mediada por chaperona entrega um substrato ao lisossomo?",
+      "q_it": "Come consegna al lisosoma un substrato l’autofagia mediata da chaperone?",
+      "opts": [
+        "Uma proteína desenovelada cruza a membrana via LAMP-2A após reconhecimento por Hsc70",
+        "Um fagóforo captura uma organela inteira para formar dupla membrana",
+        "Uma vesícula de clatrina endocita a proteína diretamente da superfície",
+        "A proteína segue em COPII do RE ao lisossomo",
+        "Uma hidrolase transfere M6P a uma organela inteira"
+      ],
+      "opts_it": [
+        "Una proteina svolta attraversa la membrana tramite LAMP-2A dopo il riconoscimento da parte di Hsc70",
+        "Un fagoforo ingloba un intero organello formando una doppia membrana",
+        "Una vescicola di clatrina endocita la proteina direttamente dalla superficie",
+        "La proteina viaggia in COPII dal reticolo al lisosoma",
+        "Un’idrolasi trasferisce M6P a un intero organello"
+      ],
+      "ex": "A entrega ocorre por translocação de um substrato proteico selecionado.",
+      "exp": [
+        "Hsc70 reconhece motivos semelhantes a KFERQ.",
+        "A proteína é desenovelada para cruzar a membrana via LAMP-2A.",
+        "Fagóforo, endocitose e COPII representam outros mecanismos."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q15",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual mudança pode facilitar o início da macroautofagia durante escassez de nutrientes?",
+      "q_it": "Quale cambiamento può favorire l’avvio della macroautofagia durante la carenza di nutrienti?",
+      "opts": [
+        "Redução da inibição mediada por mTORC1",
+        "Estimulação contínua de mTORC1 para bloquear o fagóforo",
+        "Aumento obrigatório de M6P no citosol",
+        "Remoção de todo o ATP do lisossomo",
+        "Ligação de LDL ao receptor basolateral"
+      ],
+      "opts_it": [
+        "Riduzione dell’inibizione mediata da mTORC1",
+        "Stimolazione continua di mTORC1 per bloccare il fagoforo",
+        "Aumento obbligatorio di M6P nel citosol",
+        "Rimozione di tutto l’ATP dal lisosoma",
+        "Legame delle LDL al recettore basolaterale"
+      ],
+      "ex": "A escassez de nutrientes pode aliviar um freio regulatório de mTORC1.",
+      "exp": [
+        "Em abundância, mTORC1 freia a iniciação da macroautofagia.",
+        "Com menos inibição, o fagóforo pode começar a envolver carga.",
+        "M6P, ATP lisossômico e LDL não constituem o comando descrito."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q16",
+      "secao": 10,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Por que muitas hidrolases são secretadas na mucolipidose II?",
+      "q_it": "Perché molte idrolasi vengono secrete nella mucolipidosi II?",
+      "opts": [
+        "Falta uma marca de M6P suficiente para a seleção na rede trans",
+        "Os fagóforos deixam de guardar a membrana interna",
+        "Todas as enzimas perdem diretamente seus sítios catalíticos",
+        "O receptor de LDL passa a ligar todas as hidrolases",
+        "As mitocôndrias exportam as hidrolases ao exterior"
+      ],
+      "opts_it": [
+        "Manca una marcatura M6P sufficiente per la selezione nella rete trans",
+        "I fagofori non conservano più la membrana interna",
+        "Tutti gli enzimi perdono direttamente il sito catalitico",
+        "Il recettore delle LDL lega tutte le idrolasi",
+        "I mitocondri esportano le idrolasi all’esterno"
+      ],
+      "ex": "O defeito de fosfotransferase prejudica a triagem dependente de M6P.",
+      "exp": [
+        "A marcação inadequada compromete o reconhecimento no TGN.",
+        "Parte das hidrolases entra pela rota secretora.",
+        "O problema primário é de endereçamento, enquanto Hurler exemplifica deficiência enzimática específica."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q17",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual proteína adaptadora conecta a seleção de receptores ao revestimento de clatrina na superfície?",
+      "q_it": "Quale proteina adattatrice collega la selezione dei recettori al rivestimento di clatrina in superficie?",
+      "acc": [
+        "AP2",
+        "AP-2"
+      ],
+      "acc_it": [
+        "AP2",
+        "AP-2"
+      ],
+      "ex": "AP2 participa da formação da depressão revestida e da seleção de cargas.",
+      "exp": [
+        "Receptores apresentam sinais à face citosólica.",
+        "AP2 ajuda a ler sinais e a ligar carga e revestimento.",
+        "A vesícula perde a capa antes de entrar no sistema endossômico."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q18",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual proteína que transporta ferro permanece ligada ao receptor no endossomo depois de liberar esse metal?",
+      "q_it": "Quale proteina che trasporta ferro rimane legata al recettore nell’endosoma dopo aver rilasciato il metallo?",
+      "acc": [
+        "apotransferrina",
+        "transferrina sem ferro"
+      ],
+      "acc_it": [
+        "apotransferrina",
+        "transferrina priva di ferro"
+      ],
+      "ex": "Apotransferrina é o nome da forma sem o ferro.",
+      "exp": [
+        "O meio ácido libera o ferro da transferrina.",
+        "A forma sem ferro continua associada ao receptor no endossomo.",
+        "Ela se desprende quando o complexo retorna ao pH da superfície."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q19",
+      "secao": 7,
+      "nivel": "base",
+      "tipo": "cp",
+      "q": "Como se chama o precursor de uma protease que pode ser ativado pela remoção de um propeptídeo?",
+      "q_it": "Come si chiama il precursore di una proteasi che può essere attivato rimuovendo un propeptide?",
+      "acc": [
+        "zimogênio",
+        "proenzima"
+      ],
+      "acc_it": [
+        "zimogeno",
+        "proenzima"
+      ],
+      "ex": "Um zimogênio é uma forma precursora da enzima.",
+      "exp": [
+        "A protease pode ser produzida com um propeptídeo.",
+        "A remoção desse segmento favorece a maturação.",
+        "A acidez do sistema endolisossômico favorece a atividade de várias hidrolases."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q20",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Que estrutura de dupla membrana se forma quando o fagóforo se fecha?",
+      "q_it": "Quale struttura a doppia membrana si forma quando il fagoforo si chiude?",
+      "acc": [
+        "autofagossomo",
+        "autofagossoma"
+      ],
+      "acc_it": [
+        "autofagosoma"
+      ],
+      "ex": "A estrutura fechada que contém a carga é o autofagossomo.",
+      "exp": [
+        "O fagóforo cresce ao redor da carga.",
+        "O fechamento gera um compartimento de dupla membrana.",
+        "A fusão subsequente produz um autolisossomo."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q21",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a entrada da LDL desde o contato na superfície até o aproveitamento do colesterol.",
+      "q_it": "Ordina l’ingresso delle LDL dal contatto in superficie all’utilizzo del colesterolo.",
+      "opts": [
+        "LDL liga o receptor na membrana plasmática",
+        "Complexo é internalizado em vesícula revestida",
+        "Vesícula sem capa entrega a carga ao endossomo precoce",
+        "O meio ácido separa receptor e partícula",
+        "Hidrólise dos ésteres libera colesterol na via lisossômica"
+      ],
+      "opts_it": [
+        "Le LDL legano il recettore sulla membrana plasmatica",
+        "Il complesso viene internalizzato in una vescicola rivestita",
+        "La vescicola priva di rivestimento consegna il carico all’endosoma precoce",
+        "L’ambiente acido separa recettore e particella",
+        "L’idrolisi degli esteri libera colesterolo nella via lisosomiale"
+      ],
+      "ex": "Primeiro a célula seleciona LDL na superfície, depois liberta seu colesterol pela via degradativa.",
+      "exp": [
+        "A clatrina participa da formação da vesícula.",
+        "O endossomo permite a separação da carga e o retorno do receptor.",
+        "A partícula é degradada mais adiante, liberando colesterol utilizável."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q22",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a macroautofagia desde a formação da membrana de isolamento.",
+      "q_it": "Ordina la macroautofagia a partire dalla formazione della membrana di isolamento.",
+      "opts": [
+        "O fagóforo começa a se estender",
+        "A membrana fecha e forma o autofagossomo",
+        "O autofagossomo funde com o lisossomo",
+        "Enzimas digerem a membrana interna e o conteúdo"
+      ],
+      "opts_it": [
+        "Il fagoforo inizia a estendersi",
+        "La membrana si chiude e forma l’autofagosoma",
+        "L’autofagosoma si fonde con il lisosoma",
+        "Gli enzimi digeriscono la membrana interna e il contenuto"
+      ],
+      "ex": "O fechamento precede a fusão, que expõe a carga à digestão.",
+      "exp": [
+        "Primeiro é preciso cercar a carga.",
+        "O autofagossomo fechado tem duas membranas.",
+        "A digestão ocorre após o encontro com a maquinaria lisossômica."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q23",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma célula β tem grânulos maduros, mas a entrada de Ca²⁺ estimulada por glicose é bloqueada. Qual alteração imediata é mais provável?",
+      "q_it": "Una cellula β possiede granuli maturi, ma l’ingresso di Ca²⁺ stimolato dal glucosio viene bloccato. Qual è l’alterazione immediata più probabile?",
+      "opts": [
+        "Menor liberação de insulina e peptídeo C pelos grânulos",
+        "Aumento imediato da fusão dos grânulos com a superfície",
+        "Entrada de insulina nos grânulos pela via da clatrina",
+        "Perda imediata das pontes dissulfeto da insulina armazenada",
+        "Desvio imediato de toda a proinsulina ao núcleo"
+      ],
+      "opts_it": [
+        "Minore rilascio di insulina e peptide C dai granuli",
+        "Aumento immediato della fusione dei granuli con la superficie",
+        "Ingresso dell’insulina nei granuli attraverso la via della clatrina",
+        "Perdita immediata dei ponti disolfuro dell’insulina immagazzinata",
+        "Deviazione immediata di tutta la proinsulina verso il nucleo"
+      ],
+      "correta": 0,
+      "ex": "O aumento do Ca²⁺ citosólico favorece a exocitose regulada dos grânulos.",
+      "exp": [
+        "Os grânulos maduros já dispõem de insulina e peptídeo C.",
+        "O bloqueio reduz o sinal intracelular que estimula a fusão.",
+        "Os dois produtos são menos liberados em resposta à glicose."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q24",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma variante de LDLR deixa a ligação à LDL preservada, mas reduz sua internalização nos hepatócitos. Qual consequência explica a elevação da LDL plasmática nesse caso?",
+      "q_it": "Una variante di LDLR conserva il legame con le LDL, ma ne riduce l’internalizzazione negli epatociti. Quale conseguenza spiega in questo caso l’aumento delle LDL plasmatiche?",
+      "opts": [
+        "Menor remoção hepática de partículas de LDL do sangue",
+        "Maior captação hepática da LDL ligada ao receptor",
+        "Maior degradação lisossômica da LDL recém-ligada",
+        "Maior liberação de colesterol a partir da LDL nos endossomos",
+        "Menor liberação de LDL hepática para a circulação"
+      ],
+      "opts_it": [
+        "Minore rimozione epatica delle particelle di LDL dal sangue",
+        "Maggiore captazione epatica delle LDL legate al recettore",
+        "Maggiore degradazione lisosomiale delle LDL appena legate",
+        "Maggiore liberazione di colesterolo dalle LDL negli endosomi",
+        "Minore rilascio epatico di LDL in circolo"
+      ],
+      "correta": 0,
+      "ex": "A ligação de superfície é apenas a primeira etapa da remoção da partícula.",
+      "exp": [
+        "O receptor ainda reconhece a LDL na membrana.",
+        "A falha de internalização reduz a quantidade encaminhada à degradação intracelular.",
+        "A depuração hepática diminui e a concentração sanguínea tende a subir."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q25",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Durante a privação de nutrientes, duas populações celulares têm a mesma oferta externa de aminoácidos. Uma tem bloqueio na formação de autofagossomos. Qual contribuição tende a diminuir nessa população?",
+      "q_it": "Durante la carenza di nutrienti, due popolazioni cellulari hanno la stessa disponibilità esterna di amminoacidi. In una è bloccata la formazione degli autofagosomi. Quale contributo tende a diminuire in questa popolazione?",
+      "opts": [
+        "Reciclagem de aminoácidos de proteínas celulares pelo lisossomo",
+        "Captação de aminoácidos livres por transportadores de superfície",
+        "Produção direta de ATP em etapas da glicólise citosólica",
+        "Importação de proteínas sintetizadas no citosol para a matriz mitocondrial",
+        "Síntese de RNA a partir do DNA nuclear"
+      ],
+      "opts_it": [
+        "Riciclo lisosomiale degli amminoacidi delle proteine cellulari",
+        "Captazione di amminoacidi liberi tramite trasportatori di superficie",
+        "Produzione diretta di ATP in tappe della glicolisi citosolica",
+        "Importazione nella matrice mitocondriale di proteine sintetizzate nel citosol",
+        "Sintesi di RNA a partire dal DNA nucleare"
+      ],
+      "correta": 0,
+      "ex": "A macroautofagia repõe parte dos aminoácidos ao encaminhar material já existente ao lisossomo.",
+      "exp": [
+        "O autofagossomo recolhe material da própria célula.",
+        "A digestão lisossômica pode liberar aminoácidos de suas proteínas.",
+        "Bloquear a formação dos autofagossomos reduz essa fonte interna durante a privação."
+      ]
+    },
+    {
+      "id": "l-esocitosi-q26",
+      "secao": 10,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Em fibroblastos, várias hidrolases têm pouca atividade no lisossomo, mas aparecem ativas em excesso no meio de cultura. Qual mecanismo explica os dois achados na doença de células I?",
+      "q_it": "Nei fibroblasti, varie idrolasi mostrano scarsa attività nei lisosomi, ma si trovano attive in eccesso nel mezzo di coltura. Quale meccanismo spiega entrambi i risultati nella malattia a cellule I?",
+      "opts": [
+        "Falha na marcação com manose-6-fosfato e secreção das hidrolases",
+        "Falha geral de tradução das hidrolases",
+        "Retenção de todas as hidrolases no RE",
+        "Captação aumentada das hidrolases pelo receptor no TGN",
+        "Fusão acelerada de endossomos tardios com lisossomos"
+      ],
+      "opts_it": [
+        "Difetto della marcatura con mannosio-6-fosfato e secrezione delle idrolasi",
+        "Blocco generalizzato della traduzione delle idrolasi",
+        "Ritenzione di tutte le idrolasi nel reticolo",
+        "Captazione aumentata delle idrolasi da parte del recettore nel TGN",
+        "Fusione accelerata degli endosomi tardivi con i lisosomi"
+      ],
+      "correta": 0,
+      "ex": "As hidrolases são produzidas, mas muitas seguem pela secreção em vez da rota lisossômica.",
+      "exp": [
+        "Deficiência da fosfotransferase prejudica a formação da marca de endereço.",
+        "Sem a marca, muitas hidrolases escapam da captura pelo receptor no TGN.",
+        "A secreção aumenta a atividade dessas enzimas no meio e reduz sua entrega aos lisossomos."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "O que caracteriza exocitose constitutiva?",
+      "verso": "A entrega contínua de membrana e carga à superfície.",
+      "it": "secrezione costitutiva"
+    },
+    {
+      "frente": "Que sensor de cálcio ajuda a disparar exocitose sináptica?",
+      "verso": "Sinaptotagmina.",
+      "it": "sinaptotagmina"
+    },
+    {
+      "frente": "Em que região do Golgi receptores capturam hidrolases marcadas com M6P?",
+      "verso": "Na rede trans.",
+      "it": "rete trans"
+    },
+    {
+      "frente": "O que o pH endossômico faz à ligação entre M6P e seu receptor?",
+      "verso": "Favorece a liberação das hidrolases.",
+      "it": "mannosio-6-fosfato"
+    },
+    {
+      "frente": "Como as vesículas intraluminais podem virar exossomos?",
+      "verso": "Pela fusão do corpo multivesicular com a superfície.",
+      "it": "corpo multivescicolare"
+    },
+    {
+      "frente": "O que distingue macropinocitose de fagocitose?",
+      "verso": "A primeira engloba principalmente fluido e a segunda envolve partículas grandes.",
+      "it": "macropinocitosi"
+    },
+    {
+      "frente": "Que região do anticorpo é lida por receptores do fagócito?",
+      "verso": "A região Fc.",
+      "it": "opsonizzazione"
+    },
+    {
+      "frente": "Que parte da LDLR é lida por adaptadores citosólicos?",
+      "verso": "Um sinal na sua cauda citosólica.",
+      "it": "recettore delle LDL"
+    },
+    {
+      "frente": "O que sai da transferrina no endossomo precoce?",
+      "verso": "O ferro. A apotransferrina ainda fica ligada ao receptor.",
+      "it": "transferrina"
+    },
+    {
+      "frente": "Qual é a diferença entre reciclagem e transcitose?",
+      "verso": "Na transcitose, a carga chega a outro domínio de membrana.",
+      "it": "transcitosi"
+    },
+    {
+      "frente": "Por que a degradação de EGFR reduz a sinalização subsequente?",
+      "verso": "A quantidade de receptores disponíveis diminui.",
+      "it": "sottoregolazione"
+    },
+    {
+      "frente": "Que bomba acidifica o sistema endossômico?",
+      "verso": "A ATPase de tipo V, que leva H⁺ ao lúmen.",
+      "it": "ATPasi di tipo V"
+    },
+    {
+      "frente": "Como uma proteína basolateral pode voltar à região original após endocitose?",
+      "verso": "Adaptadores podem ler o sinal de triagem da cauda no endossomo.",
+      "it": "dominio basolaterale"
+    },
+    {
+      "frente": "O que caracteriza o autofagossomo recém-fechado?",
+      "verso": "A dupla membrana ao redor da carga.",
+      "it": "autofagosoma"
+    },
+    {
+      "frente": "Qual receptor lisossômico participa da autofagia mediada por chaperona?",
+      "verso": "LAMP-2A.",
+      "it": "autofagia mediata da chaperone"
+    },
+    {
+      "frente": "Qual enzima está defeituosa na doença das células de inclusão?",
+      "verso": "GlcNAc fosfotransferase.",
+      "it": "malattia da inclusioni cellulari"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "l-nucleo",
+  "titulo": "Poro nuclear e ciclo de Ran",
+  "titulo_it": "Poro nucleare e ciclo di Ran",
+  "secao": 5,
+  "percursos": {
+    "import": {
+      "it": "Importazione",
+      "pt": "Importação",
+      "etapas": [
+        {
+          "id": "bind",
+          "destaque": [
+            "imp",
+            "cargo"
+          ],
+          "it": "Nel citosol l’importina riconosce il carico con NLS.",
+          "pt": "A importina captura a carga com NLS no citosol."
+        },
+        {
+          "id": "cross",
+          "destaque": [
+            "pore",
+            "imp",
+            "cargo"
+          ],
+          "it": "Il recettore interagisce con le FG durante il transito.",
+          "pt": "A importina interage com as repetições FG para cruzar o poro."
+        },
+        {
+          "id": "release",
+          "destaque": [
+            "gtp",
+            "cargo"
+          ],
+          "it": "Ran-GTP incontra l’importina nel nucleo e il carico si libera.",
+          "pt": "No lado nuclear do poro (*poro nucleare*), Ran-GTP se liga à importina e favorece a liberação da carga."
+        },
+        {
+          "id": "return",
+          "destaque": [
+            "imp",
+            "gtp"
+          ],
+          "it": "Il recettore carico di Ran-GTP torna nel citosol.",
+          "pt": "A importina volta pelo poro ligada a Ran-GTP."
+        },
+        {
+          "id": "hydrolysis",
+          "destaque": [
+            "gdp",
+            "imp"
+          ],
+          "it": "Ran-GAP favorisce l’idrolisi e libera l’importina per un altro ciclo.",
+          "pt": "No citosol, a hidrólise favorecida por GAP separa Ran-GDP e importina."
+        }
+      ]
+    },
+    "export": {
+      "it": "Esportazione",
+      "pt": "Exportação",
+      "etapas": [
+        {
+          "id": "assemble",
+          "destaque": [
+            "exp",
+            "gtp",
+            "cargo"
+          ],
+          "it": "Nel nucleo esportina, carico con NES e Ran-GTP formano un complesso.",
+          "pt": "No núcleo, exportina, carga com NES e Ran-GTP se associam."
+        },
+        {
+          "id": "out",
+          "destaque": [
+            "pore",
+            "exp",
+            "cargo"
+          ],
+          "it": "Il complesso attraversa il filtro verso il citosol.",
+          "pt": "O complexo cruza o poro em direção ao citosol."
+        },
+        {
+          "id": "unload",
+          "destaque": [
+            "gdp",
+            "cargo"
+          ],
+          "it": "L’idrolisi del GTP scioglie il complesso e libera il carico.",
+          "pt": "No citosol, Ran-GAP favorece a hidrólise (*idrolisi*) de GTP. O complexo se desfaz e libera a carga."
+        },
+        {
+          "id": "reuse",
+          "destaque": [
+            "exp"
+          ],
+          "it": "L’esportina torna verso il nucleo per un nuovo ciclo.",
+          "pt": "A exportina retorna ao núcleo para novo uso."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "envelope": {
+      "id": "envelope",
+      "secao": 0,
+      "it": "Due membrane delimitano il nucleo e si raccordano in corrispondenza del poro.",
+      "pt": "O envoltório tem duas membranas, contínuas perto dos poros.",
+      "nome": "Envoltório nuclear",
+      "nome_it": "Involucro nucleare"
+    },
+    "pore": {
+      "id": "pore",
+      "secao": 2,
+      "it": "Le regioni FG occupano il canale del poro formando una barriera selettiva.",
+      "pt": "O trajeto entre núcleo e citosol atravessa o filtro de nucleoporinas.",
+      "nome": "Filtro FG",
+      "nome_it": "Filtro FG"
+    },
+    "nucleolus": {
+      "id": "nucleolus",
+      "secao": 1,
+      "it": "Qui si concentrano le attività di maturazione dell’rRNA e assemblaggio ribosomiale.",
+      "pt": "O nucléolo é um condensado sem membrana.",
+      "nome": "Nucléolo",
+      "nome_it": "Nucleolo"
+    },
+    "cargo": {
+      "id": "cargo",
+      "secao": 3,
+      "it": "I segnali del carico permettono di reclutare il recettore corrispondente.",
+      "pt": "NLS e NES indicam trajetos em direções diferentes.",
+      "nome": "Carga com NLS ou NES",
+      "nome_it": "Carico con NLS o NES"
+    },
+    "imp": {
+      "id": "imp",
+      "secao": 6,
+      "it": "Nel nucleo Ran-GTP si associa al recettore e favorisce la dissociazione del carico.",
+      "pt": "A importina entrega sua carga quando encontra Ran-GTP no núcleo.",
+      "nome": "Importina",
+      "nome_it": "Importina"
+    },
+    "exp": {
+      "id": "exp",
+      "secao": 7,
+      "it": "Nel nucleo forma il complesso di esportazione in presenza di Ran-GTP.",
+      "pt": "A exportina reúne a carga e Ran-GTP antes de cruzar o poro.",
+      "nome": "Exportina",
+      "nome_it": "Esportina"
+    },
+    "gtp": {
+      "id": "gtp",
+      "secao": 5,
+      "it": "La Ran-GEF nucleare promuove lo scambio verso la forma legata a GTP.",
+      "pt": "Ran-GEF favorece a forma com GTP no núcleo.",
+      "nome": "Ran-GTP e Ran-GEF",
+      "nome_it": "Ran-GTP e Ran-GEF"
+    },
+    "gdp": {
+      "id": "gdp",
+      "secao": 5,
+      "it": "La Ran-GAP accelera l’idrolisi dal lato citosolico.",
+      "pt": "Ran-GAP acelera a hidrólise e predomina Ran-GDP no citosol.",
+      "nome": "Ran-GDP e Ran-GAP",
+      "nome_it": "Ran-GDP e Ran-GAP"
+    }
+  }
+}

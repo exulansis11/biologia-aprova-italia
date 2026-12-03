@@ -1,0 +1,925 @@
+{
+  "id": "l-replicazione-riparazione",
+  "versao": 2,
+  "abertura": "Acompanhe a forquilha de replicação e aprenda a escolher a via de reparo de acordo com o dano.",
+  "secoes": [
+    {
+      "titulo": "Da origem à forquilha",
+      "titulo_it": "Dall’origine alla forcella",
+      "blocos": [
+        {
+          "texto": "A replicação é semiconservativa (*semiconservativa*): cada dupla fita filha reúne uma fita parental e outra recém-sintetizada. Na origem de replicação (*origine di replicazione*), a abertura cria uma bolha com duas forquilhas. Helicase separa as fitas, SSB bacteriana ou RPA eucariótica estabiliza DNA simples, e topoisomerases aliviam a tensão à frente. A topoisomerase I corta transitoriamente uma fita, a II corta duas. A girase é uma topoisomerase II bacteriana que também pode introduzir superenrolamento negativo."
+        },
+        {
+          "complemento": "Meselson e Stahl transferiram bactérias com DNA marcado com ¹⁵N para meio com ¹⁴N. Observaram DNA de densidade intermediária na primeira geração e DNA intermediário e leve na segunda."
+        },
+        {
+          "complemento": "Ao abrir uma dupla hélice com as pontas restritas, a torção se acumula à frente. A topoisomerase retira a tensão por corte e religação controlados."
+        },
+        {
+          "prova": "**Topoisomerasi** alivia superenrolamento. A helicase separa as fitas da dupla hélice (*doppia elica*), e SSB ou RPA mantêm as fitas expostas."
+        },
+        {
+          "modelo": "l-replicazione-riparazione",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Síntese contínua e descontínua",
+      "titulo_it": "Sintesi continua e discontinua",
+      "blocos": [
+        {
+          "texto": "A primase (*primasi*) fabrica um primer de RNA com 3′-OH livre. DNA polimerases estendem a ponta em 5′→3′. Muitas fazem revisão exonucleolítica (*correzione di bozze*) 3′→5′. A fita líder é sintetizada continuamente em direção à forquilha. Na retardada, os fragmentos de Okazaki (*frammenti di Okazaki*) crescem no sentido oposto ao avanço da forquilha. Após remoção dos primers e preenchimento dos trechos, a DNA ligase fecha a ligação fosfodiéster entre o 3′-OH e o 5′-fosfato adjacentes."
+        },
+        {
+          "complemento": "As duas fitas parentais são antiparalelas. Como as polimerases só estendem um 3′-OH, uma fita filha precisa recomeçar perto da forquilha várias vezes."
+        },
+        {
+          "complemento": "Em eucariotos, RNase H e FEN1 participam do processamento do primer. A ligase fecha a descontinuidade depois que o DNA já ocupa o trecho."
+        },
+        {
+          "prova": "**DNA ligasi** sela a quebra de uma fita. Ela não substitui a primase nem preenche a lacuna com nucleotídeos."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Sistema",
+              "Início e síntese",
+              "Processamento do primer"
+            ],
+            "linhas": [
+              [
+                "E. coli",
+                "Primase e Pol III",
+                "Pol I remove o primer e preenche o trecho"
+              ],
+              [
+                "Eucariotos",
+                "Pol α–primase inicia, Pol ε atua sobretudo na líder e Pol δ na retardada",
+                "RNase H e FEN1 participam da remoção"
+              ]
+            ]
+          }
+        },
+        {
+          "modelo": "l-replicazione-riparazione",
+          "etapa": 4
+        }
+      ]
+    },
+    {
+      "titulo": "Extremidades e mutações",
+      "titulo_it": "Estremità e mutazioni",
+      "blocos": [
+        {
+          "texto": "Uma extremidade linear pode ficar incompleta após a retirada do primer terminal. A telomerase (*telomerasi*) é uma ribonucleoproteína: TERT, sua transcriptase reversa, copia um molde do próprio RNA para estender a extremidade 3′ do DNA telomérico. Em regiões codificadoras, substituições podem ser silenciosas, missense ou nonsense. Inserções ou deleções cujo tamanho não é múltiplo de três normalmente deslocam a fase de leitura (*slittamento della cornice di lettura*)."
+        },
+        {
+          "complemento": "Para traduzir, agrupe as bases em blocos de três. Retirar uma base muda todos os blocos seguintes, enquanto retirar três pode conservar a fase e ainda assim remover um aminoácido."
+        },
+        {
+          "complemento": "Estender a ponta 3′ dá à maquinaria normal espaço para iniciar a síntese da fita complementar."
+        },
+        {
+          "prova": "**Telomerasi** tem RNA próprio e estende o 3′. **Frameshift** muda a fase de leitura quando a inserção ou deleção não é múltipla de três."
+        }
+      ]
+    },
+    {
+      "titulo": "Vias de reparo",
+      "titulo_it": "Vie di riparazione",
+      "blocos": [
+        {
+          "texto": "O reparo de mau pareamento (*riparazione dei mismatch*, MMR) atua sobre erros que ficaram após a replicação. BER remove bases pequenas e quimicamente alteradas, começando por uma DNA glicosilase. NER remove um segmento em volta de lesões que distorcem a hélice, como dímeros induzidos por UV. Muitas formas de xeroderma pigmentoso envolvem defeitos em NER. Quebras duplas podem ser reparadas por união de extremidades (*giunzione delle estremità non omologhe*, NHEJ) ou por recombinação homóloga (*ricombinazione omologa*, HR), favorecida pela cromátide irmã em S/G2. BRCA1 e BRCA2 participam da HR."
+        },
+        {
+          "complemento": "A revisão acontece durante a síntese. MMR é útil depois que a polimerase passou e deixou um pareamento incorreto."
+        },
+        {
+          "complemento": "A NHEJ pode unir pontas sem um molde homólogo e pode perder bases ao processá-las. HR costuma preservar a sequência quando copia uma cromátide irmã intacta."
+        },
+        {
+          "prova": "Pense em **NER** para lesões volumosas que distorcem a hélice e em **BRCA** para o reparo de quebra dupla por recombinação homóloga."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A replicação conserva uma fita parental em cada produto.",
+    "DNA polimerases estendem 3′-OH e a ligase fecha descontinuidades.",
+    "Telomerase estende 3′ a partir de um molde de RNA.",
+    "A escolha da via de reparo depende da lesão e da disponibilidade de molde."
+  ],
+  "vocabulario": [
+    [
+      "replicazione semiconservativa",
+      "replicação semiconservativa",
+      "Uma fita parental em cada molécula filha."
+    ],
+    [
+      "origine di replicazione",
+      "origem de replicação",
+      "Região onde a duplicação começa."
+    ],
+    [
+      "bolla di replicazione",
+      "bolha de replicação",
+      "Região aberta que se expande entre duas forquilhas."
+    ],
+    [
+      "forcella di replicazione",
+      "forquilha de replicação",
+      "Fronteira entre o DNA aberto e a dupla fita."
+    ],
+    [
+      "elicasi",
+      "helicase",
+      "Separa as fitas parentais."
+    ],
+    [
+      "topoisomerasi",
+      "topoisomerase",
+      "Corta e religa DNA temporariamente para alterar a topologia."
+    ],
+    [
+      "primasi",
+      "primase",
+      "Sintetiza os primers de RNA."
+    ],
+    [
+      "innesco",
+      "primer",
+      "Fornece o 3′-OH inicial."
+    ],
+    [
+      "filamento guida",
+      "fita líder",
+      "Cresce continuamente na direção da forquilha."
+    ],
+    [
+      "filamento ritardato",
+      "fita retardada",
+      "É produzida por trechos iniciados separadamente."
+    ],
+    [
+      "DNA ligasi",
+      "DNA ligase",
+      "Sela descontinuidades fosfodiéster."
+    ],
+    [
+      "telomerasi",
+      "telomerase",
+      "Usa RNA próprio para estender o 3′ de um telômero."
+    ],
+    [
+      "mutazione non senso",
+      "mutação nonsense",
+      "Introduz parada de tradução em uma região codificadora."
+    ],
+    [
+      "slittamento della cornice",
+      "deslocamento da fase",
+      "Muda a partição dos códons seguintes."
+    ],
+    [
+      "ricombinazione omologa",
+      "recombinação homóloga",
+      "Usa DNA homólogo para recuperar informação."
+    ],
+    [
+      "girasi",
+      "girase"
+    ],
+    [
+      "frammenti di Okazaki",
+      "fragmentos de Okazaki"
+    ],
+    [
+      "correzione di bozze",
+      "revisão"
+    ],
+    [
+      "legame fosfodiestere",
+      "ligação fosfodiéster"
+    ],
+    [
+      "mutazione silente",
+      "mutação silenciosa"
+    ],
+    [
+      "mutazione missenso",
+      "mutação missense"
+    ],
+    [
+      "delezione",
+      "deleção"
+    ],
+    [
+      "inserzione",
+      "inserção"
+    ],
+    [
+      "escissione",
+      "excisão"
+    ],
+    [
+      "giunzione delle estremità",
+      "união das extremidades"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-replicazione-riparazione-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual padrão aparece após duas gerações no experimento de Meselson e Stahl?",
+      "q_it": "Quale profilo compare dopo due generazioni nell’esperimento di Meselson e Stahl?",
+      "nivel": "prova",
+      "opts": [
+        "Bandas leve e intermediária",
+        "Apenas banda intermediária",
+        "Apenas banda pesada",
+        "Bandas pesada e leve",
+        "Bandas pesada e intermediária"
+      ],
+      "opts_it": [
+        "Bande leggera e intermedia",
+        "Solo banda intermedia",
+        "Solo banda pesante",
+        "Bande pesante e leggera",
+        "Bande pesante e intermedia"
+      ],
+      "ex": "As bandas ficam leve e intermediária.",
+      "exp": [
+        "Na primeira geração cada molécula reúne uma fita pesada e uma leve.",
+        "Na segunda, as fitas leves podem emparelhar com novas fitas leves.",
+        "As bandas ficam leve e intermediária."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual proteína estabiliza DNA simples em bactérias?",
+      "q_it": "Quale proteina stabilizza il DNA a singolo filamento nei batteri?",
+      "nivel": "base",
+      "opts": [
+        "SSB",
+        "Primase",
+        "Ligase",
+        "Girase",
+        "DNA polimerase I"
+      ],
+      "opts_it": [
+        "SSB",
+        "Primasi",
+        "Ligasi",
+        "Girasi",
+        "DNA polimerasi I"
+      ],
+      "ex": "A proteína bacteriana é SSB.",
+      "exp": [
+        "A helicase deixa DNA de fita simples exposto.",
+        "A estabilização reduz o reemparelhamento.",
+        "A proteína bacteriana é SSB."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual enzima bacteriana pertence à classe das topoisomerases II?",
+      "q_it": "Quale enzima batterico appartiene alle topoisomerasi di tipo II?",
+      "nivel": "base",
+      "opts": [
+        "Girase",
+        "Primase",
+        "Ligase",
+        "RNase H",
+        "DNA polimerase III"
+      ],
+      "opts_it": [
+        "Girasi",
+        "Primasi",
+        "Ligasi",
+        "RNasi H",
+        "DNA polimerasi III"
+      ],
+      "ex": "Essa enzima é a girase.",
+      "exp": [
+        "O tipo II produz um corte duplo transitório.",
+        "A classe inclui uma enzima capaz de introduzir superenrolamento negativo.",
+        "Essa enzima é a girase."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A enzima que alivia a torção à frente da forquilha é a ……",
+      "q_it": "L’enzima che riduce la tensione torsionale davanti alla forcella è la ……",
+      "nivel": "base",
+      "acc": [
+        "topoisomerase",
+        "topoisomerases"
+      ],
+      "acc_it": [
+        "topoisomerasi"
+      ],
+      "ex": "**topoisomerasi** (topoisomerase). Topoisomerases religam o DNA após o corte transitório.",
+      "exp": [
+        "Abrir a dupla fita altera a distribuição de torção.",
+        "Cortes controlados permitem relaxá-la.",
+        "Topoisomerases religam o DNA após o corte transitório."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "Na forquilha, a enzima que separa as fitas é a ……",
+      "q_it": "Alla forcella l’enzima che separa i due filamenti è l’……",
+      "nivel": "base",
+      "acc": [
+        "helicase",
+        "helicases"
+      ],
+      "acc_it": [
+        "elicasi"
+      ],
+      "ex": "**elicasi** (helicase). A helicase abre a dupla hélice.",
+      "exp": [
+        "A abertura precede a leitura das fitas molde.",
+        "As fitas precisam ficar acessíveis.",
+        "A helicase abre a dupla hélice."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-06",
+      "secao": 0,
+      "tipo": "ordem",
+      "q": "Ordene a abertura e o início da síntese em uma origem.",
+      "q_it": "Si ordinino gli eventi dall’apertura dell’origine all’avvio della sintesi.",
+      "nivel": "prova",
+      "opts": [
+        "Ativação da origem",
+        "Abertura local pela helicase",
+        "Estabilização das fitas simples",
+        "Síntese do primer",
+        "Extensão pela DNA polimerase"
+      ],
+      "opts_it": [
+        "Attivazione dell’origine",
+        "Apertura locale mediata dall’elicasi",
+        "Stabilizzazione dei filamenti singoli",
+        "Sintesi dell’innesco",
+        "Allungamento da parte della DNA polimerasi"
+      ],
+      "ex": "A primase fornece a ponta que a DNA polimerase estende.",
+      "exp": [
+        "Uma origem ativa dá acesso aos moldes.",
+        "A helicase abre e as proteínas de fita simples estabilizam.",
+        "A primase fornece a ponta que a DNA polimerase estende."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Um DNA recém-replicado contém descontinuidades 3′-OH/5′-fosfato, mas nenhum trecho com bases faltando. Que enzima falta?",
+      "q_it": "Un DNA appena replicato presenta interruzioni 3′-OH/5′-fosfato senza basi mancanti. Quale enzima manca?",
+      "nivel": "prova",
+      "opts": [
+        "DNA ligase",
+        "Primase",
+        "DNA polimerase α",
+        "Helicase",
+        "RNase H"
+      ],
+      "opts_it": [
+        "DNA ligasi",
+        "Primasi",
+        "DNA polimerasi α",
+        "Elicasi",
+        "RNasi H"
+      ],
+      "ex": "A DNA ligase sela a ligação fosfodiéster.",
+      "exp": [
+        "As bases já estão presentes.",
+        "A descontinuidade está no esqueleto covalente de uma fita.",
+        "A DNA ligase sela a ligação fosfodiéster."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Em que sentido cresce a fita nova?",
+      "q_it": "In quale direzione cresce il nuovo filamento?",
+      "nivel": "base",
+      "opts": [
+        "5′→3′",
+        "3′→5′",
+        "5′→5′",
+        "3′→3′",
+        "Depende de ser líder ou retardada"
+      ],
+      "opts_it": [
+        "5′→3′",
+        "3′→5′",
+        "5′→5′",
+        "3′→3′",
+        "Dipende dal filamento guida o ritardato"
+      ],
+      "ex": "Ambas crescem de 5′ para 3′.",
+      "exp": [
+        "O nucleotídeo entra na ponta 3′.",
+        "Fitas líder e retardada obedecem à mesma química.",
+        "Ambas crescem de 5′ para 3′."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-09",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "A polimerase replicativa principal em E. coli é qual?",
+      "q_it": "Qual è la principale polimerasi replicativa di E. coli?",
+      "nivel": "base",
+      "opts": [
+        "Pol III",
+        "Pol I",
+        "Pol α",
+        "Pol δ",
+        "Pol ε"
+      ],
+      "opts_it": [
+        "Pol III",
+        "Pol I",
+        "Pol α",
+        "Pol δ",
+        "Pol ε"
+      ],
+      "ex": "Pol III faz a maior parte da síntese em E. coli.",
+      "exp": [
+        "A pergunta trata de bactéria.",
+        "Pol I atua no processamento dos primers e no preenchimento.",
+        "Pol III faz a maior parte da síntese em E. coli."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A enzima que sintetiza o primer de RNA é a ……",
+      "q_it": "L’enzima che sintetizza l’innesco di RNA è la ……",
+      "nivel": "base",
+      "acc": [
+        "primase"
+      ],
+      "acc_it": [
+        "primasi"
+      ],
+      "ex": "**primasi** (primase). A primase produz o trecho inicial.",
+      "exp": [
+        "A polimerase de DNA precisa de um 3′-OH existente.",
+        "O pequeno trecho de RNA fornece essa ponta.",
+        "A primase produz o trecho inicial."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-11",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "Os fragmentos da fita retardada levam o nome de ……",
+      "q_it": "I frammenti del filamento ritardato prendono il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "Okazaki"
+      ],
+      "acc_it": [
+        "Okazaki"
+      ],
+      "ex": "**Okazaki** (Okazaki). São fragmentos de Okazaki.",
+      "exp": [
+        "A síntese é descontínua.",
+        "Cada trecho começa em um primer diferente.",
+        "São fragmentos de Okazaki."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-12",
+      "secao": 1,
+      "tipo": "ordem",
+      "q": "Ordene a maturação de um fragmento de Okazaki, da origem local ao selamento.",
+      "q_it": "Si ordinino le tappe di un frammento di Okazaki, dall’innesco alla saldatura.",
+      "nivel": "prova",
+      "opts": [
+        "Produção do primer",
+        "Extensão do fragmento",
+        "Processamento do primer",
+        "Preenchimento com DNA",
+        "Selamento pela ligase"
+      ],
+      "opts_it": [
+        "Produzione dell’innesco",
+        "Allungamento del frammento",
+        "Rimozione dell’innesco",
+        "Riempimento con DNA",
+        "Saldatura a opera della ligasi"
+      ],
+      "ex": "Por último, a ligase fecha a descontinuidade.",
+      "exp": [
+        "O primer dá início à extensão.",
+        "O material do primer é removido e substituído por DNA.",
+        "Por último, a ligase fecha a descontinuidade."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-25",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A enzima que sela a ligação fosfodiéster entre fragmentos já processados é a DNA ……",
+      "q_it": "L’enzima che salda il legame fosfodiestere tra frammenti già maturati è la DNA ……",
+      "nivel": "base",
+      "acc": [
+        "ligase"
+      ],
+      "acc_it": [
+        "ligasi"
+      ],
+      "ex": "**ligasi** (ligase). Essa ligação cabe à DNA ligase.",
+      "exp": [
+        "A região já foi preenchida com nucleotídeos.",
+        "A descontinuidade covalente ainda precisa ser selada.",
+        "Essa ligação cabe à DNA ligase."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "O que se espera de uma deleção de quatro bases no início de uma região codificadora?",
+      "q_it": "Che cosa ci si aspetta da una delezione di quattro basi all’inizio di una regione codificante?",
+      "nivel": "prova",
+      "opts": [
+        "Deslocamento da fase",
+        "Perda exata de quatro aminoácidos",
+        "Troca de um aminoácido sem deslocamento",
+        "Substituição silenciosa",
+        "Inserção de quatro códons"
+      ],
+      "opts_it": [
+        "Slittamento della cornice",
+        "Perdita esatta di quattro amminoacidi",
+        "Sostituzione di un amminoacido senza slittamento",
+        "Sostituzione silente",
+        "Inserzione di quattro codoni"
+      ],
+      "ex": "O agrupamento dos códons seguintes se desloca.",
+      "exp": [
+        "Um códon reúne três bases.",
+        "Quatro não é múltiplo de três.",
+        "O agrupamento dos códons seguintes se desloca."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-14",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual substrato serve de molde para TERT?",
+      "q_it": "Quale substrato fa da stampo a TERT?",
+      "nivel": "base",
+      "opts": [
+        "RNA da própria telomerase",
+        "DNA centromérico",
+        "Primer da fita retardada",
+        "rRNA 5S",
+        "RNA mensageiro de TERT"
+      ],
+      "opts_it": [
+        "RNA della telomerasi stessa",
+        "DNA centromerico",
+        "Innesco del filamento ritardato",
+        "rRNA 5S",
+        "RNA messaggero di TERT"
+      ],
+      "ex": "A telomerase carrega o RNA que copia.",
+      "exp": [
+        "TERT é uma transcriptase reversa.",
+        "O molde está presente no próprio complexo.",
+        "A telomerase carrega o RNA que copia."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-15",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Uma substituição passa a codificar um stop prematuro. Como classificá-la?",
+      "q_it": "Una sostituzione genera uno stop prematuro. Come si classifica?",
+      "nivel": "base",
+      "opts": [
+        "Nonsense",
+        "Missense",
+        "Silenciosa",
+        "Deleção em fase",
+        "Frameshift"
+      ],
+      "opts_it": [
+        "Non senso",
+        "Missenso",
+        "Silente",
+        "Delezione in fase",
+        "Frameshift"
+      ],
+      "ex": "A substituição é nonsense.",
+      "exp": [
+        "A fase de leitura permanece a mesma.",
+        "Um códon de sentido é trocado por um de parada.",
+        "A substituição é nonsense."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-16",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A ribonucleoproteína que estende o DNA telomérico é a ……",
+      "q_it": "La ribonucleoproteina che allunga il DNA telomerico è la ……",
+      "nivel": "prova",
+      "acc": [
+        "telomerase"
+      ],
+      "acc_it": [
+        "telomerasi"
+      ],
+      "ex": "**telomerasi** (telomerase). A enzima é a telomerase.",
+      "exp": [
+        "O problema afeta pontas cromossômicas.",
+        "O complexo usa RNA próprio e estende 3′.",
+        "A enzima é a telomerase."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-17",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O nome em inglês para o deslocamento da fase de leitura é ……",
+      "q_it": "Il termine inglese per lo slittamento della cornice di lettura è ……",
+      "nivel": "prova",
+      "acc": [
+        "frameshift"
+      ],
+      "acc_it": [
+        "frameshift"
+      ],
+      "ex": "**frameshift** (frameshift). Esse deslocamento é um frameshift.",
+      "exp": [
+        "Verifique se a variação é múltipla de três.",
+        "Se não for, os tripletes mudam a jusante.",
+        "Esse deslocamento é um frameshift."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-18",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A sigla da subunidade catalítica da telomerase é ……",
+      "q_it": "La sigla della subunità catalitica della telomerasi è ……",
+      "nivel": "base",
+      "acc": [
+        "TERT"
+      ],
+      "acc_it": [
+        "TERT"
+      ],
+      "ex": "**TERT** (TERT). Essa subunidade é TERT.",
+      "exp": [
+        "O RNA fornece o molde.",
+        "A subunidade proteica faz a cópia reversa.",
+        "Essa subunidade é TERT."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Dímeros de pirimidina induzidos por UV persistem. Qual via falhou mais diretamente?",
+      "q_it": "Persistono dimeri di pirimidina indotti dagli UV. Quale via è compromessa più direttamente?",
+      "nivel": "prova",
+      "opts": [
+        "NER",
+        "BER",
+        "MMR",
+        "NHEJ",
+        "Revisão 3′→5′"
+      ],
+      "opts_it": [
+        "NER",
+        "BER",
+        "MMR",
+        "NHEJ",
+        "Correzione 3′→5′"
+      ],
+      "ex": "A via típica é NER.",
+      "exp": [
+        "O dano envolve bases adjacentes e distorce a dupla fita.",
+        "A excisão retira um segmento em torno da lesão.",
+        "A via típica é NER."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-20",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual via usa a cromátide irmã como molde para reparar uma quebra dupla?",
+      "q_it": "Quale via usa il cromatidio fratello come stampo per riparare una rottura a doppio filamento?",
+      "nivel": "prova",
+      "opts": [
+        "Recombinação homóloga",
+        "NHEJ",
+        "BER",
+        "NER",
+        "MMR"
+      ],
+      "opts_it": [
+        "Ricombinazione omologa",
+        "NHEJ",
+        "BER",
+        "NER",
+        "MMR"
+      ],
+      "ex": "A via é recombinação homóloga.",
+      "exp": [
+        "A lesão rompe as duas fitas.",
+        "A cromátide íntegra restaura a informação faltante.",
+        "A via é recombinação homóloga."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-21",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual é a primeira enzima típica de BER?",
+      "q_it": "Quale enzima avvia tipicamente la BER?",
+      "nivel": "prova",
+      "opts": [
+        "DNA glicosilase",
+        "DNA ligase",
+        "DNA polimerase",
+        "Topoisomerase I",
+        "Telomerase"
+      ],
+      "opts_it": [
+        "DNA glicosilasi",
+        "DNA ligasi",
+        "DNA polimerasi",
+        "Topoisomerasi I",
+        "Telomerasi"
+      ],
+      "ex": "O primeiro passo cabe à DNA glicosilase.",
+      "exp": [
+        "BER começa pelo reconhecimento da base alterada.",
+        "A enzima rompe a ligação entre base e açúcar.",
+        "O primeiro passo cabe à DNA glicosilase."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A sigla do reparo de mismatches que escaparam da revisão é ……",
+      "q_it": "La sigla della riparazione dei mismatch sfuggiti alla correzione è ……",
+      "nivel": "base",
+      "acc": [
+        "MMR"
+      ],
+      "acc_it": [
+        "MMR"
+      ],
+      "ex": "**MMR** (MMR). O nome abreviado é MMR.",
+      "exp": [
+        "O erro é um pareamento incorreto residual.",
+        "A via atua após a síntese da fita.",
+        "O nome abreviado é MMR."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-23",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A sigla da união direta de extremidades de uma quebra dupla é ……",
+      "q_it": "La sigla della giunzione diretta delle estremità di una rottura doppia è ……",
+      "nivel": "base",
+      "acc": [
+        "NHEJ"
+      ],
+      "acc_it": [
+        "NHEJ"
+      ],
+      "ex": "**NHEJ** (NHEJ). A sigla é NHEJ.",
+      "exp": [
+        "Considere a união sem molde homólogo.",
+        "É uma forma de resolver quebras duplas.",
+        "A sigla é NHEJ."
+      ]
+    },
+    {
+      "id": "q-replicazione-riparazione-24",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A sigla da via de excisão que remove um oligonucleotídeo em volta de uma lesão por UV é ……",
+      "q_it": "La sigla della via di escissione che rimuove un oligonucleotide attorno a una lesione da UV è ……",
+      "nivel": "base",
+      "acc": [
+        "NER"
+      ],
+      "acc_it": [
+        "NER"
+      ],
+      "ex": "**NER** (NER). A sigla é NER.",
+      "exp": [
+        "A via corta ao redor da lesão.",
+        "O trecho é removido como um oligonucleotídeo.",
+        "A sigla é NER."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Uma fita parental em cada molécula filha.",
+      "verso": "Replicação semiconservativa",
+      "it": "replicazione semiconservativa"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Região onde a duplicação começa.",
+      "verso": "Origem de replicação",
+      "it": "origine di replicazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Região aberta que se expande entre duas forquilhas.",
+      "verso": "Bolha de replicação",
+      "it": "bolla di replicazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Fronteira entre o DNA aberto e a dupla fita.",
+      "verso": "Forquilha de replicação",
+      "it": "forcella di replicazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Separa as fitas parentais.",
+      "verso": "Helicase",
+      "it": "elicasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Corta e religa DNA temporariamente para alterar a topologia.",
+      "verso": "Topoisomerase",
+      "it": "topoisomerasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Sintetiza os primers de RNA.",
+      "verso": "Primase",
+      "it": "primasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Fornece o 3′-OH inicial.",
+      "verso": "Primer",
+      "it": "innesco"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Cresce continuamente na direção da forquilha.",
+      "verso": "Fita líder",
+      "it": "filamento guida"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? É produzida por trechos iniciados separadamente.",
+      "verso": "Fita retardada",
+      "it": "filamento ritardato"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Sela descontinuidades fosfodiéster.",
+      "verso": "DNA ligase",
+      "it": "DNA ligasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Usa RNA próprio para estender o 3′ de um telômero.",
+      "verso": "Telomerase",
+      "it": "telomerasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Introduz parada de tradução em uma região codificadora.",
+      "verso": "Mutação nonsense",
+      "it": "mutazione non senso"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Muda a partição dos códons seguintes.",
+      "verso": "Deslocamento da fase",
+      "it": "slittamento della cornice"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Usa DNA homólogo para recuperar informação.",
+      "verso": "Recombinação homóloga",
+      "it": "ricombinazione omologa"
+    }
+  ]
+}

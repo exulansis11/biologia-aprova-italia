@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 229" role="img" aria-label="O poro atravessa as duas membranas. No lado do citosol ficam as fibrilas citosólicas. A cesta se estende para o nucleoplasma.">
+<title>Como orientar o complexo do poro</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<text x="17" y="25" font-size="15" text-anchor="start" font-weight="650">Citosol</text>
+<text x="17" y="210" font-size="15" text-anchor="start" font-weight="650">Nucleoplasma</text>
+<path d="M14 82H114Q130 82 130 99T114 118H14M306 82H206Q190 82 190 99T206 118H306" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<rect x="130" y="75" width="60" height="12" rx="4" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<rect x="130" y="113" width="60" height="12" rx="4" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<path d="M138 76l-7-21m16 21-2-24m28 24 3-24m7 24 7-21M136 126l13 48h22l13-48m-42 24h35" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M189 56h16M189 121l18 19h6M172 173h38" fill="none" stroke="currentColor" stroke-width="1" opacity="1"/>
+<text x="210" y="61" font-size="12" text-anchor="start">Fibrilas citosólicas</text>
+<text x="218" y="145" font-size="13" text-anchor="start">Anel do poro</text>
+<text x="214" y="177" font-size="13" text-anchor="start">Cesta nuclear</text>
+<path d="M160 67v62m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.9" stroke-dasharray="4 3"/>
+</g>
+</svg>

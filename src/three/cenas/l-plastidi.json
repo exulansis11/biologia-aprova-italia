@@ -1,0 +1,180 @@
+{
+  "id": "l-plastidi",
+  "titulo": "Cloroplasto, desenvolvimento e origem dos plastídios",
+  "titulo_it": "Cloroplasto, sviluppo e origine dei plastidi",
+  "secao": 1,
+  "percursos": {
+    "tipi": {
+      "it": "Anatomia e differenziazione",
+      "pt": "Anatomia e diferenciação",
+      "etapas": [
+        {
+          "id": "anatomy",
+          "destaque": [
+            "out",
+            "in",
+            "stroma",
+            "grana"
+          ],
+          "it": "Due membrane avvolgono lo stroma, nel quale si osservano le pile di tilacoidi.",
+          "pt": "Duas membranas envolvem o estroma, onde se veem as pilhas de tilacoides."
+        },
+        {
+          "id": "precursor",
+          "destaque": [
+            "pro"
+          ],
+          "it": "Il proplastidio è il punto di partenza comune dei rami di differenziazione.",
+          "pt": "O proplastídio é o ponto de partida comum dos ramos de diferenciação."
+        },
+        {
+          "id": "branches",
+          "destaque": [
+            "pro",
+            "chrom",
+            "leu",
+            "grana"
+          ],
+          "it": "I rami portano a cloroplasti, cromoplasti e leucoplasti. Nei leucoplasti si distinguono riserve di amido, proteine o lipidi.",
+          "pt": "O proplastídio pode dar origem aos três ramos mostrados. Na linha inferior, selecione os leucoplastos para conferir as reservas."
+        },
+        {
+          "id": "senescence",
+          "destaque": [
+            "ger",
+            "grana"
+          ],
+          "it": "Sul ramo del cloroplasto, la senescenza porta al gerontoplasto.",
+          "pt": "No ramo do cloroplasto, a senescência leva ao gerontoplasto."
+        }
+      ]
+    },
+    "secondaria": {
+      "it": "Endosimbiosi secondaria",
+      "pt": "Endossimbiose secundária",
+      "etapas": [
+        {
+          "id": "capture",
+          "destaque": [
+            "host",
+            "alga",
+            "out",
+            "in"
+          ],
+          "it": "L’organismo inglobato è un’alga che possiede già un cloroplasto.",
+          "pt": "O organismo englobado é uma alga que já possui cloroplasto."
+        },
+        {
+          "id": "layers",
+          "destaque": [
+            "extra",
+            "out",
+            "in"
+          ],
+          "it": "Il plastidio secondario può conservare tre o quattro membrane complessive.",
+          "pt": "O plastídio secundário pode conservar três ou quatro membranas ao todo."
+        },
+        {
+          "id": "euglena",
+          "destaque": [
+            "extra",
+            "out",
+            "in"
+          ],
+          "it": "In euglena si osservano tre membrane, una in più rispetto al plastidio primario.",
+          "pt": "Na euglena há três membranas, uma a mais que no plastídio primário."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "out": {
+      "id": "out",
+      "secao": 2,
+      "it": "È la più esterna delle due membrane del cloroplasto primario.",
+      "pt": "É a mais externa das duas membranas do cloroplasto primário.",
+      "nome": "Membrana externa",
+      "nome_it": "Membrana esterna"
+    },
+    "in": {
+      "id": "in",
+      "secao": 2,
+      "it": "Separa lo stroma dallo spazio tra le membrane.",
+      "pt": "Separa o estroma do espaço entre as membranas.",
+      "nome": "Membrana interna",
+      "nome_it": "Membrana interna"
+    },
+    "stroma": {
+      "id": "stroma",
+      "secao": 2,
+      "it": "Circonda i tilacoidi all’interno dell’involucro.",
+      "pt": "Rodeia os tilacoides dentro do envelope.",
+      "nome": "Estroma",
+      "nome_it": "Stroma"
+    },
+    "grana": {
+      "id": "grana",
+      "secao": 2,
+      "it": "Le pile si formano da dischi; le reazioni dipendenti dalla luce avvengono nelle loro membrane.",
+      "pt": "As pilhas são formadas por discos. As reações dependentes de luz ocorrem nas membranas desses discos.",
+      "nome": "Grana e tilacoides",
+      "nome_it": "Grana e tilacoidi"
+    },
+    "pro": {
+      "id": "pro",
+      "secao": 1,
+      "it": "Punto di partenza indifferenziato dei diversi percorsi.",
+      "pt": "Forma indiferenciada de partida das diferentes rotas.",
+      "nome": "Proplastídio",
+      "nome_it": "Proplastidio"
+    },
+    "chrom": {
+      "id": "chrom",
+      "secao": 1,
+      "it": "Si distingue per l’accumulo di carotenoidi.",
+      "pt": "Distingue-se pelo acúmulo de carotenoides.",
+      "nome": "Cromoplasto",
+      "nome_it": "Cromoplasto"
+    },
+    "leu": {
+      "id": "leu",
+      "secao": 1,
+      "it": "Amiloplasto, proteinoplasto ed elaioplasto accumulano rispettivamente amido, proteine e lipidi.",
+      "pt": "Da esquerda para a direita, amiloplasto com amido, proteinoplasto com proteínas e elaioplasto com lipídios.",
+      "nome": "Leucoplastos",
+      "nome_it": "Leucoplasti"
+    },
+    "ger": {
+      "id": "ger",
+      "secao": 1,
+      "it": "È la forma associata all’invecchiamento del cloroplasto.",
+      "pt": "É a forma associada ao envelhecimento do cloroplasto.",
+      "nome": "Gerontoplasto",
+      "nome_it": "Gerontoplasto"
+    },
+    "host": {
+      "id": "host",
+      "secao": 3,
+      "it": "L’ospite incorpora una cellula che possiede già il plastidio.",
+      "pt": "O hospedeiro incorpora uma célula que já tem o plastídio.",
+      "nome": "Hospedeiro eucarionte",
+      "nome_it": "Ospite eucariotico"
+    },
+    "alga": {
+      "id": "alga",
+      "secao": 3,
+      "it": "Ha già un cloroplasto quando viene inglobata.",
+      "pt": "Já tem cloroplasto no momento do englobamento.",
+      "nome": "Alga incorporada",
+      "nome_it": "Alga incorporata"
+    },
+    "extra": {
+      "id": "extra",
+      "secao": 3,
+      "it": "Fuori dalla coppia primaria possono rimanere uno o due strati membranosi.",
+      "pt": "Pode restar uma ou duas membranas fora do par primário.",
+      "nome": "Membranas adicionais",
+      "nome_it": "Membrane aggiuntive"
+    }
+  }
+}

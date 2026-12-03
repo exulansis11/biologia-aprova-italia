@@ -1,0 +1,1111 @@
+{
+  "id": "l-traffico-golgi",
+  "versao": 2,
+  "abertura": "Siga ida e volta entre o retículo e o Golgi e relacione revestimento, seleção da carga, reconhecimento e fusão.",
+  "relacionadas": [
+    {
+      "id": "l-folding",
+      "pt": "Dobramento e controle de qualidade no RE"
+    },
+    {
+      "id": "l-esocitosi",
+      "pt": "Triagem na rede trans e destinos de saída"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Organização das membranas citoplasmáticas",
+      "titulo_it": "Sistemi di membrane citoplasmatiche",
+      "blocos": [
+        {
+          "texto": "O **tráfego vesicular** (*traffico vescicolare*) conecta compartimentos especializados. O retículo endoplasmático (RE) envia cargas ao Golgi, que as distribui à superfície ou ao sistema endossômico. A endocitose manda material da superfície aos endossomos. O Golgi também devolve componentes ao RE."
+        },
+        {
+          "texto": "O Golgi tem cisternas (*cisterne*) cis, mediais e trans. A rede cis (**CGN**) recebe carga do lado voltado ao RE. A rede trans (**TGN**) separa cargas no lado de saída. Nas viagens a distância, motores moleculares conduzem vesículas pelo citoesqueleto em direção à periferia ou ao interior."
+        },
+        {
+          "texto": "Cada compartimento concentra seus reagentes e mantém condições adequadas a determinadas reações. Na divisão celular, as filhas recebem organelas ou componentes que permitem reconstituí-las, e o número herdado pode variar."
+        },
+        {
+          "complemento": "Uma região pode ter condições ótimas para uma reação e desfavoráveis a outra. O tráfego permite que a mesma proteína encontre ambientes diferentes em ordem."
+        },
+        {
+          "complemento": "Uma proteína pode sair do RE com um glicano rico em manose e chegar à superfície com um glicano modificado por enzimas do Golgi. Comparar o glicano em momentos diferentes ajuda a acompanhar o avanço da proteína pela via secretora."
+        },
+        {
+          "figura": "l-traffico-golgi-pilha"
+        }
+      ]
+    },
+    {
+      "titulo": "Etapas do transporte vesicular",
+      "titulo_it": "Traffico di vescicole",
+      "blocos": [
+        {
+          "texto": "Na face citosólica do doador, um **revestimento** (*rivestimento*) se reúne em torno da área de brotamento. COPII, COPI, clatrina e caveolina exemplificam componentes associados a diferentes transportadores e locais de origem. Na rota RE–Golgi, **COPII** se reúne em sítios de saída do RE e **COPI** participa da recuperação para o RE e da circulação retrógrada entre cisternas."
+        },
+        {
+          "texto": "Depois de a vesícula se desprender, a maior parte do revestimento é removida e reaproveitada. Motores como cinesinas e dineínas realizam deslocamentos sobre microtúbulos. Moléculas na superfície vesicular promovem o reconhecimento do alvo. A fusão entrega a carga solúvel ao lúmen de destino ou ao exterior celular."
+        },
+        {
+          "prova": "Associe a ida RE → Golgi a **COPII** e a volta Golgi → RE a **COPI**. A fusão envolve a membrana da vesícula já sem a maior parte do revestimento."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Revestimento",
+              "Origem da rota",
+              "Sentido e destino"
+            ],
+            "linhas": [
+              [
+                "COPII",
+                "Sítios de saída do RE",
+                "Anterógrado, rumo ao cis-Golgi, via compartimento intermediário em células de mamíferos"
+              ],
+              [
+                "COPI",
+                "Golgi e compartimento intermediário",
+                "Retrógrado para o RE e reciclagem entre cisternas do Golgi"
+              ],
+              [
+                "Clatrina",
+                "Membrana plasmática ou rede trans do Golgi (TGN)",
+                "Da superfície ao endossomo precoce ou do TGN a compartimentos endossômicos"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "O revestimento ajuda a preparar a partida. A vesícula usa outras proteínas para reconhecer e fundir com o alvo. Na prova, verifique em qual etapa o defeito se manifesta."
+        },
+        {
+          "complemento": "A clatrina aparece em transportadores que partem de locais diferentes. Para deduzir o destino, observe também de onde o transportador saiu. A partir da superfície, ele entra na rota endocítica. A partir do TGN, pode entregar cargas aos endossomos."
+        },
+        {
+          "figura": "l-traffico-golgi-endomembranas"
+        },
+        {
+          "diagrama": "l-traffico-golgi-idas-voltas"
+        },
+        {
+          "modelo": "l-traffico-golgi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Controle de qualidade, Rab e reconhecimento",
+      "titulo_it": "Controllo di qualità e riconoscimento",
+      "blocos": [
+        {
+          "texto": "O RE faz a primeira inspeção do dobramento. O cis-Golgi pode devolver certos substratos que escaparam dessa triagem. Parte da carga solúvel é concentrada por receptores transmembrana que se ligam a ela no lúmen. O revestimento ou proteínas associadas reconhecem a face citosólica do receptor. Outros materiais entram sem receptor dedicado."
+        },
+        {
+          "texto": "As **Rab** são pequenas GTPases. A RabGGTase acrescenta grupos geranilgeranila a cisteínas próximas da ponta C, depois de REP apresentar a Rab à enzima. A âncora resultante permite a associação à membrana. GDI protege a âncora da Rab-GDP no citosol. Na membrana específica, uma GEF facilita a saída de GDP e a ligação de GTP. Rab-GTP recruta efetores de transporte e atracação (*attracco*). Uma GAP estimula a hidrólise de GTP, e GDI pode então recolher Rab-GDP."
+        },
+        {
+          "texto": "Em endossomos, Rab5-GTP pode recrutar uma PI 3-quinase que gera PI(3)P, além de efetores e outras GEFs de Rab5. Golginas no Golgi e o exocisto (*esocisto*) na superfície são exemplos de fatores que colaboram para ancorar transportadores. A **v-SNARE** da vesícula e sua parceira **t-SNARE** na membrana-alvo favorecem a fusão. Depois, ambas ficam no mesmo plano de membrana em um complexo cis-SNARE. Adaptadores SNAP recrutam NSF, uma ATPase hexamérica que desmonta esse complexo. O tráfego retrógrado pode recuperar componentes para novos ciclos."
+        },
+        {
+          "prova": "No complexo trans-SNARE, as parceiras ainda estão em membranas diferentes. Após a fusão, o complexo é cis. NSF usa ATP para separar as SNAREs."
+        },
+        {
+          "complemento": "Imagine uma carga solúvel que precisa ser selecionada por um revestimento externo à vesícula. O receptor transmembrana resolve a distância física: liga a carga de um lado e exibe a informação de seleção do outro."
+        },
+        {
+          "complemento": "Uma vesícula pode brotar, perder a capa e alcançar a vizinhança da membrana-alvo sem conseguir fundir. Uma falha no pareamento de SNAREs explica esse acúmulo de vesículas separadas que já passaram pelas etapas de saída e deslocamento."
+        },
+        {
+          "diagrama": "l-traffico-golgi-rab-snare"
+        }
+      ]
+    },
+    {
+      "titulo": "Fusão na sinapse e SNAP-25",
+      "titulo_it": "SNAP-25 e fusione sinaptica",
+      "blocos": [
+        {
+          "texto": "Na junção neuromuscular, o terminal nervoso libera neurotransmissor por fusão de vesículas. **SNAP-25** é uma t-SNARE ancorada por lipídios e fornece duas hélices ao feixe. Sintaxina e sinaptobrevina contribuem com uma cada. Complexinas estabilizam o estado preparado. A entrada de Ca²⁺ durante o potencial de ação é detectada pela sinaptotagmina, que favorece a fusão."
+        },
+        {
+          "texto": "Botulismo e tétano ilustram consequências clínicas distintas da interrupção da liberação de neurotransmissores por alterações nas SNAREs. A paralisia flácida é associada ao botulismo, enquanto rigidez e espasmos são característicos do tétano."
+        },
+        {
+          "prova": "SNAP-25 faz parte do feixe de fusão. α-SNAP é um adaptador que ajuda a recrutar NSF após a fusão."
+        },
+        {
+          "complemento": "Uma vesícula pode estar pronta no terminal e ainda depender de um sinal. Identifique no enunciado se houve falha de preparação ou de disparo pelo cálcio."
+        },
+        {
+          "complemento": "Na junção neuromuscular, a contração depende de a acetilcolina alcançar a fibra muscular. Se o terminal nervoso chega a despolarizar, mas suas vesículas deixam de fundir, o neurotransmissor permanece no terminal e o sinal químico enfraquece."
+        }
+      ]
+    },
+    {
+      "titulo": "Fosfoinositídeos e identidade de membrana",
+      "titulo_it": "Fosfoinositidi e domini di membrana",
+      "blocos": [
+        {
+          "texto": "O fosfatidilinositol (PI) possui um anel de inositol que pode receber fosfatos nas posições 3, 4 e 5. Quinases e fosfatases (*chinasi e fosfatasi*) mudam localmente quais **fosfoinositídeos** (*fosfoinositidi*, PIP) estão presentes. PI(4)P é enriquecido no Golgi e participa do recrutamento de reguladores da saída. A composição pode variar entre domínios da mesma organela."
+        },
+        {
+          "texto": "Proteínas com domínios de ligação a PIP distinguem isômeros com a mesma quantidade de fosfatos em posições diferentes. Na membrana plasmática, estímulos extracelulares também podem mudar o padrão de PIP e recrutar proteínas de sinalização."
+        },
+        {
+          "complemento": "PI(3)P e PI(4)P têm um fosfato adicional cada. A posição desse grupo muda a distribuição espacial de cargas e permite que proteínas de ligação façam a distinção."
+        },
+        {
+          "complemento": "Dois trechos de membrana podem ter composição parecida e recrutar proteínas diferentes. Se só um produz PI(4)P, ele oferece locais de ligação a uma proteína que reconhece esse lipídio, mesmo quando a proteína se encontra inicialmente no citosol."
+        }
+      ]
+    },
+    {
+      "titulo": "Retículo liso e rugoso",
+      "titulo_it": "Reticolo endoplasmatico liscio e rugoso",
+      "blocos": [
+        {
+          "texto": "O RE é contínuo com a membrana nuclear externa. Ribossomos associados à sua face citosólica caracterizam o RE rugoso. O liso participa da síntese de fosfolipídios e de etapas da síntese de esteroides. Em hepatócitos, enzimas do citocromo P450 contribuem para a detoxificação. A glicose-6-fosfatase participa do metabolismo de carboidratos. O retículo sarcoplasmático armazena e libera cálcio durante a contração muscular."
+        },
+        {
+          "complemento": "A continuidade do RE permite que regiões da mesma rede concentrem funções distintas. O retículo sarcoplasmático é uma especialização ligada a demandas rápidas de Ca²⁺."
+        },
+        {
+          "complemento": "Quando o estímulo termina, bombas de Ca²⁺ recapturam o íon para o retículo sarcoplasmático usando ATP. A queda do Ca²⁺ citosólico favorece o relaxamento e reabastece a reserva para a próxima contração."
+        }
+      ]
+    },
+    {
+      "titulo": "Endereçamento, topologia e maturação no RE",
+      "titulo_it": "Indirizzamento e maturazione nel reticolo",
+      "blocos": [
+        {
+          "texto": "A tradução de RNAs codificados no núcleo começa no citosol. A SRP reconhece um sinal hidrofóbico da cadeia nascente e, pelo receptor de SRP, encaminha o ribossomo ao translocon. O peptídeo sinal inicial clivável costuma ter 15–30 resíduos no total. Sinais internos de ancoragem podem permanecer na cadeia. Hélices hidrofóbicas entram lateralmente na bicamada e preservam sua orientação durante o transporte."
+        },
+        {
+          "texto": "No lúmen, a oligossacariltransferase transfere para uma asparagina o glicano preparado sobre dolicol fosfato. Domínios glicosilados luminais ficam voltados ao exterior se a proteína alcançar a superfície e podem integrar o glicocálice. O meio oxidante favorece pontes dissulfeto e a PDI corrige ligações indevidas."
+        },
+        {
+          "texto": "No citosol, a glutationa reduzida (GSH) ajuda a manter o ambiente redutor. A glutationa peroxidase usa duas GSH para reduzir H₂O₂, gerando GSSG. A glutationa redutase usa NADPH para restabelecer GSH."
+        },
+        {
+          "complemento": "Siga o lado do glicano na sequência RE → Golgi → vesícula → superfície. A passagem por compartimentos sucessivos conserva a orientação, explicando a face externa do glicocálice."
+        }
+      ]
+    },
+    {
+      "titulo": "Seleção de destino e recuperação",
+      "titulo_it": "Destinazione e recupero delle proteine",
+      "blocos": [
+        {
+          "texto": "Muitas proteínas solúveis do RE têm **KDEL** na ponta C. Se chegam ao cis-Golgi, o receptor K/HDEL as seleciona para o retorno em COPI. Na ida, Sec12 atua como GEF de **Sar1**, que, na forma ligada a GTP, se insere na membrana do RE. Sar1-GTP recruta Sec23/Sec24, e Sec24 lê sinais expostos ao citosol. Sec16 ajuda a organizar sítios de saída. Sec13/Sec31 completa o revestimento COPII."
+        },
+        {
+          "texto": "Na rota de recuperação, uma GEF ativa **ARF1**, que se associa à membrana na forma ligada a GTP. ARF1 recruta o coatômero de COPI, participante da seleção de componentes a recuperar. O fluxo anterógrado pela pilha expõe as cargas a enzimas próprias de cada região de cis a trans."
+        },
+        {
+          "prova": "KDEL identifica uma carga residente solúvel. Sar1 e ARF1 iniciam a montagem de revestimentos em rotas diferentes."
+        },
+        {
+          "complemento": "O reconhecimento de KDEL no Golgi explica por que se fala em recuperação: uma proteína residente pode sair temporariamente e voltar no fluxo retrógrado."
+        },
+        {
+          "complemento": "Compare a saída e a recuperação em um experimento de rastreamento. Se a saída por COPII falha, uma carga nova tende a ficar no RE. Se o retorno por COPI falha seletivamente na rota Golgi → RE, uma proteína residente que escapou pode chegar ao Golgi e deixar de voltar."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "CGN recebe cargas e TGN as direciona.",
+    "COPII faz a ida a partir do RE e COPI participa da volta.",
+    "Rab e efetores organizam a atracação. SNAREs ajudam a fundir e NSF permite seu reúso.",
+    "KDEL favorece a recuperação de proteínas solúveis que pertencem ao RE."
+  ],
+  "vocabulario": [
+    [
+      "apparato di Golgi",
+      "complexo de Golgi"
+    ],
+    [
+      "cisterna mediale",
+      "cisterna medial"
+    ],
+    [
+      "rete cis",
+      "rede cis"
+    ],
+    [
+      "rete trans",
+      "rede trans"
+    ],
+    [
+      "gemmazione",
+      "brotamento"
+    ],
+    [
+      "rivestimento",
+      "revestimento"
+    ],
+    [
+      "traffico anterogrado",
+      "tráfego anterógrado",
+      "Neste eixo, do RE ao Golgi."
+    ],
+    [
+      "traffico retrogrado",
+      "tráfego retrógrado"
+    ],
+    [
+      "carico",
+      "carga"
+    ],
+    [
+      "recupero",
+      "recuperação"
+    ],
+    [
+      "ancora lipidica",
+      "âncora lipídica"
+    ],
+    [
+      "scambio di nucleotidi",
+      "troca de nucleotídeos"
+    ],
+    [
+      "attracco",
+      "atracação"
+    ],
+    [
+      "golgina",
+      "golgina"
+    ],
+    [
+      "esocisto",
+      "exocisto",
+      "Complexo de atracação."
+    ],
+    [
+      "fusione vescicolare",
+      "fusão vesicular"
+    ],
+    [
+      "disassemblaggio",
+      "desmontagem"
+    ],
+    [
+      "fosfoinositide",
+      "fosfoinositídeo"
+    ],
+    [
+      "reticolo sarcoplasmatico",
+      "retículo sarcoplasmático"
+    ],
+    [
+      "glutatione",
+      "glutationa"
+    ],
+    [
+      "coatomero",
+      "coatômero"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-traffico-golgi-pilha",
+      "titulo": "File:0314 Golgi Apparatus.jpg",
+      "busca": "OpenStax Golgi apparatus stacked cisternae electron micrograph",
+      "legenda": "Compare o desenho com a micrografia eletrônica do Golgi e localize as cisternas empilhadas.",
+      "alt": "Prancha com esquema de cisternas do Golgi e micrografia eletrônica da pilha.",
+      "secao": 0
+    },
+    {
+      "id": "l-traffico-golgi-endomembranas",
+      "titulo": "File:Endomembrane system diagram pt.svg",
+      "busca": "LadyofHats endomembrane system diagram Portuguese Golgi transport vesicles",
+      "legenda": "Siga o percurso de uma carga do retículo ao Golgi e, depois, à superfície celular.",
+      "alt": "Diagrama em português do sistema de endomembranas, com retículo, Golgi, vesículas e membrana plasmática.",
+      "secao": 1
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-traffico-golgi-q01",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "De que região do Golgi saem cargas destinadas a destinos distintos após processamento?",
+      "q_it": "Da quale regione del Golgi partono carichi diretti a sedi diverse dopo la maturazione?",
+      "opts": [
+        "TGN",
+        "CGN",
+        "Cisterna medial de entrada",
+        "Lúmen do RE",
+        "Endossomo precoce"
+      ],
+      "opts_it": [
+        "TGN",
+        "CGN",
+        "Cisterna mediale d’ingresso",
+        "Lume del reticolo",
+        "Endosoma precoce"
+      ],
+      "ex": "A rede trans é a estação de saída e distribuição.",
+      "exp": [
+        "A rede cis recebe transportadores vindos do RE.",
+        "Cisternas intermediárias processam material durante a passagem.",
+        "O TGN faz a triagem final. RE e endossomos são outros compartimentos."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q02",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "O que permite o deslocamento dirigido de vesículas por distâncias maiores no citosol?",
+      "q_it": "Che cosa consente lo spostamento direzionale delle vescicole per distanze maggiori nel citosol?",
+      "opts": [
+        "Motores associados a filamentos do citoesqueleto",
+        "Glicosidases das cisternas",
+        "Fosfatases luminais carregando vesículas",
+        "Fusão sucessiva com ribossomos",
+        "Clivagem de KDEL em microtúbulos"
+      ],
+      "opts_it": [
+        "Motori associati ai filamenti del citoscheletro",
+        "Glicosidasi delle cisterne",
+        "Fosfatasi luminali che trasportano vescicole",
+        "Fusioni successive con ribosomi",
+        "Taglio di KDEL sui microtubuli"
+      ],
+      "ex": "Motores acoplam transportadores a trilhos do citoesqueleto.",
+      "exp": [
+        "Muitas vesículas fazem deslocamentos sobre microtúbulos.",
+        "Os motores fornecem movimento direcional.",
+        "Glicosidases, fosfatases e KDEL atuam em processamento ou triagem."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q03",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual intervenção compromete diretamente o brotamento na saída anterógrada do RE?",
+      "q_it": "Quale intervento ostacola direttamente la gemmazione all’uscita anterograda dal reticolo?",
+      "opts": [
+        "Bloqueio da montagem de COPII",
+        "Bloqueio seletivo de COPI no cis-Golgi",
+        "Inibição do receptor KDEL",
+        "Perda de adaptação de clatrina no TGN",
+        "Bloqueio de caveolina na superfície"
+      ],
+      "opts_it": [
+        "Blocco dell’assemblaggio di COPII",
+        "Blocco selettivo di COPI nel cis-Golgi",
+        "Inibizione del recettore KDEL",
+        "Perdita degli adattatori per la clatrina nel TGN",
+        "Blocco della caveolina in superficie"
+      ],
+      "ex": "COPII promove o brotamento da carga que sai do RE.",
+      "exp": [
+        "COPI e o receptor KDEL participam da recuperação.",
+        "Clatrina no TGN e caveolina na superfície estão em outros pontos da rede.",
+        "A estação de origem é a pista decisiva para escolher COPII."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q04",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual pareamento entre revestimento e direção é correto?",
+      "q_it": "Quale abbinamento tra rivestimento e direzione è corretto?",
+      "opts": [
+        "COPI no retorno do Golgi ao RE",
+        "COPII no retorno do Golgi ao RE",
+        "COPI na retirada de LDL da superfície",
+        "Clatrina na ida do RE ao cis-Golgi",
+        "Caveolina na ida do RE ao cis-Golgi"
+      ],
+      "opts_it": [
+        "COPI nel ritorno dal Golgi al reticolo",
+        "COPII nel ritorno dal Golgi al reticolo",
+        "COPI nell’internalizzazione delle LDL dalla superficie",
+        "Clatrina nel tragitto dal reticolo al cis-Golgi",
+        "Caveolina nel tragitto dal reticolo al cis-Golgi"
+      ],
+      "ex": "COPI participa da recuperação do Golgi para o RE.",
+      "exp": [
+        "O caminho anterógrado no eixo RE–Golgi usa COPII.",
+        "A captação de LDL envolve a via endocítica mediada por clatrina.",
+        "O revestimento deve ser associado à membrana e à direção corretas."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q05",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Rab-GDP se encontra no citosol com a âncora protegida. Qual proteína faz essa proteção?",
+      "q_it": "Rab-GDP si trova nel citosol con l’ancora schermata. Quale proteina la protegge?",
+      "opts": [
+        "GDI",
+        "GAP",
+        "GEF",
+        "NSF",
+        "Sec24"
+      ],
+      "opts_it": [
+        "GDI",
+        "GAP",
+        "GEF",
+        "NSF",
+        "Sec24"
+      ],
+      "ex": "GDI acomoda a âncora lipídica da forma ligada a GDP.",
+      "exp": [
+        "Uma GAP acelera hidrólise de GTP e uma GEF facilita a troca do nucleotídeo.",
+        "GDI mantém Rab-GDP solúvel ao proteger seu grupo hidrofóbico.",
+        "NSF atua nas SNAREs e Sec24 seleciona cargas de COPII."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q06",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual é o efeito imediato de uma GEF de Rab na membrana?",
+      "q_it": "Qual è l’effetto immediato di una GEF di Rab sulla membrana?",
+      "opts": [
+        "Favorecer a saída de GDP para ligação de GTP",
+        "Acelerar a hidrólise de GTP em Rab",
+        "Remover a âncora lipídica",
+        "Separar duas SNAREs após fusão",
+        "Transferir grupos geranilgeranila diretamente a Rab"
+      ],
+      "opts_it": [
+        "Favorire il rilascio di GDP e il legame di GTP",
+        "Accelerare l’idrolisi di GTP in Rab",
+        "Rimuovere l’ancora lipidica",
+        "Separare due SNARE dopo la fusione",
+        "Trasferire direttamente gruppi geranilgeranilici a Rab"
+      ],
+      "ex": "A troca do nucleotídeo conduz à forma Rab-GTP, capaz de recrutar efetores.",
+      "exp": [
+        "GEF facilita a dissociação do GDP.",
+        "GTP disponível pode ocupar o sítio. A GAP favorece a reação que inativa Rab.",
+        "O rearranjo das SNAREs e a instalação da âncora dependem de outras proteínas."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q07",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Em que estado se encontra um complexo cis-SNARE imediatamente após a fusão?",
+      "q_it": "In quale stato si trova un complesso cis-SNARE subito dopo la fusione?",
+      "opts": [
+        "As parceiras estão na mesma membrana",
+        "As parceiras continuam em duas membranas distintas",
+        "A v-SNARE está solúvel no lúmen e a t-SNARE na superfície",
+        "A NSF já separou o complexo obrigatoriamente",
+        "As parceiras permanecem no revestimento COPII"
+      ],
+      "opts_it": [
+        "Le proteine partner sono nella stessa membrana",
+        "Le proteine partner restano in due membrane distinte",
+        "La v-SNARE è solubile nel lume e la t-SNARE è in superficie",
+        "NSF ha necessariamente già separato il complesso",
+        "Le proteine partner rimangono nel rivestimento COPII"
+      ],
+      "ex": "O estado cis resulta da junção das duas membranas.",
+      "exp": [
+        "Antes da fusão, SNAREs em membranas distintas formam o complexo trans.",
+        "Depois da fusão, elas ficam juntas na mesma membrana.",
+        "A desmontagem por NSF ocorre depois. O revestimento não abriga esse complexo."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q08",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma carga solúvel é concentrada em uma vesícula por meio de receptor. Que contato permite a seleção pelo revestimento?",
+      "q_it": "Un carico solubile viene concentrato in una vescicola mediante un recettore. Quale contatto ne consente la selezione da parte del rivestimento?",
+      "opts": [
+        "Revestimento ou adaptador com domínio citosólico do receptor",
+        "Revestimento diretamente com carga no lúmen",
+        "Motor com a cauda luminal do receptor",
+        "GDI com a carga no lúmen",
+        "NSF com o glicano da carga no lúmen"
+      ],
+      "opts_it": [
+        "Rivestimento o adattatore con il dominio citosolico del recettore",
+        "Rivestimento direttamente con il carico nel lume",
+        "Motore con la coda luminale del recettore",
+        "GDI con il carico nel lume",
+        "NSF con il glicano luminale del carico"
+      ],
+      "ex": "O receptor liga a carga de um lado e fornece a informação de seleção no outro.",
+      "exp": [
+        "O revestimento se monta do lado citosólico.",
+        "A carga encontra o domínio luminal do receptor.",
+        "Proteínas citosólicas não entram diretamente em contato com o material luminal."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q09",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual componente detecta a elevação de Ca²⁺ no terminal pré-sináptico e favorece a fusão?",
+      "q_it": "Quale componente rileva l’aumento di Ca²⁺ nel terminale presinaptico e favorisce la fusione?",
+      "opts": [
+        "Sinaptotagmina",
+        "α-SNAP",
+        "NSF",
+        "Sec12",
+        "Sintaxina"
+      ],
+      "opts_it": [
+        "Sinaptotagmina",
+        "α-SNAP",
+        "NSF",
+        "Sec12",
+        "Sintassina"
+      ],
+      "ex": "Sinaptotagmina atua como sensor de cálcio.",
+      "exp": [
+        "A entrada de cálcio segue a despolarização.",
+        "A sinaptotagmina contribui para disparar a fusão.",
+        "Sintaxina integra o feixe, α-SNAP e NSF desmontam complexos e Sec12 ativa Sar1."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q10",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Na preparação para a fusão sináptica, qual contribuição é de SNAP-25?",
+      "q_it": "Durante la preparazione della fusione sinaptica, quale contributo è fornito da SNAP-25?",
+      "opts": [
+        "Duas hélices do feixe SNARE",
+        "Recrutamento de NSF após a fusão como α-SNAP",
+        "Uma hélice da v-SNARE sinaptobrevina",
+        "A atividade ATPase de desmontagem",
+        "A detecção primária de Ca²⁺"
+      ],
+      "opts_it": [
+        "Due eliche del fascio SNARE",
+        "Reclutamento di NSF dopo la fusione come α-SNAP",
+        "Un’elica della v-SNARE sinaptobrevina",
+        "Attività ATPasica di disassemblaggio",
+        "Rilevamento primario del Ca²⁺"
+      ],
+      "ex": "SNAP-25 é uma t-SNARE com duas hélices no feixe.",
+      "exp": [
+        "Sintaxina e sinaptobrevina fornecem uma hélice cada.",
+        "α-SNAP recruta NSF, que fornece a atividade ATPase.",
+        "A detecção de Ca²⁺ cabe à sinaptotagmina."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q11",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual alteração pode remover rapidamente da membrana uma proteína ligada especificamente a PI(4)P?",
+      "q_it": "Quale cambiamento può allontanare rapidamente dalla membrana una proteina che lega selettivamente PI(4)P?",
+      "opts": [
+        "Reduzir o PI(4)P local por desfosforilação",
+        "Gerar mais PI(4)P na mesma região",
+        "Aumentar a tradução do receptor KDEL",
+        "Recrutar NSF para complexos cis-SNARE",
+        "Aumentar a concentração de carga solúvel no lúmen"
+      ],
+      "opts_it": [
+        "Ridurre il PI(4)P locale mediante defosforilazione",
+        "Generare più PI(4)P nella stessa regione",
+        "Aumentare la traduzione del recettore KDEL",
+        "Reclutare NSF ai complessi cis-SNARE",
+        "Aumentare la concentrazione del carico solubile nel lume"
+      ],
+      "ex": "Diminuir o sítio lipídico de ligação reduz o recrutamento local.",
+      "exp": [
+        "Os domínios reconhecem padrões específicos de fosfatos.",
+        "Quinases e fosfatases regulam a disponibilidade desses sítios.",
+        "KDEL, NSF e carga luminal atuam em outras etapas."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q12",
+      "secao": 5,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Por qual atividade o retículo sarcoplasmático contribui diretamente à contração?",
+      "q_it": "Con quale attività il reticolo sarcoplasmatico contribuisce direttamente alla contrazione?",
+      "opts": [
+        "Armazenamento e liberação de Ca²⁺",
+        "Montagem de COPI ao redor de receptores",
+        "Glicosilação de receptores na rede trans do Golgi",
+        "Acidificação de endossomos por ATPase V",
+        "Síntese de ATP nas cisternas"
+      ],
+      "opts_it": [
+        "Accumulo e rilascio di Ca²⁺",
+        "Assemblaggio di COPI intorno ai recettori",
+        "Glicosilazione dei recettori nella rete trans del Golgi",
+        "Acidificazione degli endosomi mediante ATPasi V",
+        "Sintesi di ATP nelle cisterne"
+      ],
+      "ex": "A liberação controlada de Ca²⁺ aumenta sua concentração junto à maquinaria contrátil.",
+      "exp": [
+        "O retículo sarcoplasmático é uma especialização do RE.",
+        "Seu cálcio armazenado pode ser liberado rapidamente.",
+        "COPI, TGN e acidificação endossômica não substituem essa reserva."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q13",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Para onde fica voltado um glicano que foi ligado a um domínio luminal de uma proteína de membrana destinada à superfície?",
+      "q_it": "Dove si affaccia un glicano aggiunto a un dominio luminale di una proteina di membrana destinata alla superficie?",
+      "opts": [
+        "Para o exterior celular",
+        "Para o citosol",
+        "Para a matriz mitocondrial",
+        "Para o nucleoplasma",
+        "Para o interior hidrofóbico do folheto citosólico"
+      ],
+      "opts_it": [
+        "Verso l’esterno della cellula",
+        "Verso il citosol",
+        "Verso la matrice mitocondriale",
+        "Verso il nucleoplasma",
+        "Verso l’interno idrofobico del foglietto citosolico"
+      ],
+      "ex": "A orientação luminal se conserva e torna-se extracelular após a fusão.",
+      "exp": [
+        "O glicano é ligado no lúmen do RE.",
+        "O tráfego vesicular mantém a orientação da proteína na bicamada.",
+        "A fusão conecta o lúmen da vesícula ao exterior."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q14",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual composto fornece poder redutor para a regeneração de GSH a partir de GSSG?",
+      "q_it": "Quale composto fornisce il potere riducente per rigenerare GSH a partire da GSSG?",
+      "opts": [
+        "NADPH",
+        "GTP",
+        "ATP",
+        "Dolicol fosfato",
+        "Ca²⁺"
+      ],
+      "opts_it": [
+        "NADPH",
+        "GTP",
+        "ATP",
+        "Dolicolo fosfato",
+        "Ca²⁺"
+      ],
+      "ex": "A glutationa redutase usa NADPH para restaurar a forma reduzida.",
+      "exp": [
+        "A peroxidase consome GSH e forma GSSG.",
+        "A redutase usa equivalentes redutores de NADPH.",
+        "Nucleotídeos trifosfato, dolicol e cálcio desempenham funções distintas."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q15",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma proteína solúvel residente do RE chega ao Golgi. Que alteração prejudica especificamente sua recuperação?",
+      "q_it": "Una proteina solubile residente nel reticolo raggiunge il Golgi. Quale alterazione ostacola specificamente il suo recupero?",
+      "opts": [
+        "Perda do motivo KDEL na ponta C",
+        "Perda de PI(3)P em um lisossomo",
+        "Inibição de Sec13/Sec31 no sítio de saída do RE",
+        "Supressão do sensor de Ca²⁺ pré-sináptico",
+        "Remoção de caveolina da superfície"
+      ],
+      "opts_it": [
+        "Perdita del motivo KDEL all’estremità C",
+        "Perdita di PI(3)P in un lisosoma",
+        "Inibizione di Sec13/Sec31 al sito di uscita del reticolo",
+        "Soppressione del sensore presinaptico del Ca²⁺",
+        "Rimozione della caveolina dalla superficie"
+      ],
+      "ex": "KDEL é reconhecido no Golgi e favorece o envio de volta ao RE.",
+      "exp": [
+        "O enunciado já coloca a proteína no Golgi.",
+        "Sec13/Sec31 atua na saída do RE. Sinapses e caveolas pertencem a outras rotas.",
+        "Sem KDEL, o receptor de recuperação perde sua informação específica."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q16",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual fator recruta o coatômero de COPI quando está ligado a GTP?",
+      "q_it": "Quale fattore recluta il coatomero COPI quando è legato al GTP?",
+      "opts": [
+        "ARF1",
+        "Sar1",
+        "Rab5",
+        "Sec24",
+        "REP"
+      ],
+      "opts_it": [
+        "ARF1",
+        "Sar1",
+        "Rab5",
+        "Sec24",
+        "REP"
+      ],
+      "ex": "ARF1-GTP liga-se à membrana e recruta o coatômero.",
+      "exp": [
+        "Sar1 inicia montagem de COPII, que inclui Sec24.",
+        "Rab5 ajuda a definir domínios endossômicos.",
+        "REP apresenta Rab à enzima de prenilação."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q17",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual ATPase desmonta complexos cis-SNARE com a ajuda de adaptadores SNAP?",
+      "q_it": "Quale ATPasi disassembla i complessi cis-SNARE con l’aiuto degli adattatori SNAP?",
+      "acc": [
+        "NSF"
+      ],
+      "acc_it": [
+        "NSF"
+      ],
+      "ex": "NSF usa ATP para separar as hélices das SNAREs acopladas.",
+      "exp": [
+        "A fusão coloca as SNAREs na mesma membrana.",
+        "SNAP recruta NSF ao complexo.",
+        "O consumo de ATP torna as SNAREs disponíveis para reutilização."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q18",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual fosfoinositídeo citado na aula é enriquecido no Golgi e recruta reguladores da saída?",
+      "q_it": "Quale fosfoinositide citato nella lezione è arricchito nel Golgi e recluta regolatori del traffico in uscita?",
+      "acc": [
+        "PI(4)P",
+        "PI4P",
+        "fosfatidilinositol 4-fosfato"
+      ],
+      "acc_it": [
+        "PI(4)P",
+        "PI4P",
+        "fosfatidilinositolo 4-fosfato"
+      ],
+      "ex": "PI(4)P participa da identidade da membrana do Golgi.",
+      "exp": [
+        "O fosfato fica na posição 4 do inositol.",
+        "A distribuição de enzimas mantém PI(4)P enriquecido no Golgi.",
+        "Domínios proteicos específicos reconhecem essa forma."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q19",
+      "secao": 5,
+      "nivel": "base",
+      "tipo": "cp",
+      "q": "Qual é a especialização do RE liso que funciona como reserva de cálcio no músculo?",
+      "q_it": "Quale specializzazione del reticolo liscio funge da riserva di calcio nel muscolo?",
+      "acc": [
+        "retículo sarcoplasmático"
+      ],
+      "acc_it": [
+        "reticolo sarcoplasmatico"
+      ],
+      "ex": "O retículo sarcoplasmático controla armazenamento e liberação de Ca²⁺.",
+      "exp": [
+        "A reserva faz parte da rede do RE.",
+        "Sua membrana controla o fluxo de cálcio.",
+        "A liberação de cálcio participa da contração."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q20",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual subunidade de COPII reconhece sinais citosólicos de cargas ou de seus receptores?",
+      "q_it": "Quale subunità di COPII riconosce i segnali citosolici dei carichi o dei loro recettori?",
+      "acc": [
+        "Sec24"
+      ],
+      "acc_it": [
+        "Sec24"
+      ],
+      "ex": "Sec24 integra a camada interna e participa da seleção de carga.",
+      "exp": [
+        "Sar1-GTP ajuda a recrutar Sec23/Sec24.",
+        "Sec24 lê sinais expostos ao citosol.",
+        "Sec13/Sec31 completa a capa."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q21",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene os eventos de um transporte vesicular que usa motores do citoesqueleto.",
+      "q_it": "Ordina gli eventi di un trasporto vescicolare che utilizza motori del citoscheletro.",
+      "opts": [
+        "Montagem do revestimento e brotamento",
+        "Perda da maior parte do revestimento",
+        "Transporte dirigido pelo citoesqueleto",
+        "Atracação seletiva na membrana-alvo",
+        "Fusão e entrega da carga"
+      ],
+      "opts_it": [
+        "Assemblaggio del rivestimento e gemmazione",
+        "Perdita di gran parte del rivestimento",
+        "Trasporto direzionale sul citoscheletro",
+        "Attracco selettivo alla membrana bersaglio",
+        "Fusione e consegna del carico"
+      ],
+      "ex": "Do brotamento à fusão, mudam as proteínas que atuam na vesícula.",
+      "exp": [
+        "A capa prepara a saída do doador e se desmonta em grande parte.",
+        "Motores deslocam a vesícula e fatores de atracação reconhecem o alvo.",
+        "SNAREs ajudam a fundir as membranas."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q22",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a montagem de COPII a partir de Sar1 inativa.",
+      "q_it": "Ordina l’assemblaggio di COPII a partire da Sar1 inattiva.",
+      "opts": [
+        "Sec12 favorece troca de GDP por GTP",
+        "Sar1-GTP se associa à membrana",
+        "Sec23/Sec24 é recrutado e a carga é selecionada",
+        "Sec13/Sec31 completa o revestimento"
+      ],
+      "opts_it": [
+        "Sec12 favorisce lo scambio di GDP con GTP",
+        "Sar1-GTP si associa alla membrana",
+        "Sec23/Sec24 è reclutato e il carico è selezionato",
+        "Sec13/Sec31 completa il rivestimento"
+      ],
+      "ex": "Sar1 ativa inicia a montagem das camadas de COPII.",
+      "exp": [
+        "A GEF ativa Sar1 na saída do RE.",
+        "A camada interna contém Sec24, que reconhece sinais da carga.",
+        "A camada externa é formada por Sec13/Sec31."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q23",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma proteína repórter recebe no RE um glicano rico em manose que, em condições normais, é modificado por enzimas do Golgi. Se a proteína é retida no RE, qual resultado se espera ao rastreá-la?",
+      "q_it": "Una proteina reporter riceve nel reticolo un glicano ricco di mannosio, normalmente modificato da enzimi del Golgi. Se la proteina viene trattenuta nel reticolo, che cosa ci si aspetta seguendone il percorso?",
+      "opts": [
+        "Detectar a forma do RE sem as modificações esperadas do Golgi",
+        "Detectar imediatamente a forma madura na superfície",
+        "Detectar a forma madura só no núcleo",
+        "Perder o glicano porque sua ligação só ocorre no TGN",
+        "Detectar maturação completa nos ribossomos citosólicos"
+      ],
+      "opts_it": [
+        "Rilevare la forma del reticolo priva delle modifiche attese nel Golgi",
+        "Rilevare subito la forma matura in superficie",
+        "Rilevare la forma matura soltanto nel nucleo",
+        "Perdere il glicano perché il suo legame avviene solo nel TGN",
+        "Rilevare una maturazione completa nei ribosomi citosolici"
+      ],
+      "correta": 0,
+      "ex": "A forma inicial surge no RE, e a modificação esperada depende da passagem pelo Golgi.",
+      "exp": [
+        "O glicano inicial já foi ligado no retículo.",
+        "A retenção impede o contato com as enzimas do Golgi.",
+        "A análise deve mostrar a forma precursora sem as alterações da etapa posterior."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q24",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Em duas imagens, a clatrina reveste um broto da membrana plasmática e outro do TGN. Que destino inicial é compatível com ambos os transportadores após a perda da capa?",
+      "q_it": "In due immagini, la clatrina riveste una gemma della membrana plasmatica e una del TGN. Quale destinazione iniziale è compatibile con entrambi i trasportatori dopo la perdita del rivestimento?",
+      "opts": [
+        "Um compartimento endossômico",
+        "O lúmen do retículo endoplasmático",
+        "A matriz mitocondrial",
+        "O interior do núcleo",
+        "O espaço extracelular"
+      ],
+      "opts_it": [
+        "Un compartimento endosomiale",
+        "Il lume del reticolo endoplasmatico",
+        "La matrice mitocondriale",
+        "L’interno del nucleo",
+        "Lo spazio extracellulare"
+      ],
+      "correta": 0,
+      "ex": "As duas origens podem alimentar a rede endossômica por rotas distintas.",
+      "exp": [
+        "Na superfície, a clatrina participa da internalização de cargas.",
+        "No TGN, ela também participa da triagem de certas cargas aos endossomos.",
+        "O revestimento em comum não implica que os transportadores partam do mesmo compartimento."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q25",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Vesículas formam-se normalmente, perdem o revestimento e chegam à membrana-alvo. Elas permanecem separadas porque suas SNAREs não conseguem formar um complexo trans. Qual evento falha diretamente?",
+      "q_it": "Le vescicole si formano normalmente, perdono il rivestimento e raggiungono la membrana bersaglio. Rimangono separate perché le loro SNARE non riescono a formare un complesso trans. Quale evento viene compromesso direttamente?",
+      "opts": [
+        "Fusão das duas membranas",
+        "Concentração inicial de carga no doador",
+        "Montagem do revestimento no broto",
+        "Perda da capa após o brotamento",
+        "Deslocamento até a vizinhança do alvo"
+      ],
+      "opts_it": [
+        "Fusione delle due membrane",
+        "Concentrazione iniziale del carico nel compartimento donatore",
+        "Assemblaggio del rivestimento sulla gemma",
+        "Perdita del rivestimento dopo la gemmazione",
+        "Spostamento fino in prossimità del bersaglio"
+      ],
+      "correta": 0,
+      "ex": "O complexo trans aproxima as membranas que ainda estão separadas.",
+      "exp": [
+        "A vesícula já passou por formação, perda da capa e deslocamento.",
+        "As SNAREs deveriam parear entre a vesícula e o alvo.",
+        "Sem esse pareamento, fica comprometida a fusão que entregaria a carga."
+      ]
+    },
+    {
+      "id": "l-traffico-golgi-q26",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma carga secretória recém-marcada fica no RE, enquanto uma proteína com KDEL que já estava no cis-Golgi ainda consegue retornar. Qual atividade foi inibida seletivamente?",
+      "q_it": "Un carico secretorio appena marcato rimane nel reticolo, mentre una proteina con KDEL già nel cis-Golgi riesce ancora a tornare indietro. Quale attività è stata inibita selettivamente?",
+      "opts": [
+        "Saída do RE mediada por COPII",
+        "Recuperação para o RE mediada por COPI",
+        "Captação de LDL mediada por clatrina",
+        "Entrega de hidrolases do TGN ao endossomo",
+        "Liberação de neurotransmissor por exocitose"
+      ],
+      "opts_it": [
+        "Uscita dal reticolo mediata da COPII",
+        "Recupero verso il reticolo mediato da COPI",
+        "Captazione delle LDL mediata da clatrina",
+        "Trasporto delle idrolasi dal TGN all’endosoma",
+        "Rilascio del neurotrasmettitore per esocitosi"
+      ],
+      "correta": 0,
+      "ex": "O bloqueio afeta a ida a partir do RE e preserva o retorno medido.",
+      "exp": [
+        "A carga secretória para no compartimento de origem.",
+        "A via COPII atua na saída do RE em direção ao Golgi.",
+        "A proteína com KDEL ainda é recuperada pela rota retrógrada dependente de COPI."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "O que a CGN recebe?",
+      "verso": "Cargas que vêm do RE.",
+      "it": "rete cis"
+    },
+    {
+      "frente": "Qual região separa cargas após a passagem pela pilha?",
+      "verso": "A rede trans do Golgi.",
+      "it": "rete trans"
+    },
+    {
+      "frente": "Como uma vesícula percorre trajetos dirigidos?",
+      "verso": "Motores andam sobre filamentos do citoesqueleto.",
+      "it": "proteina motrice"
+    },
+    {
+      "frente": "Qual revestimento está associado à saída do RE?",
+      "verso": "COPII.",
+      "it": "rivestimento COPII"
+    },
+    {
+      "frente": "Qual revestimento participa da recuperação Golgi–RE?",
+      "verso": "COPI.",
+      "it": "rivestimento COPI"
+    },
+    {
+      "frente": "Em que lado um revestimento se monta?",
+      "verso": "No lado citosólico da membrana doadora.",
+      "it": "versante citosolico"
+    },
+    {
+      "frente": "Quem protege a âncora de Rab-GDP solúvel?",
+      "verso": "A GDI.",
+      "it": "ancora lipidica"
+    },
+    {
+      "frente": "O que a forma Rab-GTP faz?",
+      "verso": "Recruta efetores ligados a transporte e atracação.",
+      "it": "effettore"
+    },
+    {
+      "frente": "Qual estado do complexo SNARE existe após fusão?",
+      "verso": "Cis, com as parceiras na mesma membrana.",
+      "it": "complesso cis-SNARE"
+    },
+    {
+      "frente": "Que ATPase permite o reúso de SNAREs?",
+      "verso": "NSF.",
+      "it": "disassemblaggio"
+    },
+    {
+      "frente": "Como SNAP-25 contribui à fusão sináptica?",
+      "verso": "Com duas hélices no feixe de SNAREs.",
+      "it": "fusione sinaptica"
+    },
+    {
+      "frente": "Qual lipídio de sinalização é característico do Golgi?",
+      "verso": "PI(4)P.",
+      "it": "fosfoinositide"
+    },
+    {
+      "frente": "Qual motivo recupera residentes solúveis do RE?",
+      "verso": "KDEL na extremidade C-terminal.",
+      "it": "segnale di recupero"
+    },
+    {
+      "frente": "Quais chaves de GTP iniciam a montagem de COPII e COPI?",
+      "verso": "Sar1 para COPII e ARF1 para COPI.",
+      "it": "piccola GTPasi"
+    },
+    {
+      "frente": "O que Sec24 reconhece?",
+      "verso": "Sinais citosólicos de cargas ou dos receptores de carga.",
+      "it": "selezione del carico"
+    }
+  ]
+}

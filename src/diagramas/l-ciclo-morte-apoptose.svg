@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 264" role="img" aria-label="Sequência da apoptose intrínseca">
+  <title>Sequência da apoptose intrínseca</title>
+  <g font-family="inherit" fill="currentColor">
+    <rect x="5" y="5" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="30" font-size="17" font-weight="600" text-anchor="middle">Membrana mitocondrial externa</text>
+    <text x="195" y="55" font-size="14" text-anchor="middle">BAX/BAK permitem a saída do citocromo c</text>
+    <path d="M195 76v15m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <rect x="5" y="95" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="120" font-size="17" font-weight="600" text-anchor="middle">Citosol</text>
+    <text x="195" y="145" font-size="14" text-anchor="middle">Citocromo c e Apaf-1 formam o apoptossomo</text>
+    <path d="M195 166v15m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <rect x="5" y="185" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="210" font-size="17" font-weight="600" text-anchor="middle">Ativação de caspases</text>
+    <text x="195" y="235" font-size="14" text-anchor="middle">Caspase-9 ativa caspases efetoras</text>
+  </g>
+</svg>

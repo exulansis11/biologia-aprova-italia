@@ -1,0 +1,910 @@
+{
+  "id": "l-ciclo-morte",
+  "versao": 2,
+  "abertura": "Acompanhe os pontos de controle e compare divisão celular, apoptose, necrose e mitofagia.",
+  "secoes": [
+    {
+      "titulo": "Fases e controles do ciclo",
+      "titulo_it": "Fasi e controlli del ciclo",
+      "blocos": [
+        {
+          "texto": "Em G1 a célula cresce e integra sinais. Em S replica o DNA. Em G2 prepara a divisão. Em M realiza mitose e citocinese. G0 é um estado fora do ciclo proliferativo. Ciclinas (*cicline*) oscilam por síntese e degradação e ativam CDKs. No ponto de restrição, ciclina D–CDK4/6 inicia a fosforilação de Rb, favorecendo a liberação de E2F. Dano no DNA pode ativar p53, que induz p21, inibidora de CDKs."
+        },
+        {
+          "complemento": "E2F favorece a transcrição de genes necessários para entrar em S. A fosforilação de Rb integra sinais de crescimento com o compromisso de progredir."
+        },
+        {
+          "complemento": "Checkpoints respondem a DNA danificado, replicação incompleta e cinetócoros sem ligação adequada ao fuso. Podem retardar a transição até que o problema seja resolvido."
+        },
+        {
+          "prova": "**Ciclina** oscila. **Rb** hipofosforilada restringe **E2F**. Em resposta a dano, p53 pode induzir p21 e atrasar o ciclo."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Fase",
+              "Evento principal"
+            ],
+            "linhas": [
+              [
+                "G0",
+                "Saída do ciclo proliferativo"
+              ],
+              [
+                "G1",
+                "Crescimento e decisão de progredir"
+              ],
+              [
+                "S",
+                "Replicação do DNA"
+              ],
+              [
+                "G2",
+                "Preparação para mitose"
+              ],
+              [
+                "M",
+                "Mitose e citocinese"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Mitose e citocinese",
+      "titulo_it": "Mitosi e citodieresi",
+      "blocos": [
+        {
+          "texto": "Na prófase os cromossomos condensam e o fuso mitótico (*fuso mitotico*) se organiza. Na prometáfase, o envoltório nuclear se desmonta e microtúbulos acessam os cinetócoros. Na metáfase, os cromossomos alinham. Com o checkpoint satisfeito, APC/C ubiquitina securina, cuja degradação libera separase. Ela cliva coesina e permite a anáfase. Na telófase, núcleos se reconstituem. Na citocinese animal, um anel de actina e miosina II contrai o sulco."
+        },
+        {
+          "complemento": "Quando um cinetócoro está sem ligação apropriada, o checkpoint do fuso freia APC/C associado a Cdc20. Isso evita uma separação prematura das irmãs."
+        },
+        {
+          "complemento": "Citocinese divide o citoplasma; mitose separa os cromossomos. É possível separar núcleos sem fazer o sulco e produzir uma célula multinucleada."
+        },
+        {
+          "prova": "**Securina** inibe separase. A separase cliva coesina. O anel contrátil da citocinese contém **actina** e miosina II."
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer e apoptose",
+      "titulo_it": "Tumori e apoptosi",
+      "blocos": [
+        {
+          "texto": "Proto-oncogenes (*proto-oncogeni*) favorecem crescimento regulado. Ganho de função pode gerar um oncogene. Supressores tumorais (*oncosoppressori*), como Rb e p53, limitam progressão ou ajudam a responder a dano. Na apoptose intrínseca, BAX e BAK permeabilizam a membrana mitocondrial externa, enquanto BCL-2 atua contra a permeabilização. Citocromo c citosólico se associa a Apaf-1 para formar o apoptossomo, que ativa caspase-9. A caspase-9 ativa efetoras como a caspase-3."
+        },
+        {
+          "complemento": "O apoptossomo reúne componentes em uma plataforma, permitindo ativar a caspase iniciadora. A cascata amplifica o sinal de morte."
+        },
+        {
+          "complemento": "Na via extrínseca, receptores de morte recrutam adaptadores e ativam caspase-8. As duas vias podem convergir nas mesmas caspases efetoras."
+        },
+        {
+          "prova": "**Apoptosoma** é a plataforma da via intrínseca. A iniciadora é a caspase-9. Receptor de morte caracteriza a via extrínseca com caspase-8."
+        },
+        {
+          "diagrama": "l-ciclo-morte-apoptose"
+        }
+      ]
+    },
+    {
+      "titulo": "Necrose e controle de qualidade",
+      "titulo_it": "Necrosi e controllo di qualità",
+      "blocos": [
+        {
+          "texto": "Na necrose (*necrosi*), a ruptura da membrana pode liberar conteúdos celulares e provocar resposta inflamatória. Na apoptose, a membrana permanece inicialmente íntegra e restos celulares podem ser removidos por fagócitos. Mitofagia (*mitofagia*) é a autofagia seletiva de mitocôndrias, que são encaminhadas para degradação lisossômica."
+        },
+        {
+          "complemento": "Uma célula pode remover mitocôndrias defeituosas por mitofagia e continuar viva. A seleção da carga distingue esse processo da eliminação de uma célula inteira."
+        },
+        {
+          "complemento": "Uma inflamação pode seguir a liberação de componentes intracelulares. Na apoptose com remoção rápida dos restos, essa exposição costuma ser menor."
+        },
+        {
+          "prova": "**Infiammatorio** descreve a resposta típica à ruptura necrótica. **Mitofagia** remove mitocôndrias e **autofagia** é o processo mais amplo."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Ciclinas ativam CDKs e a regulação de Rb controla E2F.",
+    "APC/C remove a inibição da separase por meio da degradação de securina.",
+    "Caspase-9 marca a via intrínseca e caspase-8 a extrínseca.",
+    "Mitofagia remove organelas e necrose pode desencadear inflamação."
+  ],
+  "vocabulario": [
+    [
+      "ciclo cellulare",
+      "ciclo celular",
+      "Sequência de crescimento, duplicação do DNA e divisão."
+    ],
+    [
+      "punto di restrizione",
+      "ponto de restrição",
+      "Decisão de G1 associada à atividade de Rb e E2F."
+    ],
+    [
+      "ciclina",
+      "ciclina",
+      "Subunidade reguladora de uma CDK."
+    ],
+    [
+      "chinasi ciclina-dipendente",
+      "quinase dependente de ciclina",
+      "Fosforila alvos em transições do ciclo."
+    ],
+    [
+      "fuso mitotico",
+      "fuso mitótico",
+      "Estrutura de microtúbulos que segrega cromossomos."
+    ],
+    [
+      "cinetocore",
+      "cinetócoro",
+      "Complexo de ligação entre cromossomo e microtúbulos do fuso."
+    ],
+    [
+      "securina",
+      "securina",
+      "Inibe separase antes da anáfase."
+    ],
+    [
+      "separasi",
+      "separase",
+      "Cliva coesina ao início da anáfase."
+    ],
+    [
+      "citodieresi",
+      "citocinese",
+      "Divisão física do citoplasma."
+    ],
+    [
+      "oncogene",
+      "oncogene",
+      "Variante cuja atividade desregulada favorece proliferação."
+    ],
+    [
+      "oncosoppressore",
+      "supressor tumoral",
+      "Restringe a proliferação ou protege contra dano acumulado."
+    ],
+    [
+      "apoptosoma",
+      "apoptossomo",
+      "Plataforma de ativação da caspase-9."
+    ],
+    [
+      "caspasi effettrice",
+      "caspase efetora",
+      "Cliva substratos durante a execução da apoptose."
+    ],
+    [
+      "necrosi",
+      "necrose",
+      "Pode romper a membrana e provocar inflamação."
+    ],
+    [
+      "mitofagia",
+      "mitofagia",
+      "Remoção de mitocôndrias por autofagia seletiva."
+    ],
+    [
+      "profase",
+      "prófase"
+    ],
+    [
+      "prometafase",
+      "prometáfase"
+    ],
+    [
+      "metafase",
+      "metáfase"
+    ],
+    [
+      "anafase",
+      "anáfase"
+    ],
+    [
+      "telofase",
+      "telófase"
+    ],
+    [
+      "anello contrattile",
+      "anel contrátil"
+    ],
+    [
+      "actina",
+      "actina"
+    ],
+    [
+      "citocromo c",
+      "citocromo c"
+    ],
+    [
+      "recettore di morte",
+      "receptor de morte"
+    ],
+    [
+      "infiammatorio",
+      "inflamatório"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-ciclo-morte-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Em que fase ocorre a duplicação do genoma nuclear?",
+      "q_it": "In quale fase avviene la duplicazione del genoma nucleare?",
+      "nivel": "base",
+      "opts": [
+        "S",
+        "G0",
+        "G1",
+        "G2",
+        "M"
+      ],
+      "opts_it": [
+        "S",
+        "G0",
+        "G1",
+        "G2",
+        "M"
+      ],
+      "ex": "O DNA é duplicado em S.",
+      "exp": [
+        "A replicação antecede a divisão.",
+        "Ela ocorre entre G1 e G2.",
+        "O DNA é duplicado em S."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual efeito se espera se Rb permanecer capaz de reprimir E2F?",
+      "q_it": "Quale effetto si attende se Rb continua a reprimere E2F?",
+      "nivel": "prova",
+      "opts": [
+        "Menor expressão de genes para entrar em S",
+        "Clivagem imediata da coesina",
+        "Maior atividade da separase",
+        "Formação direta do apoptossomo",
+        "Ativação imediata de caspase-8"
+      ],
+      "opts_it": [
+        "Minore espressione dei geni per entrare in S",
+        "Taglio immediato della coesina",
+        "Maggiore attività della separasi",
+        "Formazione diretta dell’apoptosoma",
+        "Attivazione immediata della caspasi-8"
+      ],
+      "ex": "A entrada em S perde impulso.",
+      "exp": [
+        "E2F ativa genes da transição G1/S.",
+        "Rb funcional restringe essa atividade em G1.",
+        "A entrada em S perde impulso."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Como p21 induzida após dano pode atrasar o ciclo?",
+      "q_it": "Come può p21, indotta dopo un danno, rallentare il ciclo?",
+      "nivel": "prova",
+      "opts": [
+        "Inibindo CDKs",
+        "Clivando securina",
+        "Hidrolisando coesina",
+        "Ativando diretamente APC/C",
+        "Liberando E2F de Rb"
+      ],
+      "opts_it": [
+        "Inibendo le CDK",
+        "Tagliando la securina",
+        "Idrolizzando la coesina",
+        "Attivando direttamente APC/C",
+        "Liberando E2F da Rb"
+      ],
+      "ex": "A inibição de CDKs retarda a progressão.",
+      "exp": [
+        "p53 favorece a expressão de p21.",
+        "p21 se liga a complexos associados ao ciclo.",
+        "A inibição de CDKs retarda a progressão."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A subunidade regulatória de CDK cuja concentração oscila durante o ciclo é a ……",
+      "q_it": "La subunità regolatrice delle CDK la cui concentrazione oscilla nel ciclo è la ……",
+      "nivel": "base",
+      "acc": [
+        "ciclina",
+        "ciclinas"
+      ],
+      "acc_it": [
+        "ciclina",
+        "cicline"
+      ],
+      "ex": "**ciclina** (ciclina). Esse parceiro é uma ciclina.",
+      "exp": [
+        "O parceiro regulador é sintetizado e degradado.",
+        "Sua abundância contribui para ativar CDKs em momentos específicos.",
+        "Esse parceiro é uma ciclina."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A proteína supressora que restringe E2F em G1 é ……",
+      "q_it": "La proteina soppressore che limita E2F in G1 è ……",
+      "nivel": "base",
+      "acc": [
+        "Rb",
+        "pRb"
+      ],
+      "acc_it": [
+        "Rb",
+        "pRb"
+      ],
+      "ex": "**Rb** (Rb). O supressor é Rb.",
+      "exp": [
+        "O efeito está no ponto de restrição.",
+        "E2F permanece associado ao supressor hipofosforilado.",
+        "O supressor é Rb."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-24",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "O fator de transcrição reprimido por Rb antes da transição G1/S é ……",
+      "q_it": "Il fattore di trascrizione represso da Rb prima della transizione G1/S è ……",
+      "nivel": "prova",
+      "acc": [
+        "E2F"
+      ],
+      "acc_it": [
+        "E2F"
+      ],
+      "ex": "**E2F** (E2F). Esse fator é E2F.",
+      "exp": [
+        "Rb restringe a transcrição de genes necessários para S.",
+        "Quando é fosforilada, pode liberar o fator associado.",
+        "Esse fator é E2F."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-06",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Se a securina não for degradada, qual evento é diretamente bloqueado?",
+      "q_it": "Se la securina non viene degradata, quale evento è bloccato direttamente?",
+      "nivel": "prova",
+      "opts": [
+        "Ativação de separase para separar irmãs",
+        "Replicação do DNA em S",
+        "Fosforilação de Rb em G1",
+        "Produção do fuso na prófase",
+        "Montagem inicial de cinetócoros"
+      ],
+      "opts_it": [
+        "Attivazione della separasi per separare i cromatidi fratelli",
+        "Replicazione del DNA in S",
+        "Fosforilazione di Rb in G1",
+        "Formazione del fuso in profase",
+        "Assemblaggio iniziale dei cinetocori"
+      ],
+      "ex": "As irmãs não conseguem se separar normalmente.",
+      "exp": [
+        "Securina ligada inibe separase.",
+        "Sem separase ativa, a coesina permanece intacta.",
+        "As irmãs não conseguem se separar normalmente."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual proteína motora contrai o anel animal?",
+      "q_it": "Quale proteina motrice contrae l’anello delle cellule animali?",
+      "nivel": "base",
+      "opts": [
+        "Miosina II",
+        "Cinesina-5",
+        "Dineína citoplasmática",
+        "Separase",
+        "Condensina"
+      ],
+      "opts_it": [
+        "Miosina II",
+        "Chinesina-5",
+        "Dineina citoplasmatica",
+        "Separasi",
+        "Condensina"
+      ],
+      "ex": "A citocinese animal usa miosina II.",
+      "exp": [
+        "O anel contém filamentos de actina.",
+        "O motor que gera tensão nesses filamentos é uma miosina.",
+        "A citocinese animal usa miosina II."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Quando se reconstituem os envoltórios dos núcleos filhos?",
+      "q_it": "Quando si ricostituiscono gli involucri dei nuclei figli?",
+      "nivel": "base",
+      "opts": [
+        "Telófase",
+        "Metáfase",
+        "Prófase",
+        "Prometáfase",
+        "Anáfase inicial"
+      ],
+      "opts_it": [
+        "Telofase",
+        "Metafase",
+        "Profase",
+        "Prometafase",
+        "Inizio dell’anafase"
+      ],
+      "ex": "A fase é telófase.",
+      "exp": [
+        "Os cromossomos já estão separados nos polos.",
+        "O envoltório volta a se organizar ao redor de cada conjunto.",
+        "A fase é telófase."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-09",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A proteína degradada para liberar separase é a ……",
+      "q_it": "La proteina degradata per liberare la separasi è la ……",
+      "nivel": "base",
+      "acc": [
+        "securina"
+      ],
+      "acc_it": [
+        "securina"
+      ],
+      "ex": "**securina** (securina). A proteína marcada é securina.",
+      "exp": [
+        "APC/C marca a inibidora para degradação.",
+        "A remoção da inibidora libera a separase.",
+        "A proteína marcada é securina."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O filamento que serve de substrato mecânico à miosina II no anel contrátil é de ……",
+      "q_it": "Il filamento su cui agisce la miosina II nell’anello contrattile è di ……",
+      "nivel": "base",
+      "acc": [
+        "actina"
+      ],
+      "acc_it": [
+        "actina"
+      ],
+      "ex": "**actina** (actina). O filamento é de actina.",
+      "exp": [
+        "O sulco animal depende de um sistema contrátil.",
+        "Miosina II atua em filamentos finos do citoesqueleto.",
+        "O filamento é de actina."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-11",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual proteína antagoniza a permeabilização da membrana mitocondrial externa por BAX/BAK?",
+      "q_it": "Quale proteina contrasta la permeabilizzazione della membrana mitocondriale esterna mediata da BAX/BAK?",
+      "nivel": "prova",
+      "opts": [
+        "BCL-2",
+        "Apaf-1",
+        "Caspase-9",
+        "Caspase-3",
+        "Citocromo c"
+      ],
+      "opts_it": [
+        "BCL-2",
+        "Apaf-1",
+        "Caspasi-9",
+        "Caspasi-3",
+        "Citocromo c"
+      ],
+      "ex": "BCL-2 atua de modo antiapoptótico.",
+      "exp": [
+        "A pergunta trata de impedir a permeabilização.",
+        "Apaf-1 e as caspases atuam após a saída de citocromo c.",
+        "BCL-2 atua de modo antiapoptótico."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-12",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual caspase iniciadora é típica da via extrínseca?",
+      "q_it": "Quale caspasi iniziatrice è tipica della via estrinseca?",
+      "nivel": "base",
+      "opts": [
+        "8",
+        "9",
+        "3",
+        "7",
+        "6"
+      ],
+      "opts_it": [
+        "8",
+        "9",
+        "3",
+        "7",
+        "6"
+      ],
+      "ex": "A iniciadora típica da via extrínseca é a 8.",
+      "exp": [
+        "A via começa em receptores de morte.",
+        "A caspase-9 é associada ao apoptossomo.",
+        "A iniciadora típica da via extrínseca é a 8."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual alteração converte um proto-oncogene em oncogene?",
+      "q_it": "Quale alterazione converte un proto-oncogene in un oncogene?",
+      "nivel": "prova",
+      "opts": [
+        "Ganho de atividade proliferativa",
+        "Perda bialélica de Rb",
+        "Inibição de uma CDK por p21",
+        "Ativação de apoptose por p53",
+        "Formação normal do fuso"
+      ],
+      "opts_it": [
+        "Guadagno di attività proliferativa",
+        "Perdita biallelica di Rb",
+        "Inibizione di una CDK da parte di p21",
+        "Attivazione dell’apoptosi da parte di p53",
+        "Formazione normale del fuso"
+      ],
+      "ex": "Um ganho de função pode gerar um oncogene.",
+      "exp": [
+        "Proto-oncogenes já participam de sinais de crescimento.",
+        "O aumento desregulado dessa atividade favorece proliferação.",
+        "Um ganho de função pode gerar um oncogene."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-14",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A plataforma de Apaf-1 que ativa a caspase-9 é o ……",
+      "q_it": "La piattaforma di Apaf-1 che attiva la caspasi-9 è l’……",
+      "nivel": "base",
+      "acc": [
+        "apoptossomo",
+        "apoptossoma"
+      ],
+      "acc_it": [
+        "apoptosoma"
+      ],
+      "ex": "**apoptosoma** (apoptossomo). A plataforma é o apoptossomo.",
+      "exp": [
+        "Citocromo c é liberado para o citosol.",
+        "Apaf-1 se oligomeriza e recruta procaspase-9.",
+        "A plataforma é o apoptossomo."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-15",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A caspase iniciadora ativada no apoptossomo é a caspase ……",
+      "q_it": "La caspasi iniziatrice attivata nell’apoptosoma è la caspasi ……",
+      "nivel": "base",
+      "acc": [
+        "9"
+      ],
+      "acc_it": [
+        "9"
+      ],
+      "ex": "**9** (9). A iniciadora é caspase-9.",
+      "exp": [
+        "O apoptossomo pertence à via intrínseca.",
+        "A caspase iniciadora vem antes da efetora 3.",
+        "A iniciadora é caspase-9."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-16",
+      "secao": 2,
+      "tipo": "ordem",
+      "q": "Ordene a apoptose intrínseca a partir da permeabilização.",
+      "q_it": "Si ordinino le tappe dell’apoptosi intrinseca a partire dalla permeabilizzazione.",
+      "nivel": "prova",
+      "opts": [
+        "Permeabilização por BAX/BAK",
+        "Saída de citocromo c",
+        "Montagem do apoptossomo",
+        "Ativação de caspase-9",
+        "Ativação de caspase-3"
+      ],
+      "opts_it": [
+        "Permeabilizzazione da BAX/BAK",
+        "Rilascio del citocromo c",
+        "Assemblaggio dell’apoptosoma",
+        "Attivazione della caspasi-9",
+        "Attivazione della caspasi-3"
+      ],
+      "ex": "A iniciadora 9 ativa a efetora 3.",
+      "exp": [
+        "A permeabilização permite a saída de citocromo c.",
+        "O apoptossomo se monta no citosol.",
+        "A iniciadora 9 ativa a efetora 3."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-17",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Uma célula viva remove seletivamente mitocôndrias danificadas. Que processo ocorreu?",
+      "q_it": "Una cellula viva rimuove selettivamente mitocondri danneggiati. Quale processo è avvenuto?",
+      "nivel": "prova",
+      "opts": [
+        "Mitofagia",
+        "Apoptose extrínseca",
+        "Necrose",
+        "Citocinese",
+        "Proteólise de uma ciclina"
+      ],
+      "opts_it": [
+        "Mitofagia",
+        "Apoptosi estrinseca",
+        "Necrosi",
+        "Citodieresi",
+        "Proteolisi di una ciclina"
+      ],
+      "ex": "O processo seletivo é mitofagia.",
+      "exp": [
+        "A carga é uma organela inteira.",
+        "A célula não precisa morrer para eliminar a carga.",
+        "O processo seletivo é mitofagia."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-18",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Por que a necrose pode recrutar células inflamatórias?",
+      "q_it": "Perché la necrosi può richiamare cellule infiammatorie?",
+      "nivel": "base",
+      "opts": [
+        "Ruptura libera conteúdo intracelular",
+        "Inibição de E2F compõe o fuso",
+        "Caspase-9 forma cinetócoros",
+        "Actina sela a membrana precocemente",
+        "A membrana permanece intacta durante todo o processo"
+      ],
+      "opts_it": [
+        "La rottura libera il contenuto intracellulare",
+        "L’inibizione di E2F forma il fuso",
+        "La caspasi-9 forma i cinetocori",
+        "L’actina sigilla precocemente la membrana",
+        "La membrana rimane intatta per tutto il processo"
+      ],
+      "ex": "Esses sinais podem desencadear inflamação.",
+      "exp": [
+        "A integridade de membrana é perdida.",
+        "Moléculas internas passam a ser encontradas fora da célula.",
+        "Esses sinais podem desencadear inflamação."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual é o compartimento degradativo final da mitofagia?",
+      "q_it": "Quale compartimento conclude la degradazione nella mitofagia?",
+      "nivel": "base",
+      "opts": [
+        "Lisossomo",
+        "Nucléolo",
+        "Proteassomo",
+        "Golgi cis",
+        "Peroxissomo"
+      ],
+      "opts_it": [
+        "Lisosoma",
+        "Nucleolo",
+        "Proteasoma",
+        "Golgi cis",
+        "Perossisoma"
+      ],
+      "ex": "A degradação acontece no sistema lisossômico.",
+      "exp": [
+        "O processo pertence à autofagia.",
+        "O material sequestrado alcança um compartimento rico em hidrolases.",
+        "A degradação acontece no sistema lisossômico."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-20",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A autofagia seletiva de mitocôndrias é a ……",
+      "q_it": "L’autofagia selettiva dei mitocondri è la ……",
+      "nivel": "base",
+      "acc": [
+        "mitofagia"
+      ],
+      "acc_it": [
+        "mitofagia"
+      ],
+      "ex": "**mitofagia** (mitofagia). O processo é mitofagia.",
+      "exp": [
+        "A célula reconhece uma organela específica.",
+        "A organela segue para degradação por autofagia.",
+        "O processo é mitofagia."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-21",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O processo com ruptura de membrana e liberação de conteúdo, típico de lesão intensa, é a ……",
+      "q_it": "Il processo con rottura della membrana e rilascio del contenuto, tipico di un danno intenso, è la ……",
+      "nivel": "base",
+      "acc": [
+        "necrose"
+      ],
+      "acc_it": [
+        "necrosi"
+      ],
+      "ex": "**necrosi** (necrose). A modalidade descrita é necrose.",
+      "exp": [
+        "A membrana perde integridade.",
+        "Isso expõe conteúdos da célula e pode induzir inflamação.",
+        "A modalidade descrita é necrose."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "Na necrose, o conteúdo liberado pode provocar um processo ……",
+      "q_it": "Nella necrosi il contenuto rilasciato può provocare un processo ……",
+      "nivel": "prova",
+      "acc": [
+        "inflamatório"
+      ],
+      "acc_it": [
+        "infiammatorio"
+      ],
+      "ex": "**infiammatorio** (inflamatório). O processo pode ser inflamatório.",
+      "exp": [
+        "Moléculas internas chegam ao espaço extracelular.",
+        "Sinais de dano recrutam uma resposta local.",
+        "O processo pode ser inflamatório."
+      ]
+    },
+    {
+      "id": "q-ciclo-morte-23",
+      "secao": 3,
+      "tipo": "ordem",
+      "q": "Ordene a cascata intrínseca a partir do citocromo c no citosol.",
+      "q_it": "Si ordini la cascata intrinseca a partire dal citocromo c nel citosol.",
+      "nivel": "prova",
+      "opts": [
+        "Citocromo c liga Apaf-1",
+        "Plataforma recruta procaspase-9",
+        "Caspase-9 torna-se ativa",
+        "Caspases efetoras clivam substratos"
+      ],
+      "opts_it": [
+        "Il citocromo c lega Apaf-1",
+        "La piattaforma recluta la procaspasi-9",
+        "La caspasi-9 si attiva",
+        "Le caspasi effettrici tagliano i substrati"
+      ],
+      "ex": "As efetoras executam as alterações da apoptose.",
+      "exp": [
+        "Apaf-1 responde ao citocromo c.",
+        "O complexo recruta e ativa a iniciadora.",
+        "As efetoras executam as alterações da apoptose."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Sequência de crescimento, duplicação do DNA e divisão.",
+      "verso": "Ciclo celular",
+      "it": "ciclo cellulare"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Decisão de G1 associada à atividade de Rb e E2F.",
+      "verso": "Ponto de restrição",
+      "it": "punto di restrizione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Subunidade reguladora de uma CDK.",
+      "verso": "Ciclina",
+      "it": "ciclina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Fosforila alvos em transições do ciclo.",
+      "verso": "Quinase dependente de ciclina",
+      "it": "chinasi ciclina-dipendente"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Estrutura de microtúbulos que segrega cromossomos.",
+      "verso": "Fuso mitótico",
+      "it": "fuso mitotico"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Complexo de ligação entre cromossomo e microtúbulos do fuso.",
+      "verso": "Cinetócoro",
+      "it": "cinetocore"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Inibe separase antes da anáfase.",
+      "verso": "Securina",
+      "it": "securina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Cliva coesina ao início da anáfase.",
+      "verso": "Separase",
+      "it": "separasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Divisão física do citoplasma.",
+      "verso": "Citocinese",
+      "it": "citodieresi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Variante cuja atividade desregulada favorece proliferação.",
+      "verso": "Oncogene",
+      "it": "oncogene"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Restringe a proliferação ou protege contra dano acumulado.",
+      "verso": "Supressor tumoral",
+      "it": "oncosoppressore"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Plataforma de ativação da caspase-9.",
+      "verso": "Apoptossomo",
+      "it": "apoptosoma"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Cliva substratos durante a execução da apoptose.",
+      "verso": "Caspase efetora",
+      "it": "caspasi effettrice"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Pode romper a membrana e provocar inflamação.",
+      "verso": "Necrose",
+      "it": "necrosi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Remoção de mitocôndrias por autofagia seletiva.",
+      "verso": "Mitofagia",
+      "it": "mitofagia"
+    }
+  ]
+}

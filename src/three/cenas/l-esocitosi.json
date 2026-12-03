@@ -1,0 +1,179 @@
+{
+  "id": "l-esocitosi",
+  "titulo": "Triagem e destino das cargas",
+  "secao": 0,
+  "relacionada": {
+    "id": "l-lisosomi-perossisomi",
+    "pt": "Explorar o lisossomo e comparar com o peroxissomo"
+  },
+  "percursos": {
+    "fluxos": {
+      "pt": "Superfície, retorno e degradação",
+      "etapas": [
+        {
+          "id": "liberacao",
+          "destaque": [
+            "membrana",
+            "granulo"
+          ],
+          "pt": "A vesícula de secreção funde com a superfície. A carga é liberada e a membrana vesicular contribui à superfície."
+        },
+        {
+          "id": "captura",
+          "destaque": [
+            "membrana",
+            "ldl",
+            "receptor",
+            "clatrina"
+          ],
+          "pt": "A LDL se liga ao receptor. Adaptadores ajudam a concentrá-lo na depressão que tem clatrina no lado citosólico."
+        },
+        {
+          "id": "separacao",
+          "destaque": [
+            "endossomo",
+            "ldl",
+            "receptor"
+          ],
+          "pt": "A acidificação do endossomo precoce separa a partícula LDL de seu receptor."
+        },
+        {
+          "id": "escolha",
+          "destaque": [
+            "endossomo",
+            "reciclagem",
+            "receptor",
+            "tardio",
+            "ldl"
+          ],
+          "pt": "O receptor segue pelo túbulo de volta à superfície. A LDL segue com a carga destinada à degradação."
+        },
+        {
+          "id": "particula",
+          "destaque": [
+            "membrana",
+            "pseudopode",
+            "particula"
+          ],
+          "pt": "A actina estende pseudópodes em torno da partícula reconhecida. A carga entra em um fagossomo."
+        },
+        {
+          "id": "isolamento",
+          "destaque": [
+            "fagoforo"
+          ],
+          "pt": "Um fagóforo começa a envolver uma carga que já estava no citoplasma."
+        },
+        {
+          "id": "fechamento",
+          "destaque": [
+            "autofagossomo"
+          ],
+          "pt": "O autofagossomo fechado tem duas membranas. A externa pode fundir com o lisossomo."
+        },
+        {
+          "id": "convergencia",
+          "destaque": [
+            "tardio",
+            "autofagossomo",
+            "lisossomo"
+          ],
+          "pt": "Cargas endocíticas e autofágicas podem convergir na via lisossômica, depois de chegarem por mecanismos distintos."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "membrana": {
+      "id": "membrana",
+      "secao": 0,
+      "nome": "Superfície celular",
+      "nome_it": "membrana plasmatica",
+      "pt": "Recebe membrana por exocitose e fornece membrana para endocitose."
+    },
+    "granulo": {
+      "id": "granulo",
+      "secao": 0,
+      "nome": "Vesícula de secreção",
+      "nome_it": "vescicola secretoria",
+      "pt": "Na secreção regulada, um estímulo favorece a fusão de uma vesícula preparada."
+    },
+    "ldl": {
+      "id": "ldl",
+      "secao": 4,
+      "nome": "Partícula LDL",
+      "nome_it": "particella LDL",
+      "pt": "O receptor concentra LDL na superfície. A partícula se separa do receptor no lúmen endossômico."
+    },
+    "receptor": {
+      "id": "receptor",
+      "secao": 4,
+      "nome": "Receptor de LDL",
+      "nome_it": "recettore delle LDL",
+      "pt": "Seu sinal citosólico é lido por adaptadores. O receptor pode retornar pela rede tubular."
+    },
+    "endossomo": {
+      "id": "endossomo",
+      "secao": 2,
+      "nome": "Endossomo precoce",
+      "nome_it": "endosoma precoce",
+      "pt": "Separa cargas que retornam à superfície das que avançam na rota degradativa."
+    },
+    "reciclagem": {
+      "id": "reciclagem",
+      "secao": 4,
+      "nome": "Túbulo de reciclagem",
+      "nome_it": "tubulo di riciclo",
+      "pt": "Sua relação entre área e volume favorece o retorno de proteínas de membrana."
+    },
+    "tardio": {
+      "id": "tardio",
+      "secao": 7,
+      "nome": "Endossomo em maturação",
+      "nome_it": "endosoma in maturazione",
+      "pt": "As vesículas internas podem isolar caudas receptoras do citosol. O compartimento se acidifica."
+    },
+    "pseudopode": {
+      "id": "pseudopode",
+      "secao": 3,
+      "nome": "Pseudópodes",
+      "nome_it": "pseudopodi",
+      "pt": "A actina reorganizada estende a membrana ao redor de uma partícula reconhecida."
+    },
+    "particula": {
+      "id": "particula",
+      "secao": 3,
+      "nome": "Partícula reconhecida",
+      "nome_it": "particella riconosciuta",
+      "pt": "Anticorpos ligados à carga podem facilitar seu reconhecimento por receptores Fc."
+    },
+    "fagoforo": {
+      "id": "fagoforo",
+      "secao": 9,
+      "nome": "Fagóforo",
+      "nome_it": "fagoforo",
+      "pt": "A membrana de isolamento cresce em torno da carga citoplasmática."
+    },
+    "autofagossomo": {
+      "id": "autofagossomo",
+      "secao": 9,
+      "nome": "Autofagossomo",
+      "nome_it": "autofagosoma",
+      "pt": "O fechamento do fagóforo gera dupla membrana em torno da carga."
+    },
+    "lisossomo": {
+      "id": "lisossomo",
+      "secao": 7,
+      "nome": "Destino lisossômico",
+      "nome_it": "via lisosomiale",
+      "pt": "As hidrolases atuam sobre cargas trazidas por endossomos, fagossomos ou autofagossomos."
+    },
+    "clatrina": {
+      "id": "clatrina",
+      "secao": 0,
+      "nome": "Capa de clatrina",
+      "nome_it": "rivestimento di clatrina",
+      "pt": "A capa se forma do lado citosólico de uma depressão que concentra receptores de carga."
+    }
+  }
+}

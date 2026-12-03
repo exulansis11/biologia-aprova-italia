@@ -1,0 +1,1089 @@
+{
+  "id": "l-re-ribosomi",
+  "versao": 2,
+  "abertura": "Siga uma proteína do ribossomo à vesícula que deixa o retículo endoplasmático. Reconheça o que a forma das regiões rugosa e lisa revela sobre suas funções.",
+  "secoes": [
+    {
+      "titulo": "A rede contínua do retículo",
+      "titulo_it": "Continuità del reticolo",
+      "blocos": [
+        {
+          "texto": "O retículo endoplasmático (*reticolo endoplasmatico*, RE) se espalha pelo citoplasma eucariótico como uma rede de tubos ramificados e sacos achatados, as cisternas (*cisterne*). As regiões se comunicam por dentro e formam um compartimento separado do citosol (*citosol*)."
+        },
+        {
+          "texto": "A membrana nuclear externa se prolonga na membrana do retículo. Assim, o espaço entre as membranas nucleares se abre para o lúmen (*lume*) do RE. A microscopia eletrônica permite distinguir os perfis das cisternas, dos túbulos e do envoltório nuclear. Procariotos possuem ribossomos e carecem de retículo."
+        },
+        {
+          "prova": "Na referência dos slides, a membrana mede **5–6 nm** de espessura e os túbulos têm **0,1–0,5 µm** de diâmetro. As medidas descrevem escalas diferentes."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Característica",
+              "RE rugoso",
+              "RE liso"
+            ],
+            "linhas": [
+              [
+                "Face citosólica",
+                "Ribossomos aderidos durante a tradução",
+                "Sem ribossomos aderidos"
+              ],
+              [
+                "Forma frequente",
+                "Cisternas achatadas",
+                "Rede de túbulos"
+              ],
+              [
+                "Funções características",
+                "Produção e processamento inicial de proteínas da via secretória",
+                "Metabolismo de lipídios, detoxificação e reserva de Ca²⁺"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Imagine um canudo achatado em uma ponta e ramificado na outra. A forma muda ao longo dele, mas uma gota no interior pode alcançar as duas regiões. Essa continuidade é a ideia por trás do lúmen compartilhado."
+        },
+        {
+          "complemento": "Um corte fino pode mostrar um túbulo do RE como um anel ou como uma linha alongada, conforme o ângulo. Para reconhecer o RER na micrografia, procure os ribossomos na **face citosólica** da membrana. A lição sobre o envoltório nuclear mostra essa mesma orientação na membrana nuclear externa."
+        },
+        {
+          "diagrama": "l-re-ribosomi-continuidade"
+        },
+        {
+          "figura": "l-re-ribosomi-commons"
+        },
+        {
+          "figura": "l-re-ribosomi-comparacao-re"
+        }
+      ]
+    },
+    {
+      "titulo": "Ribossomos livres e ligados",
+      "titulo_it": "Ribosomi liberi e legati",
+      "blocos": [
+        {
+          "texto": "No retículo endoplasmático rugoso (*reticolo endoplasmatico rugoso*, RER), ribossomos pontilham a face voltada ao citosol. O retículo endoplasmático liso (*reticolo endoplasmatico liscio*, REL) tem predomínio de túbulos sem esses ribossomos aderidos."
+        },
+        {
+          "texto": "Cada ribossomo (*ribosoma*) reúne RNA ribossômico (*RNA ribosomiale*) e proteínas em uma subunidade maior e outra menor. As duas trabalham juntas na tradução (*traduzione*) da mensagem do RNA mensageiro. Há ribossomos trabalhando livres no citosol e outros associados ao RER."
+        },
+        {
+          "prova": "O ribossomo eucariótico citosólico, livre ou ligado ao RER, é **80S** e mede cerca de **25 nm**. **70S** é a referência para ribossomos bacterianos e de cloroplastos."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Característica",
+              "80S citosólico eucariótico",
+              "70S bacteriano"
+            ],
+            "linhas": [
+              [
+                "Subunidades",
+                "60S e 40S",
+                "50S e 30S"
+              ],
+              [
+                "Exemplo",
+                "Ribossomo livre ou aderido ao RE",
+                "Ribossomo que traduz RNA mensageiro em bactérias"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "A ligação ao RE é temporária. Um sinal na cadeia nascente pode levar ao RER um ribossomo que começou a traduzir no citosol. A mesma população de ribossomos atende aos dois contextos."
+        },
+        {
+          "complemento": "A tetraciclina se liga à subunidade **30S** do ribossomo bacteriano e dificulta a entrada do RNA transportador carregado no sítio A. O exemplo liga a diferença entre **70S e 80S** à ação de um antibiótico e mostra como o bloqueio de uma etapa da tradução freia o alongamento da cadeia."
+        },
+        {
+          "diagrama": "l-re-ribosomi-alvo-ribossomal"
+        }
+      ]
+    },
+    {
+      "titulo": "Síntese e envio de cargas ao Golgi",
+      "titulo_it": "Dal RER al Golgi",
+      "blocos": [
+        {
+          "texto": "RER e REL fornecem proteínas e lipídios para novas membranas. Na via secretória (*via secretoria*), o ribossomo associado ao RER traduz proteínas destinadas à secreção, a membranas ou a compartimentos como os lisossomos. Enquanto uma proteína solúvel dessa rota é sintetizada, sua cadeia entra no lúmen. Proteínas de membrana podem ser inseridas na bicamada."
+        },
+        {
+          "texto": "O RE inicia modificações como a N-glicosilação (*N-glicosilazione*), em que um grupo de açúcares é transferido a uma asparagina (*asparagina*) adequada da proteína. Na região de transição do RE, vesículas de transporte (*vescicole di trasporto*) brotam com proteínas e lipídios recém-produzidos e seguem para o Golgi."
+        },
+        {
+          "prova": "A ordem para uma glicoproteína da via secretória é **tradução no ribossomo → entrada no RER e glicosilação inicial → transporte → processamento no Golgi**."
+        },
+        {
+          "complemento": "Em uma proteína solúvel, o lado da membrana importa mesmo durante o transporte. O que estava no lúmen do retículo fica no interior da vesícula e, após a fusão de membranas, passa ao lúmen do compartimento que recebe a carga."
+        },
+        {
+          "complemento": "Uma proteína secretada precisa ganhar a forma adequada antes de seguir para o Golgi. No RE, chaperonas auxiliam o dobramento e o controle de qualidade pode reter uma proteína mal dobrada. A lição de dobramento do RE explica como esse controle afeta a quantidade de proteína que chega ao destino."
+        },
+        {
+          "diagrama": "l-re-ribosomi-via-secretoria"
+        },
+        {
+          "modelo": "l-re-ribosomi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "O que o retículo liso faz",
+      "titulo_it": "Funzioni del reticolo liscio",
+      "blocos": [
+        {
+          "texto": "Enzimas da membrana do REL participam da síntese de lipídios, inclusive colesterol (*colesterolo*) e precursores ou produtos da via dos hormônios esteroides (*ormoni steroidei*). O REL também participa da produção de componentes lipídicos de lipoproteínas no fígado e do sebo em glândulas sebáceas."
+        },
+        {
+          "texto": "A rede lisa participa da transformação de substâncias na detoxificação (*detossificazione*). Nos músculos estriados, uma forma especializada de RE regula o armazenamento e a liberação de Ca²⁺. O REL também está ligado, em tipos celulares como hepatócitos, a etapas do aproveitamento da glicose proveniente do glicogênio."
+        },
+        {
+          "complemento": "No músculo, o retículo sarcoplasmático age como uma reserva de cálcio de resposta rápida. A liberação de Ca²⁺ ajuda a iniciar a contração, e sua captação de volta favorece o relaxamento."
+        },
+        {
+          "complemento": "No córtex da suprarrenal, células que produzem hormônios esteroides usam enzimas do REL e das mitocôndrias. A abundância de REL nessas células acompanha a transformação de lipídios, assim como a abundância de RER nas células plasmáticas acompanha a produção de anticorpos."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "O espaço perinuclear se comunica com o lúmen do RE pela continuidade entre o retículo e a membrana nuclear externa.",
+    "Ribossomos sintetizam proteínas na face citosólica. Na via secretória, a cadeia pode entrar no RER e receber açúcares antes de seguir ao Golgi.",
+    "O REL participa da síntese de lipídios, da detoxificação e da regulação do cálcio no músculo estriado."
+  ],
+  "vocabulario": [
+    [
+      "reticolo endoplasmatico",
+      "retículo endoplasmático"
+    ],
+    [
+      "reticolo endoplasmatico rugoso",
+      "retículo endoplasmático rugoso",
+      "RER em ambas as línguas."
+    ],
+    [
+      "reticolo endoplasmatico liscio",
+      "retículo endoplasmático liso",
+      "REL em ambas as línguas."
+    ],
+    [
+      "cisterna",
+      "cisterna",
+      "Saco membranoso achatado."
+    ],
+    [
+      "tubulo",
+      "túbulo"
+    ],
+    [
+      "lume",
+      "lúmen",
+      "Espaço interno da estrutura."
+    ],
+    [
+      "citosol",
+      "citosol"
+    ],
+    [
+      "involucro nucleare",
+      "envoltório nuclear"
+    ],
+    [
+      "ribosoma",
+      "ribossomo"
+    ],
+    [
+      "subunità maggiore",
+      "subunidade maior"
+    ],
+    [
+      "subunità minore",
+      "subunidade menor"
+    ],
+    [
+      "RNA ribosomiale",
+      "RNA ribossômico",
+      "Também aparece como rRNA."
+    ],
+    [
+      "RNA messaggero",
+      "RNA mensageiro",
+      "Também aparece como mRNA."
+    ],
+    [
+      "traduzione",
+      "tradução"
+    ],
+    [
+      "via secretoria",
+      "via secretória"
+    ],
+    [
+      "N-glicosilazione",
+      "N-glicosilação"
+    ],
+    [
+      "asparagina",
+      "asparagina",
+      "Asn é a abreviatura do aminoácido."
+    ],
+    [
+      "vescicola di trasporto",
+      "vesícula de transporte"
+    ],
+    [
+      "gemmazione",
+      "brotamento"
+    ],
+    [
+      "colesterolo",
+      "colesterol"
+    ],
+    [
+      "ormoni steroidei",
+      "hormônios esteroides"
+    ],
+    [
+      "detossificazione",
+      "detoxificação"
+    ],
+    [
+      "reticolo sarcoplasmatico",
+      "retículo sarcoplasmático"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-re-ribosomi-commons",
+      "titulo": "File:Endomembrane system diagram notext.svg",
+      "busca": "LadyofHats endomembrane system diagram rough smooth endoplasmic reticulum no text",
+      "legenda": "Esquema do sistema de endomembranas. Observe como as cisternas do retículo se prolongam a partir da superfície nuclear.",
+      "alt": "Desenho em corte de um núcleo unido a uma rede de membranas, cercado de vesículas e de uma pilha de Golgi.",
+      "secao": 0
+    },
+    {
+      "id": "l-re-ribosomi-comparacao-re",
+      "titulo": "File:0313 Endoplasmic Reticulum a en.png",
+      "busca": "OpenStax 0313 endoplasmic reticulum diagram a en",
+      "legenda": "Retículo rugoso próximo ao núcleo e túbulos do retículo liso. Observe a posição dos ribossomos em relação às cisternas.",
+      "alt": "Esquema de cisternas com ribossomos junto ao núcleo e de túbulos lisos contínuos com elas.",
+      "secao": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o1-1",
+      "tipo": "mc",
+      "q": "Quais destas estruturas podem originar vesículas? 1) Retículo endoplasmático rugoso (RER). 2) Golgi. 3) Membrana plasmática.",
+      "q_it": "Quali strutture possono dare origine a vescicole? 1) Reticolo endoplasmatico rugoso (RER). 2) Apparato di Golgi. 3) Membrana plasmatica.",
+      "opts": [
+        "1, 2 e 3",
+        "Somente 1 e 3",
+        "Somente 2",
+        "Somente 2 e 3",
+        "Somente 1 e 2"
+      ],
+      "opts_it": [
+        "1, 2 e 3",
+        "Solo 1 e 3",
+        "Solo 2",
+        "Solo 2 e 3",
+        "Solo 1 e 2"
+      ],
+      "secao": 2,
+      "ex": "Os três sistemas de membrana podem gerar vesículas.",
+      "exp": [
+        "Exclusões de 1 ignoram a saída vesicular da região de transição do RE.",
+        "Exclusões de 2 ignoram as vesículas que brotam do Golgi.",
+        "Exclusões de 3 ignoram a formação de vesículas na endocitose."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o1 n.1",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o1-4",
+      "tipo": "mc",
+      "q": "Qual atividade ou característica é atribuída incorretamente aos ribossomos?",
+      "q_it": "Quale attività o caratteristica è attribuita ERRONEAMENTE ai ribosomi?",
+      "opts": [
+        "Participam da síntese de proteínas",
+        "Ficam no citoplasma",
+        "Podem estar no RER",
+        "Contêm RNA",
+        "Realizam transcrição"
+      ],
+      "opts_it": [
+        "Partecipano alla sintesi proteica",
+        "Si trovano nel citoplasma",
+        "Possono trovarsi sul RER",
+        "Contengono RNA",
+        "Eseguono la trascrizione"
+      ],
+      "secao": 1,
+      "ex": "Ribossomos fazem tradução, e a opção sobre transcrição é a exceção.",
+      "exp": [
+        "A tradução explica sua participação na síntese proteica.",
+        "Eles podem ficar livres no citosol ou ligados à face externa do RER.",
+        "O RNA faz parte da estrutura ribossômica."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o1 n.4",
+      "correta": 4
+    },
+    {
+      "id": "q-biology-m-o1-6",
+      "tipo": "mc",
+      "q": "Em um corte do RER, o número 1 indica um ribossomo preso à face citosólica e o número 2, o lúmen da cisterna. Em uma tradução com entrada da cadeia no lúmen, que moléculas se associam a esses locais, respectivamente?",
+      "q_it": "In una sezione del RER, il numero 1 indica un ribosoma sulla faccia citosolica e il numero 2 il lume della cisterna. Durante la traduzione con ingresso della catena nel lume, quali molecole si associano rispettivamente alle due sedi?",
+      "opts": [
+        "1: aminoácidos; 2: RNAt",
+        "1: RNAt; 2: polipeptídeo",
+        "1: proteínas; 2: DNA",
+        "1: DNA; 2: carboidrato",
+        "1: fosfolipídios; 2: RNAm"
+      ],
+      "opts_it": [
+        "1: amminoacidi; 2: tRNA",
+        "1: tRNA; 2: polipeptide",
+        "1: proteine; 2: DNA",
+        "1: DNA; 2: carboidrato",
+        "1: fosfolipidi; 2: mRNA"
+      ],
+      "secao": 2,
+      "ex": "O RNAt atua no ribossomo indicado por 1. O polipeptídeo destinado à secreção entra no lúmen indicado por 2.",
+      "exp": [
+        "O aminoácido pode estar associado ao RNAt em 1, mas o RNAt não é a carga esperada no lúmen em 2.",
+        "DNA ou carboidrato descrevem outras moléculas, sem corresponder à cadeia emergente.",
+        "Fosfolipídios compõem membranas. O RNAm serve de molde, não de produto."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o1 n.6",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o1-7",
+      "tipo": "mc",
+      "q": "Qual estrutura é um complexo de duas subunidades constituídas por RNA e proteínas, sem DNA em sua composição?",
+      "q_it": "Quale struttura è un complesso di due subunità costituite da RNA e proteine, privo di DNA?",
+      "opts": [
+        "Nucléolo",
+        "Mitocôndria",
+        "Cloroplasto",
+        "Retículo endoplasmático liso",
+        "Ribossomo"
+      ],
+      "opts_it": [
+        "Nucleolo",
+        "Mitocondrio",
+        "Cloroplasto",
+        "Reticolo endoplasmatico liscio",
+        "Ribosoma"
+      ],
+      "secao": 1,
+      "ex": "A resposta esperada é o ribossomo, complexo de RNA e proteínas. O nucléolo, ao contrário, contém DNA (genes de RNA ribossômico).",
+      "exp": [
+        "Mitocôndria e cloroplasto contêm DNA próprio.",
+        "No REL, o RNA ribossômico não é componente estrutural característico.",
+        "O nucléolo é uma região nuclear associada a RNA e a regiões de DNA ribossômico; não é um ribossomo."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o1 n.7",
+      "correta": 4
+    },
+    {
+      "id": "q-biology-m-o1-9",
+      "tipo": "mc",
+      "q": "Em um leucócito humano, onde podem estar os ribossomos 80S? 1) Presos à face citosólica do RE. 2) Presos à face voltada para o lúmen do RE. 3) Livres no citosol.",
+      "q_it": "Dove possono trovarsi i ribosomi 80S in un leucocita umano? 1) Sulla faccia citosolica del reticolo. 2) Sulla faccia rivolta verso il lume. 3) Liberi nel citosol.",
+      "opts": [
+        "Somente 1 e 3",
+        "1, 2 e 3",
+        "Somente 1 e 2",
+        "Somente 2 e 3",
+        "Somente 1"
+      ],
+      "opts_it": [
+        "Solo 1 e 3",
+        "1, 2 e 3",
+        "Solo 1 e 2",
+        "Solo 2 e 3",
+        "Solo 1"
+      ],
+      "secao": 1,
+      "ex": "Os ribossomos 80S estão livres no citosol ou associados à face citosólica do RE.",
+      "exp": [
+        "A posição interna é a do lúmen, portanto todas as combinações que incluem 2 falham.",
+        "A opção que inclui só 1 perde os ribossomos livres.",
+        "A opção 2 e 3 ainda omite a superfície citosólica do retículo."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o1 n.9",
+      "correta": 0
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-01",
+      "tipo": "mc",
+      "q": "Uma sonda entra no espaço perinuclear e chega ao RE sem passar pelo citosol. Onde ela aparece?",
+      "q_it": "Una sonda entra nello spazio perinucleare e raggiunge il RE senza passare nel citosol. Dove si ritrova?",
+      "opts": [
+        "lúmen do RE",
+        "membrana nuclear interna",
+        "membrana nuclear externa",
+        "retículo endoplasmático rugoso",
+        "complexo de Golgi"
+      ],
+      "opts_it": [
+        "lume del RE",
+        "membrana nucleare interna",
+        "membrana nucleare esterna",
+        "reticolo endoplasmatico rugoso",
+        "apparato di Golgi"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "O espaço perinuclear comunica-se com o lúmen do retículo, onde a sonda permanece.",
+      "exp": [
+        "O espaço perinuclear comunica-se com o lúmen do retículo, onde a sonda permanece.",
+        "Membrana nuclear interna: Porção do envoltório voltada ao nucleoplasma.",
+        "Membrana nuclear externa: Porção do envoltório que se prolonga no retículo.",
+        "Retículo endoplasmático rugoso: Região com ribossomos na face citosólica e entrada de carga proteica no lúmen.",
+        "Complexo de golgi: Destino de vesículas que partem do retículo de transição."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-02",
+      "tipo": "mc",
+      "q": "Qual parte do envoltório pode ser seguida diretamente até a membrana do retículo?",
+      "q_it": "Quale parte dell’involucro si può seguire direttamente fino alla membrana del reticolo?",
+      "opts": [
+        "membrana nuclear externa",
+        "membrana nuclear interna",
+        "lúmen do RE",
+        "cisterna",
+        "ribossomo"
+      ],
+      "opts_it": [
+        "membrana nucleare esterna",
+        "membrana nucleare interna",
+        "lume del RE",
+        "cisterna",
+        "ribosoma"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "A continuidade de membrana ocorre no lado externo do envoltório.",
+      "exp": [
+        "A continuidade de membrana ocorre no lado externo do envoltório.",
+        "Membrana nuclear interna: Porção do envoltório voltada ao nucleoplasma.",
+        "Lúmen do re: Compartimento interno que se comunica ao longo da rede do retículo.",
+        "Cisterna: Região achatada da rede membranosa.",
+        "Ribossomo: Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-03",
+      "tipo": "mc",
+      "q": "Uma medida ao microscópio indica espessura em vez de diâmetro. Qual valor corresponde à membrana do RE?",
+      "q_it": "Una misura al microscopio non riguarda il diametro di una struttura, ma il suo spessore. Quale valore corrisponde alla membrana del RE?",
+      "opts": [
+        "5–6 nm",
+        "0,1–0,5 µm",
+        "cerca de 25 nm",
+        "70S",
+        "80S"
+      ],
+      "opts_it": [
+        "5–6 nm",
+        "0,1–0,5 µm",
+        "circa 25 nm",
+        "70S",
+        "80S"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "Os 5–6 nm descrevem a espessura. As medidas em µm neste contexto descrevem o diâmetro dos túbulos.",
+      "exp": [
+        "Os 5–6 nm descrevem a espessura. As medidas em µm neste contexto descrevem o diâmetro dos túbulos.",
+        "0,1–0,5 µm: Faixa apresentada para o diâmetro dos túbulos do retículo.",
+        "Cerca de 25 nm: Diâmetro aproximado de um ribossomo citosólico.",
+        "70S: Referência para ribossomos bacterianos e plastidiais.",
+        "80S: Coeficiente de sedimentação dos ribossomos citosólicos eucarióticos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-04",
+      "tipo": "cp",
+      "q": "Como se chama a unidade achatada da rede do retículo?",
+      "q_it": "Come si chiama l’unità appiattita della rete del reticolo?",
+      "acc": [
+        "cisterna"
+      ],
+      "acc_it": [
+        "cisterna",
+        "cisterne"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Região achatada da rede membranosa.",
+      "exp": [
+        "O termo descreve um segmento da rede.",
+        "As cisternas delimitam um espaço interno.",
+        "O segmento ramificado e cilíndrico é o túbulo."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-05",
+      "tipo": "mc",
+      "q": "Um pesquisador observa partículas de duas subunidades, livres e na face citosólica de algumas cisternas. Quais são?",
+      "q_it": "Un ricercatore osserva particelle di due subunità, sia libere sia sulla faccia citosolica di alcune cisterne. Quali sono?",
+      "opts": [
+        "ribossomo",
+        "cisterna",
+        "túbulo",
+        "retículo endoplasmático liso",
+        "complexo de Golgi"
+      ],
+      "opts_it": [
+        "ribosoma",
+        "cisterna",
+        "tubulo",
+        "reticolo endoplasmatico liscio",
+        "apparato di Golgi"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A combinação de duas subunidades e as duas localizações aponta para ribossomos.",
+      "exp": [
+        "A combinação de duas subunidades e as duas localizações aponta para ribossomos.",
+        "Cisterna: Região achatada da rede membranosa.",
+        "Túbulo: Segmento cilíndrico da rede; o diâmetro de referência é 0,1–0,5 µm.",
+        "Retículo endoplasmático liso: Região sem ribossomos associados; produz lipídios e participa da detoxificação.",
+        "Complexo de golgi: Destino de vesículas que partem do retículo de transição."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-06",
+      "tipo": "mc",
+      "q": "Qual referência de sedimentação é adequada para a população de ribossomos do citosol eucariótico?",
+      "q_it": "Quale riferimento di sedimentazione è appropriato per la popolazione ribosomiale del citosol eucariotico?",
+      "opts": [
+        "80S",
+        "70S",
+        "5–6 nm",
+        "cerca de 25 nm",
+        "0,1–0,5 µm"
+      ],
+      "opts_it": [
+        "80S",
+        "70S",
+        "5–6 nm",
+        "circa 25 nm",
+        "0,1–0,5 µm"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A população citosólica é 80S. Diâmetro e sedimentação são medidas distintas.",
+      "exp": [
+        "A população citosólica é 80S. Diâmetro e sedimentação são medidas distintas.",
+        "70S: Referência para ribossomos bacterianos e plastidiais.",
+        "5–6 nm: Faixa indicada para a espessura da membrana do RE.",
+        "Cerca de 25 nm: Diâmetro aproximado de um ribossomo citosólico.",
+        "0,1–0,5 µm: Faixa apresentada para o diâmetro dos túbulos do retículo."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-07",
+      "tipo": "cp",
+      "q": "Qual é o diâmetro aproximado em nm do ribossomo indicado nos slides?",
+      "q_it": "Qual è il diametro approssimativo, in nm, del ribosoma indicato nei lucidi?",
+      "acc": [
+        "cerca de 25 nm"
+      ],
+      "acc_it": [
+        "circa 25 nm",
+        "25 nm",
+        "25"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Diâmetro aproximado de um ribossomo citosólico.",
+      "exp": [
+        "Identifique a partícula ribossômica.",
+        "A medida solicitada é o diâmetro.",
+        "Use nanômetros, não unidades de sedimentação."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-08",
+      "tipo": "mc",
+      "q": "Uma proteína de secreção recebe um primeiro açúcar num resíduo no RER. Qual resíduo você identifica?",
+      "q_it": "Una proteina destinata all’esterno riceve un primo zucchero su un residuo nel RER. Quale residuo riconosci?",
+      "opts": [
+        "asparagina",
+        "cálcio",
+        "ribossomo",
+        "retículo de transição",
+        "complexo de Golgi"
+      ],
+      "opts_it": [
+        "asparagina",
+        "calcio",
+        "ribosoma",
+        "reticolo di transizione",
+        "apparato di Golgi"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Os slides associam a glicosilação no RER a resíduos de asparagina.",
+      "exp": [
+        "Os slides associam a glicosilação no RER a resíduos de asparagina.",
+        "Cálcio: Íon cuja liberação o REL regula no músculo estriado.",
+        "Ribossomo: Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos.",
+        "Retículo de transição: Região do retículo da qual partem vesículas rumo ao Golgi.",
+        "Complexo de golgi: Destino de vesículas que partem do retículo de transição."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-09",
+      "tipo": "mc",
+      "q": "Antes de chegar ao Golgi, onde se forma o veículo membranoso que transporta uma proteína para fora do RE?",
+      "q_it": "Prima di raggiungere il Golgi, dove si forma il vettore membranoso che trasporta una proteina fuori dal RE?",
+      "opts": [
+        "retículo de transição",
+        "lúmen do RE",
+        "complexo de Golgi",
+        "membrana nuclear interna",
+        "ribossomo"
+      ],
+      "opts_it": [
+        "reticolo di transizione",
+        "lume del RE",
+        "apparato di Golgi",
+        "membrana nucleare interna",
+        "ribosoma"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "O brotamento ocorre na membrana do retículo de transição.",
+      "exp": [
+        "O brotamento ocorre na membrana do retículo de transição.",
+        "Lúmen do re: Compartimento interno que se comunica ao longo da rede do retículo.",
+        "Complexo de golgi: Destino de vesículas que partem do retículo de transição.",
+        "Membrana nuclear interna: Porção do envoltório voltada ao nucleoplasma.",
+        "Ribossomo: Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-10",
+      "tipo": "ordem",
+      "q": "Ordene as etapas até a entrega de uma glicoproteína ao Golgi.",
+      "q_it": "Ordina le tappe fino alla consegna di una glicoproteina al Golgi.",
+      "opts": [
+        "Síntese no ribossomo ligado",
+        "Entrada da cadeia no lúmen",
+        "Glicosilação na asparagina",
+        "Brotamento da vesícula",
+        "Chegada ao Golgi"
+      ],
+      "opts_it": [
+        "Sintesi sul ribosoma legato",
+        "Ingresso della catena nel lume",
+        "Glicosilazione su asparagina",
+        "Distacco della vescicola",
+        "Arrivo al Golgi"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "A cadeia entra no lúmen durante a síntese e segue para o Golgi por vesícula.",
+      "exp": [
+        "O ribossomo ligado dá origem à cadeia.",
+        "No lúmen, a proteína pode receber açúcares na asparagina.",
+        "O brotamento precede a entrega ao Golgi."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-11",
+      "tipo": "ordem",
+      "q": "Um observador segue apenas os deslocamentos de uma carga solúvel que sai do RE. Reconstitua os locais percorridos.",
+      "q_it": "Un osservatore segue solo gli spostamenti di un carico solubile che lascia il RE. Ricostruisci le sedi incontrate.",
+      "opts": [
+        "Lúmen do RER",
+        "Região de transição",
+        "Interior da vesícula em trânsito",
+        "Lado de entrada do Golgi"
+      ],
+      "opts_it": [
+        "Lume del RER",
+        "Regione di transizione",
+        "Interno della vescicola in viaggio",
+        "Lato di ingresso del Golgi"
+      ],
+      "secao": 2,
+      "nivel": "cri-cri",
+      "ex": "A carga fica em compartimentos internos durante o transporte.",
+      "exp": [
+        "A origem é o interior do RER.",
+        "A região de transição produz a vesícula que carrega o material.",
+        "A etapa final é a chegada ao Golgi."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-12",
+      "tipo": "cp",
+      "q": "Complete com o nome do destino da carga transportada pela vesícula do RE.",
+      "q_it": "Completa con il nome della destinazione del carico trasportato dalla vescicola del RE.",
+      "acc": [
+        "complexo de Golgi"
+      ],
+      "acc_it": [
+        "apparato di Golgi",
+        "Golgi"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Destino de vesículas que partem do retículo de transição.",
+      "exp": [
+        "A vesícula sai da região de transição.",
+        "Carrega material recém-sintetizado.",
+        "A entrega ocorre no complexo que recebe e redistribui a carga."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-13",
+      "tipo": "mc",
+      "q": "Uma fração do retículo é predominantemente tubular e sintetiza colesterol. Qual região está mais representada?",
+      "q_it": "Una frazione di reticolo è prevalentemente tubulare e ricca di attività di sintesi del colesterolo. Quale regione è più rappresentata?",
+      "opts": [
+        "retículo endoplasmático liso",
+        "retículo endoplasmático rugoso",
+        "retículo de transição",
+        "membrana nuclear interna",
+        "ribossomo"
+      ],
+      "opts_it": [
+        "reticolo endoplasmatico liscio",
+        "reticolo endoplasmatico rugoso",
+        "reticolo di transizione",
+        "membrana nucleare interna",
+        "ribosoma"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "O colesterol está entre os lipídios produzidos pelo retículo liso.",
+      "exp": [
+        "O colesterol está entre os lipídios produzidos pelo retículo liso.",
+        "Retículo endoplasmático rugoso: Região com ribossomos na face citosólica e entrada de carga proteica no lúmen.",
+        "Retículo de transição: Região do retículo da qual partem vesículas rumo ao Golgi.",
+        "Membrana nuclear interna: Porção do envoltório voltada ao nucleoplasma.",
+        "Ribossomo: Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-14",
+      "tipo": "mc",
+      "q": "Qual íon tem sua liberação regulada pelo REL no músculo estriado?",
+      "q_it": "Quale ione è interessato dalla regolazione del rilascio da parte del REL nel muscolo striato?",
+      "opts": [
+        "cálcio",
+        "asparagina",
+        "70S",
+        "80S",
+        "ribossomo"
+      ],
+      "opts_it": [
+        "calcio",
+        "asparagina",
+        "70S",
+        "80S",
+        "ribosoma"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "O cálcio é o sinal iônico que o retículo controla no caso descrito.",
+      "exp": [
+        "O cálcio é o sinal iônico que o retículo controla no caso descrito.",
+        "Asparagina: Resíduo que pode receber açúcares numa proteína no RER.",
+        "70S: Referência para ribossomos bacterianos e plastidiais.",
+        "80S: Coeficiente de sedimentação dos ribossomos citosólicos eucarióticos.",
+        "Ribossomo: Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-15",
+      "tipo": "cp",
+      "q": "Em qual região do retículo se concentra a atividade de detoxificação descrita?",
+      "q_it": "In quale regione del reticolo si concentra l’attività di detossificazione descritta?",
+      "acc": [
+        "retículo endoplasmático liso"
+      ],
+      "acc_it": [
+        "reticolo endoplasmatico liscio",
+        "REL",
+        "reticolo liscio"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Região sem ribossomos associados; produz lipídios e participa da detoxificação.",
+      "exp": [
+        "Procure a região sem ribossomos aderidos.",
+        "Essa região também produz lipídios.",
+        "O conjunto de funções aponta para o retículo liso."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-16",
+      "tipo": "mc",
+      "q": "Qual complexo sintetiza a cadeia antes de ela poder ser processada no lúmen do RER?",
+      "q_it": "Quale complesso sintetizza la catena prima che questa possa essere elaborata nel lume del RER?",
+      "opts": [
+        "ribossomo",
+        "cisterna",
+        "retículo de transição",
+        "complexo de Golgi",
+        "retículo endoplasmático liso"
+      ],
+      "opts_it": [
+        "ribosoma",
+        "cisterna",
+        "reticolo di transizione",
+        "apparato di Golgi",
+        "reticolo endoplasmatico liscio"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A tradução no ribossomo constrói a cadeia que seguirá para o lúmen.",
+      "exp": [
+        "A tradução no ribossomo constrói a cadeia que seguirá para o lúmen.",
+        "Cisterna: Região achatada da rede membranosa.",
+        "Retículo de transição: Região do retículo da qual partem vesículas rumo ao Golgi.",
+        "Complexo de golgi: Destino de vesículas que partem do retículo de transição.",
+        "Retículo endoplasmático liso: Região sem ribossomos associados; produz lipídios e participa da detoxificação."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-nova-17",
+      "tipo": "mc",
+      "q": "No preparado se reconhecem membrana, ribossomos e túbulos. Qual medida corresponde ao diâmetro dos túbulos do retículo?",
+      "q_it": "Nel preparato si riconoscono membrana, particelle ribosomiali e tubuli. Quale misura attribuisci al diametro dei tubuli del reticolo?",
+      "opts": [
+        "0,1–0,5 µm",
+        "5–6 nm",
+        "cerca de 25 nm",
+        "70S",
+        "80S"
+      ],
+      "opts_it": [
+        "0,1–0,5 µm",
+        "5–6 nm",
+        "circa 25 nm",
+        "70S",
+        "80S"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "A faixa de 0,1–0,5 µm descreve o diâmetro do segmento tubular.",
+      "exp": [
+        "A faixa de 0,1–0,5 µm descreve o diâmetro do segmento tubular.",
+        "5–6 nm: Faixa indicada para a espessura da membrana do RE.",
+        "Cerca de 25 nm: Diâmetro aproximado de um ribossomo citosólico.",
+        "70S: Referência para ribossomos bacterianos e plastidiais.",
+        "80S: Coeficiente de sedimentação dos ribossomos citosólicos eucarióticos."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Um corte mostra cisternas próximas ao núcleo com grânulos que desaparecem após a remoção seletiva dos ribossomos. De que lado os grânulos estavam voltados?",
+      "q_it": "Una sezione mostra cisterne vicine al nucleo con granuli che scompaiono dopo la rimozione selettiva dei ribosomi. Verso quale compartimento erano rivolti i granuli?",
+      "opts": [
+        "Citosol",
+        "Lúmen do RER",
+        "Espaço perinuclear",
+        "Nucleoplasma",
+        "Lúmen do Golgi"
+      ],
+      "opts_it": [
+        "Citosol",
+        "Lume del RER",
+        "Spazio perinucleare",
+        "Nucleoplasma",
+        "Lume del Golgi"
+      ],
+      "nivel": "prova",
+      "ex": "Os ribossomos ligados ao RER traduzem na face voltada para o citosol.",
+      "exp": [
+        "O RNA mensageiro chega ao ribossomo pelo lado citosólico.",
+        "O lúmen do RER se comunica com o espaço perinuclear, ambos do outro lado da membrana.",
+        "Nucleoplasma e lúmen do Golgi são compartimentos distintos da superfície de tradução."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-complemento-02",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Em uma bactéria exposta à tetraciclina, o RNA mensageiro está disponível, mas a incorporação de novos aminoácidos cai. Qual evento foi diretamente dificultado?",
+      "q_it": "In un batterio esposto alla tetraciclina, l’RNA messaggero è disponibile, ma l’incorporazione di nuovi amminoacidi diminuisce. Quale evento è direttamente ostacolato?",
+      "opts": [
+        "Entrada do RNA transportador carregado no sítio A do ribossomo 70S",
+        "Formação da ligação peptídica no sítio catalítico da 50S",
+        "Saída do RNA transportador descarregado pelo sítio E",
+        "Ligação da subunidade 40S ao RNA mensageiro",
+        "Carregamento do aminoácido no RNA transportador pela aminoacil-tRNA sintetase"
+      ],
+      "opts_it": [
+        "Ingresso dell’RNA di trasporto carico nel sito A del ribosoma 70S",
+        "Formazione del legame peptidico nel sito catalitico della 50S",
+        "Uscita dell’RNA di trasporto scarico dal sito E",
+        "Legame della subunità 40S all’RNA messaggero",
+        "Legame dell’amminoacido all’RNA di trasporto da parte dell’amminoacil-tRNA sintetasi"
+      ],
+      "nivel": "prova",
+      "ex": "A tetraciclina age na 30S e dificulta a entrada do RNA transportador carregado no sítio A.",
+      "exp": [
+        "O sítio A recebe o RNA transportador que traz o próximo aminoácido.",
+        "A 50S catalisa a ligação peptídica e o sítio E participa da saída do RNA transportador após a entrega.",
+        "A 40S pertence ao ribossomo citosólico eucariótico. A sintetase atua antes da entrada do RNA transportador."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-complemento-03",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Uma proteína secretória mutante entra no lúmen do RER, mas fica mal dobrada. Que resultado indica a atuação do controle de qualidade do RE?",
+      "q_it": "Una proteina secretoria mutata entra nel lume del RER, ma si ripiega in modo errato. Quale risultato indica l’intervento del controllo di qualità del RE?",
+      "opts": [
+        "Retenção no RE e menor chegada ao Golgi",
+        "Aumento da saída para a face cis",
+        "Retenção após triagem na rede trans",
+        "Secreção normal com retenção do RNA mensageiro no núcleo",
+        "Acúmulo no lúmen do Golgi por falha de entrada"
+      ],
+      "opts_it": [
+        "Ritenzione nel RE e minore arrivo al Golgi",
+        "Aumento del trasporto verso la faccia cis",
+        "Ritenzione dopo lo smistamento nella rete trans",
+        "Secrezione normale con ritenzione dell’RNA messaggero nel nucleo",
+        "Accumulo nel lume del Golgi dovuto a mancato ingresso"
+      ],
+      "nivel": "prova",
+      "ex": "O controle de qualidade do RE pode impedir o avanço de proteínas mal dobradas pela via secretória.",
+      "exp": [
+        "A entrada no lúmen ocorreu e o defeito aparece no dobramento.",
+        "A retenção reduz o fluxo para a face cis, primeiro lado da pilha a receber a carga.",
+        "A triagem trans é posterior. Retenção de RNA no núcleo e acúmulo no Golgi não explicam a retenção no RE."
+      ]
+    },
+    {
+      "id": "q-l-re-ribosomi-complemento-04",
+      "tipo": "mc",
+      "secao": 3,
+      "q": "Um tecido glandular tem células com REL abundante e mitocôndrias, especializadas em transformar colesterol. Qual produto explica melhor esse arranjo?",
+      "q_it": "Un tessuto ghiandolare contiene cellule ricche di REL e mitocondri, specializzate nella trasformazione del colesterolo. Quale prodotto spiega meglio questa organizzazione?",
+      "opts": [
+        "Hormônios esteroides",
+        "Hormônios peptídicos",
+        "Anticorpos",
+        "Hidrolases lisossômicas",
+        "Mucinas"
+      ],
+      "opts_it": [
+        "Ormoni steroidei",
+        "Ormoni peptidici",
+        "Anticorpi",
+        "Idrolasi lisosomiali",
+        "Mucine"
+      ],
+      "nivel": "prova",
+      "ex": "O colesterol é precursor dos hormônios esteroides, cuja síntese envolve REL e mitocôndrias.",
+      "exp": [
+        "A pista do colesterol aponta para transformação de um lipídio.",
+        "Hormônios peptídicos e anticorpos têm cadeias produzidas por ribossomos do RER.",
+        "Hidrolases e mucinas também entram na via secretória como proteínas produzidas no RER."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Lúmen do RE",
+      "verso": "Compartimento interno que se comunica ao longo da rede do retículo.",
+      "it": "lume del RE"
+    },
+    {
+      "frente": "Membrana nuclear externa",
+      "verso": "Porção do envoltório que se prolonga no retículo.",
+      "it": "membrana nucleare esterna"
+    },
+    {
+      "frente": "Membrana nuclear interna",
+      "verso": "Porção do envoltório voltada ao nucleoplasma.",
+      "it": "membrana nucleare interna"
+    },
+    {
+      "frente": "Cisterna",
+      "verso": "Região achatada da rede membranosa.",
+      "it": "cisterna"
+    },
+    {
+      "frente": "Túbulo",
+      "verso": "Segmento cilíndrico da rede; o diâmetro de referência é 0,1–0,5 µm.",
+      "it": "tubulo"
+    },
+    {
+      "frente": "Retículo endoplasmático rugoso",
+      "verso": "Região com ribossomos na face citosólica e entrada de carga proteica no lúmen.",
+      "it": "reticolo endoplasmatico rugoso"
+    },
+    {
+      "frente": "Retículo endoplasmático liso",
+      "verso": "Região sem ribossomos associados; produz lipídios e participa da detoxificação.",
+      "it": "reticolo endoplasmatico liscio"
+    },
+    {
+      "frente": "Ribossomo",
+      "verso": "Complexo de RNA e proteínas em duas subunidades; sintetiza polipeptídeos.",
+      "it": "ribosoma"
+    },
+    {
+      "frente": "Asparagina",
+      "verso": "Resíduo que pode receber açúcares numa proteína no RER.",
+      "it": "asparagina"
+    },
+    {
+      "frente": "Retículo de transição",
+      "verso": "Região do retículo da qual partem vesículas rumo ao Golgi.",
+      "it": "reticolo di transizione"
+    },
+    {
+      "frente": "Complexo de Golgi",
+      "verso": "Destino de vesículas que partem do retículo de transição.",
+      "it": "apparato di golgi"
+    },
+    {
+      "frente": "Cálcio",
+      "verso": "Íon cuja liberação o REL regula no músculo estriado.",
+      "it": "calcio"
+    },
+    {
+      "frente": "O que distingue ribossomos 80S e 70S?",
+      "verso": "São classes de sedimentação. Os citosólicos eucarióticos são 80S. Bactérias e cloroplastos fornecem o exemplo de 70S.",
+      "it": "coefficiente di sedimentazione"
+    },
+    {
+      "frente": "De que são feitas as subunidades ribossômicas?",
+      "verso": "De RNA ribossômico e proteínas.",
+      "it": "subunità ribosomiali"
+    },
+    {
+      "frente": "De que lado da membrana do RER ficam os ribossomos?",
+      "verso": "Do lado citosólico. A cadeia solúvel da via secretória pode atingir o lúmen durante a tradução.",
+      "it": "faccia citosolica"
+    }
+  ]
+}

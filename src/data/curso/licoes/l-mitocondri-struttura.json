@@ -1,0 +1,1017 @@
+{
+  "id": "l-mitocondri-struttura",
+  "versao": 2,
+  "abertura": "Aprenda a se orientar num corte de mitocôndria e use esse mapa para localizar a produção de ATP, o DNA mitocondrial e os indícios de sua origem.",
+  "secoes": [
+    {
+      "titulo": "Da membrana externa à matriz",
+      "titulo_it": "Dalla membrana esterna alla matrice",
+      "blocos": [
+        {
+          "texto": "Uma mitocôndria (*mitocondrio*) tem duas membranas. A externa contém porinas (*porine*), canais pelos quais pequenas moléculas hidrossolúveis podem alcançar o espaço intermembranar (*spazio intermembrana*). A membrana interna, mais seletiva, delimita a matriz (*matrice*)."
+        },
+        {
+          "texto": "As cristas (*creste*) são dobras da membrana interna que avançam em direção à matriz. A microscopia eletrônica mostra formas e densidades de cristas variadas. O contorno da organela também varia, podendo aparecer alongado em um corte e arredondado em outro."
+        },
+        {
+          "prova": "Da periferia para o interior: **membrana externa → espaço intermembranar → membrana interna → matriz**. Diâmetro de referência: **cerca de 1 µm**."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Propriedade",
+              "Membrana externa",
+              "Membrana interna"
+            ],
+            "linhas": [
+              [
+                "Forma no corte",
+                "Contorno externo",
+                "Dobras que formam as cristas"
+              ],
+              [
+                "Passagem de solutos",
+                "Porinas para muitos solutos pequenos",
+                "Transportadores seletivos"
+              ],
+              [
+                "Fosforilação oxidativa",
+                "Delimita a organela",
+                "Abriga cadeia respiratória e ATP sintase"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Um corte fino de uma estrutura alongada pode parecer circular se a atravessar de lado. Combine o contorno com a dupla membrana e as cristas para reconhecer a organela."
+        },
+        {
+          "complemento": "As porinas dão passagem a muitos solutos pequenos na membrana externa. Um metabólito que chegou ao espaço intermembranar ainda pode depender de um transportador específico para entrar na matriz. A lição de importação mitocondrial acompanha o caso complementar de proteínas que usam as máquinas TOM e TIM."
+        },
+        {
+          "diagrama": "l-mitocondri-struttura-corte"
+        },
+        {
+          "figura": "l-mitocondri-struttura-commons"
+        },
+        {
+          "figura": "l-mitocondri-struttura-esquema-pt"
+        }
+      ]
+    },
+    {
+      "titulo": "Distribuição, dinâmica e DNA próprio",
+      "titulo_it": "Distribuzione, dinamica e DNA",
+      "blocos": [
+        {
+          "texto": "O número e a posição das mitocôndrias variam com o tipo celular. Células de fígado e de músculo, com grande demanda energética, podem conter muitas delas. Mitocôndrias se movem, mudam de forma, dividem-se por fissão (*fissione*) e se unem por fusão (*fusione*). Os microtúbulos ajudam a organizar sua distribuição."
+        },
+        {
+          "texto": "A matriz contém DNA mitocondrial (*DNA mitocondriale*) circular de dupla fita e ribossomos. Parte das proteínas é produzida pela organela. A maioria é codificada no núcleo, sintetizada no citosol e importada. A transmissão do DNA mitocondrial humano é predominantemente materna."
+        },
+        {
+          "prova": "Use os números como **referências aproximadas dos slides**: **800–2500** mitocôndrias por célula no intervalo ilustrado, até **100 000** no ovócito, até **20%** do volume citoplasmático e cerca de **0,5%** do DNA celular como estimativa dependente da amostra e do número de cópias."
+        },
+        {
+          "complemento": "A disposição das mitocôndrias acompanha a demanda local. Na fibra muscular, sua presença entre as miofibrilas aproxima a produção aeróbia de ATP da maquinaria que o consome durante a contração."
+        },
+        {
+          "complemento": "Na **neuropatia óptica hereditária de Leber**, variantes do DNA mitocondrial seguem a transmissão materna típica. Filhos e filhas podem herdar a variante pelo óvulo. Muitas proteínas mitocondriais, porém, são codificadas no núcleo, e doenças causadas por variantes nesses genes seguem padrões mendelianos."
+        },
+        {
+          "complemento": "Uma célula pode ter cópias do DNA mitocondrial com e sem uma variante, condição chamada **heteroplasmia** (*eteroplasmia*). A fração de cópias alteradas pode variar entre tecidos ou irmãos e influenciar a intensidade das manifestações."
+        }
+      ]
+    },
+    {
+      "titulo": "Respiração e outras funções",
+      "titulo_it": "Respirazione e altre funzioni",
+      "blocos": [
+        {
+          "texto": "O ciclo de Krebs (*ciclo di Krebs*) ocorre principalmente na matriz e gera, entre outros produtos, transportadores reduzidos que alimentam a cadeia respiratória. Na membrana interna, a cadeia usa a energia do fluxo de elétrons para formar um gradiente de prótons. Na fosforilação oxidativa (*fosforilazione ossidativa*), o retorno dos prótons pela ATP sintase (*ATP sintasi*) permite produzir ATP."
+        },
+        {
+          "texto": "Conforme o tecido, mitocôndrias também participam do acúmulo de Ca²⁺, da síntese de hormônios esteroides, da oxidação de monoaminas e da produção de calor. Enzimas associadas à membrana externa, como a hexoquinase, ajudam a coordenar o metabolismo. Hemácias humanas maduras e células procarióticas carecem de mitocôndrias."
+        },
+        {
+          "complemento": "As cristas aumentam a área disponível para os complexos da cadeia respiratória e a ATP sintase. Na mitocôndria, a produção de ATP por esse mecanismo depende da seletividade da membrana interna e da conservação do gradiente."
+        },
+        {
+          "complemento": "A cadeia respiratória desloca prótons da matriz para o espaço intermembranar. A ATP sintase usa seu retorno à matriz. Se a membrana interna deixa os prótons retornarem por outra via, pode haver transporte de elétrons com menor produção de ATP."
+        },
+        {
+          "diagrama": "l-mitocondri-struttura-gradiente-protons"
+        }
+      ]
+    },
+    {
+      "titulo": "Evidências da origem bacteriana",
+      "titulo_it": "Indizi dell’endosimbiosi",
+      "blocos": [
+        {
+          "texto": "A endossimbiose (*endosimbiosi*) explica a origem das mitocôndrias a partir de uma bactéria que passou a viver em um hospedeiro ancestral e foi incorporada à sua organização celular. DNA circular, dupla membrana e maquinaria de tradução relacionada à bacteriana são indícios que ganham força em conjunto."
+        },
+        {
+          "texto": "Os ribossomos citosólicos eucarióticos são 80S, enquanto o tipo 70S é a referência para bactérias e cloroplastos. Os ribossomos mitocondriais têm origem bacteriana e variam em composição e sedimentação. O cloroplasto, que também tem origem endossimbiótica, mede cerca de 3–10 µm na comparação do material."
+        },
+        {
+          "complemento": "A letra S indica uma unidade de sedimentação. Forma, massa e atrito no meio influenciam a medida, de modo que os valores das subunidades não se somam como comprimentos ou massas."
+        },
+        {
+          "complemento": "Assim como na lição dos plastídios, a comparação com bactérias ajuda a explicar o DNA próprio. Ao longo da evolução, parte dos genes ancestrais foi perdida ou transferida para o núcleo. As duas organelas ainda dependem da importação de muitas proteínas codificadas no genoma nuclear."
+        },
+        {
+          "diagrama": "l-mitocondri-struttura-origem"
+        },
+        {
+          "modelo": "l-mitocondri-struttura",
+          "etapa": 1
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Porinas ficam na membrana externa. As cristas pertencem à membrana interna e se projetam em direção à matriz.",
+    "O DNA mitocondrial codifica parte das proteínas da organela. A maioria é importada após síntese no citosol.",
+    "A fosforilação oxidativa depende da membrana interna. DNA circular e maquinaria de tradução de origem bacteriana sustentam a endossimbiose."
+  ],
+  "vocabulario": [
+    [
+      "mitocondrio",
+      "mitocôndria"
+    ],
+    [
+      "membrana mitocondriale esterna",
+      "membrana mitocondrial externa"
+    ],
+    [
+      "membrana mitocondriale interna",
+      "membrana mitocondrial interna"
+    ],
+    [
+      "porina",
+      "porina"
+    ],
+    [
+      "cresta",
+      "crista"
+    ],
+    [
+      "spazio intermembrana",
+      "espaço intermembranar"
+    ],
+    [
+      "matrice",
+      "matriz"
+    ],
+    [
+      "DNA mitocondriale",
+      "DNA mitocondrial",
+      "Também aparece como mtDNA."
+    ],
+    [
+      "doppio filamento",
+      "dupla fita"
+    ],
+    [
+      "ribosoma mitocondriale",
+      "ribossomo mitocondrial"
+    ],
+    [
+      "fissione",
+      "fissão"
+    ],
+    [
+      "fusione",
+      "fusão"
+    ],
+    [
+      "ovocita",
+      "ovócito"
+    ],
+    [
+      "ereditarietà materna",
+      "herança materna"
+    ],
+    [
+      "respirazione cellulare",
+      "respiração celular"
+    ],
+    [
+      "ciclo di Krebs",
+      "ciclo de Krebs"
+    ],
+    [
+      "catena respiratoria",
+      "cadeia respiratória"
+    ],
+    [
+      "ATP sintasi",
+      "ATP sintase"
+    ],
+    [
+      "fosforilazione ossidativa",
+      "fosforilação oxidativa"
+    ],
+    [
+      "gradiente protonico",
+      "gradiente de prótons"
+    ],
+    [
+      "endosimbiosi",
+      "endossimbiose"
+    ],
+    [
+      "cloroplasto",
+      "cloroplasto"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-mitocondri-struttura-commons",
+      "titulo": "File:Mitochondria, mammalian lung - TEM.jpg",
+      "busca": "Louisa Howard mammalian lung mitochondria TEM cristae Dartmouth",
+      "legenda": "Corte de tecido pulmonar de mamífero. Observe as dobras da membrana interna nas duas mitocôndrias.",
+      "alt": "Micrografia eletrônica com duas mitocôndrias delimitadas por membranas e com cristas escuras no interior.",
+      "secao": 0
+    },
+    {
+      "id": "l-mitocondri-struttura-esquema-pt",
+      "titulo": "File:Animal mitochondrion diagram pt.svg",
+      "busca": "LadyofHats Felipe Fontoura animal mitochondrion diagram Portuguese",
+      "legenda": "Vista esquemática em corte. Compare o contorno externo com a membrana que forma as cristas.",
+      "alt": "Mitocôndria em corte com duas membranas e dobras internas que se projetam para a matriz.",
+      "secao": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o1-8",
+      "tipo": "mc",
+      "q": "Três preparações são descritas assim: 1. ácido nucleico em capsídeo, sem citoplasma nem ribossomos; 2. cromossomo circular de fita dupla, parede, ribossomos e mitocôndrias; 3. vários cromossomos de DNA e proteínas, mitocôndrias, ribossomos e RE. Qual é o erro?",
+      "q_it": "Tre preparati sono descritti così: 1. acido nucleico in capside, senza citoplasma né ribosomi; 2. cromosoma circolare a doppio filamento, parete, ribosomi e mitocondri; 3. diversi cromosomi di DNA e proteine, mitocondri, ribosomi e reticolo. Qual è l’errore?",
+      "opts": [
+        "Ausência de citoplasma em 1",
+        "Ausência de ribossomos em 1",
+        "Parede em 2",
+        "RE em 3",
+        "Mitocôndrias em 2"
+      ],
+      "opts_it": [
+        "Assenza di citoplasma in 1",
+        "Assenza di ribosomi in 1",
+        "Parete in 2",
+        "Reticolo in 3",
+        "Mitocondri in 2"
+      ],
+      "secao": 0,
+      "ex": "O segundo conjunto sugere um procarionte, incompatível com mitocôndrias.",
+      "exp": [
+        "Capsídeo e ausência de citoplasma e ribossomos são compatíveis com 1.",
+        "Parede celular é compatível com o perfil de 2.",
+        "A presença de retículo é coerente com a organização eucariótica de 3."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o1 n.8",
+      "correta": 4
+    },
+    {
+      "id": "q-biology-m-o2-1",
+      "tipo": "mc",
+      "q": "Qual destas células tem mitocôndrias com ATP sintase? 1) Célula vegetal fotossintética madura. 2) Hemácia humana madura. 3) Célula bacteriana.",
+      "q_it": "Quale delle seguenti cellule contiene mitocondri dotati di ATP sintasi? 1) Cellula vegetale fotosintetica matura. 2) Eritrocita umano maturo. 3) Cellula batterica.",
+      "opts": [
+        "Somente 1",
+        "Somente 2",
+        "Somente 3",
+        "Somente 1 e 3",
+        "Nenhuma"
+      ],
+      "opts_it": [
+        "Solo 1",
+        "Solo 2",
+        "Solo 3",
+        "Solo 1 e 3",
+        "Nessuna"
+      ],
+      "secao": 2,
+      "ex": "A célula vegetal fotossintética tem mitocôndrias.",
+      "exp": [
+        "A hemácia humana madura perdeu as mitocôndrias, o que elimina 2.",
+        "A bactéria não tem mitocôndrias; ambas as alternativas que incluem 3 falham.",
+        "A opção “nenhuma” perde o caso vegetal."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.1",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-2",
+      "tipo": "mc",
+      "q": "Uma classificação distingue 1. um capsídeo com ácido nucleico, sem citoplasma nem ribossomos; 2. uma célula com cromossomo circular de fita dupla, parede, ribossomos e mitocôndrias; 3. uma célula com vários cromossomos de DNA e proteínas, mitocôndrias, ribossomos e RE. Qual característica foi atribuída ao grupo errado?",
+      "q_it": "Una classificazione distingue 1. un capside con acido nucleico, senza citoplasma né ribosomi; 2. una cellula con cromosoma circolare a doppio filamento, parete, ribosomi e mitocondri; 3. una cellula con diversi cromosomi di DNA e proteine, mitocondri, ribosomi e RE. Quale caratteristica è stata assegnata al gruppo sbagliato?",
+      "opts": [
+        "Ausência de citoplasma em 1",
+        "Ausência de ribossomos em 1",
+        "Parede em 2",
+        "RE em 3",
+        "Mitocôndrias em 2"
+      ],
+      "opts_it": [
+        "Assenza di citoplasma in 1",
+        "Assenza di ribosomi in 1",
+        "Parete in 2",
+        "RE in 3",
+        "Mitocondri in 2"
+      ],
+      "secao": 0,
+      "ex": "Mitocôndrias não fazem parte da organização procariótica descrita em 2.",
+      "exp": [
+        "O perfil de 1 admite ausência tanto de citoplasma como de ribossomos.",
+        "A parede é compatível com a célula descrita em 2.",
+        "O RE é compatível com a célula eucariótica descrita em 3."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.2",
+      "correta": 4
+    },
+    {
+      "id": "q-biology-m-o2-4",
+      "tipo": "mc",
+      "q": "Compare a bactéria aeróbia postulada pela endossimbiose com um leucócito humano. Quais propriedades são comuns? 1. DNA em dupla hélice; 2. parede celular; 3. núcleo; 4. membrana plasmática.",
+      "q_it": "Confronta il batterio aerobio postulato dall’endosimbiosi con un leucocita umano. Quali proprietà sono comuni? 1. DNA a doppia elica; 2. parete cellulare; 3. nucleo; 4. membrana plasmatica.",
+      "opts": [
+        "Somente 1 e 4",
+        "Somente 2 e 3",
+        "Somente 2 e 4",
+        "Somente 3 e 4",
+        "Somente 1, 2 e 3",
+        "Somente 1, 3 e 4"
+      ],
+      "opts_it": [
+        "Solo 1 e 4",
+        "Solo 2 e 3",
+        "Solo 2 e 4",
+        "Solo 3 e 4",
+        "Solo 1, 2 e 3",
+        "Solo 1, 3 e 4"
+      ],
+      "secao": 3,
+      "ex": "DNA de fita dupla e membrana plasmática são comuns aos dois.",
+      "exp": [
+        "As opções com 2 falham porque leucócitos não têm parede.",
+        "As opções com 3 falham porque bactérias não têm núcleo.",
+        "A combinação precisa incluir tanto a propriedade do DNA quanto a membrana."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.4",
+      "correta": 0
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-01",
+      "tipo": "mc",
+      "q": "Uma pequena molécula hidrossolúvel passa do citosol ao espaço entre as membranas mitocondriais. Qual estrutura oferece o primeiro canal?",
+      "q_it": "Una piccola molecola idrosolubile passa dal citosol allo spazio tra le due membrane mitocondriali. Quale struttura offre il primo canale?",
+      "opts": [
+        "porinas",
+        "cristas",
+        "ATP sintase",
+        "DNA mitocondrial",
+        "ribossomos 80S"
+      ],
+      "opts_it": [
+        "porine",
+        "creste",
+        "ATP sintasi",
+        "DNA mitocondriale",
+        "ribosomi 80S"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "As porinas são canais na membrana externa; a molécula chega ao espaço intermembranar.",
+      "exp": [
+        "As porinas são canais na membrana externa; a molécula chega ao espaço intermembranar.",
+        "Cristas: Dobras da membrana interna voltadas para a matriz.",
+        "ATP sintase: Enzima da membrana interna que produz ATP.",
+        "DNA mitocondrial: Material genético próprio, circular e de fita dupla.",
+        "Ribossomos 80S: Ribossomos típicos do citosol eucariótico."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-02",
+      "tipo": "mc",
+      "q": "Uma dobra de membrana se projeta na matriz. Como se chama essa estrutura?",
+      "q_it": "Una piega membranosa sporge nella matrice. Come si chiama questa struttura?",
+      "opts": [
+        "cristas",
+        "porinas",
+        "espaço intermembranar",
+        "membrana externa",
+        "DNA mitocondrial"
+      ],
+      "opts_it": [
+        "creste",
+        "porine",
+        "spazio intermembrana",
+        "membrana esterna",
+        "DNA mitocondriale"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "As cristas resultam de dobras da membrana interna.",
+      "exp": [
+        "As cristas resultam de dobras da membrana interna.",
+        "Porinas: Canais aquosos da membrana externa.",
+        "Espaço intermembranar: Compartimento entre as duas membranas mitocondriais.",
+        "Membrana externa: Membrana mitocondrial que contém porinas.",
+        "DNA mitocondrial: Material genético próprio, circular e de fita dupla."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-03",
+      "tipo": "mc",
+      "q": "Uma sonda atravessou as porinas, mas não a membrana interna seletiva. Onde ela está?",
+      "q_it": "Una sonda ha oltrepassato le porine ma non la membrana selettiva interna. Dove si trova?",
+      "opts": [
+        "espaço intermembranar",
+        "matriz",
+        "membrana interna",
+        "cristas",
+        "genoma nuclear"
+      ],
+      "opts_it": [
+        "spazio intermembrana",
+        "matrice",
+        "membrana interna",
+        "creste",
+        "genoma nucleare"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "Depois da membrana externa e antes da interna, a sonda está no espaço intermembranar.",
+      "exp": [
+        "Depois da membrana externa e antes da interna, a sonda está no espaço intermembranar.",
+        "Matriz: Compartimento delimitado pela membrana interna, onde fica o DNA mitocondrial.",
+        "Membrana interna: Barreira seletiva que forma cristas e abriga ATP sintase.",
+        "Cristas: Dobras da membrana interna voltadas para a matriz.",
+        "Genoma nuclear: Origem da informação para a maioria das proteínas mitocondriais."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-04",
+      "tipo": "mc",
+      "q": "Qual par reproduz a escala de referência indicada para mitocôndria e cloroplasto, nessa ordem?",
+      "q_it": "Quale coppia riproduce il riferimento di scala indicato per mitocondrio e cloroplasto, nell’ordine?",
+      "opts": [
+        "Cerca de 1 µm e 3–10 µm",
+        "3–10 µm e cerca de 1 µm",
+        "5–6 nm e 3–10 µm",
+        "Cerca de 25 nm e cerca de 1 µm",
+        "0,1–0,5 µm e cerca de 25 nm"
+      ],
+      "opts_it": [
+        "Circa 1 µm e 3–10 µm",
+        "3–10 µm e circa 1 µm",
+        "5–6 nm e 3–10 µm",
+        "Circa 25 nm e circa 1 µm",
+        "0,1–0,5 µm e circa 25 nm"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O valor de referência do cloroplasto é maior que o da mitocôndria.",
+      "exp": [
+        "O par invertido troca as organelas.",
+        "5–6 nm é a espessura de membrana do RE, não o tamanho da mitocôndria.",
+        "25 nm é escala de ribossomo ou microtúbulo, e 0,1–0,5 µm aparece para túbulos do retículo e lisossomos."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-05",
+      "tipo": "cp",
+      "q": "Qual é o compartimento delimitado pela membrana interna que forma as cristas?",
+      "q_it": "Qual è il compartimento delimitato internamente dalla membrana che forma le creste?",
+      "acc": [
+        "matriz"
+      ],
+      "acc_it": [
+        "matrice",
+        "matrice mitocondriale"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Compartimento delimitado pela membrana interna, onde fica o DNA mitocondrial.",
+      "exp": [
+        "Primeiro fica a membrana externa.",
+        "Há um espaço entre as membranas.",
+        "O compartimento além da interna é a matriz."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-06",
+      "tipo": "mc",
+      "q": "A síntese no citosol é interrompida enquanto a matriz conserva seu DNA. Qual origem explica por que boa parte das proteínas mitocondriais é afetada?",
+      "q_it": "La sintesi nel citosol viene interrotta mentre la matrice conserva il suo DNA. Quale origine spiega perché gran parte delle proteine mitocondriali ne risente?",
+      "opts": [
+        "genoma nuclear",
+        "DNA mitocondrial",
+        "matriz",
+        "ribossomos do tipo bacteriano",
+        "endossimbiose"
+      ],
+      "opts_it": [
+        "genoma nucleare",
+        "DNA mitocondriale",
+        "matrice",
+        "ribosomi di tipo batterico",
+        "endosimbiosi"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A maior parte das proteínas é codificada no núcleo e chega a partir do citosol.",
+      "exp": [
+        "A maior parte das proteínas é codificada no núcleo e chega a partir do citosol.",
+        "DNA mitocondrial: Material genético próprio, circular e de fita dupla.",
+        "Matriz: Compartimento delimitado pela membrana interna, onde fica o DNA mitocondrial.",
+        "Ribossomos do tipo bacteriano: Afinidade dos ribossomos mitocondriais e plastidiais com os bacterianos; 70S é a referência dos slides.",
+        "Endossimbiose: Hipótese de origem por integração de uma bactéria englobada pelo hospedeiro."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-07",
+      "tipo": "mc",
+      "q": "Duas organelas que estavam separadas tornam-se um único compartimento mitocondrial. Qual evento está representado?",
+      "q_it": "Due organelli precedentemente separati diventano un unico compartimento mitocondriale. Quale evento è raffigurato?",
+      "opts": [
+        "fusão",
+        "fissão",
+        "endossimbiose",
+        "cristas",
+        "espaço intermembranar"
+      ],
+      "opts_it": [
+        "fusione",
+        "fissione",
+        "endosimbiosi",
+        "creste",
+        "spazio intermembrana"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A fusão reúne mitocôndrias antes separadas.",
+      "exp": [
+        "A fusão reúne mitocôndrias antes separadas.",
+        "Fissão: Divisão de uma mitocôndria em estruturas separadas.",
+        "Endossimbiose: Hipótese de origem por integração de uma bactéria englobada pelo hospedeiro.",
+        "Cristas: Dobras da membrana interna voltadas para a matriz.",
+        "Espaço intermembranar: Compartimento entre as duas membranas mitocondriais."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-08",
+      "tipo": "mc",
+      "q": "Qual interpretação dos dados numéricos está de acordo com o referencial dos slides?",
+      "q_it": "Quale interpretazione dei dati numerici è corretta secondo il riferimento dei lucidi?",
+      "opts": [
+        "O ovócito pode chegar a 100 000 mitocôndrias",
+        "Toda célula eucariótica tem exatamente 2500 mitocôndrias",
+        "20% mede a espessura da membrana interna",
+        "0,5% mede a fração de ribossomos 80S na matriz",
+        "800–2500 é o intervalo de diâmetros em µm"
+      ],
+      "opts_it": [
+        "L’ovocita può giungere a 100 000 mitocondri",
+        "Ogni cellula eucariotica contiene esattamente 2500 mitocondri",
+        "Il 20% misura lo spessore della membrana interna",
+        "Lo 0,5% misura la frazione di ribosomi 80S nella matrice",
+        "800–2500 è l’intervallo dei diametri in µm"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O ovócito é apresentado como exemplo de número elevado, sem universalizar a estimativa.",
+      "exp": [
+        "800–2500 é referência de contagem, não de tamanho ou valor fixo.",
+        "20% se refere à proporção do volume citoplasmático.",
+        "~0,5% é a estimativa de fração de DNA mitocondrial no slide, dependente da amostra."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-09",
+      "tipo": "cp",
+      "q": "Complete com o processo que divide fisicamente uma mitocôndria em mais estruturas.",
+      "q_it": "Completa con il processo che separa fisicamente un mitocondrio in più strutture.",
+      "acc": [
+        "fissão"
+      ],
+      "acc_it": [
+        "fissione"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Divisão de uma mitocôndria em estruturas separadas.",
+      "exp": [
+        "O desenho mostra unidades se separando.",
+        "A divisão aumenta o número de compartimentos separados.",
+        "O evento inverso é a fusão."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-10",
+      "tipo": "mc",
+      "q": "Qual proteína da membrana interna aparece no esquema no local onde o ATP é produzido?",
+      "q_it": "Quale proteina della membrana interna è indicata nello schema in corrispondenza della produzione di ATP?",
+      "opts": [
+        "ATP sintase",
+        "porinas",
+        "genoma nuclear",
+        "DNA mitocondrial",
+        "ribossomos 80S"
+      ],
+      "opts_it": [
+        "ATP sintasi",
+        "porine",
+        "genoma nucleare",
+        "DNA mitocondriale",
+        "ribosomi 80S"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "A ATP sintase é a enzima associada à produção de ATP na membrana interna.",
+      "exp": [
+        "A ATP sintase é a enzima associada à produção de ATP na membrana interna.",
+        "Porinas: Canais aquosos da membrana externa.",
+        "Genoma nuclear: Origem da informação para a maioria das proteínas mitocondriais.",
+        "DNA mitocondrial: Material genético próprio, circular e de fita dupla.",
+        "Ribossomos 80S: Ribossomos típicos do citosol eucariótico."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-11",
+      "tipo": "cp",
+      "q": "O ciclo de Krebs ocorre principalmente em qual compartimento mitocondrial?",
+      "q_it": "In quale compartimento mitocondriale si svolge principalmente il ciclo di Krebs?",
+      "acc": [
+        "matriz",
+        "matriz mitocondrial"
+      ],
+      "acc_it": [
+        "matrice",
+        "matrice mitocondriale"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "As reações do ciclo ocorrem principalmente na matriz.",
+      "exp": [
+        "A matriz é o compartimento delimitado pela membrana interna.",
+        "A maioria das enzimas do ciclo de Krebs atua na matriz.",
+        "A ATP sintase fica na membrana interna e atua na fosforilação oxidativa."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-12",
+      "tipo": "mc",
+      "q": "Qual propriedade da matriz se relaciona diretamente à ancestralidade bacteriana?",
+      "q_it": "Quale caratteristica della matrice si collega direttamente all’ascendenza batterica?",
+      "opts": [
+        "DNA mitocondrial",
+        "ribossomos 80S",
+        "porinas",
+        "fissão",
+        "fusão"
+      ],
+      "opts_it": [
+        "DNA mitocondriale",
+        "ribosomi 80S",
+        "porine",
+        "fissione",
+        "fusione"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "O DNA próprio, circular e de fita dupla é um dos indícios apresentados de ancestralidade bacteriana.",
+      "exp": [
+        "O DNA próprio, circular e de fita dupla é um dos indícios apresentados de ancestralidade bacteriana.",
+        "Ribossomos 80S: Ribossomos típicos do citosol eucariótico.",
+        "Porinas: Canais aquosos da membrana externa.",
+        "Fissão: Divisão de uma mitocôndria em estruturas separadas.",
+        "Fusão: União de mitocôndrias antes separadas."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-13",
+      "tipo": "mc",
+      "q": "O que a comparação com os ribossomos 70S de bactérias ajuda a explicar sobre as mitocôndrias?",
+      "q_it": "Che cosa aiuta a spiegare, per i mitocondri, il confronto con i ribosomi batterici 70S?",
+      "opts": [
+        "A origem bacteriana da sua maquinaria de tradução",
+        "A identidade entre ribossomos mitocondriais e citosólicos",
+        "A ausência de tradução dentro da organela",
+        "A produção de todas as proteínas mitocondriais na matriz",
+        "A perda de todo o DNA bacteriano após a integração"
+      ],
+      "opts_it": [
+        "L’origine batterica dell’apparato di traduzione mitocondriale",
+        "L’identità tra ribosomi mitocondriali e citosolici",
+        "L’assenza di traduzione all’interno dell’organello",
+        "La sintesi di tutte le proteine mitocondriali nella matrice",
+        "La perdita di tutto il DNA batterico dopo l’integrazione"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "A maquinaria de tradução mitocondrial tem origem bacteriana. A sedimentação dos mitorribossomos varia.",
+      "exp": [
+        "70S é a referência dos ribossomos bacterianos e dos cloroplastos. Os citosólicos eucarióticos são 80S.",
+        "A matriz conserva DNA próprio e maquinaria de tradução.",
+        "A maioria das proteínas mitocondriais é codificada no núcleo e sintetizada no citosol."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-14",
+      "tipo": "cp",
+      "q": "Qual é o nome da hipótese que remete a mitocôndria a uma bactéria incorporada?",
+      "q_it": "Qual è il nome dell’ipotesi che riconduce il mitocondrio a un batterio incorporato?",
+      "acc": [
+        "endossimbiose"
+      ],
+      "acc_it": [
+        "endosimbiosi"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Hipótese de origem por integração de uma bactéria englobada pelo hospedeiro.",
+      "exp": [
+        "Compare as características bacterianas com as da matriz.",
+        "O modelo começa com uma bactéria englobada.",
+        "A sua integração ao hospedeiro dá origem à organela."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-15",
+      "tipo": "ordem",
+      "q": "Ordene as estruturas encontradas do exterior até o DNA mitocondrial.",
+      "q_it": "Ordina le strutture incontrate dall’esterno verso il DNA mitocondriale.",
+      "opts": [
+        "Membrana externa",
+        "Espaço intermembranar",
+        "Membrana interna",
+        "Matriz"
+      ],
+      "opts_it": [
+        "Membrana esterna",
+        "Spazio intermembrana",
+        "Membrana interna",
+        "Matrice"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A dupla membrana cria um espaço intermediário antes da matriz.",
+      "exp": [
+        "A primeira barreira contém porinas.",
+        "O espaço intermembranar precede a membrana interna.",
+        "A matriz contém moléculas de DNA circular."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-16",
+      "tipo": "ordem",
+      "q": "Ordene as etapas do esquema endossimbiótico, da bactéria livre ao compartimento integrado.",
+      "q_it": "Ordina le tappe dello schema endosimbiotico, dal batterio libero al compartimento integrato.",
+      "opts": [
+        "Bactéria livre",
+        "Englobamento pelo hospedeiro",
+        "Permanência da bactéria no hospedeiro",
+        "Mitocôndria integrada com DNA próprio"
+      ],
+      "opts_it": [
+        "Batterio libero",
+        "Inglobamento nell’ospite",
+        "Permanenza del batterio nell’ospite",
+        "Mitocondrio integrato con DNA proprio"
+      ],
+      "secao": 3,
+      "nivel": "cri-cri",
+      "ex": "A hipótese conecta uma bactéria englobada a uma organela integrada.",
+      "exp": [
+        "Antes do englobamento, os dois organismos estão separados.",
+        "Após ser incorporada, a bactéria persiste no hospedeiro.",
+        "A organela atual preserva material genético próprio."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-nova-17",
+      "tipo": "mc",
+      "q": "Qual linha interpreta corretamente os dois valores percentuais dos slides sobre mitocôndrias?",
+      "q_it": "Quale riga interpreta correttamente i due valori percentuali delle slide sui mitocondri?",
+      "opts": [
+        "20%: fração do volume citoplasmático; cerca de 0,5%: estimativa do DNA mitocondrial",
+        "20%: estimativa do DNA mitocondrial; cerca de 0,5%: fração do volume citoplasmático",
+        "Ambos medem o volume do espaço intermembranar",
+        "Ambos medem o número de cópias por organela",
+        "Ambos medem a fração de proteínas codificadas no núcleo"
+      ],
+      "opts_it": [
+        "20%: quota del volume citoplasmatico; circa 0,5%: stima del DNA mitocondriale",
+        "20%: stima del DNA mitocondriale; circa 0,5%: quota del volume citoplasmatico",
+        "Entrambi misurano il volume dello spazio intermembrana",
+        "Entrambi misurano il numero di copie per organello",
+        "Entrambi misurano la quota di proteine codificate nel nucleo"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "As duas porcentagens têm denominadores diferentes e são referências do material.",
+      "exp": [
+        "Inverter as porcentagens atribui a medida de volume ao DNA.",
+        "O valor de volume se refere ao citoplasma, não ao espaço entre membranas.",
+        "Nenhum dos dois valores indica uma contagem de cópias ou a proporção de proteínas codificadas no núcleo."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Um soluto atravessa por porinas e aparece no espaço intermembranar. Sua concentração na matriz permanece baixa até que outro transportador seja ativado. Onde atua o segundo transportador?",
+      "q_it": "Un soluto passa attraverso le porine e compare nello spazio intermembrana. La sua concentrazione nella matrice resta bassa finché non si attiva un altro trasportatore. Dove agisce il secondo trasportatore?",
+      "opts": [
+        "Na membrana mitocondrial interna",
+        "Na membrana mitocondrial externa",
+        "Na membrana plasmática",
+        "Na membrana nuclear interna",
+        "Na membrana do retículo endoplasmático"
+      ],
+      "opts_it": [
+        "Nella membrana mitocondriale interna",
+        "Nella membrana mitocondriale esterna",
+        "Nella membrana plasmatica",
+        "Nella membrana nucleare interna",
+        "Nella membrana del reticolo endoplasmatico"
+      ],
+      "nivel": "prova",
+      "ex": "A membrana interna é a barreira entre o espaço intermembranar e a matriz.",
+      "exp": [
+        "As porinas da membrana externa explicam a primeira passagem do soluto.",
+        "A segunda etapa cruza a membrana interna, onde transportadores específicos controlam o acesso à matriz.",
+        "Membrana plasmática, carioteca e RE não separam esses dois compartimentos mitocondriais."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-complemento-02",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Dois irmãos herdaram da mãe uma variante do DNA mitocondrial, mas têm proporções diferentes de cópias alteradas no músculo. Qual conceito explica esse resultado?",
+      "q_it": "Due fratelli hanno ereditato dalla madre una variante del DNA mitocondriale, ma nel muscolo hanno proporzioni diverse di copie alterate. Quale concetto spiega questo risultato?",
+      "opts": [
+        "Heteroplasmia mitocondrial",
+        "Herança autossômica recessiva",
+        "Inativação do cromossomo X",
+        "Herança ligada ao cromossomo Y",
+        "Codominância de alelos nucleares"
+      ],
+      "opts_it": [
+        "Eteroplasmia mitocondriale",
+        "Ereditarietà autosomica recessiva",
+        "Inattivazione del cromosoma X",
+        "Ereditarietà legata al cromosoma Y",
+        "Codominanza di alleli nucleari"
+      ],
+      "nivel": "prova",
+      "ex": "A heteroplasmia permite que cópias diferentes do DNA mitocondrial coexistam em proporções variáveis.",
+      "exp": [
+        "O enunciado descreve frações de muitas cópias do genoma mitocondrial.",
+        "Recessividade autossômica e codominância descrevem relações entre alelos nucleares.",
+        "Inativação do X e herança ligada ao Y se referem a cromossomos sexuais."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-complemento-03",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Em uma mitocôndria isolada, prótons passam a voltar à matriz por um caminho que contorna a ATP sintase. No início, ainda há transporte de elétrons. O que se espera da produção de ATP por fosforilação oxidativa?",
+      "q_it": "In un mitocondrio isolato, i protoni cominciano a rientrare nella matrice aggirando l’ATP sintasi. Inizialmente il trasporto di elettroni continua. Che cosa ci si aspetta dalla produzione di ATP per fosforilazione ossidativa?",
+      "opts": [
+        "Diminui, pois o gradiente se dissipa",
+        "Aumenta, pois mais prótons passam pela ATP sintase",
+        "Permanece igual, pois a cadeia respiratória segue ativa",
+        "Aumenta, pois os prótons se acumulam no espaço intermembranar",
+        "Passa a ocorrer na membrana externa"
+      ],
+      "opts_it": [
+        "Diminuisce, perché il gradiente si dissipa",
+        "Aumenta, perché più protoni attraversano l’ATP sintasi",
+        "Rimane invariata, perché la catena respiratoria è ancora attiva",
+        "Aumenta, perché i protoni si accumulano nello spazio intermembrana",
+        "Si sposta sulla membrana esterna"
+      ],
+      "nivel": "prova",
+      "ex": "O retorno por outra via reduz o gradiente disponível para a síntese de ATP.",
+      "exp": [
+        "A cadeia respiratória pode continuar transportando elétrons enquanto o gradiente é dissipado.",
+        "O retorno alternativo drena prótons do espaço intermembranar, reduzindo a energia disponível para a ATP sintase.",
+        "A ATP sintase permanece na membrana interna."
+      ]
+    },
+    {
+      "id": "q-l-mitocondri-struttura-complemento-04",
+      "tipo": "mc",
+      "secao": 3,
+      "q": "Uma proteína essencial da matriz é codificada por um gene nuclear. Por que esse dado é compatível com a origem endossimbiótica?",
+      "q_it": "Una proteina essenziale della matrice è codificata da un gene nucleare. Perché questo dato è compatibile con l’origine endosimbiotica?",
+      "opts": [
+        "A integração incluiu transferência de genes e importação de proteínas",
+        "A integração exigiu a conservação de todos os genes ancestrais na organela",
+        "O DNA mitocondrial codifica toda proteína da matriz",
+        "O gene nuclear só pode ser traduzido na matriz",
+        "A presença de um gene nuclear implica origem do Golgi"
+      ],
+      "opts_it": [
+        "L’integrazione ha comportato trasferimento di geni e importazione di proteine",
+        "L’integrazione ha richiesto la conservazione di tutti i geni ancestrali nell’organulo",
+        "Il DNA mitocondriale codifica tutte le proteine della matrice",
+        "Il gene nucleare può essere tradotto solo nella matrice",
+        "La presenza di un gene nucleare implica un’origine dal Golgi"
+      ],
+      "nivel": "prova",
+      "ex": "A integração evolutiva deixou as mitocôndrias dependentes de numerosas proteínas codificadas no núcleo.",
+      "exp": [
+        "Parte do repertório genético ancestral foi perdida ou transferida durante a integração.",
+        "Genes nucleares para proteínas mitocondriais podem ser expressos no citosol e suas proteínas importadas.",
+        "A dependência de genes nucleares é compatível com a endossimbiose e não implica origem no Golgi."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Membrana externa",
+      "verso": "Membrana mitocondrial que contém porinas.",
+      "it": "membrana esterna"
+    },
+    {
+      "frente": "Membrana interna",
+      "verso": "Barreira seletiva que forma cristas e abriga ATP sintase.",
+      "it": "membrana interna"
+    },
+    {
+      "frente": "Porinas",
+      "verso": "Canais aquosos da membrana externa.",
+      "it": "porine"
+    },
+    {
+      "frente": "Cristas",
+      "verso": "Dobras da membrana interna voltadas para a matriz.",
+      "it": "creste"
+    },
+    {
+      "frente": "Espaço intermembranar",
+      "verso": "Compartimento entre as duas membranas mitocondriais.",
+      "it": "spazio intermembrana"
+    },
+    {
+      "frente": "Matriz",
+      "verso": "Compartimento delimitado pela membrana interna, onde fica o DNA mitocondrial.",
+      "it": "matrice"
+    },
+    {
+      "frente": "DNA mitocondrial",
+      "verso": "Material genético próprio, circular e de fita dupla.",
+      "it": "DNA mitocondriale"
+    },
+    {
+      "frente": "Fissão",
+      "verso": "Divisão de uma mitocôndria em estruturas separadas.",
+      "it": "fissione"
+    },
+    {
+      "frente": "Fusão",
+      "verso": "União de mitocôndrias antes separadas.",
+      "it": "fusione"
+    },
+    {
+      "frente": "ATP sintase",
+      "verso": "Enzima da membrana interna que produz ATP.",
+      "it": "ATP sintasi"
+    },
+    {
+      "frente": "Endossimbiose",
+      "verso": "Hipótese de origem por integração de uma bactéria englobada pelo hospedeiro.",
+      "it": "endosimbiosi"
+    },
+    {
+      "frente": "Genoma nuclear",
+      "verso": "Origem da informação para a maioria das proteínas mitocondriais.",
+      "it": "genoma nucleare"
+    },
+    {
+      "frente": "O que se conserva da origem bacteriana da mitocôndria?",
+      "verso": "Entre os indícios estão DNA circular e maquinaria de tradução relacionada à bacteriana.",
+      "it": "origine batterica"
+    },
+    {
+      "frente": "Qual membrana conserva o gradiente usado pela ATP sintase?",
+      "verso": "A membrana interna. As cristas são dobras dessa mesma membrana.",
+      "it": "membrana mitocondriale interna"
+    },
+    {
+      "frente": "Como o DNA mitocondrial é tipicamente herdado em humanos?",
+      "verso": "Predominantemente pela linhagem materna.",
+      "it": "ereditarietà materna"
+    }
+  ]
+}

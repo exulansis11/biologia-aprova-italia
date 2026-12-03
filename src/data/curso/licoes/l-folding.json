@@ -1,0 +1,1156 @@
+{
+  "id": "l-folding",
+  "versao": 2,
+  "abertura": "Acompanhe uma cadeia nascente até o retículo e descubra como a célula encaminha proteínas para exportação, nova tentativa de dobramento ou degradação.",
+  "relacionadas": [
+    {
+      "id": "l-compartimenti",
+      "pt": "Rotas de endereçamento de proteínas"
+    },
+    {
+      "id": "l-traffico-golgi",
+      "pt": "Saída do retículo e tráfego pelo Golgi"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Níveis da estrutura proteica",
+      "titulo_it": "Livelli della struttura proteica",
+      "blocos": [
+        {
+          "texto": "O **dobramento** (*ripiegamento*) aproxima resíduos que podem estar muito distantes na sequência. As interações entre cadeias laterais e com o meio ajudam a definir quais formas são favorecidas."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Nível",
+              "O que descreve"
+            ],
+            "linhas": [
+              [
+                "Primário",
+                "A ordem dos aminoácidos na cadeia."
+              ],
+              [
+                "Secundário",
+                "Arranjos como hélices α e folhas β, estabilizados por ligações de hidrogênio do esqueleto peptídico."
+              ],
+              [
+                "Terciário",
+                "A forma tridimensional de uma cadeia inteira, incluindo as alças."
+              ],
+              [
+                "Quaternário",
+                "A associação de várias cadeias em um complexo."
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Em uma hélice α, a cadeia dobra localmente. Para formar uma folha β, trechos distantes na sequência também podem se emparelhar. Os dois casos são estrutura secundária."
+        },
+        {
+          "complemento": "Ao cozinhar um ovo, o calor desfaz parte da organização tridimensional das proteínas da clara. As cadeias expõem regiões que interagem entre si e formam uma rede opaca. Esse efeito pode acontecer com as ligações peptídicas preservadas."
+        }
+      ]
+    },
+    {
+      "titulo": "Da sequência à previsão de função",
+      "titulo_it": "Predizione del ripiegamento",
+      "blocos": [
+        {
+          "texto": "A sequência (*sequenza*) permite prever características estruturais e levantar hipóteses sobre função. Sequências diferentes podem compartilhar a mesma arquitetura. Ensaios verificam se a forma prevista e a atividade proposta correspondem ao comportamento da proteína."
+        },
+        {
+          "complemento": "Uma cavidade prevista na estrutura pode orientar um ensaio de ligação. A afinidade observada no ensaio é uma evidência separada da presença da cavidade."
+        }
+      ]
+    },
+    {
+      "titulo": "Chaperonas e ambiente celular",
+      "titulo_it": "Assistenza cellulare al folding",
+      "blocos": [
+        {
+          "texto": "O dobramento pode começar durante a tradução. Segmentos hidrofóbicos (*idrofobici*) expostos antes da chegada de seus parceiros podem agregar. **Chaperonas** (*chaperoni*) protegem esses segmentos, favorecem montagem ou desmontagem de complexos, mantêm cadeias em condição de importação e auxiliam recuperação ou encaminhamento à degradação. Chaperoninas (*chaperonine*) como GroEL, com a tampa GroES, oferecem uma câmara de dobramento."
+        },
+        {
+          "texto": "Em meio aquoso, resíduos apolares de proteínas solúveis tendem a se abrigar no interior. Resíduos hidrofóbicos de uma proteína de membrana podem precisar ficar expostos à bicamada depois da inserção. Temperatura, pH e concentração de íons ajudam a definir o resultado, inclusive na produção laboratorial. Hsp70 e Hsp90 usam ATP. Pequenas Hsp podem estabilizar substratos sem hidrolisar ATP."
+        },
+        {
+          "texto": "A Hsp90 dá suporte a proteínas de sinalização em células sadias e tumorais. Alguns tumores dependem particularmente de seus clientes. A via de crescimento ilustrada na aula liga receptores de fatores de crescimento, PI3K, AKT e mTOR. A proteína de fusão BCR::ABL1 é outro exemplo de cliente. A translocação t(9;22) gera o cromossomo 22 alterado, chamado Filadélfia, associado à leucemia mieloide crônica e a parte das leucemias linfoblásticas agudas."
+        },
+        {
+          "complemento": "Pense numa cadeia curta que já expôs uma superfície hidrofóbica, mas ainda não sintetizou o trecho que a cobrirá. A proteção temporária por uma chaperona reduz a chance de essa superfície aderir à cadeia vizinha."
+        },
+        {
+          "complemento": "A variante Z da alfa-1-antitripsina forma polímeros que se acumulam no RE dos hepatócitos. O acúmulo ajuda a explicar a lesão hepática, enquanto a queda da proteína circulante reduz a proteção pulmonar contra a elastase dos neutrófilos."
+        },
+        {
+          "figura": "l-folding-groel-groes"
+        }
+      ]
+    },
+    {
+      "titulo": "Síntese no RE e ambiente redox",
+      "titulo_it": "Sintesi nel reticolo e ambiente redox",
+      "blocos": [
+        {
+          "texto": "A **SRP** (*particella di riconoscimento del segnale*) reconhece um segmento hidrofóbico que emerge do ribossomo e pode desacelerar a elongação. O complexo é encaminhado ao receptor de SRP junto ao **translocon** (*traslocone*). O ribossomo permanece na face citosólica. A cadeia atravessa o canal ou se insere lateralmente na bicamada."
+        },
+        {
+          "texto": "Em comparação com o citosol redutor, o lúmen do RE favorece **pontes dissulfeto** (*ponti disolfuro*) entre cisteínas. Uma ligação pode estabilizar a forma ou prender cisteínas em uma combinação incorreta. A glutationa participa do equilíbrio redox, e a glutationilação pode proteger um grupo tiol de modo reversível."
+        },
+        {
+          "complemento": "Se uma ponte prender os segmentos errados, simplesmente formar mais ligações pode agravar o defeito. A célula precisa conseguir reorganizar ligações já feitas."
+        },
+        {
+          "figura": "l-folding-rer"
+        },
+        {
+          "modelo": "l-folding",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Primeira triagem e modificações da cadeia",
+      "titulo_it": "Primo smistamento e modifiche iniziali",
+      "blocos": [
+        {
+          "texto": "Proteínas codificadas no núcleo começam a ser traduzidas por ribossomos expostos ao citosol. Sinais podem encaminhar a cadeia ao RE durante a tradução ou a outros destinos, como núcleo, mitocôndrias, cloroplastos e peroxissomos. A via secretora clássica abastece a superfície, a secreção e o sistema lisossômico via RE e Golgi."
+        },
+        {
+          "texto": "A metionina inicial pode ser removida e o N-terminal (*estremità amminoterminale*) pode ser acetilado. Um peptídeo sinal clivável costuma ter 15–30 resíduos. SRP e seu receptor usam um ciclo de GTP na transferência para o translocon e na reciclagem. A peptidase do sinal (*peptidasi del segnale*) corta o sinal clivável depois que ele atua."
+        },
+        {
+          "texto": "No lúmen, a Hsp70 BiP protege regiões hidrofóbicas e as isomerases ajudam a acertar as ligações dissulfeto. Se uma proteína falhar persistentemente na inspeção, a degradação associada ao RE (**ERAD**) inclui extração rumo ao citosol, ubiquitinação e degradação no proteassoma."
+        },
+        {
+          "prova": "Separe SRP, seu receptor, translocon e peptidase. Eles reconhecem, encaminham, permitem a passagem e clivam, respectivamente."
+        },
+        {
+          "complemento": "Na prova, ver um ribossomo associado ao RE indica o lado onde ocorre a tradução. Para localizar a cadeia produzida, siga sua passagem pelo canal."
+        },
+        {
+          "complemento": "Uma proteína secretada pode perder o peptídeo sinal durante a entrada no RE e ainda alcançar o exterior. Depois da clivagem, o próprio lúmen mantém a cadeia dentro da via secretora até que ela siga em transportadores para o Golgi."
+        }
+      ]
+    },
+    {
+      "titulo": "Inserção de proteínas transmembrana",
+      "titulo_it": "Proteine transmembrana",
+      "blocos": [
+        {
+          "texto": "Uma cadeia solúvel pode ser liberada no lúmen. Um segmento hidrofóbico de parada de transferência (*sequenza di arresto del trasferimento*) é liberado lateralmente pelo translocon, e a porção sintetizada depois da parada fica do lado citosólico nesse arranjo. Sinais internos de início de transferência podem iniciar uma nova passagem pelo canal. Combinações de início e parada geram arranjos multipasso. Receptores serotoninérgicos acoplados a proteína G ilustram a topologia de sete hélices."
+        },
+        {
+          "complemento": "Em um esquema de proteína tipo I, acompanhe primeiro a ponta N, que entra no lúmen, e depois a ponta C, sintetizada após a parada. A abertura lateral mantém a hélice hidrofóbica rodeada por lipídios."
+        },
+        {
+          "complemento": "Em uma proteína de superfície que percorre a via secretora, a face luminal do RE corresponde à futura face extracelular. Um domínio N-terminal que recebeu um glicano no lúmen poderá carregar esse glicano voltado para fora da célula."
+        }
+      ]
+    },
+    {
+      "titulo": "N-glicosilação",
+      "titulo_it": "N-glicosilazione",
+      "blocos": [
+        {
+          "texto": "A **N-glicosilação** (*N-glicosilazione*) do RE pode ocorrer ainda durante a tradução. O precursor glicídico é montado sobre dolicol fosfato (*dolicolo fosfato*). A montagem começa na face citosólica. Uma flipase inverte o intermediário e enzimas do lado luminal acrescentam quatro manoses e três glicoses. A oligossacariltransferase transfere o glicano inteiro à asparagina."
+        },
+        {
+          "texto": "As vias humanas de glicosilação reúnem cerca de 200 glicosiltransferases. Seus produtos incluem glicoconjugados com açúcares como manose, glicose, galactose, xilose, aminoaçúcares e ácido siálico. O hialuronano é um polissacarídeo."
+        },
+        {
+          "prova": "O motivo candidato à N-glicosilação é **N–X–S/T**, com X diferente de prolina. A existência do motivo é compatível com a modificação, mas sua ocupação depende do contexto."
+        },
+        {
+          "complemento": "Na notação N–X–S/T, N é a asparagina que recebe o glicano. A barra indica as duas alternativas possíveis para o terceiro resíduo."
+        },
+        {
+          "complemento": "O motivo N–X–S/T pode aparecer em dois segmentos de uma mesma proteína transmembrana. Se um segmento fica no lúmen e o outro no citosol, apenas o primeiro fica acessível à enzima que transfere o glicano."
+        },
+        {
+          "diagrama": "l-folding-glicano"
+        }
+      ]
+    },
+    {
+      "titulo": "Pontes dissulfeto e PDI",
+      "titulo_it": "Ponti disolfuro e PDI",
+      "blocos": [
+        {
+          "texto": "A **isomerase de dissulfeto** (*proteina disolfuro isomerasi*, PDI) ajuda a formar ou a rearranjar ligações entre cisteínas. No ensaio de turbidez com insulina, a redução das pontes que unem as cadeias permite que a cadeia B precipite. A turbidez é acompanhada a 650 nm. Um estudo didático da aula encontrou inibição da atividade medida com amostras de vinho e suco de uva em condições in vitro."
+        },
+        {
+          "complemento": "Em um tubo, a turbidez serve de leitura indireta da reação. Para saber se existe um efeito cardiovascular, seriam necessárias evidências em outro nível experimental."
+        },
+        {
+          "complemento": "No RE das células β pancreáticas, as pontes dissulfeto se formam quando a proinsulina ainda é uma só cadeia. Mais adiante, os cortes que retiram o peptídeo C deixam as cadeias A e B da insulina unidas por duas dessas pontes."
+        }
+      ]
+    },
+    {
+      "titulo": "Controle de qualidade e ERAD",
+      "titulo_it": "Controllo di qualità ed ERAD",
+      "blocos": [
+        {
+          "texto": "**Calnexina** (*calnexina*, também grafada *calnessina*) e **calreticulina** (*calreticulina*) reconhecem glicoproteínas cujo glicano N-ligado tem uma glicose terminal. Retirar essa glicose libera o substrato. Um dobramento adequado permite que cargas da via secretora prossigam ao Golgi. Acrescentar de novo uma glicose permite nova rodada de assistência. Segmentos hidrofóbicos expostos podem denunciar a conformação inadequada. A retirada de certas manoses pode contribuir para selecionar substratos destinados à ERAD."
+        },
+        {
+          "texto": "Na variante F508del da CFTR, a perda de fenilalanina compromete o dobramento. Grande parte da CFTR fica retida e é degradada. O canal que chega à membrana apical pode ter estabilidade e abertura reduzidas. Em imunoglobulinas, BiP retém o domínio CH1 não dobrado da cadeia pesada até a associação com a cadeia leve."
+        },
+        {
+          "prova": "No ciclo de calnexina, a volta ao ciclo depende de **recolocar glicose**. No ERAD, o destino final de substratos ubiquitinados fica no **proteassoma citosólico**."
+        },
+        {
+          "complemento": "CFTR ilustra a diferença entre fabricar uma cadeia e obter um canal funcional na superfície. Um defeito de dobramento pode diminuir a quantidade que completa a via secretora."
+        },
+        {
+          "complemento": "Na fibrose cística associada à variante ΔF508 (F508del), falta a fenilalanina da posição 508 da CFTR. Grande parte da proteína é retida pelo controle de qualidade do RE e segue para o proteassoma por ERAD. Com isso, menos canais chegam à membrana apical."
+        },
+        {
+          "diagrama": "l-folding-qualidade"
+        },
+        {
+          "modelo": "l-folding",
+          "etapa": 4
+        }
+      ]
+    },
+    {
+      "titulo": "Resposta ao estresse do RE",
+      "titulo_it": "Risposta UPR",
+      "blocos": [
+        {
+          "texto": "O acúmulo de proteínas mal dobradas ativa a **UPR** (*risposta alle proteine mal ripiegate*). Hipóxia, calor, perturbações no cálcio ou falta de glicose podem elevar a carga do RE. A resposta combina menor entrada de novas cadeias, expansão do RE, chaperonas e componentes de ERAD. BiP participa da regulação luminal de sensores, com diferenças entre os ramos."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Sensor",
+              "Transmissão do sinal"
+            ],
+            "linhas": [
+              [
+                "ATF6",
+                "Segue em COPII ao Golgi. Cortes liberam a porção N-terminal, que entra no núcleo e ativa genes com elementos de resposta ao estresse do RE."
+              ],
+              [
+                "IRE1",
+                "Dimeriza e se autofosforila. Sua atividade sobre RNA promove splicing não convencional de XBP1, levando à produção do fator XBP1s."
+              ],
+              [
+                "PERK",
+                "Dimeriza e se autofosforila. Fosforila eIF2α, reduz a tradução global e favorece a tradução de ATF4 por um mecanismo que envolve uORFs."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "Alguns RNAs podem usar entrada interna de ribossomos (IRES). No caso de ATF4, destaque as pequenas regiões codificantes a montante (uORFs). Se o estresse persiste, a via ATF4–CHOP pode favorecer apoptose intrínseca por alterações em reguladores como BIM e Bcl-2."
+        },
+        {
+          "prova": "Associe ATF6 a proteólise no Golgi, IRE1 a splicing de XBP1 e PERK a eIF2α."
+        },
+        {
+          "complemento": "ERAD resolve o destino de substratos individuais. A UPR ajusta a carga e a capacidade de processamento do RE inteiro e pode aumentar componentes de ERAD."
+        },
+        {
+          "complemento": "A redução temporária da iniciação da tradução pela via de PERK diminui a chegada de novas cadeias ao RE. Isso dá tempo para que chaperonas e sistemas de degradação processem a carga que já se acumulou."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A forma de uma proteína depende das interações da cadeia com ela mesma e com o ambiente.",
+    "A SRP encaminha cadeias ao translocon, que permite passagem ou inserção lateral.",
+    "Glicanos e chaperonas participam do controle de qualidade no lúmen.",
+    "ERAD descarta substratos e a UPR coordena a resposta ao estresse do RE."
+  ],
+  "vocabulario": [
+    [
+      "ripiegamento",
+      "dobramento ou enovelamento"
+    ],
+    [
+      "struttura primaria",
+      "estrutura primária"
+    ],
+    [
+      "foglietto beta",
+      "folha beta"
+    ],
+    [
+      "struttura quaternaria",
+      "estrutura quaternária"
+    ],
+    [
+      "chaperone molecolare",
+      "chaperona molecular"
+    ],
+    [
+      "chaperonina",
+      "chaperonina",
+      "Subgrupo de chaperonas que usa uma câmara."
+    ],
+    [
+      "catena nascente",
+      "cadeia nascente"
+    ],
+    [
+      "peptide segnale",
+      "peptídeo sinal"
+    ],
+    [
+      "traslocone",
+      "translocon"
+    ],
+    [
+      "lume",
+      "lúmen"
+    ],
+    [
+      "arresto del trasferimento",
+      "parada de transferência"
+    ],
+    [
+      "legame disolfuro",
+      "ligação dissulfeto"
+    ],
+    [
+      "glutatione",
+      "glutationa"
+    ],
+    [
+      "asparagina",
+      "asparagina",
+      "Na notação de aminoácidos, corresponde a N."
+    ],
+    [
+      "dolicolo fosfato",
+      "dolicol fosfato"
+    ],
+    [
+      "oligosaccariltransferasi",
+      "oligossacariltransferase"
+    ],
+    [
+      "calnessina",
+      "calnexina"
+    ],
+    [
+      "calreticulina",
+      "calreticulina"
+    ],
+    [
+      "ubiquitinazione",
+      "ubiquitinação"
+    ],
+    [
+      "proteasoma",
+      "proteassoma"
+    ],
+    [
+      "risposta alle proteine mal ripiegate",
+      "resposta a proteínas mal dobradas"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-folding-rer",
+      "titulo": "File:Endoplasmic reticulum - ribosomes.jpg",
+      "busca": "rough endoplasmic reticulum ribosomes membrane model Tiia Monto",
+      "legenda": "Modelo do Deutsches Museum. As esferas representam ribossomos associados ao retículo.",
+      "alt": "Fotografia de um modelo em que ribossomos aparecem como esferas sobre membranas do retículo.",
+      "secao": 3
+    },
+    {
+      "id": "l-folding-groel-groes",
+      "titulo": "File:GroES-GroEL top.png",
+      "busca": "Ragesoss Rasmol GroES GroEL top view chaperonin",
+      "legenda": "Vista superior do complexo bacteriano GroEL–GroES. GroES funciona como tampa da câmara de dobramento.",
+      "alt": "Representação molecular do complexo GroEL–GroES visto de cima, com subunidades dispostas em anel.",
+      "secao": 2
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-folding-q01",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Uma mutação impede a associação de duas cadeias que se dobram normalmente. Qual nível sofre a mudança direta?",
+      "q_it": "Una mutazione impedisce l’associazione di due catene che si ripiegano normalmente. Quale livello è direttamente compromesso?",
+      "opts": [
+        "Quaternário",
+        "Terciário",
+        "Secundário",
+        "Primário da cadeia não mutada",
+        "Secundário e primário da cadeia não mutada"
+      ],
+      "opts_it": [
+        "Quaternario",
+        "Terziario",
+        "Secondario",
+        "Primario della catena non mutata",
+        "Secondario e primario della catena non mutata"
+      ],
+      "ex": "O defeito observado é na montagem entre cadeias.",
+      "exp": [
+        "Cada cadeia conserva seu dobramento no enunciado.",
+        "Primária descreve sequência e secundária descreve motivos locais.",
+        "Terciária descreve uma cadeia inteira. Interações entre cadeias definem a quaternária."
+      ]
+    },
+    {
+      "id": "l-folding-q02",
+      "secao": 1,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Uma proteína recém-analisada tem arquitetura parecida com uma enzima conhecida. O que a semelhança permite concluir?",
+      "q_it": "Una proteina appena analizzata ha un’architettura simile a quella di un enzima noto. Che cosa consente di concludere la somiglianza?",
+      "opts": [
+        "É razoável testar uma hipótese funcional inspirada nessa enzima",
+        "Seu substrato já está identificado",
+        "As sequências são necessariamente idênticas",
+        "A atividade catalítica já foi medida",
+        "As duas proteínas têm obrigatoriamente a mesma localização"
+      ],
+      "opts_it": [
+        "È ragionevole verificare un’ipotesi funzionale ispirata a quell’enzima",
+        "Il substrato è già identificato",
+        "Le sequenze sono necessariamente identiche",
+        "L’attività catalitica è già stata misurata",
+        "Le due proteine hanno necessariamente la stessa localizzazione"
+      ],
+      "ex": "A comparação estrutural pode orientar experimentos.",
+      "exp": [
+        "Uma arquitetura pode ser compartilhada por sequências distintas.",
+        "O ensaio ainda precisa testar atividade e substrato.",
+        "A semelhança estrutural sozinha também não determina o destino celular."
+      ]
+    },
+    {
+      "id": "l-folding-q03",
+      "secao": 2,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Qual mecanismo caracteriza GroEL/GroES?",
+      "q_it": "Quale meccanismo caratterizza GroEL/GroES?",
+      "opts": [
+        "Oferecer uma câmara que abriga a cadeia em dobramento",
+        "Marcar a cadeia com ubiquitina",
+        "Formar pontes dissulfeto corrigindo pares de cisteínas",
+        "Conduzir a cadeia ao RE",
+        "Transferir glicano do dolicol"
+      ],
+      "opts_it": [
+        "Offrire una camera che ospita la catena durante il folding",
+        "Marcare la catena con ubiquitina",
+        "Formare ponti disolfuro correggendo gli abbinamenti fra cisteine",
+        "Condurre la catena al reticolo",
+        "Trasferire un glicano dal dolicolo"
+      ],
+      "ex": "GroEL/GroES é um sistema de chaperonina com câmara.",
+      "exp": [
+        "A câmara isola temporariamente o substrato de outras cadeias.",
+        "Ubiquitinação e rearranjo de dissulfetos requerem outros sistemas.",
+        "SRP atua no endereçamento ao RE e a oligossacariltransferase transfere o glicano."
+      ]
+    },
+    {
+      "id": "l-folding-q04",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Das afirmações sobre proteínas de choque térmico, qual é correta?",
+      "q_it": "Quale affermazione sulle proteine da shock termico è corretta?",
+      "opts": [
+        "Hsp70 e Hsp90 usam ATP, e pequenas Hsp podem ligar substratos sem hidrolisá-lo",
+        "Pequenas Hsp e Hsp90 são todas independentes de ATP",
+        "Hsp70 atua apenas quando a tradução termina",
+        "Hsp90 ocorre exclusivamente em células tumorais",
+        "Hsp90 é o canal do proteassoma"
+      ],
+      "opts_it": [
+        "Hsp70 e Hsp90 usano ATP, mentre le piccole Hsp possono legare substrati senza idrolizzarlo",
+        "Le piccole Hsp e Hsp90 sono tutte indipendenti dall’ATP",
+        "Hsp70 agisce soltanto a traduzione conclusa",
+        "Hsp90 è esclusiva delle cellule tumorali",
+        "Hsp90 costituisce il canale del proteasoma"
+      ],
+      "ex": "Famílias de Hsp usam mecanismos diferentes para estabilizar cadeias.",
+      "exp": [
+        "Hsp70 e Hsp90 utilizam ATP nos seus ciclos.",
+        "Algumas chaperonas podem atuar já durante o dobramento inicial.",
+        "Hsp90 também está em células sadias e tem função diferente da degradação proteassômica."
+      ]
+    },
+    {
+      "id": "l-folding-q05",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual alteração gera a proteína de fusão BCR::ABL1 estudada como cliente da Hsp90?",
+      "q_it": "Quale alterazione genera la proteina di fusione BCR::ABL1 studiata come cliente di Hsp90?",
+      "opts": [
+        "Translocação t(9;22)",
+        "Deleção F508del",
+        "Perda de um domínio CH1",
+        "Splicing de XBP1",
+        "Clivagem de ATF6 no Golgi"
+      ],
+      "opts_it": [
+        "Traslocazione t(9;22)",
+        "Delezione F508del",
+        "Perdita di un dominio CH1",
+        "Splicing di XBP1",
+        "Taglio di ATF6 nel Golgi"
+      ],
+      "ex": "A translocação aproxima os segmentos de BCR e ABL1 em um gene de fusão.",
+      "exp": [
+        "O cromossomo 22 alterado é chamado Filadélfia.",
+        "F508del altera CFTR e CH1 pertence às imunoglobulinas.",
+        "XBP1 e ATF6 são componentes da resposta ao estresse do RE."
+      ]
+    },
+    {
+      "id": "l-folding-q06",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual evento ocorre quando a SRP reconhece o sinal de uma cadeia nascente?",
+      "q_it": "Che cosa accade quando SRP riconosce il segnale di una catena nascente?",
+      "opts": [
+        "O complexo ribossomo-cadeia é encaminhado à membrana do RE",
+        "A cadeia entra primeiro no Golgi",
+        "O sinal já é ubiquitinado para ERAD",
+        "A SRP transfere glicano à asparagina",
+        "A cadeia só pode entrar no RE após terminar a tradução"
+      ],
+      "opts_it": [
+        "Il complesso ribosoma-catena viene indirizzato alla membrana del reticolo",
+        "La catena entra prima nel Golgi",
+        "Il segnale viene subito ubiquitinato per ERAD",
+        "SRP trasferisce un glicano all’asparagina",
+        "La catena può entrare nel reticolo solo a traduzione conclusa"
+      ],
+      "ex": "A SRP liga o sinal e favorece o encontro com seu receptor na membrana do RE.",
+      "exp": [
+        "A elongação pode desacelerar enquanto a SRP está ligada.",
+        "A cadeia é entregue ao translocon e a síntese continua.",
+        "Glicosilação, ERAD e passagem pelo Golgi são eventos distintos."
+      ]
+    },
+    {
+      "id": "l-folding-q07",
+      "secao": 3,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Em qual meio a formação de pontes dissulfeto entre cisteínas de proteínas da via secretora é favorecida?",
+      "q_it": "In quale ambiente è favorita la formazione di ponti disolfuro tra cisteine delle proteine secretorie?",
+      "opts": [
+        "Lúmen do RE",
+        "Citosol junto ao ribossomo",
+        "Nucleoplasma",
+        "Interior da subunidade ribossômica",
+        "Face citosólica do translocon"
+      ],
+      "opts_it": [
+        "Lume del reticolo",
+        "Citosol vicino al ribosoma",
+        "Nucleoplasma",
+        "Interno della subunità ribosomiale",
+        "Superficie citosolica del traslocone"
+      ],
+      "ex": "O lúmen do RE tem ambiente redox propício à formação das pontes.",
+      "exp": [
+        "Grupos tiol podem ser oxidados e formar uma ligação dissulfeto.",
+        "O citosol, inclusive a face citosólica do RE, é relativamente redutor.",
+        "O passo examinado acontece no lúmen, após a entrada da cadeia."
+      ]
+    },
+    {
+      "id": "l-folding-q08",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual molécula participa dos ciclos da SRP e do seu receptor na transferência ao translocon?",
+      "q_it": "Quale molecola interviene nei cicli di SRP e del suo recettore durante il trasferimento al traslocone?",
+      "opts": [
+        "GTP",
+        "ATP usado pela NSF",
+        "NADPH",
+        "Glutationa oxidada",
+        "Dolicol fosfato"
+      ],
+      "opts_it": [
+        "GTP",
+        "ATP usato da NSF",
+        "NADPH",
+        "Glutatione ossidato",
+        "Dolicolo fosfato"
+      ],
+      "ex": "A ligação e a hidrólise de GTP coordenam a transferência e o reciclo.",
+      "exp": [
+        "SRP e seu receptor respondem ao estado do nucleotídeo.",
+        "NSF usa ATP para desmontar complexos SNARE.",
+        "NADPH e glutationa atuam no equilíbrio redox. Dolicol serve de suporte ao glicano."
+      ]
+    },
+    {
+      "id": "l-folding-q09",
+      "secao": 5,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Após a entrada no RE de uma cadeia com sinal inicial clivável, surge um segmento de parada de transferência. Onde esse segmento costuma ficar?",
+      "q_it": "Dopo l’ingresso nel reticolo di una catena con segnale iniziale scindibile emerge un segmento di arresto del trasferimento. Dove si colloca in genere?",
+      "opts": [
+        "Na bicamada do RE",
+        "Livre no lúmen",
+        "Livre no citosol",
+        "Clivado junto com o sinal inicial",
+        "Dentro da subunidade ribossômica madura"
+      ],
+      "opts_it": [
+        "Nel doppio strato del reticolo",
+        "Libero nel lume",
+        "Libero nel citosol",
+        "Tagliato insieme al segnale iniziale",
+        "Nella subunità ribosomiale matura"
+      ],
+      "ex": "O segmento hidrofóbico se insere lateralmente na membrana.",
+      "exp": [
+        "A parada interrompe a passagem adicional da cadeia ao lúmen.",
+        "A abertura lateral permite que a hélice encontre os lipídios da bicamada.",
+        "O sinal inicial clivável e a hélice de parada são elementos distintos."
+      ]
+    },
+    {
+      "id": "l-folding-q10",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual sequência é compatível com o motivo de N-glicosilação?",
+      "q_it": "Quale sequenza è compatibile con il motivo di N-glicosilazione?",
+      "opts": [
+        "Asn–Ala–Thr",
+        "Asn–Pro–Thr",
+        "Ser–Ala–Thr",
+        "Asn–Ala–Gly",
+        "Gln–Ala–Ser"
+      ],
+      "opts_it": [
+        "Asn–Ala–Thr",
+        "Asn–Pro–Thr",
+        "Ser–Ala–Thr",
+        "Asn–Ala–Gly",
+        "Gln–Ala–Ser"
+      ],
+      "ex": "Asn–Ala–Thr satisfaz o motivo N–X–S/T.",
+      "exp": [
+        "O primeiro resíduo deve ser asparagina, o que exclui serina e glutamina nessa posição.",
+        "Prolina impede a formação do motivo na posição X.",
+        "O terceiro resíduo precisa ser serina ou treonina."
+      ]
+    },
+    {
+      "id": "l-folding-q11",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "No ensaio de PDI com insulina, o que explica o aumento de turbidez?",
+      "q_it": "Nel saggio della PDI con insulina, che cosa spiega l’aumento della torbidità?",
+      "opts": [
+        "A cadeia B precipita após redução das pontes que mantêm as cadeias unidas",
+        "A insulina é N-glicosilada no tubo",
+        "A insulina entra no lúmen do RE",
+        "A glicose é recolocada no glicano da insulina",
+        "A cadeia B é clivada por um proteassoma"
+      ],
+      "opts_it": [
+        "La catena B precipita dopo la riduzione dei ponti che uniscono le catene",
+        "L’insulina viene N-glicosilata nella provetta",
+        "L’insulina entra nel lume del reticolo",
+        "Il glucosio viene riaggiunto al glicano dell’insulina",
+        "La catena B viene tagliata da un proteasoma"
+      ],
+      "ex": "A perda das pontes permite separar as cadeias e a cadeia B precipita.",
+      "exp": [
+        "A PDI atua em ligações entre cisteínas.",
+        "A turbidez é acompanhada como leitura indireta da reação.",
+        "Glicosilação, translocação e proteólise proteassômica são mecanismos diferentes."
+      ]
+    },
+    {
+      "id": "l-folding-q12",
+      "secao": 8,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma glicoproteína sai da calnexina após perder a glicose terminal, mas mantém uma região hidrofóbica exposta. O que permite outra rodada de assistência?",
+      "q_it": "Una glicoproteina lascia la calnessina dopo la perdita del glucosio terminale, ma mantiene esposta una regione idrofobica. Che cosa permette un nuovo ciclo di assistenza?",
+      "opts": [
+        "Readicionar uma glicose ao glicano",
+        "Aumentar a acidez do lisossomo",
+        "Ativar a peptidase do sinal",
+        "Fosforilar eIF2α diretamente no substrato",
+        "Retirar a asparagina que recebe o glicano"
+      ],
+      "opts_it": [
+        "Riaggiungere un glucosio al glicano",
+        "Aumentare l’acidità del lisosoma",
+        "Attivare la peptidasi del segnale",
+        "Fosforilare eIF2α direttamente sul substrato",
+        "Eliminare l’asparagina che riceve il glicano"
+      ],
+      "ex": "A reglicosilação repõe a condição para o reconhecimento por calnexina ou calreticulina.",
+      "exp": [
+        "A perda da glicose libera o substrato.",
+        "A posição terminal pode receber glicose outra vez se o dobramento estiver incompleto.",
+        "Acidificação lisossômica, clivagem de sinais e PERK têm outras funções."
+      ]
+    },
+    {
+      "id": "l-folding-q13",
+      "secao": 8,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que evento explica a retenção de uma cadeia pesada de anticorpo que ainda não encontrou sua cadeia leve?",
+      "q_it": "Quale evento spiega la ritenzione di una catena pesante anticorpale che non ha ancora incontrato la catena leggera?",
+      "opts": [
+        "Ligação de BiP ao domínio CH1 não dobrado",
+        "Ligação de SRP à cadeia pesada já no Golgi",
+        "Ligação de calnexina a um sinal de exportação do núcleo",
+        "Clivagem de CH1 por ATF6",
+        "Fosforilação de eIF2α na cadeia pesada"
+      ],
+      "opts_it": [
+        "Legame di BiP al dominio CH1 non ripiegato",
+        "Legame di SRP alla catena pesante già nel Golgi",
+        "Legame della calnessina a un segnale di esportazione nucleare",
+        "Taglio di CH1 da parte di ATF6",
+        "Fosforilazione di eIF2α sulla catena pesante"
+      ],
+      "ex": "BiP retém a cadeia pesada enquanto CH1 não está montado com a cadeia leve.",
+      "exp": [
+        "A montagem da imunoglobulina ocorre no lúmen do RE.",
+        "BiP reconhece o domínio ainda não dobrado.",
+        "SRP participa da entrada no RE e ATF6 e PERK atuam na resposta de estresse."
+      ]
+    },
+    {
+      "id": "l-folding-q14",
+      "secao": 8,
+      "nivel": "cri-cri",
+      "tipo": "mc",
+      "q": "Qual mecanismo diminui a quantidade de CFTR F508del que chega à superfície epitelial?",
+      "q_it": "Quale meccanismo riduce la quantità di CFTR F508del che raggiunge la superficie epiteliale?",
+      "opts": [
+        "Retenção e degradação de grande parte da CFTR pela ERAD",
+        "Exportação preferencial para a mitocôndria via translocadores",
+        "Clivagem do canal por ATF6 no Golgi",
+        "Ausência completa de tradução da CFTR",
+        "Conversão da CFTR em proteína solúvel pela PDI"
+      ],
+      "opts_it": [
+        "Ritenzione e degradazione di gran parte di CFTR tramite ERAD",
+        "Esportazione preferenziale verso il mitocondrio tramite traslocatori",
+        "Taglio del canale da parte di ATF6 nel Golgi",
+        "Completa assenza di traduzione di CFTR",
+        "Conversione di CFTR in proteina solubile da parte della PDI"
+      ],
+      "ex": "A deleção dificulta o dobramento e grande parte do canal é eliminada antes da superfície.",
+      "exp": [
+        "A variante é traduzida e o controle de qualidade reconhece o defeito.",
+        "A ERAD destina substratos retidos ao proteassoma.",
+        "ATF6 e PDI não convertem o canal nem redirecionam a proteína à mitocôndria."
+      ]
+    },
+    {
+      "id": "l-folding-q15",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual sensor provoca splicing não convencional de XBP1 durante a UPR?",
+      "q_it": "Quale sensore induce lo splicing non convenzionale di XBP1 durante la UPR?",
+      "opts": [
+        "IRE1",
+        "PERK",
+        "ATF6",
+        "PDI",
+        "Calnexina"
+      ],
+      "opts_it": [
+        "IRE1",
+        "PERK",
+        "ATF6",
+        "PDI",
+        "Calnessina"
+      ],
+      "ex": "A forma ativada de IRE1 tem atividade endoribonuclease.",
+      "exp": [
+        "IRE1 ativa o processamento de RNA que permite produzir XBP1s.",
+        "PERK atua sobre eIF2α e ATF6 sofre proteólise no Golgi.",
+        "PDI rearranja dissulfetos e calnexina auxilia glicoproteínas."
+      ]
+    },
+    {
+      "id": "l-folding-q16",
+      "secao": 9,
+      "nivel": "cri-cri",
+      "tipo": "mc",
+      "q": "Em estresse do RE, a tradução global cai, mas a de ATF4 pode subir. Qual combinação explica isso?",
+      "q_it": "Durante lo stress del reticolo la traduzione globale cala, ma quella di ATF4 può aumentare. Quale combinazione spiega il fenomeno?",
+      "opts": [
+        "PERK, eIF2α fosforilado e uORFs",
+        "IRE1, clivagem de ATF4 e dolicol",
+        "ATF6, XBP1 e proteassoma",
+        "Calreticulina, GTP e peptidase do sinal",
+        "PDI, eIF2α e pontes dissulfeto"
+      ],
+      "opts_it": [
+        "PERK, eIF2α fosforilato e uORF",
+        "IRE1, taglio di ATF4 e dolicolo",
+        "ATF6, XBP1 e proteasoma",
+        "Calreticulina, GTP e peptidasi del segnale",
+        "PDI, eIF2α e ponti disolfuro"
+      ],
+      "ex": "As uORFs do RNA de ATF4 mudam o efeito da menor disponibilidade do fator de iniciação.",
+      "exp": [
+        "PERK fosforila eIF2α e a taxa global de iniciação diminui.",
+        "Nesse contexto, as uORFs favorecem a tradução da região de ATF4.",
+        "IRE1 processa XBP1. ATF6, calreticulina e PDI exercem papéis diferentes."
+      ]
+    },
+    {
+      "id": "l-folding-q17",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual enzima remove um peptídeo sinal clivável na entrada no RE?",
+      "q_it": "Quale enzima rimuove un peptide segnale scindibile all’ingresso nel reticolo?",
+      "acc": [
+        "peptidase do sinal",
+        "peptidase de sinal"
+      ],
+      "acc_it": [
+        "peptidasi del segnale"
+      ],
+      "ex": "O corte é realizado pela peptidase do sinal.",
+      "exp": [
+        "A SRP reconhece o trecho inicial hidrofóbico.",
+        "O translocon conduz a cadeia através da membrana.",
+        "Um sinal clivável é removido por peptidase."
+      ]
+    },
+    {
+      "id": "l-folding-q18",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual lipídio de membrana sustenta a montagem do precursor da N-glicosilação?",
+      "q_it": "Quale lipide di membrana sostiene l’assemblaggio del precursore della N-glicosilazione?",
+      "acc": [
+        "dolicol fosfato",
+        "fosfato de dolicol"
+      ],
+      "acc_it": [
+        "dolicolo fosfato"
+      ],
+      "ex": "O precursor é construído sobre dolicol fosfato.",
+      "exp": [
+        "Os primeiros açúcares são reunidos na face citosólica.",
+        "O intermediário muda de face antes de ficar completo.",
+        "A transferência ao polipeptídeo acontece no lúmen."
+      ]
+    },
+    {
+      "id": "l-folding-q19",
+      "secao": 8,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Em qual complexo citosólico termina a degradação de substratos ubiquitinados da ERAD?",
+      "q_it": "In quale complesso citosolico termina la degradazione dei substrati ubiquitinati della ERAD?",
+      "acc": [
+        "proteassoma"
+      ],
+      "acc_it": [
+        "proteasoma"
+      ],
+      "ex": "O proteassoma degrada a cadeia encaminhada pela ERAD.",
+      "exp": [
+        "O substrato defeituoso é retirado do RE.",
+        "A ubiquitinação contribui para o encaminhamento ao complexo de degradação.",
+        "A proteólise ocorre no lado citosólico."
+      ]
+    },
+    {
+      "id": "l-folding-q20",
+      "secao": 9,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Qual sensor da UPR segue ao Golgi para sofrer cortes proteolíticos?",
+      "q_it": "Quale sensore della UPR raggiunge il Golgi per subire tagli proteolitici?",
+      "acc": [
+        "ATF6"
+      ],
+      "acc_it": [
+        "ATF6"
+      ],
+      "ex": "ATF6 é ativado por processamento proteolítico no Golgi.",
+      "exp": [
+        "O estresse promove seu transporte em COPII.",
+        "O corte libera uma porção N-terminal.",
+        "Essa porção atua como fator de transcrição no núcleo."
+      ]
+    },
+    {
+      "id": "l-folding-q21",
+      "secao": 4,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a entrada de uma proteína solúvel no RE cujo sinal inicial pode ser clivado.",
+      "q_it": "Ordina l’ingresso nel reticolo di una proteina solubile con segnale iniziale scindibile.",
+      "opts": [
+        "Exposição do sinal",
+        "Ligação da SRP",
+        "Encaminhamento ao receptor e ao translocon",
+        "Elongação com entrada no lúmen",
+        "Remoção do sinal pela peptidase"
+      ],
+      "opts_it": [
+        "Esposizione del segnale",
+        "Legame di SRP",
+        "Indirizzamento al recettore e al traslocone",
+        "Allungamento con ingresso nel lume",
+        "Rimozione del segnale da parte della peptidasi"
+      ],
+      "ex": "A sequência coordena reconhecimento, translocação e corte.",
+      "exp": [
+        "A SRP lê o sinal quando ele emerge do ribossomo.",
+        "O complexo chega à membrana e a cadeia começa a entrar.",
+        "A peptidase remove o sinal clivável depois de ele cumprir a função."
+      ]
+    },
+    {
+      "id": "l-folding-q22",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a formação e a transferência do precursor do glicano N-ligado no RE.",
+      "q_it": "Ordina la formazione e il trasferimento del precursore del glicano N-legato nel reticolo.",
+      "opts": [
+        "Montagem inicial sobre dolicol fosfato",
+        "Inversão do intermediário para a face luminal",
+        "Adição dos açúcares finais ao precursor",
+        "Transferência em bloco à asparagina"
+      ],
+      "opts_it": [
+        "Assemblaggio iniziale su dolicolo fosfato",
+        "Ribaltamento dell’intermedio sul lato luminale",
+        "Aggiunta degli ultimi zuccheri al precursore",
+        "Trasferimento in blocco all’asparagina"
+      ],
+      "ex": "A montagem começa na face citosólica e termina na luminal.",
+      "exp": [
+        "Uma flipase promove a translocação do intermediário lipídico.",
+        "Enzimas luminais completam o precursor.",
+        "A oligossacariltransferase transfere o conjunto à asparagina."
+      ]
+    },
+    {
+      "id": "l-folding-q23",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Na deficiência de alfa-1-antitripsina causada pela variante Z, qual par de alterações liga o defeito de dobramento a manifestações em dois órgãos?",
+      "q_it": "Nel deficit di alfa-1-antitripsina dovuto alla variante Z, quale coppia di alterazioni collega il difetto di ripiegamento alle manifestazioni in due organi?",
+      "opts": [
+        "Polímeros no RE hepático e menor proteção contra elastase no pulmão",
+        "Polímeros no citosol hepático e excesso de inibição da elastase no pulmão",
+        "Polímeros no núcleo hepático e menor produção pulmonar de elastase",
+        "Secreção aumentada pelos hepatócitos e maior proteção pulmonar",
+        "Degradação de receptores no Golgi e retenção de elastase em grânulos"
+      ],
+      "opts_it": [
+        "Polimeri nel reticolo epatico e minore protezione contro l’elastasi nel polmone",
+        "Polimeri nel citosol epatico ed eccessiva inibizione dell’elastasi nel polmone",
+        "Polimeri nel nucleo epatico e minore produzione polmonare di elastasi",
+        "Aumento della secrezione epatica e maggiore protezione polmonare",
+        "Degradazione dei recettori nel Golgi e ritenzione dell’elastasi nei granuli"
+      ],
+      "correta": 0,
+      "ex": "O fígado sofre com o acúmulo da proteína e o pulmão perde parte da proteção oferecida por ela.",
+      "exp": [
+        "A variante Z favorece a associação em polímeros no RE.",
+        "A retenção diminui a quantidade de alfa-1-antitripsina secretada.",
+        "Com menos inibidor circulante, diminui a proteção contra a elastase dos neutrófilos."
+      ]
+    },
+    {
+      "id": "l-folding-q24",
+      "secao": 6,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Dois segmentos de uma proteína transmembrana contêm N–A–T. Um fica no lúmen do RE e o outro no citosol. Qual deles pode receber o glicano N-ligado diretamente da oligossacariltransferase?",
+      "q_it": "Due segmenti di una proteina transmembrana contengono N–A–T. Uno si trova nel lume del reticolo e l’altro nel citosol. Quale può ricevere il glicano N-legato direttamente dall’oligosaccariltransferasi?",
+      "opts": [
+        "Somente o segmento luminal",
+        "Somente o segmento citosólico",
+        "Ambos, pois o motivo tem alanina",
+        "Nenhum, pois o terceiro resíduo precisaria ser serina",
+        "Nenhum, pois o motivo precisaria conter prolina"
+      ],
+      "opts_it": [
+        "Solo il segmento luminale",
+        "Solo il segmento citosolico",
+        "Entrambi, perché il motivo contiene alanina",
+        "Nessuno, perché il terzo residuo dovrebbe essere serina",
+        "Nessuno, perché il motivo dovrebbe contenere prolina"
+      ],
+      "correta": 0,
+      "ex": "A topologia restringe o acesso do motivo à enzima que transfere o glicano.",
+      "exp": [
+        "N–A–T satisfaz a regra de sequência.",
+        "A transferência ocorre do lado luminal do RE.",
+        "A cópia citosólica do motivo fica fora do alcance do sítio catalítico."
+      ]
+    },
+    {
+      "id": "l-folding-q25",
+      "secao": 7,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "A proinsulina formou suas pontes dissulfeto no RE. Nos grânulos, o peptídeo C foi removido em condições que preservam essas pontes. Como ficam as cadeias da insulina?",
+      "q_it": "La proinsulina ha formato i suoi ponti disolfuro nel reticolo. Nei granuli il peptide C è stato rimosso in condizioni che preservano questi ponti. Come rimangono le catene dell’insulina?",
+      "opts": [
+        "A e B unidas por pontes dissulfeto",
+        "A e B unidas pelo peptídeo C",
+        "A e B unidas por uma ligação peptídica direta",
+        "A e B separadas pela perda de todas as cisteínas",
+        "Somente a cadeia A permanece no grânulo"
+      ],
+      "opts_it": [
+        "A e B unite da ponti disolfuro",
+        "A e B unite dal peptide C",
+        "A e B unite da un legame peptidico diretto",
+        "A e B separate per la perdita di tutte le cisteine",
+        "Solo la catena A rimane nel granulo"
+      ],
+      "correta": 0,
+      "ex": "As pontes entre as futuras cadeias A e B são formadas antes da clivagem.",
+      "exp": [
+        "A proinsulina é inicialmente uma cadeia contínua.",
+        "A remoção do peptídeo C interrompe essa continuidade.",
+        "As pontes dissulfeto entre A e B mantêm as duas cadeias unidas."
+      ]
+    },
+    {
+      "id": "l-folding-q26",
+      "secao": 8,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Em células que sintetizam CFTR ΔF508, um bloqueio breve do proteassoma aumenta a fração imatura e ubiquitinada do canal. Que mecanismo explica melhor esse resultado?",
+      "q_it": "In cellule che sintetizzano CFTR ΔF508, un breve blocco del proteasoma aumenta la frazione immatura e ubiquitinata del canale. Quale meccanismo spiega meglio il risultato?",
+      "opts": [
+        "Interrupção da etapa degradativa do ERAD",
+        "Ativação da entrega a lisossomos pelo receptor de M6P",
+        "Aumento da fusão de vesículas com a membrana apical",
+        "Clivagem mais rápida do peptídeo sinal",
+        "Restauração da fenilalanina perdida durante a tradução"
+      ],
+      "opts_it": [
+        "Interruzione della fase degradativa dell’ERAD",
+        "Attivazione del trasporto ai lisosomi tramite il recettore del M6P",
+        "Aumento della fusione delle vescicole con la membrana apicale",
+        "Scissione più rapida del peptide segnale",
+        "Ripristino della fenilalanina persa durante la traduzione"
+      ],
+      "correta": 0,
+      "ex": "Bloquear a degradação permite que o substrato marcado se acumule.",
+      "exp": [
+        "A deleção prejudica a maturação da CFTR no RE.",
+        "A ubiquitina encaminha a proteína para degradação proteassômica no ERAD.",
+        "Impedir a proteólise pode elevar a fração imatura sem demonstrar recuperação do canal na superfície."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "O que descreve a estrutura primária?",
+      "verso": "A ordem dos resíduos na cadeia.",
+      "it": "struttura primaria"
+    },
+    {
+      "frente": "Qual nível descreve a associação entre duas cadeias?",
+      "verso": "Estrutura quaternária.",
+      "it": "struttura quaternaria"
+    },
+    {
+      "frente": "O que uma previsão estrutural oferece sobre a função?",
+      "verso": "Hipóteses que podem ser testadas experimentalmente.",
+      "it": "predizione"
+    },
+    {
+      "frente": "Que estruturas formam a câmara de dobramento do exemplo bacteriano?",
+      "verso": "GroEL e GroES.",
+      "it": "chaperonina"
+    },
+    {
+      "frente": "Por que chaperonas recobrem regiões hidrofóbicas emergentes?",
+      "verso": "Para reduzir agregação ou contatos prematuros.",
+      "it": "chaperone molecolare"
+    },
+    {
+      "frente": "O que a SRP reconhece?",
+      "verso": "Um sinal hidrofóbico exposto pela cadeia nascente.",
+      "it": "particella di riconoscimento del segnale"
+    },
+    {
+      "frente": "Que nucleotídeo coordena SRP e receptor?",
+      "verso": "GTP.",
+      "it": "idrolisi del GTP"
+    },
+    {
+      "frente": "Qual face da membrana do RE recebe o ribossomo?",
+      "verso": "A citosólica.",
+      "it": "versante citosolico"
+    },
+    {
+      "frente": "Qual o efeito de um sinal de parada de transferência?",
+      "verso": "Interrompe a passagem e favorece a inserção lateral da hélice.",
+      "it": "arresto del trasferimento"
+    },
+    {
+      "frente": "Em que resíduo o RE instala o glicano N-ligado?",
+      "verso": "Na asparagina de um motivo N–X–S/T, com X diferente de prolina.",
+      "it": "asparagina"
+    },
+    {
+      "frente": "Qual enzima rearranja pontes dissulfeto?",
+      "verso": "A PDI.",
+      "it": "isomerasi disolfuro"
+    },
+    {
+      "frente": "Que marca permite o contato do substrato com calnexina?",
+      "verso": "Uma glicose terminal no glicano N-ligado.",
+      "it": "calnessina"
+    },
+    {
+      "frente": "Que destino tem um substrato de ERAD?",
+      "verso": "Extração ao citosol, ubiquitinação e degradação proteassômica.",
+      "it": "proteasoma"
+    },
+    {
+      "frente": "Como IRE1 produz um sinal transcricional?",
+      "verso": "Processa o RNA de XBP1 para gerar XBP1s.",
+      "it": "splicing non convenzionale"
+    },
+    {
+      "frente": "Qual é o substrato de PERK no controle da tradução?",
+      "verso": "eIF2α.",
+      "it": "fattore di inizio della traduzione"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+referencia/*
+logs/
+*.tsbuildinfo
+
+# Material de apoio do professor (fica só neste computador)
+roteiro/
+PLANO*.md
+RELATORIO*.md
+listas/*
+!listas/cronograma.html
+!listas/cronograma.pdf
+scripts/gerar-roteiro.mjs
+scripts/gerar-lista.mjs
+abrir-app.sh
+scripts/verificar-roteiro.mjs
+LEIAME-PROFESSOR.md

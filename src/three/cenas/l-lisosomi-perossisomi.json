@@ -1,0 +1,143 @@
+{
+  "id": "l-lisosomi-perossisomi",
+  "titulo": "Cargas do lisossomo e comparação com a via oxidativa",
+  "titulo_it": "Carichi del lisosoma e confronto ossidativo",
+  "secao": 1,
+  "percursos": {
+    "digest": {
+      "it": "Vie verso il lisosoma",
+      "pt": "Vias para o lisossomo",
+      "etapas": [
+        {
+          "id": "endo",
+          "destaque": [
+            "endo",
+            "lyso"
+          ],
+          "it": "Un carico esterno viene racchiuso in un compartimento endocitico.",
+          "pt": "Uma carga externa passa a um compartimento endocítico."
+        },
+        {
+          "id": "phago",
+          "destaque": [
+            "phago",
+            "lyso"
+          ],
+          "it": "La membrana avvolge una grande particella, qui un batterio.",
+          "pt": "A membrana engloba uma partícula grande, aqui representada por uma bactéria."
+        },
+        {
+          "id": "macro",
+          "destaque": [
+            "macro",
+            "lyso"
+          ],
+          "it": "Il prelievo include fluido e materiale trascinato con esso.",
+          "pt": "A captação inclui fluido e material levado junto dele."
+        },
+        {
+          "id": "autophagy",
+          "destaque": [
+            "auto",
+            "lyso"
+          ],
+          "it": "Una doppia membrana isola un carico citoplasmatico e forma l’autofagosoma.",
+          "pt": "Uma dupla membrana isola uma carga do citoplasma e forma o autofagossomo."
+        },
+        {
+          "id": "fusion",
+          "destaque": [
+            "auto",
+            "lyso",
+            "hydro"
+          ],
+          "it": "La fusione consegna il carico al compartimento con idrolasi acide, dove viene digerito.",
+          "pt": "A fusão entrega a carga ao compartimento com hidrolases ácidas, onde ela é digerida."
+        }
+      ]
+    },
+    "compare": {
+      "it": "Confronta con il perossisoma",
+      "pt": "Comparar com o peroxissomo",
+      "etapas": [
+        {
+          "id": "oxid",
+          "destaque": [
+            "perox",
+            "cat",
+            "lyso",
+            "hydro"
+          ],
+          "it": "A sinistra, il perossisoma svolge reazioni ossidative con H₂O₂ e catalasi. A destra, il lisosoma usa idrolasi nel lume acido.",
+          "pt": "À esquerda, o peroxissomo realiza reações oxidativas com H₂O₂ e catalase. À direita, o lisossomo usa hidrolases no lúmen ácido."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "lyso": {
+      "id": "lyso",
+      "secao": 0,
+      "it": "Una sola membrana separa il contenuto digestivo dal citosol.",
+      "pt": "Uma membrana simples separa o conteúdo digestivo do citosol.",
+      "nome": "Membrana do lisossomo",
+      "nome_it": "Membrana del lisosoma"
+    },
+    "hydro": {
+      "id": "hydro",
+      "secao": 0,
+      "it": "L’acidità favorisce la degradazione enzimatica delle macromolecole.",
+      "pt": "A acidez favorece a degradação enzimática de macromoléculas.",
+      "nome": "Hidrolases e lúmen ácido",
+      "nome_it": "Idrolasi e lume acido"
+    },
+    "endo": {
+      "id": "endo",
+      "secao": 1,
+      "it": "L’endocitosi trasferisce materiale dall’esterno a un compartimento interno.",
+      "pt": "A endocitose transfere material externo para um compartimento interno.",
+      "nome": "Carga extracelular",
+      "nome_it": "Carico extracellulare"
+    },
+    "phago": {
+      "id": "phago",
+      "secao": 1,
+      "it": "Durante la fagocitosi la membrana circonda la particella.",
+      "pt": "Durante a fagocitose, a membrana envolve a partícula.",
+      "nome": "Bactéria",
+      "nome_it": "Batterio"
+    },
+    "macro": {
+      "id": "macro",
+      "secao": 1,
+      "it": "La macropinocitosi preleva fluido con bassa selettività.",
+      "pt": "A macropinocitose capta fluido com baixa seletividade.",
+      "nome": "Fluido extracelular",
+      "nome_it": "Fluido extracellulare"
+    },
+    "auto": {
+      "id": "auto",
+      "secao": 1,
+      "it": "Due membrane avvolgono materiale già presente nel citoplasma.",
+      "pt": "Duas membranas envolvem material que já estava no citoplasma.",
+      "nome": "Autofagossomo",
+      "nome_it": "Autofagosoma"
+    },
+    "perox": {
+      "id": "perox",
+      "secao": 2,
+      "it": "Una membrana separa il compartimento ossidativo dal citosol.",
+      "pt": "Uma membrana separa esse compartimento oxidativo do citosol.",
+      "nome": "Peroxissomo",
+      "nome_it": "Perossisoma"
+    },
+    "cat": {
+      "id": "cat",
+      "secao": 2,
+      "it": "La catalasi utilizza perossido generato da altri enzimi perossisomiali.",
+      "pt": "Oxidases geram peróxido de hidrogênio. A catalase pode decompô-lo ou usá-lo para oxidar outro substrato.",
+      "nome": "Catalase e H₂O₂",
+      "nome_it": "Catalasi e H₂O₂"
+    }
+  }
+}

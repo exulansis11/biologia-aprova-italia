@@ -1,0 +1,170 @@
+{
+  "id": "l-compartimenti",
+  "titulo": "O destino de uma proteína",
+  "secao": 2,
+  "percursos": {
+    "rotas": {
+      "pt": "Mapa de endereçamento",
+      "etapas": [
+        {
+          "id": "origem",
+          "destaque": [
+            "ribossomo",
+            "carga"
+          ],
+          "pt": "A cadeia começa no ribossomo. Sem um sinal de endereçamento, a proteína tende a ficar no citosol."
+        },
+        {
+          "id": "nuclear",
+          "destaque": [
+            "nucleo",
+            "poro",
+            "carga"
+          ],
+          "pt": "Um sinal de localização, que pode ser interno, orienta a passagem pelo poro nuclear."
+        },
+        {
+          "id": "mitocondrial",
+          "destaque": [
+            "mito",
+            "carga"
+          ],
+          "pt": "A carga mitocondrial típica tem uma presequência com resíduos básicos e hidrofóbicos."
+        },
+        {
+          "id": "peroxissomal",
+          "destaque": [
+            "peroxi",
+            "carga"
+          ],
+          "pt": "Um tripeptídeo na ponta C direciona muitas cargas solúveis ao peroxissomo."
+        },
+        {
+          "id": "entrada",
+          "destaque": [
+            "ribossomo",
+            "re",
+            "carga"
+          ],
+          "pt": "O sinal inicial hidrofóbico leva a cadeia em síntese ao RE."
+        },
+        {
+          "id": "golgi",
+          "destaque": [
+            "re",
+            "golgi",
+            "carga"
+          ],
+          "pt": "Uma vesícula conserva a orientação da carga e entrega o conteúdo ao Golgi."
+        },
+        {
+          "id": "membrana",
+          "destaque": [
+            "golgi",
+            "superficie",
+            "carga"
+          ],
+          "pt": "Uma carga com segmento transmembrana preserva sua âncora durante o tráfego e pode integrar a membrana plasmática por fusão."
+        },
+        {
+          "id": "secrecao",
+          "destaque": [
+            "golgi",
+            "superficie",
+            "exterior",
+            "carga"
+          ],
+          "pt": "Após a entrada no RE e a passagem pelo Golgi, uma carga solúvel da rota constitutiva pode ser liberada no exterior."
+        },
+        {
+          "id": "digestivo",
+          "destaque": [
+            "golgi",
+            "lisossomo",
+            "carga"
+          ],
+          "pt": "O Golgi pode selecionar hidrolases marcadas com manose-6-fosfato para a rota endossomo → lisossomo, detalhada na lição de exocitose e endocitose."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "ribossomo": {
+      "id": "ribossomo",
+      "secao": 2,
+      "nome": "Ribossomo",
+      "nome_it": "ribosoma",
+      "pt": "A tradução começa no citosol para a maioria das proteínas."
+    },
+    "carga": {
+      "id": "carga",
+      "secao": 2,
+      "nome": "Cadeia proteica",
+      "nome_it": "catena polipeptidica",
+      "pt": "O losango representa a carga. A rota depende da informação que a cadeia apresenta."
+    },
+    "nucleo": {
+      "id": "nucleo",
+      "secao": 2,
+      "nome": "Núcleo",
+      "nome_it": "nucleo",
+      "pt": "Um sinal de localização pode ser interno e guiar a carga ao poro."
+    },
+    "poro": {
+      "id": "poro",
+      "secao": 2,
+      "nome": "Poro nuclear",
+      "nome_it": "poro nucleare",
+      "pt": "O complexo do poro seleciona macromoléculas que passam entre citosol e núcleo."
+    },
+    "mito": {
+      "id": "mito",
+      "secao": 2,
+      "nome": "Mitocôndria",
+      "nome_it": "mitocondrio",
+      "pt": "Uma presequência típica combina resíduos básicos e hidrofóbicos. A importação geralmente ocorre depois da tradução."
+    },
+    "peroxi": {
+      "id": "peroxi",
+      "secao": 2,
+      "nome": "Peroxissomo",
+      "nome_it": "perossisoma",
+      "pt": "Muitas proteínas da matriz peroxissômica exibem um tripeptídeo na ponta C."
+    },
+    "re": {
+      "id": "re",
+      "secao": 2,
+      "nome": "Retículo endoplasmático",
+      "nome_it": "reticolo endoplasmatico",
+      "pt": "O sinal inicial com trecho hidrofóbico encaminha muitas cadeias durante a tradução."
+    },
+    "golgi": {
+      "id": "golgi",
+      "secao": 2,
+      "nome": "Golgi",
+      "nome_it": "apparato di Golgi",
+      "pt": "A carga luminal chega por transporte vesicular. Sinais que atuam depois do RE ajudam a definir o próximo destino."
+    },
+    "superficie": {
+      "id": "superficie",
+      "secao": 1,
+      "nome": "Membrana plasmática",
+      "nome_it": "membrana plasmatica",
+      "pt": "A fusão instala uma proteína integral na superfície com a mesma orientação."
+    },
+    "exterior": {
+      "id": "exterior",
+      "secao": 1,
+      "nome": "Carga secretada",
+      "nome_it": "carico secreto",
+      "pt": "A fusão abre o lúmen do transportador para o meio extracelular."
+    },
+    "lisossomo": {
+      "id": "lisossomo",
+      "secao": 0,
+      "nome": "Via lisossômica",
+      "nome_it": "via lisosomiale",
+      "pt": "O Golgi envia cargas ao sistema endossômico, de onde podem seguir ao lisossomo."
+    }
+  }
+}

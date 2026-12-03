@@ -1,0 +1,170 @@
+{
+  "id": "l-traffico-golgi",
+  "titulo": "Vesículas de ida e volta",
+  "secao": 1,
+  "percursos": {
+    "troca": {
+      "pt": "Ida, progressão e recuperação",
+      "etapas": [
+        {
+          "id": "brotamento",
+          "destaque": [
+            "re",
+            "copii",
+            "carga"
+          ],
+          "pt": "Na saída do RE, COPII se reúne no lado citosólico e ajuda a selecionar carga e curvar a membrana."
+        },
+        {
+          "id": "ida",
+          "destaque": [
+            "microtubulo",
+            "carga",
+            "cis"
+          ],
+          "pt": "Após o desprendimento, a vesícula perde a maior parte da capa e se desloca até a região cis."
+        },
+        {
+          "id": "fusao",
+          "destaque": [
+            "cis",
+            "snare",
+            "carga"
+          ],
+          "pt": "O reconhecimento antecede a fusão. SNAREs ligadas às duas membranas favorecem a entrega na entrada do Golgi."
+        },
+        {
+          "id": "progressao",
+          "destaque": [
+            "cis",
+            "medial",
+            "trans",
+            "carga"
+          ],
+          "pt": "A carga avança pelas regiões cis, medial e trans, onde encontra enzimas diferentes."
+        },
+        {
+          "id": "triagem",
+          "destaque": [
+            "trans",
+            "clatrina",
+            "carga"
+          ],
+          "pt": "Um transportador associado a clatrina ilustra a saída da rede trans para a via endossômica."
+        },
+        {
+          "id": "recuperacao",
+          "destaque": [
+            "cis",
+            "copi",
+            "carga"
+          ],
+          "pt": "COPI pode brotar com residentes do RE selecionados para retorno, como cargas solúveis portadoras de KDEL."
+        },
+        {
+          "id": "retorno",
+          "destaque": [
+            "re",
+            "microtubulo",
+            "carga"
+          ],
+          "pt": "A carga retrógrada volta ao retículo a partir da entrada do Golgi."
+        },
+        {
+          "id": "caveola",
+          "destaque": [
+            "superficie",
+            "caveolina"
+          ],
+          "pt": "A caveolina fica na superfície plasmática. A etapa compara o local de origem dessa via com as rotas anteriores."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "re": {
+      "id": "re",
+      "secao": 5,
+      "nome": "Retículo endoplasmático",
+      "nome_it": "reticolo endoplasmatico",
+      "pt": "O RE prepara proteínas e lipídios e tem sítios de saída para o tráfego anterógrado."
+    },
+    "cis": {
+      "id": "cis",
+      "secao": 0,
+      "nome": "Face cis",
+      "nome_it": "faccia cis",
+      "pt": "É o lado voltado ao RE, junto à entrada da pilha."
+    },
+    "medial": {
+      "id": "medial",
+      "secao": 0,
+      "nome": "Cisternas mediais",
+      "nome_it": "cisterne mediali",
+      "pt": "A carga entra em contato com conjuntos diferentes de enzimas ao atravessar as cisternas."
+    },
+    "trans": {
+      "id": "trans",
+      "secao": 0,
+      "nome": "Face trans e TGN",
+      "nome_it": "faccia trans e TGN",
+      "pt": "A rede trans seleciona as rotas que partem do Golgi."
+    },
+    "carga": {
+      "id": "carga",
+      "secao": 2,
+      "nome": "Carga vesicular",
+      "nome_it": "carico vescicolare",
+      "pt": "A carga permanece protegida pela membrana durante o deslocamento."
+    },
+    "copii": {
+      "id": "copii",
+      "secao": 7,
+      "nome": "COPII",
+      "nome_it": "rivestimento COPII",
+      "pt": "Sar1-GTP inicia a montagem da capa que promove a saída do RE."
+    },
+    "copi": {
+      "id": "copi",
+      "secao": 7,
+      "nome": "COPI",
+      "nome_it": "rivestimento COPI",
+      "pt": "ARF1 ativa recruta o coatômero, que participa do caminho de recuperação."
+    },
+    "clatrina": {
+      "id": "clatrina",
+      "secao": 1,
+      "nome": "Clatrina",
+      "nome_it": "clatrina",
+      "pt": "Participa da formação de transportadores em rotas como a do TGN a endossomos."
+    },
+    "caveolina": {
+      "id": "caveolina",
+      "secao": 1,
+      "nome": "Caveolina",
+      "nome_it": "caveolina",
+      "pt": "É um componente de caveolas da superfície plasmática, distinto das capas COP do eixo RE–Golgi."
+    },
+    "microtubulo": {
+      "id": "microtubulo",
+      "secao": 1,
+      "nome": "Microtúbulo",
+      "nome_it": "microtubulo",
+      "pt": "Motores usam filamentos do citoesqueleto para o deslocamento dirigido."
+    },
+    "snare": {
+      "id": "snare",
+      "secao": 2,
+      "nome": "SNAREs",
+      "nome_it": "proteine SNARE",
+      "pt": "Depois da atracação, as parceiras da vesícula e do alvo aproximam as membranas para a fusão."
+    },
+    "superficie": {
+      "id": "superficie",
+      "secao": 1,
+      "nome": "Membrana plasmática",
+      "nome_it": "membrana plasmatica",
+      "pt": "A superfície também é ponto de partida para vias endocíticas."
+    }
+  }
+}

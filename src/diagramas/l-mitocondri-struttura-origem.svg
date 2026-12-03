@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" role="img" aria-label="Bactéria de vida livre. Incorporação pelo hospedeiro. Integração ao longo das gerações. Mitocôndria com DNA próprio.">
+<title>Origem endossimbiótica da mitocôndria</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<rect x="18" y="10" width="284" height="32" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="33" y="31" font-size="12" text-anchor="start" font-weight="650">1</text>
+<text x="56" y="31" font-size="14" text-anchor="start">Bactéria de vida livre</text>
+<path d="M160 44v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<rect x="18" y="55" width="284" height="32" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="33" y="76" font-size="12" text-anchor="start" font-weight="650">2</text>
+<text x="56" y="76" font-size="14" text-anchor="start">Incorporação pelo hospedeiro</text>
+<path d="M160 89v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<rect x="18" y="100" width="284" height="32" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="33" y="121" font-size="12" text-anchor="start" font-weight="650">3</text>
+<text x="56" y="121" font-size="14" text-anchor="start">Integração ao longo das gerações</text>
+<path d="M160 134v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<rect x="18" y="145" width="284" height="32" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="33" y="166" font-size="12" text-anchor="start" font-weight="650">4</text>
+<text x="56" y="166" font-size="14" text-anchor="start">Mitocôndria com DNA próprio</text>
+</g>
+</svg>

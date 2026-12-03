@@ -1,0 +1,155 @@
+{
+  "id": "l-trasportatori",
+  "titulo": "Transportadores, bomba e canal",
+  "licao": "l-trasportatori",
+  "secao": 0,
+  "estruturas": {
+    "membrana": {
+      "id": "membrana",
+      "secao": 0,
+      "nome": "Bicamada",
+      "nome_it": "doppio strato lipidico",
+      "pt": "O modelo mostra o exterior acima e o citosol abaixo."
+    },
+    "carrier": {
+      "id": "carrier",
+      "secao": 0,
+      "nome": "Transportador",
+      "nome_it": "trasportatore",
+      "pt": "O sítio acessível alterna de um lado para o outro durante o ciclo."
+    },
+    "sodio": {
+      "id": "sodio",
+      "secao": 1,
+      "nome": "Sódio",
+      "nome_it": "sodio",
+      "pt": "O Na⁺ tende a entrar no cotransporte. A ATPase mantém o gradiente expulsando Na⁺."
+    },
+    "potassio": {
+      "id": "potassio",
+      "secao": 5,
+      "nome": "Potássio",
+      "nome_it": "potassio",
+      "pt": "A bomba capta dois K⁺ na face externa e os libera no citosol."
+    },
+    "soluto": {
+      "id": "soluto",
+      "secao": 1,
+      "nome": "Soluto transportado",
+      "nome_it": "soluto trasportato",
+      "pt": "O segundo soluto pode seguir no mesmo sentido do Na⁺ ou em sentido oposto."
+    },
+    "bomba": {
+      "id": "bomba",
+      "secao": 5,
+      "nome": "Na⁺/K⁺-ATPase",
+      "nome_it": "pompa sodio-potassio",
+      "pt": "Alterna acesso seguindo o ciclo de fosforilação e desfosforilação."
+    },
+    "atp": {
+      "id": "atp",
+      "secao": 5,
+      "nome": "ATP",
+      "nome_it": "ATP",
+      "pt": "A hidrólise de um ATP sustenta cada ciclo, com fosforilação transitória da bomba."
+    },
+    "canal": {
+      "id": "canal",
+      "secao": 7,
+      "nome": "Poro seletivo",
+      "nome_it": "poro selettivo",
+      "pt": "Quando está aberto, fornece uma passagem contínua a íons selecionados."
+    },
+    "comporta": {
+      "id": "comporta",
+      "secao": 7,
+      "nome": "Comporta",
+      "nome_it": "porta del canale",
+      "pt": "A abertura regula quando o poro pode conduzir."
+    }
+  },
+  "percursos": {
+    "mecanismos": {
+      "pt": "Do carrier ao canal",
+      "etapas": [
+        {
+          "id": "uniporte",
+          "destaque": [
+            "membrana",
+            "carrier",
+            "soluto"
+          ],
+          "pt": "**Uniporte.** Uma espécie cruza. O modelo mostra fluxo de soluto neutro para o citosol."
+        },
+        {
+          "id": "simporte",
+          "destaque": [
+            "carrier",
+            "sodio",
+            "soluto"
+          ],
+          "pt": "**Simporte.** Na⁺ e segundo soluto cruzam no mesmo sentido."
+        },
+        {
+          "id": "antiporte",
+          "destaque": [
+            "carrier",
+            "sodio",
+            "soluto"
+          ],
+          "pt": "**Antiporte.** O Na⁺ vai para o citosol e o segundo soluto segue para fora."
+        },
+        {
+          "id": "captura-na",
+          "destaque": [
+            "bomba",
+            "sodio",
+            "atp"
+          ],
+          "pt": "A bomba voltada ao citosol liga três Na⁺. O ATP fosforila a proteína, liberando ADP."
+        },
+        {
+          "id": "libera-na",
+          "destaque": [
+            "bomba",
+            "sodio"
+          ],
+          "pt": "A conformação voltada ao exterior libera os três Na⁺."
+        },
+        {
+          "id": "captura-k",
+          "destaque": [
+            "bomba",
+            "potassio"
+          ],
+          "pt": "Dois K⁺ do exterior se ligam. A perda do fosfato favorece a volta ao estado inicial."
+        },
+        {
+          "id": "libera-k",
+          "destaque": [
+            "bomba",
+            "potassio"
+          ],
+          "pt": "A bomba volta a se abrir para o citosol e libera os dois K⁺."
+        },
+        {
+          "id": "fechado",
+          "destaque": [
+            "canal",
+            "comporta"
+          ],
+          "pt": "**Canal fechado.** A comporta interrompe a via entre os dois lados."
+        },
+        {
+          "id": "aberto",
+          "destaque": [
+            "canal",
+            "comporta",
+            "potassio"
+          ],
+          "pt": "**Canal aberto.** O poro se torna contínuo. Neste exemplo, o gradiente eletroquímico de K⁺ favorece a saída."
+        }
+      ]
+    }
+  }
+}

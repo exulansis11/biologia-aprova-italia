@@ -1,0 +1,382 @@
+{
+  "l-citoscheletro/l-citoscheletro-commons": {
+    "arquivo": "imagens/54d0643a149f09dd2218.jpg",
+    "legenda": "Imunofluorescência em células HeLa. Os filamentos de actina aparecem em vermelho e os microtúbulos, em verde.",
+    "alt": "Células marcadas por feixes vermelhos de actina e uma rede verde de microtúbulos.",
+    "autor": "Mariantonietta L.",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cytoskeleton.jpg",
+    "pedido": "[\"File:Cytoskeleton.jpg\",\"HeLa cytoskeleton fluorescent actin red microtubules green Wikimedia Cytoskeleton.jpg\"]"
+  },
+  "l-citoscheletro/l-citoscheletro-epitelio-mes": {
+    "arquivo": "imagens/98d36214854c0f2c08ed.jpg",
+    "legenda": "Microscopia eletrônica de varredura do epitélio das vias aéreas. Compare os cílios alongados com os microvilos mais curtos.",
+    "alt": "Superfície de epitélio respiratório com tufos de cílios compridos e células vizinhas com pequenas projeções.",
+    "autor": "Charles Daghlian",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bronchiolar_epithelium_3_-_SEM.jpg",
+    "pedido": "[\"File:Bronchiolar epithelium 3 - SEM.jpg\",\"Charles Daghlian bronchiolar epithelium 3 SEM cilia microvilli\"]"
+  },
+  "l-compartimenti/l-compartimenti-celula": {
+    "arquivo": "imagens/3b286a381b2adf42ccd6.png",
+    "legenda": "Mapa de uma célula animal. Localize o núcleo, o retículo e as organelas distribuídas pelo citoplasma.",
+    "alt": "Ilustração em corte de célula animal com núcleo, retículo, Golgi e mitocôndrias.",
+    "autor": "LadyofHats (Mariana Ruiz)",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg",
+    "pedido": "[\"File:Animal cell structure.svg\",\"LadyofHats animal cell structure organelles Portuguese\"]"
+  },
+  "l-compartimenti/l-compartimenti-poro-nuclear": {
+    "arquivo": "imagens/782ff3100d0497ff4b5e.png",
+    "legenda": "Os poros atravessam o envelope nuclear e permitem a passagem de cargas entre citosol e núcleo.",
+    "alt": "Esquema em corte do núcleo, com as duas membranas do envelope e os poros nucleares.",
+    "autor": "Mariana Ruiz LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diagram_human_cell_nucleus.svg",
+    "pedido": "[\"File:Diagram human cell nucleus.svg\",\"LadyofHats human cell nucleus nuclear pore envelope diagram\"]"
+  },
+  "l-diffusione/l-diffusione-commons": {
+    "arquivo": "imagens/d939f0ca7bb3c23318c4.png",
+    "legenda": "Hemácias em meios hipertônico, isotônico e hipotônico. No meio hipertônico elas perdem volume. No meio suficientemente hipotônico, podem inchar até sofrer hemólise.",
+    "alt": "Hemácias enrugadas em meio hipertônico, preservadas no isotônico e inchadas ou rompidas no hipotônico.",
+    "autor": "LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Osmotic_pressure_on_blood_cells_diagram.svg",
+    "pedido": "[\"File:Osmotic pressure on blood cells diagram.svg\",\"red blood cell tonicity osmotic pressure LadyofHats\"]"
+  },
+  "l-diffusione/l-diffusione-trocas-gasosas": {
+    "arquivo": "imagens/bc2146a278ff67e7dbca.jpg",
+    "legenda": "Esquema das trocas pulmonares. O O₂ difunde-se do alvéolo para o sangue, e o CO₂, no sentido inverso. Os valores do desenho são pressões parciais em kPa.",
+    "alt": "Esquema que compara as pressões parciais dos gases no alvéolo e no sangue que chega e sai do capilar pulmonar.",
+    "autor": "Cruithne9",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gas_exchange.jpg",
+    "pedido": "[\"File:Gas exchange.jpg\",\"Gas exchange Cruithne9 alveolar pulmonary capillary gas tensions\"]"
+  },
+  "l-esocitosi/l-esocitosi-clatrina": {
+    "arquivo": "imagens/5b1615c7e6181e64c970.jpg",
+    "legenda": "A captação seletiva concentra receptores em uma depressão revestida. A vesícula perde a capa antes de entregar a carga ao endossomo.",
+    "alt": "Esquema da montagem e desmontagem do revestimento de clatrina na via endocítica.",
+    "autor": "Grant, B. D. and Sato, M",
+    "licenca": "CC BY 2.5",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Itrafig2.jpg",
+    "pedido": "[\"File:Itrafig2.jpg\",\"Grant Sato clathrin mediated endocytosis coated pit AP2\"]"
+  },
+  "l-esocitosi/l-esocitosi-fagocitose": {
+    "arquivo": "imagens/b8799d4f234daefb18c4.png",
+    "legenda": "A sequência mostra o envolvimento da partícula pela membrana, a formação do fagossomo e sua fusão com um compartimento lisossômico.",
+    "alt": "Três quadros mostram uma partícula sendo englobada e o fagossomo em contato com um lisossomo.",
+    "autor": "Graham Beards at English Wikipedia",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Phagocytosis_in_three_steps.png",
+    "pedido": "[\"File:Phagocytosis in three steps.png\",\"Graham Beards phagocytosis in three steps diagram\"]"
+  },
+  "l-folding/l-folding-rer": {
+    "arquivo": "imagens/acef59b6b9df81c8cd47.jpg",
+    "legenda": "Modelo do Deutsches Museum. As esferas representam ribossomos associados ao retículo.",
+    "alt": "Fotografia de um modelo em que ribossomos aparecem como esferas sobre membranas do retículo.",
+    "autor": "Tiia Monto",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endoplasmic_reticulum_-_ribosomes.jpg",
+    "pedido": "[\"File:Endoplasmic reticulum - ribosomes.jpg\",\"rough endoplasmic reticulum ribosomes membrane model Tiia Monto\"]"
+  },
+  "l-folding/l-folding-groel-groes": {
+    "arquivo": "imagens/49044f823eedbe8ca250.png",
+    "legenda": "Vista superior do complexo bacteriano GroEL–GroES. GroES funciona como tampa da câmara de dobramento.",
+    "alt": "Representação molecular do complexo GroEL–GroES visto de cima, com subunidades dispostas em anel.",
+    "autor": "No machine-readable author provided. Ragesoss assumed (based on copyright claims).",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:GroES-GroEL_top.png",
+    "pedido": "[\"File:GroES-GroEL top.png\",\"Ragesoss Rasmol GroES GroEL top view chaperonin\"]"
+  },
+  "l-golgi/l-golgi-commons": {
+    "arquivo": "imagens/e64ff86cba1503a85a3e.jpg",
+    "legenda": "O painel de microscopia eletrônica mostra perfis membranosos empilhados e pequenas vesículas próximas.",
+    "alt": "Esquema e micrografia do Golgi lado a lado, com uma pilha curva de cisternas e vesículas associadas.",
+    "autor": "OpenStax",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0314_Golgi_Apparatus.jpg",
+    "pedido": "[\"File:0314 Golgi Apparatus.jpg\",\"OpenStax 0314 Golgi apparatus electron micrograph cisternae\"]"
+  },
+  "l-golgi/l-golgi-leucocito-tem": {
+    "arquivo": "imagens/917aeb9c61281b4507b0.jpg",
+    "legenda": "Golgi em leucócito humano por microscopia eletrônica de transmissão. Procure os perfis achatados e paralelos da pilha.",
+    "alt": "Micrografia em tons de cinza com perfis de cisternas achatadas reunidas no citoplasma de um leucócito.",
+    "autor": "Louisa Howard",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Human_leukocyte,_showing_golgi_-_TEM.jpg",
+    "pedido": "[\"File:Human leukocyte, showing golgi - TEM.jpg\",\"Louisa Howard human leukocyte Golgi TEM\"]"
+  },
+  "l-lipidi/agregados-em-agua": {
+    "arquivo": "imagens/18caed7c301c2983f108.png",
+    "legenda": "Cortes esquemáticos de uma micela, um lipossomo e uma bicamada. A forma do agregado depende da geometria dos lipídios.",
+    "alt": "Na micela, as caudas apontam para o centro. No lipossomo, uma bicamada circunda um interior aquoso.",
+    "autor": "Phospholipids_aqueous_solution_structures.svg: LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Phospholipids_aqueous_solution_structures_pt.svg",
+    "pedido": "[\"File:Phospholipids aqueous solution structures pt.svg\",\"amphiphile micelle lipid bilayer liposome diagram\"]"
+  },
+  "l-lipidi/vesiculas-com-carga": {
+    "arquivo": "imagens/d991366b9399677dcf0b.png",
+    "legenda": "Vesículas lipídicas com carga representada em verde. Em uma formulação lipossomal, a vesícula pode transportar um fármaco.",
+    "alt": "Vesículas delimitadas por uma bicamada contêm pontos verdes no espaço interno.",
+    "autor": "MDougM",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lipid_vesicles.svg",
+    "pedido": "[\"File:Lipid vesicles.svg\",\"MDougM lipid vesicles green cargo diagram\"]"
+  },
+  "l-lisosomi-perossisomi/l-lisosomi-perossisomi-commons": {
+    "arquivo": "imagens/fcf9b8c90ffd4c23ab7b.png",
+    "legenda": "Ilustração de um lisossomo do acervo NIH BioArt.",
+    "alt": "Representação de um lisossomo, com membrana delimitando seu conteúdo.",
+    "autor": "Courtesy of NIAID\n\nRyan Kissinger",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lysosomes_(NIH_BioArt_306).png",
+    "pedido": "[\"File:Lysosomes (NIH BioArt 306).png\",\"NIH BioArt 306 Lysosomes NIAID Ryan Kissinger\"]"
+  },
+  "l-lisosomi-perossisomi/l-lisosomi-perossisomi-peroxissomo-openstax": {
+    "arquivo": "imagens/5752ac6ff5ae8a9c17f1.jpg",
+    "legenda": "Esquema de um peroxissomo. A membrana delimita o espaço em que atuam suas enzimas.",
+    "alt": "Ilustração em corte de um peroxissomo delimitado por membrana.",
+    "autor": "OpenStax",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0316_Peroxisome.jpg",
+    "pedido": "[\"File:0316 Peroxisome.jpg\",\"OpenStax 0316 peroxisome anatomy physiology\"]"
+  },
+  "l-mitocondri-struttura/l-mitocondri-struttura-commons": {
+    "arquivo": "imagens/fd79ae0f09533609d242.jpg",
+    "legenda": "Corte de tecido pulmonar de mamífero. Observe as dobras da membrana interna nas duas mitocôndrias.",
+    "alt": "Micrografia eletrônica com duas mitocôndrias delimitadas por membranas e com cristas escuras no interior.",
+    "autor": "Louisa Howard",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+    "pedido": "[\"File:Mitochondria, mammalian lung - TEM.jpg\",\"Louisa Howard mammalian lung mitochondria TEM cristae Dartmouth\"]"
+  },
+  "l-mitocondri-struttura/l-mitocondri-struttura-esquema-pt": {
+    "arquivo": "imagens/bc19ed46052962e96c01.png",
+    "legenda": "Vista esquemática em corte. Compare o contorno externo com a membrana que forma as cristas.",
+    "alt": "Mitocôndria em corte com duas membranas e dobras internas que se projetam para a matriz.",
+    "autor": "translated by Felipe Fontoura, based on image by Mariana Ruiz",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_pt.svg",
+    "pedido": "[\"File:Animal mitochondrion diagram pt.svg\",\"LadyofHats Felipe Fontoura animal mitochondrion diagram Portuguese\"]"
+  },
+  "l-mitocondri/cristas-em-micrografia": {
+    "arquivo": "imagens/91bd5377ce89d141feda.jpg",
+    "legenda": "Micrografia eletrônica de transmissão de uma mitocôndria em tecido pulmonar de mamífero. As dobras internas são cristas.",
+    "alt": "Corte em tons de cinza de uma mitocôndria com dobras visíveis da membrana interna.",
+    "autor": "Louisa Howard",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mitochondria_-_TEM.jpg",
+    "pedido": "[\"File:Mitochondria - TEM.jpg\",\"Louisa Howard mitochondrial cristae mammalian lung transmission electron micrograph\"]"
+  },
+  "l-mitocondri/compartimentos-mitocondriais": {
+    "arquivo": "imagens/12b09ff61761170db9a4.png",
+    "legenda": "Corte esquemático em português para localizar as duas membranas e a matriz. Compare suas dobras com as cristas da micrografia.",
+    "alt": "Mitocôndria em corte com a membrana interna dobrada, o espaço intermembranar e a matriz identificados.",
+    "autor": "translated by Felipe Fontoura, based on image by Mariana Ruiz",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_pt.svg",
+    "pedido": "[\"File:Animal mitochondrion diagram pt.svg\",\"LadyofHats animal mitochondrion diagram Portuguese Felipe Fontoura\"]"
+  },
+  "l-mosaico/membrana-em-corte": {
+    "arquivo": "imagens/78145922076a4daa4c5e.png",
+    "legenda": "A bicamada acomoda proteínas de membrana e expõe cadeias de açúcares para fora da célula.",
+    "alt": "Corte da membrana com duas fileiras de fosfolipídios, proteínas inseridas e açúcares na superfície externa.",
+    "autor": "LadyofHats Mariana Ruiz, translated to Portuguese by myself (PatríciaR).",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_pt.svg",
+    "pedido": "[\"File:Cell membrane detailed diagram pt.svg\",\"LadyofHats cell membrane detailed diagram Portuguese\"]"
+  },
+  "l-mosaico/dominios-lipidicos": {
+    "arquivo": "imagens/f19bfbc1f71e0cab361f.png",
+    "legenda": "Esquema de um domínio lipídico e seus componentes. A proteína presa por GPI se projeta para fora da célula.",
+    "alt": "Bicamada com um domínio destacado, colesterol e uma proteína ligada a uma âncora no folheto externo.",
+    "autor": "real name: Artur Jan Fijałkowski\npl.wiki: WarX\ncommons: WarX\nmail: [1]\njabber: WarX@jabber.org\nirc: [2]\nconsultations: Masur",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lipid_raft_organisation_scheme.svg",
+    "pedido": "[\"File:Lipid raft organisation scheme.svg\",\"WarX lipid raft organisation scheme cholesterol GPI anchor\"]"
+  },
+  "l-nucleo-involucro/l-nucleo-involucro-commons": {
+    "arquivo": "imagens/b1e82eb1569063a3f266.png",
+    "legenda": "Vista em corte do núcleo. Compare o nucléolo com a cromatina e acompanhe o retículo ligado ao envoltório.",
+    "alt": "Ilustração de núcleo com nucléolo arredondado, cromatina e retículo endoplasmático junto à superfície externa.",
+    "autor": "Mariana Ruiz Villarreal LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diagram_human_cell_nucleus_no_text.png",
+    "pedido": "[\"File:Diagram human cell nucleus no text.png\",\"LadyofHats human cell nucleus no text Mariana Ruiz Villarreal cutaway\"]"
+  },
+  "l-nucleo-involucro/l-nucleo-involucro-poro-dbcls": {
+    "arquivo": "imagens/49b1551eb44f5e5b80e4.png",
+    "legenda": "Complexo do poro visto de lado. Localize o canal no ponto em que as duas membranas se unem.",
+    "alt": "Ilustração do canal do poro nuclear atravessando a região de encontro das duas membranas do envoltório.",
+    "autor": "DataBase Center for Life Science (DBCLS)",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:202012_Nuclear_pore_complex.svg",
+    "pedido": "[\"File:202012 Nuclear pore complex.svg\",\"DBCLS 202012 nuclear pore complex envelope\"]"
+  },
+  "l-nucleo/envoltorio-e-nucleolo": {
+    "arquivo": "imagens/0902ac1563e76906f9aa.png",
+    "legenda": "O esquema destaca o nucléolo, os poros e a continuidade entre a membrana nuclear externa e o retículo endoplasmático.",
+    "alt": "Corte do núcleo com duas membranas, poros, retículo endoplasmático e nucléolo no interior.",
+    "autor": "translated by Lijealso, based on image by Mariana Ruiz (LadyofHats)",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Diagram_human_cell_nucleus_pt.svg",
+    "pedido": "[\"File:Diagram human cell nucleus pt.svg\",\"LadyofHats human cell nucleus Portuguese envelope nucleolus\"]"
+  },
+  "l-nucleo/nucleolo-em-micrografia": {
+    "arquivo": "imagens/6da5a2298b46a1dca5ba.gif",
+    "legenda": "Micrografia do núcleo e do nucléolo. Compare a região densa interna com o nucléolo destacado no esquema do envoltório nuclear.",
+    "alt": "Corte de um núcleo com o nucléolo visível como uma região densa no interior.",
+    "autor": "Autor não informado",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nucleus%26Nucleolus.gif",
+    "pedido": "[\"File:Nucleus&Nucleolus.gif\",\"NIGMS nucleus nucleolus electron micrograph\"]"
+  },
+  "l-perossisomi/peroxissomos-por-fluorescencia": {
+    "arquivo": "imagens/a757c6e71072a83dd808.jpg",
+    "legenda": "Peroxissomos em cardiomiócito neonatal de rato, identificados por fluorescência com marcação da proteína de membrana PMP70.",
+    "alt": "Sinal fluorescente pontilhado identifica estruturas marcadas para a proteína de membrana peroxissomal PMP70.",
+    "autor": "Evgeniy Ukraine",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Peroxisome_.jpg",
+    "pedido": "[\"File:Peroxisome .jpg\",\"Evgeniy Ukraine peroxisomes rat neonatal cardiomyocyte PMP70 fluorescence micrograph\"]"
+  },
+  "l-perossisomi/peroxissomo-em-corte": {
+    "arquivo": "imagens/6fc7617a63d2f768ac6c.jpg",
+    "legenda": "O corte esquemático mostra uma membrana e um núcleo cristaloide, observado em alguns peroxissomos.",
+    "alt": "Corte de um peroxissomo com uma bicamada lipídica no contorno e um cristaloide no interior.",
+    "autor": "OpenStax",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0316_Peroxisome.jpg",
+    "pedido": "[\"File:0316 Peroxisome.jpg\",\"OpenStax 0316 peroxisome crystalline core diagram\"]"
+  },
+  "l-plastidi/l-plastidi-commons": {
+    "arquivo": "imagens/f9d659bc992488121263.png",
+    "legenda": "Cloroplasto em uma folha de anêmona. As linhas paralelas mais escuras ajudam a localizar os grana.",
+    "alt": "Micrografia com um cloroplasto alongado e várias pequenas pilhas de faixas escuras em seu interior.",
+    "autor": "and3k and caper437",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png",
+    "pedido": "[\"File:Chloroplast in leaf of Anemone sp TEM 30000x.png\",\"chloroplast Anemone leaf 30000x electron microscopy grana and3k Caper437\"]"
+  },
+  "l-plastidi/l-plastidi-amido-batata": {
+    "arquivo": "imagens/345c67faee1155b4ce2d.jpg",
+    "legenda": "Grânulos de amido em uma célula da batata, vistos por microscopia óptica sem coloração.",
+    "alt": "Micrografia com vários grânulos arredondados de amido de tamanhos diferentes no tecido da batata.",
+    "autor": "Ganímedes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Starch_granules_of_potato01.jpg",
+    "pedido": "[\"File:Starch granules of potato01.jpg\",\"Ganímedes starch granules of potato microscopy 400x\"]"
+  },
+  "l-potenziali/l-potenziali-commons": {
+    "arquivo": "imagens/4a811eee9457e1950045.jpg",
+    "legenda": "Micrografia eletrônica de uma junção neuromuscular. T indica o terminal do axônio e M, a fibra muscular. A seta marca as dobras da membrana pós-sináptica.",
+    "alt": "Corte da junção entre o terminal do axônio e a fibra muscular, com dobras na membrana da fibra e barra de escala de 0,3 µm.",
+    "autor": "National Institute of Mental Health; originally uploaded by Nrets at en.wikipedia.",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Electron_micrograph_of_neuromuscular_junction_(cross-section).jpg",
+    "pedido": "[\"File:Electron micrograph of neuromuscular junction (cross-section).jpg\",\"NIMH electron micrograph neuromuscular junction axon terminal junctional folds\"]"
+  },
+  "l-potenziali/l-potenziali-mielina": {
+    "arquivo": "imagens/2647e85f65b955a71471.png",
+    "legenda": "Um oligodendrócito mieliniza trechos do axônio no sistema nervoso central. Os intervalos entre as bainhas correspondem aos nodos de Ranvier.",
+    "alt": "Desenho de um axônio com segmentos separados de mielina e prolongamentos do oligodendrócito conectados às bainhas.",
+    "autor": "Neuron_with_oligodendrocyte_and_myelin_sheath.svg: *Complete_neuron_cell_diagram_en.svg: LadyofHats\nderivative work: Andrew c (talk)",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Neuron_with_oligodendrocyte_and_myelin_sheath.svg",
+    "pedido": "[\"File:Neuron with oligodendrocyte and myelin sheath.svg\",\"neuron with oligodendrocyte and myelin sheath LadyofHats Andrew c\"]"
+  },
+  "l-re-ribosomi/l-re-ribosomi-commons": {
+    "arquivo": "imagens/d083d6dd93343a4a85d1.png",
+    "legenda": "Esquema do sistema de endomembranas. Observe como as cisternas do retículo se prolongam a partir da superfície nuclear.",
+    "alt": "Desenho em corte de um núcleo unido a uma rede de membranas, cercado de vesículas e de uma pilha de Golgi.",
+    "autor": "Mariana Ruiz LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endomembrane_system_diagram_notext.svg",
+    "pedido": "[\"File:Endomembrane system diagram notext.svg\",\"LadyofHats endomembrane system diagram rough smooth endoplasmic reticulum no text\"]"
+  },
+  "l-re-ribosomi/l-re-ribosomi-comparacao-re": {
+    "arquivo": "imagens/aae8fef8b9c37a569de7.png",
+    "legenda": "Retículo rugoso próximo ao núcleo e túbulos do retículo liso. Observe a posição dos ribossomos em relação às cisternas.",
+    "alt": "Esquema de cisternas com ribossomos junto ao núcleo e de túbulos lisos contínuos com elas.",
+    "autor": "OpenStax",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0313_Endoplasmic_Reticulum_a_en.png",
+    "pedido": "[\"File:0313 Endoplasmic Reticulum a en.png\",\"OpenStax 0313 endoplasmic reticulum diagram a en\"]"
+  },
+  "l-traffico-golgi/l-traffico-golgi-pilha": {
+    "arquivo": "imagens/4121581743b3bc644982.jpg",
+    "legenda": "Compare o desenho com a micrografia eletrônica do Golgi e localize as cisternas empilhadas.",
+    "alt": "Prancha com esquema de cisternas do Golgi e micrografia eletrônica da pilha.",
+    "autor": "OpenStax",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0314_Golgi_Apparatus.jpg",
+    "pedido": "[\"File:0314 Golgi Apparatus.jpg\",\"OpenStax Golgi apparatus stacked cisternae electron micrograph\"]"
+  },
+  "l-traffico-golgi/l-traffico-golgi-endomembranas": {
+    "arquivo": "imagens/e5c3122be970f365737e.png",
+    "legenda": "Siga o percurso de uma carga do retículo ao Golgi e, depois, à superfície celular.",
+    "alt": "Diagrama em português do sistema de endomembranas, com retículo, Golgi, vesículas e membrana plasmática.",
+    "autor": "Mariana Ruiz LadyofHats",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endomembrane_system_diagram_pt.svg",
+    "pedido": "[\"File:Endomembrane system diagram pt.svg\",\"LadyofHats endomembrane system diagram Portuguese Golgi transport vesicles\"]"
+  },
+  "l-trasportatori/l-trasportatori-commons": {
+    "arquivo": "imagens/8048dce0d4896f2c8c22.png",
+    "legenda": "Esquema com o Na⁺ saindo, o K⁺ entrando e a hidrólise de ATP.",
+    "alt": "Bomba na membrana com setas opostas para três íons sódio e dois íons potássio.",
+    "autor": "Mr. Fulano",
+    "licenca": "Public domain",
+    "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scheme_sodium-potassium_pump-pt-2.svg",
+    "pedido": "[\"File:Scheme sodium-potassium pump-pt-2.svg\",\"sodium potassium ATPase pump Portuguese diagram\"]"
+  },
+  "l-trasportatori/l-trasportatori-cotransporte": {
+    "arquivo": "imagens/9c3af4fb106583bf1ceb.png",
+    "legenda": "A Na⁺/K⁺-ATPase mantém o gradiente de Na⁺. No simporte, a entrada de Na⁺ pode impulsionar a entrada de glicose contra o gradiente dela.",
+    "alt": "Esquema de membrana com uma bomba que exporta Na⁺ e um segundo transportador com setas de entrada para Na⁺ e glicose.",
+    "autor": "David Nascari and Alan Sved",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Secondary_active_transport.png",
+    "pedido": "[\"File:Secondary active transport.png\",\"secondary active transport sodium glucose David Nascari Alan Sved\"]"
+  }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="326" viewBox="0 0 340 326" role="img" aria-label="Do reconhecimento à fusão">
+  <title>Do reconhecimento à fusão</title>
+  <desc>Rab-GTP recruta efetores para a atracação. SNAREs se unem em trans e passam a cis após a fusão; NSF permite a reciclagem.</desc>
+  <defs>
+    <marker id="l-traffico-golgi-rab-snare-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-traffico-golgi-rab-snare-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+    <marker id="l-traffico-golgi-rab-snare-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="324" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Do reconhecimento à fusão</text>
+    <g>
+    <rect x="47" y="45" width="246" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="65.5" font-weight="650">Rab-GTP recruta efetores</text>
+    <text x="170" y="83.5" fill="var(--muted, #b3c4c7)" font-size="12">atracação na membrana-alvo</text>
+  </g>
+    <path d="M170 95V115" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-rab-snare-v)"/>
+    <g>
+    <rect x="47" y="117" width="246" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="137.5" font-weight="650">Complexo trans-SNARE</text>
+    <text x="170" y="155.5" fill="var(--muted, #b3c4c7)" font-size="12">parceiras em membranas distintas</text>
+  </g>
+    <path d="M170 167V188" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-rab-snare-g)"/>
+    <text x="203" y="181" font-size="12" fill="var(--ok, #9bd9bf)">fusão</text>
+    <g>
+    <rect x="47" y="190" width="246" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="170" y="210.5" font-weight="650">Complexo cis-SNARE</text>
+    <text x="170" y="228.5" fill="var(--muted, #b3c4c7)" font-size="12">parceiras na mesma membrana</text>
+  </g>
+    <path d="M170 240V262" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-rab-snare-r)"/>
+    <g>
+    <rect x="47" y="264" width="246" height="47" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="170" y="283.5" font-weight="650">Desmontagem por NSF</text>
+    <text x="170" y="301.5" fill="var(--muted, #b3c4c7)" font-size="12">SNAP recruta NSF, que usa ATP</text>
+  </g>
+  </g>
+</svg>

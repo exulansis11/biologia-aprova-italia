@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "q-espelho-1",
+    "fonte": "Espelho · Simulado 12 · Q1",
+    "ref": "Simulado 12 · Q1",
+    "q": "Ao examinar um desenho da saída de um vírus envelopado, a partícula aparece rodeada por duas fileiras de cabeças polares. Que estrutura da célula hospedeira explica esse arranjo?",
+    "q_it": "Quando una particella virale rivestita gemma, il suo contorno mostra due file di teste polari. Da quale struttura cellulare deriva questo rivestimento?",
+    "tipo": "mc",
+    "opts": [
+      "A bicamada da membrana em que ocorre o brotamento",
+      "A lâmina nuclear de filamentos intermediários",
+      "A camada de polissacarídeos da matriz",
+      "A subunidade maior dos ribossomos",
+      "A rede proteica do citoesqueleto cortical"
+    ],
+    "opts_it": [
+      "Dal doppio strato della membrana nel sito di gemmazione",
+      "Dalla lamina nucleare di filamenti intermedi",
+      "Dallo strato di polisaccaridi della matrice",
+      "Dalla subunità maggiore dei ribosomi",
+      "Dalla rete proteica del citoscheletro corticale"
+    ],
+    "correta": 0,
+    "tema": "t-procarioti-virus",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "doppio strato lipidico",
+    "resolucao": [
+      "Cabeças polares em duas fileiras indicam moléculas anfipáticas organizadas em bicamada.",
+      "No brotamento, parte da membrana hospedeira envolve a partícula.",
+      "Lâmina, citoesqueleto, ribossomos e polissacarídeos não fornecem essa arquitetura de membrana."
+    ],
+    "pegadinha": "A presença de proteínas na superfície viral é compatível com um revestimento cuja base é lipídica.",
+    "ex": "O envelope retém uma porção da bicamada celular durante o brotamento."
+  },
+  {
+    "id": "q-espelho-2",
+    "fonte": "Espelho · Simulado 12 · Q2",
+    "ref": "Simulado 12 · Q2",
+    "q": "Uma cultura recebe DNA purificado de uma segunda linhagem. Depois de um tempo, parte das células incorpora o marcador genético, sem contato entre linhagens e sem participação de fagos. Qual processo explica a observação?",
+    "q_it": "Una coltura riceve DNA purificato da un secondo ceppo. Alcune cellule acquisiscono il marcatore senza contatto fra i ceppi e senza l'intervento di fagi. Quale processo spiega il risultato?",
+    "tipo": "mc",
+    "opts": [
+      "Transformação",
+      "Conjugação",
+      "Transdução generalizada",
+      "Transdução especializada",
+      "Fissão binária"
+    ],
+    "opts_it": [
+      "Trasformazione",
+      "Coniugazione",
+      "Trasduzione generalizzata",
+      "Trasduzione specializzata",
+      "Scissione binaria"
+    ],
+    "correta": 0,
+    "tema": "t-procarioti-virus",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "trasformazione",
+    "resolucao": [
+      "O DNA chegou livre ao meio, sem célula doadora em contato e sem fago.",
+      "Essa forma de entrada de DNA corresponde à transformação.",
+      "Conjugação requer transferência entre células e transdução envolve fagos. Fissão binária é multiplicação celular."
+    ],
+    "pegadinha": "Classifique a transferência pelo veículo do DNA.",
+    "ex": "Na transformação, a bactéria competente capta DNA livre."
+  },
+  {
+    "id": "q-espelho-3",
+    "fonte": "Espelho · Simulado 12 · Q3",
+    "ref": "Simulado 12 · Q3",
+    "q": "Um peptídeo regulador tem uma serina fosforilada. Após contato com uma enzima, aparece fosfato inorgânico livre e a serina recupera sua hidroxila. Qual é a classe da enzima?",
+    "q_it": "Un peptide regolatore contiene una serina fosforilata. Un enzima libera fosfato inorganico e ripristina il gruppo ossidrilico della serina. A quale classe appartiene?",
+    "tipo": "mc",
+    "opts": [
+      "Fosfatase",
+      "Quinase",
+      "Protease",
+      "Acetiltransferase",
+      "Ubiquitina-ligase"
+    ],
+    "opts_it": [
+      "Fosfatasi",
+      "Chinasi",
+      "Proteasi",
+      "Acetiltransferasi",
+      "Ubiquitina ligasi"
+    ],
+    "correta": 0,
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "fosfatasi",
+    "resolucao": [
+      "Reconheça a reação pelo produto liberado.",
+      "A perda do fosfato e a recuperação da hidroxila indicam desfosforilação por fosfatase.",
+      "Quinases transferem fosfato para substratos. As demais atuam em ligações peptídicas, grupos acetil ou ubiquitina."
+    ],
+    "pegadinha": "A ocorrência de fosfato livre permite distinguir a remoção da adição.",
+    "ex": "A fosfatase hidrolisa a ligação que prende o fosfato à proteína."
+  },
+  {
+    "id": "q-espelho-4",
+    "fonte": "Espelho · Simulado 12 · Q4",
+    "ref": "Simulado 12 · Q4",
+    "q": "Um desenho do núcleo proteico de um nucleossomo mostra dois pares H3–H4. O ilustrador precisa completar o octâmero sem desenhar o DNA de ligação. O que deve acrescentar?",
+    "q_it": "Il nucleo proteico di un nucleosoma contiene già due coppie H3–H4. Che cosa occorre aggiungere per completare l'ottamero senza rappresentare il DNA linker?",
+    "tipo": "mc",
+    "opts": [
+      "Dois dímeros H2A–H2B",
+      "Um dímero H2A–H2B e duas H1",
+      "Quatro H1",
+      "Dois dímeros H2A–H4",
+      "Quatro H3"
+    ],
+    "opts_it": [
+      "Due dimeri H2A–H2B",
+      "Un dimero H2A–H2B e due H1",
+      "Quattro H1",
+      "Due dimeri H2A–H4",
+      "Quattro H3"
+    ],
+    "correta": 0,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ottamero istonico",
+    "resolucao": [
+      "Conte quatro proteínas no conjunto já desenhado.",
+      "Faltam quatro histonas, duas H2A e duas H2B.",
+      "As opções com H1 confundem histona de ligação com histona do núcleo. As outras repetem histonas já presentes e deixam H2B de fora."
+    ],
+    "pegadinha": "H1 interage com o DNA de ligação e não é uma peça do octâmero.",
+    "ex": "O octâmero tem um tetrâmero de H3/H4 e dois dímeros H2A/H2B."
+  },
+  {
+    "id": "q-espelho-5",
+    "fonte": "Espelho · Simulado 12 · Q5",
+    "ref": "Simulado 12 · Q5",
+    "q": "Em duas amostras do mesmo DNA, somente a amostra B recebe uma enzima que acetila lisinas nas caudas das histonas. Qual resultado local é mais compatível com essa modificação?",
+    "q_it": "Due campioni contengono lo stesso DNA. Solo nel campione B un enzima acetila le lisine delle code istoniche. Quale effetto locale è più compatibile con la modifica?",
+    "tipo": "mc",
+    "opts": [
+      "Menor carga positiva nas caudas e DNA geralmente mais acessível",
+      "Menor carga positiva nas caudas e DNA geralmente menos acessível",
+      "Maior carga positiva nas caudas e ligação mais forte ao DNA",
+      "Mais fosfatos nas caudas e DNA covalentemente preso",
+      "Nenhuma alteração de carga e compactação obrigatória"
+    ],
+    "opts_it": [
+      "Minore carica positiva delle code e DNA in genere più accessibile",
+      "Minore carica positiva delle code e DNA in genere meno accessibile",
+      "Maggiore carica positiva delle code e maggior affinità per il DNA",
+      "Più fosfati nelle code e legame covalente al DNA",
+      "Carica invariata e compattazione obbligatoria"
+    ],
+    "correta": 0,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "acetilazione",
+    "resolucao": [
+      "Compare a lisina positivamente carregada à lisina depois da acetilação.",
+      "A neutralização reduz a atração eletrostática entre cauda e DNA, favorecendo acesso.",
+      "A alternativa que prevê fechamento inverte o efeito esperado. A carga não aumenta, e a acetilação não introduz fosfato nem prende DNA covalentemente."
+    ],
+    "pegadinha": "Verifique se os dois efeitos da alternativa apontam na mesma direção.",
+    "ex": "A acetilação neutraliza a carga positiva da lisina modificada e costuma favorecer acessibilidade."
+  },
+  {
+    "id": "q-espelho-6",
+    "fonte": "Espelho · Simulado 12 · Q6",
+    "ref": "Simulado 12 · Q6",
+    "q": "Depois da substituição dos iniciadores na fita atrasada, duas regiões de DNA vizinhas ficam separadas apenas por uma interrupção no esqueleto açúcar-fosfato. Que enzima fecha essa interrupção?",
+    "q_it": "Dopo la sostituzione degli inneschi sul filamento ritardato resta un'interruzione nello scheletro zucchero-fosfato fra due tratti adiacenti. Quale enzima la salda?",
+    "tipo": "mc",
+    "opts": [
+      "DNA ligase",
+      "Helicase",
+      "Primase",
+      "Topoisomerase",
+      "DNA polimerase"
+    ],
+    "opts_it": [
+      "DNA ligasi",
+      "Elicasi",
+      "Primasi",
+      "Topoisomerasi",
+      "DNA polimerasi"
+    ],
+    "correta": 0,
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "DNA ligasi",
+    "resolucao": [
+      "Diferencie lacuna de nucleotídeos de uma única interrupção no esqueleto.",
+      "Como as extremidades já são adjacentes, a ligase pode selar a última ligação.",
+      "A polimerase alonga uma cadeia. Helicase, primase e topoisomerase agem na abertura, no início e na topologia, respectivamente."
+    ],
+    "pegadinha": "A pergunta descreve uma quebra simples com as bases já presentes.",
+    "ex": "A ligase sela a ligação fosfodiéster entre extremidades vizinhas."
+  },
+  {
+    "id": "q-espelho-7",
+    "fonte": "Espelho · Simulado 12 · Q7",
+    "ref": "Simulado 12 · Q7",
+    "q": "Num núcleo humano isolado, o gene observado dá origem a um pré-mRNA que depois codifica uma proteína citosólica. Qual polimerase elongou esse transcrito?",
+    "q_it": "In un nucleo umano isolato, un gene produce un pre-mRNA per una proteina citosolica. Quale polimerasi ha allungato il trascritto?",
+    "tipo": "mc",
+    "opts": [
+      "RNA polimerase II",
+      "RNA polimerase I",
+      "RNA polimerase III",
+      "DNA polimerase δ",
+      "RNA polimerase mitocondrial"
+    ],
+    "opts_it": [
+      "RNA polimerasi II",
+      "RNA polimerasi I",
+      "RNA polimerasi III",
+      "DNA polimerasi δ",
+      "RNA polimerasi mitocondriale"
+    ],
+    "correta": 0,
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "RNA polimerasi II",
+    "resolucao": [
+      "Localize a reação no núcleo e identifique o precursor como pré-mRNA.",
+      "A RNA polimerase II produz os precursores de mRNAs nucleares.",
+      "A I e a III transcrevem outros grupos de RNAs. A polimerase δ replica DNA e a polimerase mitocondrial usa outro genoma."
+    ],
+    "pegadinha": "O tipo de RNA produzido identifica a polimerase nuclear esperada.",
+    "ex": "A polimerase II transcreve genes nucleares codificadores de proteínas."
+  },
+  {
+    "id": "q-espelho-8",
+    "fonte": "Espelho · Simulado 12 · Q8",
+    "ref": "Simulado 12 · Q8",
+    "q": "Dois mRNAs têm cap e a mesma região codificante. Apenas um tem um grampo muito estável logo depois do cap, antes do primeiro AUG. Qual etapa tende a diminuir nesse mRNA?",
+    "q_it": "Due mRNA hanno il cap e la stessa regione codificante. Uno solo contiene una forcina molto stabile subito dopo il cap, prima del primo AUG. Quale fase risulta ostacolata?",
+    "tipo": "mc",
+    "opts": [
+      "Recrutamento e escaneamento do complexo de iniciação",
+      "Formação da ligação peptídica no sítio catalítico a cada códon",
+      "Reconhecimento do códon de parada pelo fator de liberação",
+      "Adição nuclear de adeninas à extremidade 3′",
+      "Carregamento de todos os tRNAs no citosol"
+    ],
+    "opts_it": [
+      "Reclutamento e scansione del complesso di inizio",
+      "Formazione del legame peptidico a ogni codone",
+      "Riconoscimento del codone di arresto",
+      "Poliadenilazione nucleare all'estremità 3′",
+      "Caricamento di tutti i tRNA citosolici"
+    ],
+    "correta": 0,
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "scansione",
+    "resolucao": [
+      "Localize o grampo entre a entrada pela extremidade 5′ e o códon inicial.",
+      "Essa estrutura pode dificultar o acesso e o deslocamento do complexo de iniciação.",
+      "Ela não muda o códon de parada nem a catálise da ligação em ribossomos já em alongamento. Cauda e carregamento de tRNA são processos distintos."
+    ],
+    "pegadinha": "Uma barreira antes de AUG atua cedo na leitura do mRNA.",
+    "ex": "Uma estrutura muito estável na 5′ UTR pode dificultar o recrutamento e o avanço do complexo de iniciação."
+  },
+  {
+    "id": "q-espelho-9",
+    "fonte": "Espelho · Simulado 12 · Q9",
+    "ref": "Simulado 12 · Q9",
+    "q": "Um ribossomo eucariótico tem o peptidil-tRNA no sítio P e UAA exposto no sítio A. Qual participante chega para promover a liberação da cadeia?",
+    "q_it": "Un ribosoma eucariotico presenta un peptidil-tRNA nel sito P e un UAA esposto nel sito A. Quale componente promuove il rilascio della catena?",
+    "tipo": "mc",
+    "opts": [
+      "Fator de liberação",
+      "tRNA iniciador ligado à metionina",
+      "Aminoacil-tRNA sintetase",
+      "Complexo de splicing",
+      "Fator de alongamento que carrega um tRNA comum"
+    ],
+    "opts_it": [
+      "Fattore di rilascio",
+      "tRNA iniziatore legato alla metionina",
+      "Amminoacil-tRNA sintetasi",
+      "Complesso di splicing",
+      "Fattore di allungamento che porta un tRNA ordinario"
+    ],
+    "correta": 0,
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "fattore di rilascio",
+    "resolucao": [
+      "Reconheça UAA como um sinal para terminar a tradução.",
+      "Um fator proteico ocupa o sítio A e promove a liberação da cadeia que ainda está presa ao tRNA do sítio P.",
+      "O iniciador atua no começo, e fatores de alongamento trazem tRNA para códons lidos como aminoácidos. Sintetase e spliceossomo atuam fora dessa etapa."
+    ],
+    "pegadinha": "O códon de parada do código padrão não pede mais um aminoácido.",
+    "ex": "O fator de liberação lê a parada e favorece a hidrólise do peptidil-tRNA."
+  },
+  {
+    "id": "q-espelho-10",
+    "fonte": "Espelho · Simulado 12 · Q10",
+    "ref": "Simulado 12 · Q10",
+    "q": "Insere-se uma única base logo depois do primeiro códon de um quadro de leitura. Sem outra alteração compensatória, o que se espera das trincas seguintes?",
+    "q_it": "Si inserisce una sola base subito dopo il primo codone di una regione codificante. In assenza di modifiche compensatrici, che cosa accade alle triplette successive?",
+    "tipo": "mc",
+    "opts": [
+      "São reagrupadas em uma nova fase de leitura",
+      "Mantêm a mesma fase e perdem somente um aminoácido",
+      "Mudam apenas se a base inserida for uma purina",
+      "Todos os códons viram sinônimos",
+      "A leitura continua em grupos de quatro bases"
+    ],
+    "opts_it": [
+      "Vengono raggruppate in una nuova cornice di lettura",
+      "Mantengono la stessa cornice e perdono solo un amminoacido",
+      "Cambiano solo se la base inserita è una purina",
+      "Diventano tutti codoni sinonimi",
+      "La lettura procede in gruppi di quattro basi"
+    ],
+    "correta": 0,
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "slittamento della cornice di lettura",
+    "resolucao": [
+      "O ribossomo lê trincas fixadas pelo ponto inicial.",
+      "Uma base inserida desloca as fronteiras das próximas trincas, podendo antecipar a parada.",
+      "A identidade da base não muda o deslocamento. A leitura continua em trincas, sem garantia de sinonímia ou de alteração de um único resíduo."
+    ],
+    "pegadinha": "Conte o número de bases inseridas módulo três.",
+    "ex": "Uma inserção de 1 base desloca a fase de leitura a jusante."
+  },
+  {
+    "id": "q-espelho-11",
+    "fonte": "Espelho · Simulado 12 · Q11",
+    "ref": "Simulado 12 · Q11",
+    "q": "No modelo usual de herança humana, apenas o pai de uma família carrega determinada variante em todas as cópias do mtDNA. Entre suas filhas e seus filhos, quem deve herdar essa variante dele?",
+    "q_it": "Nel modello usuale di ereditarietà umana, solo il padre porta una variante in tutte le copie del DNA mitocondriale. Quali tra i suoi figli e figlie dovrebbero ereditarla da lui?",
+    "tipo": "mc",
+    "opts": [
+      "Nenhum",
+      "Somente as filhas",
+      "Somente os filhos",
+      "Todos",
+      "Metade, independentemente do sexo"
+    ],
+    "opts_it": [
+      "Nessuno",
+      "Solo le figlie",
+      "Solo i figli maschi",
+      "Tutti",
+      "La metà indipendentemente dal sesso"
+    ],
+    "correta": 0,
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri-struttura",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ereditarietà materna",
+    "resolucao": [
+      "Identifique a origem habitual das mitocôndrias da descendência.",
+      "O óvulo fornece o mtDNA no modelo padrão da pergunta.",
+      "Logo nenhum descendente herda a variante paterna. As outras proporções importam regras de transmissão nuclear para este caso."
+    ],
+    "pegadinha": "Homoplasmia indica distribuição da variante nas cópias de mtDNA do indivíduo.",
+    "ex": "No padrão usual, o mtDNA é herdado pelo óvulo e a variante paterna não é transmitida."
+  },
+  {
+    "id": "q-espelho-12",
+    "fonte": "Espelho · Simulado 12 · Q12",
+    "ref": "Simulado 12 · Q12",
+    "q": "Uma vesícula de secreção carrega uma proteína transmembrana com um oligossacarídeo voltado para a cavidade da vesícula. Que lado da superfície celular exibirá esse açúcar logo após a fusão?",
+    "q_it": "Una vescicola secretoria trasporta una proteina transmembrana con un oligosaccaride rivolto verso il lume. Su quale lato della superficie cellulare compare lo zucchero dopo la fusione?",
+    "tipo": "mc",
+    "opts": [
+      "O extracelular",
+      "O citosólico",
+      "O interior hidrofóbico da bicamada",
+      "Os dois lados ao mesmo tempo",
+      "O nucleoplasma"
+    ],
+    "opts_it": [
+      "Sul lato extracellulare",
+      "Sul lato citosolico",
+      "Nel nucleo idrofobico del doppio strato",
+      "Su entrambi i lati contemporaneamente",
+      "Nel nucleoplasma"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-compartimenti",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "lato extracellulare",
+    "resolucao": [
+      "Desenhe o lúmen se abrindo para o meio externo.",
+      "O domínio voltado para o interior da vesícula fica exposto fora da célula.",
+      "O domínio citosólico mantém o lado citosólico, e a cadeia de açúcar não passa para o centro apolar, para ambos os lados ou para o núcleo."
+    ],
+    "pegadinha": "Siga a orientação da cadeia ao longo da fusão.",
+    "ex": "A abertura do lúmen da vesícula expõe seu conteúdo à face extracelular."
+  },
+  {
+    "id": "q-espelho-13",
+    "fonte": "Espelho · Simulado 12 · Q13",
+    "ref": "Simulado 12 · Q13",
+    "q": "Cinco proteínas foram marcadas para localizar corpos nucleares associados ao armazenamento e à organização de fatores de splicing. Qual marcador deve enriquecer nesses domínios pontilhados?",
+    "q_it": "Si marcano cinque proteine per identificare i domini nucleari puntiformi associati all'organizzazione dei fattori di splicing. Quale marcatore vi risulta arricchito?",
+    "tipo": "mc",
+    "opts": [
+      "SRSF1",
+      "Fibrilarina",
+      "Lamina B1",
+      "CENP-A",
+      "Nup62"
+    ],
+    "opts_it": [
+      "SRSF1",
+      "Fibrillarina",
+      "Lamina B1",
+      "CENP-A",
+      "Nup62"
+    ],
+    "correta": 0,
+    "tema": "t-trascrizione",
+    "licao": "l-nucleo-involucro",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "speckles nucleari",
+    "resolucao": [
+      "A função citada remete à organização de fatores de processamento do pré-mRNA.",
+      "SRSF1 pertence à família de proteínas SR envolvidas no splicing e pode concentrar-se em speckles.",
+      "Fibrilarina marca o nucléolo, Lamina B1 a periferia, CENP-A centrômeros e Nup62 o poro."
+    ],
+    "pegadinha": "Nucléolo, poro e speckle são regiões distintas do núcleo.",
+    "ex": "SRSF1 é um fator de splicing enriquecido em speckles nucleares."
+  },
+  {
+    "id": "q-espelho-14",
+    "fonte": "Espelho · Simulado 12 · Q14",
+    "ref": "Simulado 12 · Q14",
+    "q": "Uma carga com sinal de localização atravessou um poro ligada a seu receptor de importação β. Qual evento no nucleoplasma favorece a desmontagem desse complexo de importação?",
+    "q_it": "Un carico con segnale di localizzazione ha attraversato un poro associato al suo recettore di importazione β. Quale evento nel nucleoplasma favorisce il disassemblaggio del complesso?",
+    "tipo": "mc",
+    "opts": [
+      "Ran-GTP liga-se à importina β",
+      "Ran-GDP liga-se à carga e corta seu sinal",
+      "RanGAP corta a sequência de localização",
+      "O receptor liga ATP e se degrada",
+      "A carga adquire uma âncora de membrana"
+    ],
+    "opts_it": [
+      "Ran-GTP si lega all'importina β",
+      "Ran-GDP si lega al carico e taglia il segnale",
+      "RanGAP taglia il segnale di localizzazione",
+      "Il recettore lega ATP e viene degradato",
+      "Il carico acquisisce un'ancora di membrana"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-nucleo",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "importina",
+    "resolucao": [
+      "Use a identidade do receptor e a maior concentração nuclear de Ran-GTP.",
+      "Ran-GTP muda a afinidade da importina β pelo complexo importado.",
+      "O sinal permanece na carga, e a importina pode ser reciclada. O ciclo não exige degradação do receptor nem âncora."
+    ],
+    "pegadinha": "RanGAP regula o estado de Ran, mas não funciona como protease da carga.",
+    "ex": "Ran-GTP no núcleo liga-se à importina β e favorece a liberação da carga."
+  },
+  {
+    "id": "q-espelho-15",
+    "fonte": "Espelho · Simulado 12 · Q15",
+    "ref": "Simulado 12 · Q15",
+    "q": "Na separação de uma mitocôndria em frações, uma delas concentra a citrato sintase solúvel. Qual fração contém essa enzima do ciclo de Krebs?",
+    "q_it": "Dopo il frazionamento di un mitocondrio, in quale frazione si trova la citrato sintasi solubile del ciclo di Krebs?",
+    "tipo": "mc",
+    "opts": [
+      "Matriz",
+      "Espaço intermembranar",
+      "Membrana externa",
+      "Cristas como fração de membrana",
+      "Citosol residual"
+    ],
+    "opts_it": [
+      "Matrice",
+      "Spazio intermembrana",
+      "Membrana esterna",
+      "Creste come frazione di membrana",
+      "Citosol residuo"
+    ],
+    "correta": 0,
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri-struttura",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "matrice mitocondriale",
+    "resolucao": [
+      "Distinga o compartimento solúvel interno das membranas respiratórias.",
+      "A citrato sintase usa seus substratos na matriz mitocondrial.",
+      "Cristas contêm a cadeia respiratória, enquanto membrana externa, espaço intermembranar e citosol não hospedam essa enzima matricial."
+    ],
+    "pegadinha": "A succinato desidrogenase é uma exceção de localização entre as enzimas do ciclo.",
+    "ex": "A citrato sintase e a maior parte das enzimas do ciclo ficam na matriz."
+  },
+  {
+    "id": "q-espelho-16",
+    "fonte": "Espelho · Simulado 12 · Q16",
+    "ref": "Simulado 12 · Q16",
+    "q": "Uma reação consome peróxido de hidrogênio e produz tanto água quanto bolhas de oxigênio, sem outro substrato redutor. Que enzima peroxissomal explica o resultado?",
+    "q_it": "Una reazione consuma perossido di idrogeno e produce acqua e bolle di ossigeno senza un altro substrato riducente. Quale enzima perossisomiale spiega il risultato?",
+    "tipo": "mc",
+    "opts": [
+      "Catalase",
+      "Superóxido dismutase",
+      "Glutationa redutase",
+      "Lipase",
+      "Citrato sintase"
+    ],
+    "opts_it": [
+      "Catalasi",
+      "Superossido dismutasi",
+      "Glutatione reduttasi",
+      "Lipasi",
+      "Citrato sintasi"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-perossisomi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "catalasi",
+    "resolucao": [
+      "Associe simultaneamente o reagente e os dois produtos à enzima.",
+      "A catalase usa o próprio peróxido nas duas metades da reação e gera O₂.",
+      "A superóxido dismutase atua sobre superóxido. Glutationa redutase, lipase e citrato sintase catalisam outras reações."
+    ],
+    "pegadinha": "O oxigênio produzido distingue essa reação de várias outras vias antioxidantes.",
+    "ex": "A catalase converte duas moléculas de H₂O₂ em água e oxigênio."
+  },
+  {
+    "id": "q-espelho-17",
+    "fonte": "Espelho · Simulado 12 · Q17",
+    "ref": "Simulado 12 · Q17",
+    "q": "Uma proteína de secreção acabou de passar pelo controle de qualidade no retículo. Que revestimento se monta no sítio de saída do retículo para a primeira etapa rumo ao Golgi?",
+    "q_it": "Una proteina secretoria ha superato il controllo di qualità nel reticolo. Quale rivestimento si assembla nel sito di uscita in direzione del Golgi?",
+    "tipo": "mc",
+    "opts": [
+      "COPII",
+      "COPI",
+      "Clatrina",
+      "Capa de actina contrátil",
+      "Complexo do poro nuclear"
+    ],
+    "opts_it": [
+      "COPII",
+      "COPI",
+      "Clatrina",
+      "Rivestimento di actina contrattile",
+      "Complesso del poro nucleare"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-traffico-golgi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "COPII",
+    "resolucao": [
+      "Siga uma carga recém-liberada pelo retículo para a etapa inicial da via secretora.",
+      "COPII seleciona cargas e curva a membrana nos sítios de saída do retículo.",
+      "COPI atua tipicamente no retorno. Clatrina participa de outras rotas, e actina ou poro nuclear não são o revestimento específico desta saída."
+    ],
+    "pegadinha": "Dê atenção ao ponto de partida da vesícula.",
+    "ex": "COPII atua na saída anterógrada do retículo em direção ao Golgi."
+  },
+  {
+    "id": "q-espelho-18",
+    "fonte": "Espelho · Simulado 12 · Q18",
+    "ref": "Simulado 12 · Q18",
+    "q": "Após a acidificação do endossomo, a transferrina perde o ferro e permanece associada a seu receptor nesse pH. Para onde o receptor é direcionado durante seu ciclo normal?",
+    "q_it": "Nell'endosoma acido la transferrina cede il ferro e rimane associata al suo recettore a quel pH. Dove viene indirizzato il recettore nel ciclo normale?",
+    "tipo": "mc",
+    "opts": [
+      "De volta à superfície celular pelo caminho de reciclagem",
+      "Para a membrana interna mitocondrial",
+      "Para o nucléolo ligado à transferrina",
+      "Para degradação obrigatória no lisossomo a cada ciclo",
+      "Para exportação no núcleo de um ribossomo"
+    ],
+    "opts_it": [
+      "Di nuovo alla superficie cellulare tramite riciclo",
+      "Alla membrana mitocondriale interna",
+      "Al nucleolo insieme alla transferrina",
+      "Alla degradazione lisosomiale a ogni ciclo",
+      "All'esportazione nel nucleo di un ribosoma"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-esocitosi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "riciclo",
+    "resolucao": [
+      "Acompanhe o receptor depois que o ferro é liberado no endossomo.",
+      "O complexo receptor–apotransferrina retorna à superfície e o pH neutro favorece a dissociação.",
+      "Isso permite reutilizar o receptor. Lisossomo, mitocôndria e núcleo não são seus destinos habituais neste ciclo."
+    ],
+    "pegadinha": "A carga metálica e o receptor têm destinos diferentes.",
+    "ex": "O receptor volta à superfície, onde a apotransferrina pode dissociar-se."
+  },
+  {
+    "id": "q-espelho-19",
+    "fonte": "Espelho · Simulado 12 · Q19",
+    "ref": "Simulado 12 · Q19",
+    "q": "Dois citoplasmas vizinhos comunicam-se por canais feitos de conexinas. Que grupo de substâncias consegue cruzá-los diretamente?",
+    "q_it": "Due citoplasmi adiacenti comunicano attraverso canali formati da connessine. Quale gruppo può attraversarli direttamente?",
+    "tipo": "mc",
+    "opts": [
+      "Íons e pequenos segundos mensageiros",
+      "Cromossomos e ribossomos",
+      "Vesículas e lisossomos",
+      "Anticorpos intactos e filamentos de actina",
+      "Núcleos pequenos e mitocôndrias"
+    ],
+    "opts_it": [
+      "Ioni e piccoli secondi messaggeri",
+      "Cromosomi e ribosomi",
+      "Vescicole e lisosomi",
+      "Anticorpi interi e filamenti di actina",
+      "Piccoli nuclei e mitocondri"
+    ],
+    "correta": 0,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "giunzioni comunicanti",
+    "resolucao": [
+      "Identifique as conexinas como subunidades de canais intercelulares.",
+      "O poro permite o compartilhamento de cargas e de pequenas moléculas sinalizadoras.",
+      "Todos os outros grupos incluem macromoléculas ou estruturas muito grandes para esse poro."
+    ],
+    "pegadinha": "A conexão direta entre citoplasmas tem um limite de tamanho.",
+    "ex": "As junções comunicantes deixam passar íons e solutos pequenos."
+  },
+  {
+    "id": "q-espelho-20",
+    "fonte": "Espelho · Simulado 12 · Q20",
+    "ref": "Simulado 12 · Q20",
+    "q": "Uma glândula libera uma molécula no sangue. Ela é detectada por receptores em um órgão longe do ponto de secreção. Como se classifica essa comunicação?",
+    "q_it": "Una ghiandola rilascia un segnale nel sangue. Il segnale viene rilevato da recettori in un organo lontano. Come si classifica la comunicazione?",
+    "tipo": "mc",
+    "opts": [
+      "Endócrina",
+      "Autócrina",
+      "Parácrina",
+      "Justácrina",
+      "Comunicação pela junção comunicante"
+    ],
+    "opts_it": [
+      "Endocrina",
+      "Autocrina",
+      "Paracrina",
+      "Iuxtacrina",
+      "Comunicazione tramite giunzione comunicante"
+    ],
+    "correta": 0,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "endocrina",
+    "resolucao": [
+      "Siga a molécula da glândula até o local da resposta.",
+      "A transferência pelo sangue a um alvo distante caracteriza a comunicação endócrina.",
+      "Autócrina incide na fonte, parácrina na vizinhança. Vias justácrinas e junções requerem contato celular."
+    ],
+    "pegadinha": "O caminho pelo sangue é a pista mais forte do enunciado.",
+    "ex": "A circulação carrega o sinal endócrino até alvos distantes."
+  },
+  {
+    "id": "q-espelho-21",
+    "fonte": "Espelho · Simulado 12 · Q21",
+    "ref": "Simulado 12 · Q21",
+    "q": "Em G1, Rb impede a atividade de E2F. Que mudança permite que E2F favoreça a expressão de genes usados na entrada em S?",
+    "q_it": "In G1, Rb inibisce E2F. Quale cambiamento permette a E2F di attivare geni utili all'ingresso in fase S?",
+    "tipo": "mc",
+    "opts": [
+      "Fosforilação de Rb reduz sua inibição de E2F",
+      "Desfosforilação de Rb libera E2F imediatamente",
+      "Degradação de E2F aumenta sua ação sobre promotores",
+      "Ativação de caspase-9 leva à transcrição dos genes de S",
+      "Ligação de Rb ao DNA replica diretamente os cromossomos"
+    ],
+    "opts_it": [
+      "La fosforilazione di Rb riduce la sua inibizione di E2F",
+      "La defosforilazione di Rb libera subito E2F",
+      "La degradazione di E2F ne aumenta l'attività sui promotori",
+      "L'attivazione della caspasi-9 induce i geni della fase S",
+      "Il legame di Rb al DNA duplica direttamente i cromosomi"
+    ],
+    "correta": 0,
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "fosforilazione di Rb",
+    "resolucao": [
+      "Identifique de que proteína se deve diminuir a atividade inibitória.",
+      "Fosforilação de Rb dependente de CDKs favorece a atividade de E2F.",
+      "Desfosforilação tende a restabelecer o freio, e degradação de E2F o retiraria. Caspase-9 atua na apoptose e Rb não replica DNA."
+    ],
+    "pegadinha": "Rb é o freio e E2F é o fator de transcrição liberado do freio.",
+    "ex": "A fosforilação de Rb reduz sua contenção de E2F na entrada em S."
+  },
+  {
+    "id": "q-espelho-22",
+    "fonte": "Espelho · Simulado 12 · Q22",
+    "ref": "Simulado 12 · Q22",
+    "q": "Uma enzima que carrega seu próprio molde de RNA acrescenta repetições ao extremo 3′ de um cromossomo linear. Essa enzima é a ……",
+    "q_it": "Un enzima che porta già il proprio stampo di RNA aggiunge ripetizioni all'estremità 3′ di un cromosoma lineare. L'enzima è la ……",
+    "tipo": "cp",
+    "acc": [
+      "telomerase"
+    ],
+    "acc_it": [
+      "telomerasi"
+    ],
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "telomerasi",
+    "resolucao": [
+      "A enzima é uma ribonucleoproteína que produz DNA com base em RNA.",
+      "Seu produto aumenta o comprimento do extremo telomérico rico em repetições.",
+      "A combinação de molde interno e alvo cromossômico terminal identifica a telomerase."
+    ],
+    "pegadinha": "A posição 3′ é a ponta estendida pela telomerase.",
+    "ex": "A telomerase estende DNA telomérico usando seu RNA associado como molde."
+  },
+  {
+    "id": "q-espelho-23",
+    "fonte": "Espelho · Simulado 12 · Q23",
+    "ref": "Simulado 12 · Q23",
+    "q": "Durante a separação final de uma célula animal, miosina II desliza sobre os microfilamentos do anel. A proteína globular que forma esses filamentos é a ……",
+    "q_it": "Durante la separazione finale di una cellula animale, la miosina II scorre sui microfilamenti dell'anello. La proteina globulare che forma questi filamenti è l'……",
+    "tipo": "cp",
+    "acc": [
+      "actina"
+    ],
+    "acc_it": [
+      "actina"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "actina",
+    "resolucao": [
+      "Identifique os microfilamentos que circundam o sulco de clivagem.",
+      "Monômeros de actina globular polimerizam em filamentos de actina.",
+      "A miosina II gera tensão ao atuar sobre esses filamentos, contribuindo para estreitar o anel."
+    ],
+    "pegadinha": "A miosina é o motor, e o enunciado pede o material da pista.",
+    "ex": "Monômeros de actina formam os filamentos do anel contrátil."
+  },
+  {
+    "id": "q-espelho-24",
+    "fonte": "Espelho · Simulado 12 · Q24",
+    "ref": "Simulado 12 · Q24",
+    "q": "Uma variante de um único gene altera tanto a pigmentação quanto outra característica independente do mesmo organismo. Esse efeito de um locus sobre vários traços se chama ……",
+    "q_it": "Una variante in un singolo gene modifica sia la pigmentazione sia un altro carattere dello stesso organismo. L'effetto di un locus su più caratteri si chiama ……",
+    "tipo": "cp",
+    "acc": [
+      "pleiotropia"
+    ],
+    "acc_it": [
+      "pleiotropia"
+    ],
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "pleiotropia",
+    "resolucao": [
+      "O exemplo mantém um único locus como origem dos efeitos.",
+      "Esse locus participa de mais de um resultado fenotípico.",
+      "A relação um-para-muitos caracteriza pleiotropia. Herança poligênica descreve a contribuição de vários genes para um traço."
+    ],
+    "pegadinha": "Conte genes de um lado e características do outro.",
+    "ex": "Pleiotropia é o efeito de um gene em vários traços."
+  },
+  {
+    "id": "q-espelho-25",
+    "fonte": "Espelho · Simulado 12 · Q25",
+    "ref": "Simulado 12 · Q25",
+    "q": "Uma proteína citosólica reconhece em sua carga peroxissomal a sequência C-terminal Ser–Lys–Leu. A sigla do gene que codifica esse receptor de PTS1 é ……",
+    "q_it": "Una proteina citosolica riconosce la sequenza carbossi-terminale Ser–Lys–Leu su un carico perossisomiale. La sigla del gene per questo recettore di PTS1 è ……",
+    "tipo": "cp",
+    "acc": [
+      "PEX5",
+      "PEX-5"
+    ],
+    "acc_it": [
+      "PEX5",
+      "PEX-5"
+    ],
+    "tema": "t-organelli",
+    "licao": "l-perossisomi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "PEX5",
+    "resolucao": [
+      "Identifique SKL como exemplo do sinal C-terminal PTS1.",
+      "O produto de PEX5 liga essa região e entrega a carga ao sistema de importação.",
+      "PEX7 é associado ao reconhecimento de PTS2, que é outro sinal."
+    ],
+    "pegadinha": "PTS1 e PTS2 usam receptores distintos.",
+    "ex": "PEX5 codifica o receptor citosólico que reconhece cargas PTS1."
+  },
+  {
+    "id": "q-espelho-26",
+    "fonte": "Espelho · Simulado 12 · Q26",
+    "ref": "Simulado 12 · Q26",
+    "q": "Um impulso chega ao terminal pré-sináptico e a entrada de um cátion divalente favorece a fusão das vesículas. O elemento que entrou é o ……",
+    "q_it": "Un impulso arriva al terminale presinaptico e l'ingresso di un catione bivalente favorisce la fusione delle vescicole. L'elemento entrato è il ……",
+    "tipo": "cp",
+    "acc": [
+      "cálcio",
+      "Ca",
+      "Ca²⁺",
+      "Ca2+"
+    ],
+    "acc_it": [
+      "calcio",
+      "Ca",
+      "Ca²⁺",
+      "Ca2+"
+    ],
+    "tema": "t-segnali-mec",
+    "licao": "l-potenziali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "calcio",
+    "resolucao": [
+      "Separe a propagação elétrica do disparo da exocitose.",
+      "A despolarização abre canais de Ca²⁺ no terminal.",
+      "O aumento local de cálcio ativa sensores que favorecem a fusão de vesículas."
+    ],
+    "pegadinha": "O sódio participa do impulso, mas o gatilho local para fusão é outro íon.",
+    "ex": "Ca²⁺ entra por canais de voltagem e aciona a liberação do neurotransmissor."
+  },
+  {
+    "id": "q-espelho-27",
+    "fonte": "Espelho · Simulado 12 · Q27",
+    "ref": "Simulado 12 · Q27",
+    "q": "Uma célula envolve uma mitocôndria defeituosa em um autofagossomo para removê-la seletivamente. Essa forma de controle de qualidade chama-se ……",
+    "q_it": "Una cellula racchiude un mitocondrio difettoso in un autofagosoma per eliminarlo selettivamente. Questo controllo di qualità si chiama ……",
+    "tipo": "cp",
+    "acc": [
+      "mitofagia"
+    ],
+    "acc_it": [
+      "mitofagia"
+    ],
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri-struttura",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "mitofagia",
+    "resolucao": [
+      "Identifique a carga como mitocôndria, e a rota como autofagia.",
+      "A membrana autofágica isola a organela antes da entrega à via degradativa.",
+      "O termo específico é mitofagia, em português e em italiano."
+    ],
+    "pegadinha": "A organela-alvo dá o nome à variante seletiva da autofagia.",
+    "ex": "Mitofagia é a remoção autofágica seletiva de mitocôndrias."
+  },
+  {
+    "id": "q-espelho-28",
+    "fonte": "Espelho · Simulado 12 · Q28",
+    "ref": "Simulado 12 · Q28",
+    "q": "Considere dois lisossomos medidos na mesma escala. Um tem pH 5, o outro pH 6. No segundo, a atividade de H⁺ corresponde a 1/…… da atividade no primeiro.",
+    "q_it": "Si confrontano due lisosomi con pH 5 e pH 6. Nel secondo l'attività di H⁺ è pari a 1/…… di quella del primo.",
+    "tipo": "cp",
+    "acc": [
+      "10"
+    ],
+    "acc_it": [
+      "10"
+    ],
+    "tema": "t-organelli",
+    "licao": "l-lisosomi-perossisomi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "scala logaritmica",
+    "resolucao": [
+      "Use pH como o negativo do logaritmo decimal da atividade de H⁺.",
+      "Uma unidade a mais significa passar de 10⁻⁵ para 10⁻⁶ na escala relativa.",
+      "A razão segundo/primeiro é 1/10, logo a lacuna exige 10."
+    ],
+    "pegadinha": "Compare uma diferença de pH com uma razão de atividades.",
+    "ex": "O aumento de uma unidade de pH divide por 10 a atividade de H⁺."
+  },
+  {
+    "id": "q-espelho-29",
+    "fonte": "Espelho · Simulado 12 · Q29",
+    "ref": "Simulado 12 · Q29",
+    "q": "A quantidade de uma subunidade reguladora da CDK sobe e desce entre fases, enquanto a CDK permanece disponível. Essa subunidade reguladora é a ……",
+    "q_it": "La quantità di una subunità regolatrice della CDK aumenta e diminuisce nelle diverse fasi, mentre la CDK resta disponibile. La subunità regolatrice è la ……",
+    "tipo": "cp",
+    "acc": [
+      "ciclina"
+    ],
+    "acc_it": [
+      "ciclina"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ciclina",
+    "resolucao": [
+      "Procure o parceiro que muda de concentração, e não o componente catalítico.",
+      "Síntese e degradação da ciclina ajudam a limitar a ativação da CDK a certas fases.",
+      "A ligação da ciclina à CDK contribui para formar o complexo ativo."
+    ],
+    "pegadinha": "O componente regulador e a quinase são proteínas distintas.",
+    "ex": "A ciclina associa-se à CDK e sua abundância varia ao longo do ciclo."
+  },
+  {
+    "id": "q-espelho-30",
+    "fonte": "Espelho · Simulado 12 · Q30",
+    "ref": "Simulado 12 · Q30",
+    "q": "Pouco antes da anáfase, o APC/C marca para degradação a proteína que mantém a separase inibida. O nome dessa proteína é ……",
+    "q_it": "Poco prima dell'anafase, APC/C marca per la degradazione la proteina che tiene inibita la separasi. La proteina si chiama ……",
+    "tipo": "cp",
+    "acc": [
+      "securina"
+    ],
+    "acc_it": [
+      "securina"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "securina",
+    "resolucao": [
+      "Encontre o substrato do APC/C que freia a separase.",
+      "A remoção da securina torna a separase disponível.",
+      "A separase cliva a coesina e permite o início da segregação."
+    ],
+    "pegadinha": "Securina inibe a separase, enquanto coesina prende as cromátides.",
+    "ex": "A degradação da securina libera a separase para agir sobre a coesina."
+  },
+  {
+    "id": "q-espelho-31",
+    "fonte": "Espelho · Simulado 12 · Q31",
+    "ref": "Simulado 12 · Q31",
+    "q": "Após a liberação de citocromo c no citosol, Apaf-1 se organiza numa plataforma capaz de recrutar procaspase-9. O nome da plataforma é ……",
+    "q_it": "Dopo il rilascio citosolico di citocromo c, Apaf-1 forma una piattaforma che recluta la procaspasi-9. La piattaforma si chiama ……",
+    "tipo": "cp",
+    "acc": [
+      "apoptossomo"
+    ],
+    "acc_it": [
+      "apoptosoma"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "apoptosoma",
+    "resolucao": [
+      "Use as duas pistas, Apaf-1 e citocromo c fora da mitocôndria.",
+      "O citocromo c favorece a montagem do complexo oligomérico de Apaf-1.",
+      "A plataforma é o apoptossomo e nela a procaspase-9 é recrutada e ativada."
+    ],
+    "pegadinha": "A caspase-9 é recrutada à plataforma, e não o nome da plataforma.",
+    "ex": "O apoptossomo ativa a caspase iniciadora da via intrínseca."
+  }
+]

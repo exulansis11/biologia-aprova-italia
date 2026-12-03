@@ -1,0 +1,1077 @@
+{
+  "id": "l-compartimenti",
+  "versao": 2,
+  "abertura": "Siga as proteínas desde o ribossomo até o destino e entenda como essa distribuição ajuda a manter cada compartimento funcional.",
+  "relacionadas": [
+    {
+      "id": "l-nucleo",
+      "pt": "Importação pelo poro nuclear"
+    },
+    {
+      "id": "l-mitocondri",
+      "pt": "Importação mitocondrial"
+    },
+    {
+      "id": "l-perossisomi",
+      "pt": "Importação peroxissômica"
+    },
+    {
+      "id": "l-esocitosi",
+      "pt": "Sinais e destinos após o Golgi"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Mapa dos compartimentos celulares",
+      "titulo_it": "Compartimenti intracellulari",
+      "blocos": [
+        {
+          "texto": "Nos procariontes (*procarioti*), a membrana plasmática costuma delimitar o principal espaço interno. Em eucariontes (*eucarioti*), membranas adicionais delimitam organelas (*organelli*) com composições próprias. Enzimas, transportadores e marcadores de superfície dão identidade a cada uma. Transportadores controlam o fluxo de solutos hidrofílicos, enquanto mecanismos de importação renovam as proteínas de cada organela. Superfícies de membrana também sustentam reações como o metabolismo lipídico e os processos que acoplam gradientes de prótons à síntese de ATP."
+        },
+        {
+          "texto": "O **citosol** (*citosol*) é a parte aquosa do citoplasma fora das organelas membranosas. Nele ocorre boa parte do metabolismo intermediário e da síntese e degradação proteica. A divisão do volume entre citosol e organelas é aproximadamente 50:50 em muitas células, com ampla variação. Hemácias maduras de mamíferos constituem uma exceção ao padrão de organelas das células eucarióticas."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Compartimento",
+              "Função em destaque"
+            ],
+            "linhas": [
+              [
+                "Núcleo (*nucleo*)",
+                "Abriga a maior parte do genoma e é o principal local da síntese de DNA e RNA."
+              ],
+              [
+                "Retículo endoplasmático (*reticolo endoplasmatico*, RE)",
+                "O RE rugoso (*ruvido*) tem ribossomos na face citosólica. A rede do RE produz lipídios e armazena Ca²⁺. Regiões sem ribossomos aderidos formam o RE liso (*liscio*)."
+              ],
+              [
+                "Golgi (*apparato di Golgi*)",
+                "Cisternas recebem proteínas e lipídios do RE, modificam cargas e as encaminham."
+              ],
+              [
+                "Mitocôndrias e cloroplastos",
+                "Permitem síntese de ATP associada a gradientes de prótons. Outros plastídios podem armazenar reservas ou pigmentos."
+              ],
+              [
+                "Endossomos e lisossomos",
+                "Endossomos fazem a triagem do material endocitado. Lisossomos fazem digestão intracelular."
+              ],
+              [
+                "Peroxissomos (*perossisomi*)",
+                "Concentram enzimas de reações oxidativas."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "A função celular muda o tamanho e a distribuição das organelas. Plasmócitos têm RE rugoso abundante para produzir anticorpos. Células voltadas à produção de lipídios podem ter uma rede tubular lisa extensa. Quando microtúbulos (*microtubuli*) são despolimerizados, o Golgi se dispersa em fragmentos e a rede do RE se retrai para o centro celular."
+        },
+        {
+          "complemento": "Um plasmócito e uma célula especializada em esteroides podem ter os mesmos tipos básicos de organela em proporções muito diferentes. Compare a demanda de anticorpos na primeira com a demanda de síntese lipídica na segunda."
+        },
+        {
+          "complemento": "Em uma célula animal, a glicólise libera produtos no citosol, enquanto a maior parte do ATP da respiração depende da membrana interna mitocondrial. Ali, a separação entre matriz e espaço intermembranar permite manter um gradiente de prótons que alimenta a ATP sintase."
+        },
+        {
+          "figura": "l-compartimenti-celula"
+        }
+      ]
+    },
+    {
+      "titulo": "Origem evolutiva e topologia",
+      "titulo_it": "Origini e rapporti topologici",
+      "blocos": [
+        {
+          "texto": "Em uma célula ancestral pequena, a membrana superficial poderia concentrar bombeamento de íons, síntese de ATP, secreção e produção de lipídios. Quando a dimensão linear cresce, o volume aumenta mais rapidamente que a superfície. Uma hipótese é que invaginações (*invaginazioni*) da membrana ancestral tenham ampliado a área disponível e contribuído para a origem das membranas internas."
+        },
+        {
+          "texto": "O **lúmen** (*lume*) do RE, do Golgi e dos compartimentos endocíticos mantém a mesma orientação topológica que o exterior. Uma molécula luminal pode viajar dentro de uma vesícula (*vescicola*) e chegar ao exterior por fusão sem atravessar a bicamada. Núcleo e citosol formam outra família topológica: os poros conectam seus meios aquosos, embora cada meio tenha composição e funções próprias."
+        },
+        {
+          "texto": "A hipótese endossimbiótica (*endosimbiosi*) explica a origem das mitocôndrias e dos plastídios a partir de ancestrais bacterianos incorporados. Essas organelas têm genoma próprio e, em geral, duas membranas. A matriz mitocondrial e o estroma plastidial correspondem ao interior do ancestral bacteriano. As duas linhagens ficam fora da rede vesicular secretora e endocítica. Assim, o mapa separa núcleo/citosol, endomembranas, mitocôndrias e plastídios."
+        },
+        {
+          "complemento": "Imagine uma marca feita na face luminal de uma vesícula de secreção. Após a fusão, essa marca fica voltada para o meio extracelular. A continuidade é topológica porque a orientação se conserva, mesmo quando os compartimentos estão fisicamente separados."
+        },
+        {
+          "complemento": "Em uma proteína de membrana, um domínio que ficou no lúmen do RE pode aparecer na face externa da célula. Já uma cauda voltada para o citosol continua citosólica após a fusão. Essa regra ajuda a prever onde um anticorpo consegue se ligar em uma célula intacta."
+        },
+        {
+          "diagrama": "l-compartimenti-topologia"
+        }
+      ]
+    },
+    {
+      "titulo": "Rotas e sinais de destino",
+      "titulo_it": "Movimento e segnali di smistamento",
+      "blocos": [
+        {
+          "texto": "A tradução começa geralmente em ribossomos expostos ao citosol. Mitocôndrias e plastídios sintetizam localmente uma pequena fração de suas proteínas. Na ausência de **sinal de triagem** (*segnale di smistamento*), a proteína citosólica tende a permanecer no citosol. Receptores selecionam cargas que compartilham um sinal e voltam a atuar depois de entregá-las."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Modalidade",
+              "O que a carga faz"
+            ],
+            "linhas": [
+              [
+                "Transporte regulado (*trasporto regolato*)",
+                "Macromoléculas selecionadas usam poros nucleares. Moléculas pequenas podem difundir-se pelo poro."
+              ],
+              [
+                "Translocação (*traslocazione*)",
+                "Uma proteína atravessa uma membrana por um translocador. Muitas cadeias passam em estado desenovelado. Uma proteína integral pode sair lateralmente para a bicamada."
+              ],
+              [
+                "Transporte vesicular (*trasporto vescicolare*)",
+                "A vesícula brota do doador e funde com o alvo. A carga luminal conserva sua orientação."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "Muitos sinais de translocação ocupam 15–60 resíduos, costumam ficar na extremidade N-terminal (*amminoterminale*) e podem ser cortados por uma peptidase. O sinal típico de entrada no RE possui um trecho hidrofóbico no início da cadeia. A maioria dessas cargas entra durante a tradução. A importação para outros compartimentos tende a acontecer depois da síntese. O sinal mitocondrial descrito na aula combina resíduos básicos e hidrofóbicos. Muitas proteínas peroxissômicas apresentam um tripeptídeo na extremidade C-terminal (*carbossiterminale*)."
+        },
+        {
+          "texto": "Sinais nucleares podem ficar em um trecho interno. Resíduos afastados na sequência também podem formar uma zona de reconhecimento quando a proteína se dobra. Uma proteína residente solúvel do RE pode portar um sinal de quatro resíduos na ponta C para ser recuperada do Golgi. A partir do Golgi, outras cargas seguem à superfície, à secreção ou, via endossomos, aos lisossomos."
+        },
+        {
+          "prova": "Distinga poro, translocador e vesícula. Compare também o sinal hidrofóbico de **entrada** no RE com o sinal C-terminal de **retorno** ao RE."
+        },
+        {
+          "complemento": "Pense no resultado de fundir um sinal nuclear a uma proteína citosólica. Se o sinal continuar acessível, colocar essa informação na cadeia pode mudar a localização da proteína. Perder o sinal pode fazer o efeito inverso."
+        },
+        {
+          "complemento": "Na via secretora, uma hélice que permaneceu na bicamada pode ancorar a proteína na superfície. Cargas solúveis podem sair por secreção constitutiva. Na lição sobre exocitose e endocitose, você verá que a manose-6-fosfato no glicano de muitas hidrolases indica a rota lisossômica."
+        },
+        {
+          "figura": "l-compartimenti-poro-nuclear"
+        },
+        {
+          "diagrama": "l-compartimenti-sinais"
+        },
+        {
+          "modelo": "l-compartimenti",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Herança e renovação de organelas",
+      "titulo_it": "Ereditarietà degli organelli",
+      "blocos": [
+        {
+          "texto": "Durante a divisão, muitas organelas aumentam sua massa e são repartidas. Para montar nova membrana do RE, a célula usa estruturas que já dispõem de translocadores. Mitocôndrias e plastídios também dependem de estruturas preexistentes. Os peroxissomos podem crescer e se dividir e também podem se formar a partir de membranas derivadas do RE. Isso é uma contribuição à biogênese: a carga proteica da matriz peroxissômica chega em geral do citosol."
+        },
+        {
+          "texto": "Alguns compartimentos são continuamente renovados por vesículas. A membrana plasmática, por exemplo, fornece vesículas endocíticas que contribuem para o fluxo de material no sistema endossômico."
+        },
+        {
+          "complemento": "Uma filha que herda DNA recebe as instruções para fabricar proteínas. Herdar uma porção de RE também lhe entrega a maquinaria já posicionada para inserir muitas dessas proteínas. A divisão transmite os dois tipos de recurso."
+        },
+        {
+          "complemento": "Quando uma mitocôndria cresce, sua membrana interna se expande com proteínas de duas origens. Algumas são feitas na própria organela, e a maioria é sintetizada no citosol e importada. A organela herdada pela célula-filha continua a depender dessa importação."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A composição proteica de uma organela sustenta sua identidade.",
+    "Poro nuclear, translocador e vesícula transportam cargas por mecanismos distintos.",
+    "A via secretora conserva a orientação do lúmen até a superfície.",
+    "A herança de membranas transmite estruturas necessárias à manutenção das organelas."
+  ],
+  "vocabulario": [
+    [
+      "compartimento intracellulare",
+      "compartimento intracelular"
+    ],
+    [
+      "organello",
+      "organela"
+    ],
+    [
+      "citosol",
+      "citosol",
+      "É a fração aquosa fora das organelas membranosas."
+    ],
+    [
+      "citoplasma",
+      "citoplasma"
+    ],
+    [
+      "nucleo",
+      "núcleo"
+    ],
+    [
+      "poro nucleare",
+      "poro nuclear"
+    ],
+    [
+      "reticolo endoplasmatico ruvido",
+      "retículo endoplasmático rugoso",
+      "Ruvido significa rugoso."
+    ],
+    [
+      "reticolo endoplasmatico liscio",
+      "retículo endoplasmático liso"
+    ],
+    [
+      "apparato di Golgi",
+      "complexo de Golgi"
+    ],
+    [
+      "cisterna",
+      "cisterna"
+    ],
+    [
+      "endosoma",
+      "endossomo"
+    ],
+    [
+      "lisosoma",
+      "lisossomo"
+    ],
+    [
+      "perossisoma",
+      "peroxissomo"
+    ],
+    [
+      "plastidio",
+      "plastídio"
+    ],
+    [
+      "lume",
+      "lúmen",
+      "Espaço interno de um compartimento membranoso."
+    ],
+    [
+      "smistamento",
+      "triagem ou endereçamento"
+    ],
+    [
+      "segnale di smistamento",
+      "sinal de triagem"
+    ],
+    [
+      "traslocazione",
+      "translocação"
+    ],
+    [
+      "gemmazione",
+      "brotamento"
+    ],
+    [
+      "trasporto vescicolare",
+      "transporte vesicular"
+    ],
+    [
+      "estremità carbossiterminale",
+      "extremidade C-terminal"
+    ],
+    [
+      "ereditarietà degli organelli",
+      "herança de organelas"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-compartimenti-celula",
+      "titulo": "File:Animal cell structure.svg",
+      "busca": "LadyofHats animal cell structure organelles Portuguese",
+      "legenda": "Mapa de uma célula animal. Localize o núcleo, o retículo e as organelas distribuídas pelo citoplasma.",
+      "alt": "Ilustração em corte de célula animal com núcleo, retículo, Golgi e mitocôndrias.",
+      "secao": 0
+    },
+    {
+      "id": "l-compartimenti-poro-nuclear",
+      "titulo": "File:Diagram human cell nucleus.svg",
+      "busca": "LadyofHats human cell nucleus nuclear pore envelope diagram",
+      "legenda": "Os poros atravessam o envelope nuclear e permitem a passagem de cargas entre citosol e núcleo.",
+      "alt": "Esquema em corte do núcleo, com as duas membranas do envelope e os poros nucleares.",
+      "secao": 2
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-compartimenti-q01",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Qual compartimento abriga a maior parte das etapas do metabolismo intermediário?",
+      "q_it": "In quale compartimento si svolge gran parte del metabolismo intermedio?",
+      "opts": [
+        "Citosol",
+        "Lúmen do RE rugoso",
+        "Matriz peroxissômica",
+        "Lúmen lisossômico",
+        "Núcleo"
+      ],
+      "opts_it": [
+        "Citosol",
+        "Lume del reticolo rugoso",
+        "Matrice perossisomiale",
+        "Lume lisosomiale",
+        "Nucleo"
+      ],
+      "ex": "O citosol concentra grande parte desse conjunto de reações.",
+      "exp": [
+        "O citosol é a fração aquosa fora das organelas.",
+        "RE e peroxissomos concentram funções particulares de síntese e oxidação.",
+        "Lisossomos se especializam em digestão e o núcleo abriga a maior parte do genoma."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q02",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma célula passa a secretar grandes quantidades de anticorpos. Qual expansão tem relação mais direta com essa função?",
+      "q_it": "Una cellula aumenta notevolmente la secrezione di anticorpi. Quale espansione è più direttamente associata a questa funzione?",
+      "opts": [
+        "RE rugoso",
+        "RE liso",
+        "Peroxissomos",
+        "Endossomos",
+        "Lisossomos"
+      ],
+      "opts_it": [
+        "Reticolo rugoso",
+        "Reticolo liscio",
+        "Perossisomi",
+        "Endosomi",
+        "Lisosomi"
+      ],
+      "ex": "Os anticorpos percorrem a via secretora a partir do RE rugoso.",
+      "exp": [
+        "Os ribossomos que sintetizam cadeias dos anticorpos se associam ao RE.",
+        "O RE liso se destaca na síntese de lipídios e na reserva de cálcio.",
+        "Peroxissomos oxidam substratos e endossomos e lisossomos atuam em triagem e digestão."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q03",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual combinação é esperada após a perda experimental dos microtúbulos?",
+      "q_it": "Quale combinazione è attesa dopo la depolimerizzazione sperimentale dei microtubuli?",
+      "opts": [
+        "Golgi disperso e RE retraído",
+        "Golgi compacto e RE expandido",
+        "Golgi disperso e RE expandido",
+        "Golgi compacto e RE retraído",
+        "Golgi e RE igualmente expandidos"
+      ],
+      "opts_it": [
+        "Golgi disperso e reticolo retratto",
+        "Golgi compatto e reticolo espanso",
+        "Golgi disperso e reticolo espanso",
+        "Golgi compatto e reticolo retratto",
+        "Golgi e reticolo entrambi espansi"
+      ],
+      "ex": "O Golgi se fragmenta e a rede do RE recua em direção ao centro.",
+      "exp": [
+        "A posição do Golgi depende do citoesqueleto e ele perde sua organização compacta.",
+        "A rede de RE perde parte da sustentação periférica.",
+        "Combine dispersão do Golgi com retração do RE."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q04",
+      "secao": 0,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Qual estrutura recebe material endocitado para triagem antes de ele chegar à etapa digestiva?",
+      "q_it": "Quale struttura smista il materiale endocitato prima della fase digestiva?",
+      "opts": [
+        "Endossomo",
+        "Peroxissomo",
+        "Retículo liso",
+        "Mitocôndria",
+        "Cloroplasto"
+      ],
+      "opts_it": [
+        "Endosoma",
+        "Perossisoma",
+        "Reticolo liscio",
+        "Mitocondrio",
+        "Cloroplasto"
+      ],
+      "ex": "O endossomo recebe e separa as cargas endocitadas.",
+      "exp": [
+        "A internalização gera vesículas que entregam carga ao sistema endossômico.",
+        "O RE liso e o peroxissomo têm atividades de síntese lipídica e oxidação.",
+        "Mitocôndrias e cloroplastos têm origem distinta e não constituem esta estação."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q05",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que região fica voltada para o meio extracelular após a fusão de uma vesícula secretora?",
+      "q_it": "Quale regione si affaccia sul mezzo extracellulare dopo la fusione di una vescicola secretoria?",
+      "opts": [
+        "Face luminal da vesícula",
+        "Face citosólica da vesícula",
+        "Face citosólica do Golgi",
+        "Matriz mitocondrial",
+        "Estroma plastidial"
+      ],
+      "opts_it": [
+        "Superficie luminale della vescicola",
+        "Superficie citosolica della vescicola",
+        "Superficie citosolica del Golgi",
+        "Matrice mitocondriale",
+        "Stroma plastidiale"
+      ],
+      "ex": "A fusão torna o lúmen da vesícula contínuo com o exterior.",
+      "exp": [
+        "As faces citosólicas continuam voltadas ao citosol.",
+        "A face luminal passa a compor a superfície externa.",
+        "Matriz e estroma não fazem parte dessa via."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q06",
+      "secao": 1,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "O que acontece com a razão superfície/volume quando uma célula cresce mantendo a forma?",
+      "q_it": "Come varia il rapporto superficie/volume quando una cellula cresce conservando la forma?",
+      "opts": [
+        "Diminui",
+        "Aumenta",
+        "Fica constante",
+        "Cresce como o volume",
+        "Torna-se independente do tamanho"
+      ],
+      "opts_it": [
+        "Diminuisce",
+        "Aumenta",
+        "Rimane costante",
+        "Cresce come il volume",
+        "Diventa indipendente dalle dimensioni"
+      ],
+      "ex": "O volume cresce mais depressa que a área superficial.",
+      "exp": [
+        "Com a forma fixa, a área acompanha o quadrado da dimensão linear.",
+        "O volume acompanha o cubo da dimensão linear.",
+        "Dividindo área por volume, sobra uma dependência inversa do tamanho."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q07",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual dupla reúne organelas com genoma próprio que ficam fora do tráfego vesicular secretor?",
+      "q_it": "Quale coppia comprende organelli dotati di genoma proprio ed estranei al traffico vescicolare secretorio?",
+      "opts": [
+        "Mitocôndria e plastídio",
+        "Núcleo e Golgi",
+        "RE e lisossomo",
+        "Endossomo e peroxissomo",
+        "Golgi e plastídio"
+      ],
+      "opts_it": [
+        "Mitocondrio e plastidio",
+        "Nucleo e Golgi",
+        "Reticolo e lisosoma",
+        "Endosoma e perossisoma",
+        "Golgi e plastidio"
+      ],
+      "ex": "Mitocôndrias e plastídios pertencem a linhagens de origem endossimbiótica.",
+      "exp": [
+        "Ambas as organelas conservam genomas próprios.",
+        "O núcleo contém o genoma nuclear e comunica-se com o citosol por poros.",
+        "Golgi, RE, endossomos e lisossomos integram as endomembranas."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q08",
+      "secao": 1,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Que estrutura conecta topologicamente nucleoplasma e citosol?",
+      "q_it": "Quale struttura mette in continuità topologica nucleoplasma e citosol?",
+      "opts": [
+        "Poro nuclear",
+        "Lúmen do RE",
+        "Vesícula COPII",
+        "Membrana interna mitocondrial",
+        "Cisterna do Golgi"
+      ],
+      "opts_it": [
+        "Poro nucleare",
+        "Lume del reticolo",
+        "Vescicola COPII",
+        "Membrana mitocondriale interna",
+        "Cisterna del Golgi"
+      ],
+      "ex": "O canal do poro conecta os dois espaços aquosos.",
+      "exp": [
+        "O complexo do poro atravessa o envoltório nuclear.",
+        "O lúmen do RE e as cisternas do Golgi pertencem à rede luminal secretora.",
+        "COPII sai do RE e a membrana mitocondrial não conecta núcleo e citosol."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q09",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma proteína luminal passa do RE ao Golgi em uma vesícula. Qual evento entrega a carga no destino?",
+      "q_it": "Una proteina luminale viaggia dal reticolo al Golgi dentro una vescicola. Quale evento consegna il carico?",
+      "opts": [
+        "Fusão da vesícula com a membrana de destino",
+        "Passagem por um translocador do Golgi",
+        "Difusão da carga pela bicamada",
+        "Passagem por um poro nuclear",
+        "Clivagem de um sinal na face citosólica"
+      ],
+      "opts_it": [
+        "Fusione della vescicola con la membrana bersaglio",
+        "Passaggio attraverso un traslocatore del Golgi",
+        "Diffusione del carico nel doppio strato",
+        "Passaggio attraverso un poro nucleare",
+        "Taglio di un segnale sul lato citosolico"
+      ],
+      "ex": "A fusão conecta os espaços luminais.",
+      "exp": [
+        "A proteína já estava no lúmen antes do brotamento.",
+        "Translocação e difusão pela bicamada implicariam cruzar a membrana.",
+        "O poro atua na via nuclear e clivar um sinal não descarrega a vesícula."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q10",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "O que geralmente distingue a entrada de uma proteína da via secretora no RE da importação mitocondrial?",
+      "q_it": "Che cosa distingue in genere l’ingresso nel reticolo di una proteina secretoria dall’importazione mitocondriale?",
+      "opts": [
+        "Entrada no RE durante a tradução",
+        "Entrada no RE a partir do Golgi para iniciar a tradução",
+        "Entrada na mitocôndria por fusão vesicular",
+        "Síntese de ambas as cargas dentro do lúmen do RE",
+        "Entrada de ambas pelo poro nuclear"
+      ],
+      "opts_it": [
+        "Ingresso nel reticolo durante la traduzione",
+        "Ingresso nel reticolo dal Golgi per iniziare la traduzione",
+        "Ingresso nel mitocondrio per fusione vescicolare",
+        "Sintesi di entrambi i carichi nel lume del reticolo",
+        "Ingresso di entrambi tramite il poro nucleare"
+      ],
+      "ex": "O transporte ao RE é geralmente cotraducional, enquanto a importação mitocondrial costuma ocorrer após a síntese.",
+      "exp": [
+        "A cadeia destinada ao RE é reconhecida enquanto emerge do ribossomo.",
+        "Os ribossomos atuam na face citosólica e a cadeia pode entrar no lúmen.",
+        "Mitocôndrias importam por translocadores e o poro atende à via nuclear."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q11",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Um tripeptídeo na ponta C de uma proteína solúvel é removido e ela perde o direcionamento original. Que destino é o mais compatível com esse sinal?",
+      "q_it": "Rimuovendo un tripeptide C-terminale da una proteina solubile si perde la destinazione originaria. Quale destinazione è più compatibile con tale segnale?",
+      "opts": [
+        "Peroxissomo",
+        "Núcleo",
+        "Lúmen do RE na primeira entrada",
+        "Matriz mitocondrial",
+        "Exterior por secreção direta"
+      ],
+      "opts_it": [
+        "Perossisoma",
+        "Nucleo",
+        "Lume del reticolo al primo ingresso",
+        "Matrice mitocondriale",
+        "Esterno per secrezione diretta"
+      ],
+      "ex": "Muitas proteínas solúveis peroxissômicas usam um sinal C-terminal de três resíduos.",
+      "exp": [
+        "Compare posição C-terminal e comprimento de três resíduos.",
+        "Sinais nucleares podem ser internos. Sinais típicos de entrada no RE e na matriz mitocondrial ficam próximos ao N-terminal.",
+        "A secreção clássica requer a passagem pelo RE e pelo Golgi."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q12",
+      "secao": 2,
+      "nivel": "cri-cri",
+      "tipo": "mc",
+      "q": "Uma proteína solúvel do RE perde apenas seu sinal C-terminal de recuperação. Qual processo é prejudicado mais diretamente?",
+      "q_it": "Una proteina solubile del reticolo perde soltanto il segnale C-terminale di recupero. Quale processo è compromesso più direttamente?",
+      "opts": [
+        "Retorno do Golgi ao RE",
+        "Entrada cotraducional no RE",
+        "Tradução em ribossomo livre",
+        "Importação pelo poro nuclear",
+        "Brotamento de endossomos na superfície"
+      ],
+      "opts_it": [
+        "Ritorno dal Golgi al reticolo",
+        "Ingresso cotraduzionale nel reticolo",
+        "Traduzione su ribosomi liberi",
+        "Importazione attraverso il poro nucleare",
+        "Gemmazione endocitica dalla superficie"
+      ],
+      "ex": "O sinal C-terminal permite recuperar a proteína que passou ao Golgi.",
+      "exp": [
+        "O sinal de entrada no RE é distinto e foi preservado.",
+        "A ausência do sinal de recuperação compromete a seleção no Golgi para retorno.",
+        "Tradução, importação nuclear e endocitose usam outros mecanismos."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q13",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual propriedade permite que um mesmo receptor de triagem faça muitas entregas?",
+      "q_it": "Quale proprietà permette allo stesso recettore di smistamento di effettuare molte consegne?",
+      "opts": [
+        "Liberar a carga e retornar ao ponto de partida",
+        "Ser clivado junto com o sinal na entrega",
+        "Permanecer ligado à carga no alvo",
+        "Ser exportado a cada entrega",
+        "Transportar apenas a si próprio"
+      ],
+      "opts_it": [
+        "Rilasciare il carico e tornare al punto di partenza",
+        "Essere tagliato insieme al segnale alla consegna",
+        "Restare legato al carico nella sede bersaglio",
+        "Essere secreto a ogni consegna",
+        "Trasportare soltanto se stesso"
+      ],
+      "ex": "O receptor é reutilizável porque a entrega é seguida de reciclagem.",
+      "exp": [
+        "O receptor reconhece uma classe de sinais.",
+        "Ele se dissocia da carga no destino.",
+        "Clivagem ou retenção definitiva impediria que o mesmo receptor começasse outro ciclo."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q14",
+      "secao": 2,
+      "nivel": "base",
+      "tipo": "mc",
+      "q": "Qual é a localização provável de uma proteína produzida no citosol e sem um sinal de destino?",
+      "q_it": "Dove tende a localizzarsi una proteina sintetizzata nel citosol e priva di un segnale di indirizzamento?",
+      "opts": [
+        "Citosol",
+        "Núcleo por importação seletiva",
+        "Lúmen do RE",
+        "Matriz mitocondrial",
+        "Lúmen lisossômico"
+      ],
+      "opts_it": [
+        "Citosol",
+        "Nucleo per importazione selettiva",
+        "Lume del reticolo",
+        "Matrice mitocondriale",
+        "Lume lisosomiale"
+      ],
+      "ex": "A permanência no citosol é o destino habitual sem sinal para outra rota.",
+      "exp": [
+        "Sinais acessíveis permitem reconhecimento seletivo.",
+        "A entrada no RE e na mitocôndria depende de maquinaria de importação.",
+        "A via lisossômica e a importação nuclear seletiva também envolvem endereçamento."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q15",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Que componente herdado permite ao RE continuar importando suas próprias proteínas de membrana?",
+      "q_it": "Quale componente ereditato permette al reticolo di continuare a importare le proprie proteine di membrana?",
+      "opts": [
+        "Membrana preexistente com translocadores",
+        "Vesículas endocíticas com hidrolases",
+        "Membrana plasmática com poros nucleares",
+        "Matriz mitocondrial rica em ribossomos",
+        "Cisternas do Golgi contendo DNA"
+      ],
+      "opts_it": [
+        "Membrana preesistente con traslocatori",
+        "Vescicole endocitiche con idrolasi",
+        "Membrana plasmatica con pori nucleari",
+        "Matrice mitocondriale ricca di ribosomi",
+        "Cisterne del Golgi contenenti DNA"
+      ],
+      "ex": "Translocadores já inseridos permitem instalar componentes novos do RE.",
+      "exp": [
+        "Produzir o polipeptídeo não basta para inseri-lo corretamente.",
+        "Uma parte do próprio RE já possui a maquinaria de importação.",
+        "Hidrolases, poros nucleares e ribossomos mitocondriais não substituem esses translocadores."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q16",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Qual organela pode surgir de membranas derivadas do RE e também crescer por divisão de unidades preexistentes?",
+      "q_it": "Quale organello può originare da membrane derivate dal reticolo e moltiplicarsi per divisione di unità preesistenti?",
+      "opts": [
+        "Peroxissomo",
+        "Mitocôndria",
+        "Cloroplasto",
+        "Núcleo",
+        "Endossomo precoce"
+      ],
+      "opts_it": [
+        "Perossisoma",
+        "Mitocondrio",
+        "Cloroplasto",
+        "Nucleo",
+        "Endosoma precoce"
+      ],
+      "ex": "O peroxissomo reúne a via de formação de novo e a via de crescimento e divisão.",
+      "exp": [
+        "A formação de novo pode receber contribuição de membranas do RE.",
+        "Peroxissomos também aumentam e se dividem.",
+        "Mitocôndrias e cloroplastos dependem de unidades herdadas. Núcleo e endossomo não seguem esse modelo peroxissômico."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q17",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Complete. A face do RE rugoso que sustenta os ribossomos está voltada para o ____.",
+      "q_it": "La superficie del reticolo rugoso su cui si trovano i ribosomi è rivolta verso il ____.",
+      "acc": [
+        "citosol"
+      ],
+      "acc_it": [
+        "citosol"
+      ],
+      "ex": "Os ribossomos associados ao RE ficam do lado citosólico.",
+      "exp": [
+        "A tradução tem início no citosol.",
+        "O ribossomo associa-se à face externa da membrana do RE.",
+        "A cadeia nascente pode ser encaminhada ao lúmen."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q18",
+      "secao": 1,
+      "nivel": "base",
+      "tipo": "cp",
+      "q": "Complete. O espaço aquoso interno do RE é o ____.",
+      "q_it": "Lo spazio acquoso interno del reticolo endoplasmatico è il ____.",
+      "acc": [
+        "lúmen",
+        "lume"
+      ],
+      "acc_it": [
+        "lume"
+      ],
+      "ex": "O lúmen é o espaço envolvido pela membrana do RE.",
+      "exp": [
+        "O compartimento tem uma face voltada para o citosol.",
+        "A face oposta delimita a cavidade aquosa interna.",
+        "Essa cavidade é o lúmen."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q19",
+      "secao": 2,
+      "nivel": "base",
+      "tipo": "cp",
+      "q": "Qual forma de transporte transfere carga em um intermediário delimitado por membrana?",
+      "q_it": "Quale forma di trasporto trasferisce il carico in un intermediario delimitato da membrana?",
+      "acc": [
+        "transporte vesicular"
+      ],
+      "acc_it": [
+        "trasporto vescicolare"
+      ],
+      "ex": "O intermediário membranoso é a vesícula.",
+      "exp": [
+        "A vesícula recebe carga no compartimento doador.",
+        "Ela viaja como unidade delimitada por membrana.",
+        "A fusão permite a entrega ao alvo."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q20",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "cp",
+      "q": "Complete. No sinal de muitas proteínas da matriz peroxissômica, os três resíduos ocupam a extremidade ____.",
+      "q_it": "In molte proteine della matrice perossisomiale il tripeptide segnale occupa l’estremità ____.",
+      "acc": [
+        "C-terminal",
+        "carboxiterminal",
+        "C"
+      ],
+      "acc_it": [
+        "C-terminale",
+        "carbossiterminale"
+      ],
+      "ex": "O sinal descrito situa-se no final da cadeia.",
+      "exp": [
+        "Um polipeptídeo tem duas extremidades.",
+        "A extremidade inicial é N-terminal e a final é C-terminal.",
+        "O tripeptídeo de muitas cargas peroxissômicas está na ponta C."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q21",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene a rota clássica de uma proteína solúvel secretada.",
+      "q_it": "Ordina le tappe della via classica di una proteina solubile destinata alla secrezione.",
+      "opts": [
+        "Início da tradução no citosol",
+        "Entrada da cadeia no RE",
+        "Triagem após passagem pelo Golgi",
+        "Fusão da vesícula secretora na superfície"
+      ],
+      "opts_it": [
+        "Inizio della traduzione nel citosol",
+        "Ingresso della catena nel reticolo",
+        "Smistamento dopo il passaggio nel Golgi",
+        "Fusione della vescicola secretoria in superficie"
+      ],
+      "ex": "O percurso começa no ribossomo e termina quando a membrana vesicular se funde com a plasmática.",
+      "exp": [
+        "A cadeia nascente recebe acesso ao RE.",
+        "A carga segue ao Golgi e passa pela triagem.",
+        "A fusão põe o lúmen da vesícula em contato com o exterior."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q22",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "ordem",
+      "q": "Ordene os eventos de um ciclo de triagem dependente de um receptor reciclável.",
+      "q_it": "Ordina gli eventi di un ciclo di smistamento mediato da un recettore riciclabile.",
+      "opts": [
+        "Reconhecimento do sinal",
+        "Encaminhamento do complexo receptor-carga",
+        "Liberação no destino",
+        "Reciclagem do receptor"
+      ],
+      "opts_it": [
+        "Riconoscimento del segnale",
+        "Trasferimento del complesso recettore-carico",
+        "Rilascio a destinazione",
+        "Riciclo del recettore"
+      ],
+      "ex": "O receptor precisa primeiro reconhecer a carga e só volta a atuar depois de entregá-la.",
+      "exp": [
+        "O sinal permite formar o complexo.",
+        "O complexo percorre a rota até o destino.",
+        "A dissociação deixa o receptor disponível para retornar."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q23",
+      "secao": 0,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma molécula dissipa o gradiente de prótons da membrana interna mitocondrial sem bloquear diretamente a glicólise. Qual processo perde sua força motriz imediata?",
+      "q_it": "Una molecola dissipa il gradiente protonico attraverso la membrana mitocondriale interna senza bloccare direttamente la glicolisi. Quale processo perde la propria forza motrice immediata?",
+      "opts": [
+        "Síntese de ATP pela ATP sintase mitocondrial",
+        "Produção de piruvato no citosol",
+        "Entrada de proteínas no núcleo pelos poros",
+        "Tradução pelos ribossomos citosólicos",
+        "Brotamento de vesículas no retículo"
+      ],
+      "opts_it": [
+        "Sintesi di ATP da parte dell’ATP sintasi mitocondriale",
+        "Produzione di piruvato nel citosol",
+        "Ingresso di proteine nel nucleo attraverso i pori",
+        "Traduzione da parte dei ribosomi citosolici",
+        "Gemmazione di vescicole dal reticolo"
+      ],
+      "correta": 0,
+      "ex": "A ATP sintase usa a energia armazenada no gradiente de prótons.",
+      "exp": [
+        "A membrana interna separa a matriz do espaço intermembranar.",
+        "Dissipar o gradiente reduz a energia disponível para a ATP sintase.",
+        "A glicólise citosólica produz ATP por outro mecanismo."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q24",
+      "secao": 1,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma proteína chega à superfície e tem um domínio que estava no lúmen do RE e uma cauda citosólica. A qual região um anticorpo adicionado ao meio pode se ligar em uma célula intacta?",
+      "q_it": "Una proteina raggiunge la superficie cellulare e possiede un dominio che si trovava nel lume del reticolo e una coda citosolica. A quale regione può legarsi un anticorpo aggiunto al mezzo in una cellula intatta?",
+      "opts": [
+        "Ao domínio anteriormente luminal",
+        "À cauda citosólica",
+        "A ambos os domínios",
+        "Somente à hélice enterrada na bicamada",
+        "A nenhuma região, pois a fusão inverte a proteína"
+      ],
+      "opts_it": [
+        "Al dominio in precedenza luminale",
+        "Alla coda citosolica",
+        "A entrambi i domini",
+        "Soltanto all’elica immersa nel doppio strato",
+        "A nessuna regione, perché la fusione capovolge la proteina"
+      ],
+      "correta": 0,
+      "ex": "O domínio luminal torna-se extracelular após a fusão.",
+      "exp": [
+        "O domínio fica voltado para o interior da vesícula.",
+        "A fusão abre o lúmen da vesícula para o meio externo.",
+        "O anticorpo pode alcançar o domínio exposto, enquanto a cauda continua no citosol."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q25",
+      "secao": 2,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma proteína fluorescente que permanece no citosol recebe um sinal nuclear funcional e acessível. Qual via deve concentrá-la no núcleo?",
+      "q_it": "Una proteina fluorescente che rimane nel citosol riceve un segnale di localizzazione nucleare funzionale e accessibile. Quale via la concentrerà nel nucleo?",
+      "opts": [
+        "Importação regulada por poros nucleares",
+        "Tráfego vesicular a partir do Golgi",
+        "Passagem pelo translocon do RE",
+        "Importação na matriz mitocondrial",
+        "Endocitose pela membrana plasmática"
+      ],
+      "opts_it": [
+        "Importazione regolata attraverso i pori nucleari",
+        "Traffico vescicolare dal Golgi",
+        "Passaggio attraverso il traslocone del reticolo",
+        "Importazione nella matrice mitocondriale",
+        "Endocitosi dalla membrana plasmatica"
+      ],
+      "correta": 0,
+      "ex": "O sinal acessível permite o reconhecimento pela maquinaria de importação nuclear.",
+      "exp": [
+        "A proteína é produzida no citosol.",
+        "O sinal nuclear direciona a carga para a via dos poros.",
+        "O transporte regulado permite concentrar a proteína no núcleo."
+      ]
+    },
+    {
+      "id": "l-compartimenti-q26",
+      "secao": 3,
+      "nivel": "prova",
+      "tipo": "mc",
+      "q": "Uma célula-filha herda mitocôndrias com DNA intacto, mas perde seletivamente a importação de proteínas mitocondriais sintetizadas no citosol. O que tende a ocorrer com a renovação dos complexos da membrana interna?",
+      "q_it": "Una cellula figlia eredita mitocondri con DNA intatto, ma perde selettivamente l’importazione delle proteine mitocondriali sintetizzate nel citosol. Che cosa tende ad accadere al ricambio dei complessi della membrana interna?",
+      "opts": [
+        "Fica comprometida pela falta de subunidades importadas",
+        "Prossegue normalmente graças ao DNA mitocondrial",
+        "Passa a depender de vesículas do Golgi",
+        "É garantida pela entrada de subunidades pelos poros nucleares",
+        "Melhora pela substituição de proteínas por fosfolipídios"
+      ],
+      "opts_it": [
+        "Risulta compromesso per la mancanza di subunità importate",
+        "Prosegue normalmente grazie al DNA mitocondriale",
+        "Diventa dipendente dalle vescicole del Golgi",
+        "È garantito dall’ingresso delle subunità attraverso i pori nucleari",
+        "Migliora grazie alla sostituzione delle proteine con fosfolipidi"
+      ],
+      "correta": 0,
+      "ex": "Vários complexos mitocondriais dependem de proteínas codificadas no núcleo.",
+      "exp": [
+        "A organela herdada dispõe de DNA e maquinaria de síntese próprios.",
+        "Seu genoma codifica apenas parte das subunidades.",
+        "A falta das subunidades importadas limita a montagem de novos complexos."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual fração do citoplasma é externa às organelas membranosas?",
+      "verso": "O citosol.",
+      "it": "citosol"
+    },
+    {
+      "frente": "Por que há proteínas transportadoras nas membranas das organelas?",
+      "verso": "A bicamada restringe a difusão de muitos solutos hidrofílicos.",
+      "it": "proteina di trasporto"
+    },
+    {
+      "frente": "Que célula do sangue é exceção ao padrão de organelas eucarióticas?",
+      "verso": "A hemácia madura de mamífero.",
+      "it": "globulo rosso"
+    },
+    {
+      "frente": "Que estrutura cresce nos plasmócitos?",
+      "verso": "O RE rugoso, que recebe as cadeias das imunoglobulinas.",
+      "it": "reticolo endoplasmatico ruvido"
+    },
+    {
+      "frente": "O que ocorre com o Golgi após a despolimerização de microtúbulos?",
+      "verso": "A pilha perde a organização e seus fragmentos se dispersam.",
+      "it": "microtubuli"
+    },
+    {
+      "frente": "O que acontece com a razão superfície/volume com o crescimento em forma fixa?",
+      "verso": "Ela diminui.",
+      "it": "rapporto superficie/volume"
+    },
+    {
+      "frente": "Que espaço é topologicamente equivalente ao lúmen de uma vesícula secretora?",
+      "verso": "O meio extracelular.",
+      "it": "lume"
+    },
+    {
+      "frente": "Quais organelas conservam genoma e são de origem endossimbiótica?",
+      "verso": "Mitocôndrias e plastídios.",
+      "it": "endosimbiosi"
+    },
+    {
+      "frente": "Qual rota seleciona macromoléculas no poro nuclear?",
+      "verso": "Transporte regulado.",
+      "it": "trasporto regolato"
+    },
+    {
+      "frente": "Em que etapa da tradução costuma ocorrer a entrada no RE?",
+      "verso": "Durante a elongação da cadeia.",
+      "it": "traslocazione cotraduzionale"
+    },
+    {
+      "frente": "Qual é a característica de uma sequência inicial de entrada no RE?",
+      "verso": "Contém um trecho hidrofóbico.",
+      "it": "sequenza segnale"
+    },
+    {
+      "frente": "O que caracteriza a presequência mitocondrial descrita?",
+      "verso": "Combina resíduos básicos e hidrofóbicos.",
+      "it": "presequenza mitocondriale"
+    },
+    {
+      "frente": "Onde fica o sinal típico de três resíduos da matriz peroxissômica?",
+      "verso": "Na ponta C da cadeia.",
+      "it": "estremità carbossiterminale"
+    },
+    {
+      "frente": "O que pode recuperar uma proteína solúvel residente do RE?",
+      "verso": "Um sinal C-terminal de quatro aminoácidos, reconhecido no Golgi.",
+      "it": "segnale di recupero"
+    },
+    {
+      "frente": "Por que é útil repartir RE preexistente entre as filhas?",
+      "verso": "A membrana já tem translocadores para inserir novas proteínas.",
+      "it": "ereditarietà"
+    }
+  ]
+}

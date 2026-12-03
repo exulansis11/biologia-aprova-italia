@@ -1,0 +1,208 @@
+{
+  "id": "l-perossisomi",
+  "titulo": "O peroxissomo",
+  "titulo_it": "Il perossisoma",
+  "secao": 5,
+  "percursos": {
+    "import": {
+      "it": "Importazione",
+      "pt": "Importação",
+      "etapas": [
+        {
+          "id": "skl",
+          "destaque": [
+            "pex5",
+            "cargo"
+          ],
+          "it": "Pex5 si associa al carico con segnale SKL.",
+          "pt": "Pex5 reconhece SKL no C-terminal."
+        },
+        {
+          "id": "cross",
+          "destaque": [
+            "pore",
+            "cargo"
+          ],
+          "it": "Il traslocatore accetta anche una proteina già ripiegata o oligomerica.",
+          "pt": "A carga pode passar pelo translocador sem se desdobrar."
+        },
+        {
+          "id": "release",
+          "destaque": [
+            "cargo"
+          ],
+          "it": "Il carico si separa dal recettore nel perossisoma.",
+          "pt": "A proteína é liberada dentro da organela."
+        },
+        {
+          "id": "ub",
+          "destaque": [
+            "ub",
+            "pex5"
+          ],
+          "it": "La marcatura con ubiquitina segue la consegna.",
+          "pt": "Após a entrega da carga, Pex5 é marcado com ubiquitina (*ubiquitina*) para ser recuperado."
+        },
+        {
+          "id": "recycle",
+          "destaque": [
+            "atp",
+            "pex5"
+          ],
+          "it": "Pex1 e Pex6 usano ATP per recuperare Pex5.",
+          "pt": "Pex1/Pex6 reciclam o receptor com ATP."
+        }
+      ]
+    },
+    "biology": {
+      "it": "Reazioni e biogenesi",
+      "pt": "Reações e biogênese",
+      "etapas": [
+        {
+          "id": "oxid",
+          "destaque": [
+            "oxid"
+          ],
+          "it": "Un’ossidasi produce H₂O₂; la catalasi può convertirlo in acqua e ossigeno.",
+          "pt": "A oxidase forma H₂O₂. A catalase pode decompô-lo em água e oxigênio."
+        },
+        {
+          "id": "er",
+          "destaque": [
+            "er",
+            "membrane"
+          ],
+          "it": "Dal RE arrivano vescicole con componenti di membrana.",
+          "pt": "O RE pode enviar vesículas precursoras."
+        },
+        {
+          "id": "fission",
+          "destaque": [
+            "fission"
+          ],
+          "it": "Un organello preesistente cresce e si divide.",
+          "pt": "Após o crescimento ocorre a fissão."
+        }
+      ]
+    },
+    "zellweger": {
+      "it": "Zellweger",
+      "pt": "Zellweger",
+      "etapas": [
+        {
+          "id": "zell",
+          "destaque": [
+            "substrate",
+            "membrane"
+          ],
+          "it": "Il perossisoma può restare riconoscibile ma privo di attività. I substrati si accumulano.",
+          "pt": "No modelo de Zellweger, a membrana persiste com poucas enzimas funcionais. Os pontos externos representam os substratos que se acumulam."
+        }
+      ]
+    }
+  },
+  "reacoes": [
+    {
+      "it": "Ossidasi: RH₂ + O₂ → R + H₂O₂",
+      "pt": "Oxidase · RH₂ + O₂ → R + H₂O₂"
+    },
+    {
+      "it": "Catalasi: H₂O₂ + RH₂ → R + 2H₂O",
+      "pt": "Catalase, reação peroxidativa · H₂O₂ + RH₂ → R + 2H₂O"
+    },
+    {
+      "it": "Catalasi: 2H₂O₂ → 2H₂O + O₂",
+      "pt": "Catalase, reação catalática · 2H₂O₂ → 2H₂O + O₂"
+    }
+  ],
+  "estruturas": {
+    "membrane": {
+      "id": "membrane",
+      "secao": 0,
+      "it": "Il perossisoma non dispone di DNA proprio né di ribosomi.",
+      "pt": "Uma única membrana contorna a organela, que não tem DNA nem ribossomos.",
+      "nome": "Membrana simples",
+      "nome_it": "Membrana singola"
+    },
+    "crystal": {
+      "id": "crystal",
+      "secao": 0,
+      "it": "In alcuni perossisomi si può distinguere un cristalloide associato a urato ossidasi.",
+      "pt": "O arranjo cristalino aparece em alguns peroxissomos.",
+      "nome": "Núcleo cristaloide",
+      "nome_it": "Nucleo cristalloide"
+    },
+    "pex5": {
+      "id": "pex5",
+      "secao": 5,
+      "it": "Riconosce la tripletta SKL alla punta C-terminale del carico.",
+      "pt": "O receptor capta no citosol a carga com SKL na ponta C.",
+      "nome": "Pex5",
+      "nome_it": "Pex5"
+    },
+    "pore": {
+      "id": "pore",
+      "secao": 5,
+      "it": "Il passaggio dinamico può accogliere un carico ripiegato, anche in forma oligomerica.",
+      "pt": "O complexo permite a entrada de cargas dobradas, inclusive oligoméricas.",
+      "nome": "Translocador de peroxinas",
+      "nome_it": "Traslocatore di perossine"
+    },
+    "cargo": {
+      "id": "cargo",
+      "secao": 5,
+      "it": "Il carico entra anche se le sue subunità sono già associate.",
+      "pt": "A proteína pode atravessar já dobrada e associada a outras subunidades.",
+      "nome": "Carga dobrada",
+      "nome_it": "Carico ripiegato"
+    },
+    "ub": {
+      "id": "ub",
+      "secao": 5,
+      "it": "Dopo la consegna, il recettore riceve una marcatura necessaria a recuperarlo.",
+      "pt": "A ubiquitinação marca Pex5 após a liberação da carga.",
+      "nome": "Ubiquitina",
+      "nome_it": "Ubiquitina"
+    },
+    "atp": {
+      "id": "atp",
+      "secao": 5,
+      "it": "L’ATPasi permette a Pex5 di tornare nel citosol.",
+      "pt": "O complexo de ATPases Pex1/Pex6 extrai Pex5 da membrana para permitir outro ciclo.",
+      "nome": "Pex1/Pex6",
+      "nome_it": "Pex1/Pex6"
+    },
+    "substrate": {
+      "id": "substrate",
+      "secao": 8,
+      "it": "Quando l’attività ossidativa viene meno, possono accumularsi lipidi molto lunghi, intermedi biliari e acido fitanico.",
+      "pt": "A perda de oxidação favorece o acúmulo de ácidos graxos muito longos, intermediários biliares e ácido fitânico.",
+      "nome": "Substratos acumulados",
+      "nome_it": "Substrati accumulati"
+    },
+    "oxid": {
+      "id": "oxid",
+      "secao": 1,
+      "it": "Le ossidasi generano H₂O₂; la catalasi può consumarlo.",
+      "pt": "Oxidases produzem peróxido e a catalase o utiliza ou decompõe.",
+      "nome": "Oxidase e catalase",
+      "nome_it": "Ossidasi e catalasi"
+    },
+    "er": {
+      "id": "er",
+      "secao": 11,
+      "it": "Il RE può fornire componenti di membrana tramite vescicole precursori.",
+      "pt": "Vesículas precursoras do RE contribuem com componentes de membrana.",
+      "nome": "Retículo e precursor",
+      "nome_it": "Reticolo e precursore"
+    },
+    "fission": {
+      "id": "fission",
+      "secao": 11,
+      "it": "Un perossisoma cresciuto si può dividere.",
+      "pt": "Um peroxissomo pode crescer e se dividir.",
+      "nome": "Fissão",
+      "nome_it": "Fissione"
+    }
+  }
+}

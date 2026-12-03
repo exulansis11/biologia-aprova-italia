@@ -1,0 +1,779 @@
+[
+  {
+    "data": "2026-12-03",
+    "tipo": "tema",
+    "tema": "t-mitocondri",
+    "titulo": "Mitocôndria — estrutura e energia",
+    "titulo_it": "Mitocondrio — struttura ed energia",
+    "foco": [
+      "Membranas, cristas e matriz",
+      "Ciclo de Krebs",
+      "Cadeia respiratória e ATP sintase"
+    ],
+    "tarefas": [
+      "Aula sobre membranas, cristas e matriz",
+      "Resolver 20 questões do tema, começando pelas oficiais de estrutura e energia",
+      "Rever os erros e 10 termos italianos da aula"
+    ],
+    "licoes": [
+      "l-mitocondri-struttura"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2026-12-04",
+    "tipo": "tema",
+    "tema": "t-mitocondri",
+    "titulo": "Mitocôndria — mtDNA e importação",
+    "titulo_it": "Mitocondrio — DNA mitocondriale e importazione",
+    "foco": [
+      "mtDNA, heteroplasmia e herança materna",
+      "Evidências de endossimbiose",
+      "Importação por TOM, TIM e OXA"
+    ],
+    "tarefas": [
+      "Traçar a rota de uma proteína nuclear até a matriz",
+      "Resolver mais 20 questões do tema",
+      "Rever os erros de herança e importação"
+    ],
+    "licoes": [
+      "l-mitocondri"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2026-12-05",
+    "tipo": "tema",
+    "tema": "t-mitocondri",
+    "titulo": "Mitocôndria — mitofagia e citocromo c",
+    "titulo_it": "Mitocondrio — mitofagia e citocromo c",
+    "foco": [
+      "Mitofagia",
+      "Citocromo c na apoptose",
+      "Integração entre estrutura e função"
+    ],
+    "tarefas": [
+      "Explicar a diferença entre mitofagia e apoptose",
+      "Resolver as 21 questões restantes e conferir as 61 do tema",
+      "Refazer os erros e rever 15 flashcards"
+    ],
+    "licoes": [
+      "l-mitocondri",
+      "l-ciclo-morte"
+    ],
+    "meta_questoes": 21
+  },
+  {
+    "data": "2026-12-06",
+    "tipo": "tema",
+    "tema": "t-dna-cromatina",
+    "titulo": "DNA — nucleotídeos, genes e alelos",
+    "titulo_it": "DNA — nucleotidi, geni e alleli",
+    "foco": [
+      "Estrutura dos nucleotídeos",
+      "Gene e alelo"
+    ],
+    "tarefas": [
+      "Comparar gene, alelo e sequência regulatória",
+      "Resolver 8 questões de DNA e genoma"
+    ],
+    "licoes": [
+      "l-genoma-cromatina"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-07",
+    "tipo": "tema",
+    "tema": "t-dna-cromatina",
+    "titulo": "Cromatina — nucleossomos e compactação",
+    "titulo_it": "Cromatina — nucleosomi e compattazione",
+    "foco": [
+      "Histonas e nucleossomo",
+      "Níveis de compactação",
+      "Eucromatina e heterocromatina"
+    ],
+    "tarefas": [
+      "Desenhar um nucleossomo e identificar seus componentes",
+      "Resolver 8 questões de cromatina e compactação"
+    ],
+    "licoes": [
+      "l-genoma-cromatina"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-08",
+    "tipo": "tema",
+    "tema": "t-dna-cromatina",
+    "titulo": "Epigenética — acetilação e metilação",
+    "titulo_it": "Epigenetica — acetilazione e metilazione",
+    "foco": [
+      "Acetilação de histonas",
+      "Metilação do DNA",
+      "Acessibilidade da cromatina"
+    ],
+    "tarefas": [
+      "Explicar como acetilação e metilação afetam a expressão",
+      "Resolver 8 questões de epigenética",
+      "Rever 10 termos italianos de cromatina"
+    ],
+    "licoes": [
+      "l-genoma-cromatina"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-09",
+    "tipo": "tema",
+    "tema": "t-dna-cromatina",
+    "titulo": "Genoma — DNA repetitivo",
+    "titulo_it": "Genoma — DNA ripetitivo",
+    "foco": [
+      "DNA de cópia única e repetitivo",
+      "Renaturação do DNA"
+    ],
+    "tarefas": [
+      "Comparar as curvas de renaturação",
+      "Resolver 9 questões, incluindo oficiais ainda pendentes",
+      "Refazer os erros do tema"
+    ],
+    "licoes": [
+      "l-genoma-cromatina"
+    ],
+    "meta_questoes": 9
+  },
+  {
+    "data": "2026-12-10",
+    "tipo": "simulado",
+    "titulo": "Simulado no dia do 1º appello",
+    "titulo_it": "Simulazione nel giorno del primo appello",
+    "foco": [
+      "15 questões de múltipla escolha",
+      "16 completamentos em italiano"
+    ],
+    "tarefas": [
+      "Fazer o Formato prova (15 + 16) no horário do 1º appello",
+      "Corrigir o simulado e refazer os erros no Caderno de erros"
+    ],
+    "licoes": [],
+    "meta_questoes": 31
+  },
+  {
+    "data": "2026-12-11",
+    "tipo": "tema",
+    "tema": "t-replicazione",
+    "titulo": "Replicação — forquilha e enzimas",
+    "titulo_it": "Replicazione — forcella ed enzimi",
+    "foco": [
+      "Helicase, primase e DNA polimerase",
+      "Fitas líder e tardia",
+      "Fragmentos de Okazaki"
+    ],
+    "tarefas": [
+      "Marcar os sentidos 5′ e 3′ em uma forquilha",
+      "Resolver 8 questões de replicação"
+    ],
+    "licoes": [
+      "l-replicazione-riparazione"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-12",
+    "tipo": "tema",
+    "tema": "t-replicazione",
+    "titulo": "Replicação — topologia e telômeros",
+    "titulo_it": "Replicazione — topologia e telomeri",
+    "foco": [
+      "Topoisomerases",
+      "Telômeros e telomerase"
+    ],
+    "tarefas": [
+      "Explicar o problema da replicação das extremidades",
+      "Resolver 8 questões de enzimas e telômeros"
+    ],
+    "licoes": [
+      "l-replicazione-riparazione"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-13",
+    "tipo": "tema",
+    "tema": "t-replicazione",
+    "titulo": "Mutações — tipos e consequências",
+    "titulo_it": "Mutazioni — tipi e conseguenze",
+    "foco": [
+      "Substituições de bases",
+      "Inserções, deleções e mudança de quadro"
+    ],
+    "tarefas": [
+      "Classificar exemplos de mutações em sequências",
+      "Resolver 8 questões de mutações"
+    ],
+    "licoes": [
+      "l-replicazione-riparazione"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-14",
+    "tipo": "tema",
+    "tema": "t-replicazione",
+    "titulo": "Reparo — reconhecimento e correção",
+    "titulo_it": "Riparazione — riconoscimento e correzione",
+    "foco": [
+      "Revisão da polimerase e mismatch repair",
+      "Excisão de bases e de nucleotídeos"
+    ],
+    "tarefas": [
+      "Associar cada lesão à via de reparo",
+      "Resolver 8 questões e refazer os erros do tema"
+    ],
+    "licoes": [
+      "l-replicazione-riparazione"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-15",
+    "tipo": "tema",
+    "tema": "t-trascrizione",
+    "titulo": "Transcrição — promotor e iniciação",
+    "titulo_it": "Trascrizione — promotore e inizio",
+    "foco": [
+      "Promotor e caixa TATA",
+      "Fatores gerais e TFIIH"
+    ],
+    "tarefas": [
+      "Ordenar a montagem do complexo de iniciação",
+      "Resolver 10 questões de promotores e fatores"
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione"
+    ],
+    "meta_questoes": 10
+  },
+  {
+    "data": "2026-12-16",
+    "tipo": "tema",
+    "tema": "t-trascrizione",
+    "titulo": "Transcrição — RNA polimerases e rRNA",
+    "titulo_it": "Trascrizione — RNA polimerasi e rRNA",
+    "foco": [
+      "Polimerases I, II e III",
+      "Nucléolo e rRNA 5S",
+      "rRNA nuclear e mitocondrial"
+    ],
+    "tarefas": [
+      "Montar uma tabela de polimerases e produtos",
+      "Resolver 10 questões, incluindo as oficiais de rRNA"
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione",
+      "l-nucleo-involucro"
+    ],
+    "meta_questoes": 10
+  },
+  {
+    "data": "2026-12-17",
+    "tipo": "tema",
+    "tema": "t-trascrizione",
+    "titulo": "RNA — cap, cauda poli(A) e splicing",
+    "titulo_it": "RNA — cappuccio, coda poli(A) e splicing",
+    "foco": [
+      "Cap 5′ e cauda poli(A)",
+      "Íntrons e éxons",
+      "Spliceossomo"
+    ],
+    "tarefas": [
+      "Anotar as três etapas de maturação de um pré-mRNA",
+      "Resolver 11 questões de processamento de RNA"
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione"
+    ],
+    "meta_questoes": 11
+  },
+  {
+    "data": "2026-12-18",
+    "tipo": "tema",
+    "tema": "t-trascrizione",
+    "titulo": "RNA — splicing alternativo e revisão",
+    "titulo_it": "RNA — splicing alternativo e ripasso",
+    "foco": [
+      "Splicing alternativo",
+      "Produtos das polimerases",
+      "Íntrons e éxons"
+    ],
+    "tarefas": [
+      "Comparar dois mRNAs derivados do mesmo pré-mRNA",
+      "Resolver 10 questões e refazer os erros do tema"
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione"
+    ],
+    "meta_questoes": 10
+  },
+  {
+    "data": "2026-12-19",
+    "tipo": "tema",
+    "tema": "t-traduzione",
+    "titulo": "Tradução — código genético e tRNA",
+    "titulo_it": "Traduzione — codice genetico e tRNA",
+    "foco": [
+      "Códon e anticódon",
+      "Degenerescência do código",
+      "Aminoacil-tRNA sintetases"
+    ],
+    "tarefas": [
+      "Usar a tabela do código genético em três exemplos",
+      "Resolver 12 questões de código genético e tRNA"
+    ],
+    "licoes": [
+      "l-traduzione-destino"
+    ],
+    "meta_questoes": 12
+  },
+  {
+    "data": "2026-12-20",
+    "tipo": "tema",
+    "tema": "t-traduzione",
+    "titulo": "Tradução — ribossomo e fatores",
+    "titulo_it": "Traduzione — ribosoma e fattori",
+    "foco": [
+      "Sítios A, P e E",
+      "Iniciação e alongamento",
+      "Códons de parada e fatores de liberação"
+    ],
+    "tarefas": [
+      "Acompanhar o tRNA pelos sítios A, P e E",
+      "Resolver 15 questões, incluindo as oficiais sobre o ribossomo"
+    ],
+    "licoes": [
+      "l-traduzione-destino",
+      "l-re-ribosomi"
+    ],
+    "meta_questoes": 15
+  },
+  {
+    "data": "2026-12-21",
+    "tipo": "tema",
+    "tema": "t-traduzione",
+    "titulo": "Proteínas — dobramento e modificações",
+    "titulo_it": "Proteine — ripiegamento e modificazioni",
+    "foco": [
+      "Dobramento e chaperonas",
+      "Modificações pós-traducionais"
+    ],
+    "tarefas": [
+      "Distinguir dobramento, clivagem e modificações químicas",
+      "Resolver 13 questões de destino das proteínas"
+    ],
+    "licoes": [
+      "l-traduzione-destino",
+      "l-folding"
+    ],
+    "meta_questoes": 13
+  },
+  {
+    "data": "2026-12-22",
+    "tipo": "tema",
+    "tema": "t-traduzione",
+    "titulo": "Proteínas — ubiquitina e proteassomo",
+    "titulo_it": "Proteine — ubiquitina e proteasoma",
+    "foco": [
+      "Marcação por ubiquitina",
+      "Degradação pelo proteassomo"
+    ],
+    "tarefas": [
+      "Explicar como a ubiquitinação sinaliza a degradação",
+      "Resolver 13 questões e refazer os erros do tema"
+    ],
+    "licoes": [
+      "l-traduzione-destino"
+    ],
+    "meta_questoes": 13
+  },
+  {
+    "data": "2026-12-23",
+    "tipo": "revisao",
+    "titulo": "Revisão do bloco DNA e RNA",
+    "titulo_it": "Ripasso del blocco DNA e RNA",
+    "foco": [
+      "Cromatina e replicação",
+      "Transcrição e processamento de RNA",
+      "Tradução e destino proteico"
+    ],
+    "tarefas": [
+      "Refazer os erros dos quatro temas do bloco DNA/RNA",
+      "Fazer o simulado curto de DNA/RNA, com 10 questões"
+    ],
+    "licoes": [],
+    "meta_questoes": 10
+  },
+  {
+    "data": "2026-12-24",
+    "tipo": "leve",
+    "titulo": "Natal — flashcards de DNA",
+    "titulo_it": "Natale — flashcard sul DNA",
+    "foco": [
+      "Cromatina e epigenética",
+      "Replicação e reparo"
+    ],
+    "tarefas": [
+      "Rever flashcards e palavras italianas de DNA por 20 minutos"
+    ],
+    "licoes": [
+      "l-genoma-cromatina",
+      "l-replicazione-riparazione"
+    ],
+    "meta_questoes": 0
+  },
+  {
+    "data": "2026-12-25",
+    "tipo": "leve",
+    "titulo": "Natal — flashcards de RNA",
+    "titulo_it": "Natale — flashcard sull’RNA",
+    "foco": [
+      "Processamento de RNA",
+      "Tradução"
+    ],
+    "tarefas": [
+      "Rever flashcards e palavras italianas de RNA por 20 minutos"
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione",
+      "l-traduzione-destino"
+    ],
+    "meta_questoes": 0
+  },
+  {
+    "data": "2026-12-26",
+    "tipo": "tema",
+    "tema": "t-genetica",
+    "titulo": "Genética — alelos e Mendel",
+    "titulo_it": "Genetica — alleli e Mendel",
+    "foco": [
+      "Segregação mendeliana",
+      "Genótipo e fenótipo",
+      "Codominância"
+    ],
+    "tarefas": [
+      "Resolver dois cruzamentos mendelianos simples",
+      "Resolver 9 questões de alelos e herança"
+    ],
+    "licoes": [
+      "l-genetica"
+    ],
+    "meta_questoes": 9
+  },
+  {
+    "data": "2026-12-27",
+    "tipo": "tema",
+    "tema": "t-genetica",
+    "titulo": "Genética — heredogramas e expressão",
+    "titulo_it": "Genetica — alberi genealogici ed espressione",
+    "foco": [
+      "Herança dominante e recessiva em heredogramas",
+      "Penetrância",
+      "Pleiotropia"
+    ],
+    "tarefas": [
+      "Identificar o padrão de herança em dois heredogramas",
+      "Resolver 8 questões de heredogramas e expressão"
+    ],
+    "licoes": [
+      "l-genetica"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-28",
+    "tipo": "tema",
+    "tema": "t-genetica",
+    "titulo": "Genética — cariótipo e aneuploidias",
+    "titulo_it": "Genetica — cariotipo e aneuploidie",
+    "foco": [
+      "Leitura de cariótipos",
+      "Trissomias e monossomias",
+      "Não disjunção"
+    ],
+    "tarefas": [
+      "Interpretar cariótipos de exemplo",
+      "Resolver 8 questões e refazer os erros de genética"
+    ],
+    "licoes": [
+      "l-genetica"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2026-12-29",
+    "tipo": "tema",
+    "tema": "t-ciclo",
+    "titulo": "Ciclo celular — fases e controle",
+    "titulo_it": "Ciclo cellulare — fasi e controllo",
+    "foco": [
+      "Fases e pontos de controle",
+      "Ciclinas, CDKs e Rb"
+    ],
+    "tarefas": [
+      "Ordenar as fases do ciclo e indicar onde atua Rb",
+      "Resolver 18 questões de ciclo celular"
+    ],
+    "licoes": [
+      "l-ciclo-morte"
+    ],
+    "meta_questoes": 18
+  },
+  {
+    "data": "2026-12-30",
+    "tipo": "tema",
+    "tema": "t-ciclo",
+    "titulo": "Divisão celular — mitose, meiose e contagens",
+    "titulo_it": "Divisione cellulare — mitosi, meiosi e conteggi",
+    "foco": [
+      "Separação de homólogos e de cromátides",
+      "Contagem de cromossomos e cromátides",
+      "Citocinese"
+    ],
+    "tarefas": [
+      "Fazer uma tabela de contagens na mitose e na meiose",
+      "Resolver 19 questões de divisão celular"
+    ],
+    "licoes": [
+      "l-ciclo-morte",
+      "l-genetica"
+    ],
+    "meta_questoes": 19
+  },
+  {
+    "data": "2026-12-31",
+    "tipo": "tema",
+    "tema": "t-ciclo",
+    "titulo": "Morte celular — meio período",
+    "titulo_it": "Morte cellulare — mezza giornata",
+    "foco": [
+      "Apoptose e necrose",
+      "Caspases e citocromo c"
+    ],
+    "tarefas": [
+      "Comparar os sinais de apoptose e necrose",
+      "Resolver 8 questões de morte celular e rever os erros"
+    ],
+    "licoes": [
+      "l-ciclo-morte"
+    ],
+    "meta_questoes": 8
+  },
+  {
+    "data": "2027-01-01",
+    "tipo": "leve",
+    "titulo": "Ano novo — flashcards",
+    "titulo_it": "Capodanno — flashcard",
+    "foco": [
+      "Contagens na meiose",
+      "Termos italianos do ciclo celular"
+    ],
+    "tarefas": [
+      "Rever 10 flashcards de divisão e morte celular"
+    ],
+    "licoes": [
+      "l-ciclo-morte"
+    ],
+    "meta_questoes": 0
+  },
+  {
+    "data": "2027-01-02",
+    "tipo": "tema",
+    "tema": "t-segnali-mec",
+    "titulo": "Sinalização, junções e matriz extracelular",
+    "titulo_it": "Segnalazione, giunzioni e matrice extracellulare",
+    "foco": [
+      "Tipos de sinal e segundos mensageiros",
+      "Cálcio na sinapse",
+      "Junções, integrinas e matriz extracelular"
+    ],
+    "tarefas": [
+      "Comparar receptores, junções e proteínas da matriz",
+      "Resolver 20 questões, incluindo as oficiais do tema",
+      "Rever 10 palavras italianas do tema"
+    ],
+    "licoes": [
+      "l-procarioti-virus-segnali",
+      "l-potenziali",
+      "l-mosaico"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2027-01-03",
+    "tipo": "tema",
+    "tema": "t-procarioti-virus",
+    "titulo": "Procariotos, vírus e transferência gênica",
+    "titulo_it": "Procarioti, virus e trasferimento genico",
+    "foco": [
+      "Envoltórios Gram-positivos e Gram-negativos",
+      "Conjugação, transdução e transformação",
+      "Genoma, capsídeo e envelope viral"
+    ],
+    "tarefas": [
+      "Rever os envoltórios celulares e virais no guia",
+      "Resolver as 17 questões do tema e corrigir os erros"
+    ],
+    "licoes": [
+      "l-procarioti-virus-segnali"
+    ],
+    "meta_questoes": 17
+  },
+  {
+    "data": "2027-01-04",
+    "tipo": "tema",
+    "tema": "t-organelli",
+    "titulo": "Organelas — retículo, Golgi e tráfego",
+    "titulo_it": "Organelli — reticolo, Golgi e traffico",
+    "foco": [
+      "Rota RE–Golgi–membrana",
+      "Triagem lisossomal",
+      "Reciclagem endossomal"
+    ],
+    "tarefas": [
+      "Traçar o trajeto de uma proteína secretada e de uma hidrolase",
+      "Resolver 20 questões, começando pelas oficiais de tráfego"
+    ],
+    "licoes": [
+      "l-re-ribosomi",
+      "l-golgi",
+      "l-traffico-golgi"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2027-01-05",
+    "tipo": "tema",
+    "tema": "t-organelli",
+    "titulo": "Organelas — lisossomos, peroxissomos e núcleo",
+    "titulo_it": "Organelli — lisosomi, perossisomi e nucleo",
+    "foco": [
+      "Lisossomos e autofagia",
+      "Peroxissomos",
+      "Poros nucleares, sinais e Ran"
+    ],
+    "tarefas": [
+      "Comparar as funções de lisossomos e peroxissomos",
+      "Resolver 20 questões de organelas e rever os erros"
+    ],
+    "licoes": [
+      "l-lisosomi-perossisomi",
+      "l-perossisomi",
+      "l-nucleo"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2027-01-06",
+    "tipo": "tema",
+    "tema": "t-membrane",
+    "titulo": "Membranas e transporte — último conteúdo novo",
+    "titulo_it": "Membrane e trasporto — ultimo argomento nuovo",
+    "foco": [
+      "Fluidez e assimetria da bicamada",
+      "Difusão, osmose e canais",
+      "Transportadores, bombas e gradientes"
+    ],
+    "tarefas": [
+      "Rever os mecanismos de passagem pela membrana",
+      "Resolver 20 questões, incluindo as oficiais do tema",
+      "Rever 10 termos italianos de transporte"
+    ],
+    "licoes": [
+      "l-mosaico",
+      "l-diffusione",
+      "l-trasportatori"
+    ],
+    "meta_questoes": 20
+  },
+  {
+    "data": "2027-01-07",
+    "tipo": "simulado",
+    "titulo": "Simulado em formato prova",
+    "titulo_it": "Simulazione in formato d’esame",
+    "foco": [
+      "15 questões de múltipla escolha",
+      "16 completamentos em italiano"
+    ],
+    "tarefas": [
+      "Fazer o Formato prova (15 + 16) em 50 minutos",
+      "Corrigir o simulado e refazer os erros no Caderno de erros"
+    ],
+    "licoes": [],
+    "meta_questoes": 31
+  },
+  {
+    "data": "2027-01-08",
+    "tipo": "revisao",
+    "titulo": "DNA e RNA — oficiais e erros",
+    "titulo_it": "DNA e RNA — quesiti ufficiali ed errori",
+    "foco": [
+      "Cromatina, replicação e reparo",
+      "Polimerases e maturação do RNA",
+      "Ribossomo e destino proteico"
+    ],
+    "tarefas": [
+      "Resolver as 25 oficiais dos quatro temas de DNA/RNA",
+      "Refazer os erros desses temas no Caderno de erros"
+    ],
+    "licoes": [],
+    "meta_questoes": 25
+  },
+  {
+    "data": "2027-01-09",
+    "tipo": "simulado",
+    "titulo": "Último simulado em formato prova",
+    "titulo_it": "Ultima simulazione in formato d’esame",
+    "foco": [
+      "15 questões de múltipla escolha",
+      "16 completamentos em italiano"
+    ],
+    "tarefas": [
+      "Fazer o Formato prova (15 + 16) em 50 minutos",
+      "Corrigir o simulado e refazer os erros no Caderno de erros"
+    ],
+    "licoes": [],
+    "meta_questoes": 31
+  },
+  {
+    "data": "2027-01-10",
+    "tipo": "leve",
+    "titulo": "Véspera — italiano e Caderno de erros",
+    "titulo_it": "Vigilia — italiano e quaderno degli errori",
+    "foco": [
+      "Vocabulário de completamento",
+      "Erros recorrentes dos simulados"
+    ],
+    "tarefas": [
+      "Escrever de memória 15 respostas de completamento em italiano",
+      "Rever os erros recorrentes no Caderno de erros"
+    ],
+    "licoes": [],
+    "meta_questoes": 0
+  },
+  {
+    "data": "2027-01-11",
+    "tipo": "prova",
+    "titulo": "Prova — appello de 11/01",
+    "titulo_it": "Prova — appello dell’11 gennaio",
+    "foco": [
+      "Múltipla escolha",
+      "Completamentos em italiano"
+    ],
+    "tarefas": [
+      "Conferir local, horário e documento",
+      "Comparecer ao appello"
+    ],
+    "licoes": [],
+    "meta_questoes": 0
+  }
+]

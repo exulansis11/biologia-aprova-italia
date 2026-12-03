@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" viewBox="0 0 340 290" role="img" aria-label="Do lúmen ao exterior">
+  <title>Do lúmen ao exterior</title>
+  <desc>Uma carga luminal passa do RE ao Golgi e a uma vesícula. Ao fundir-se na superfície, a vesícula abre seu lúmen ao exterior.</desc>
+  <defs>
+    <marker id="l-compartimenti-topologia-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-compartimenti-topologia-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="288" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Do lúmen ao exterior</text>
+    <g>
+    <rect x="30" y="50" width="118" height="50" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="89" y="71" font-weight="650">Lúmen do RE</text>
+    <text x="89" y="89" fill="var(--muted, #b3c4c7)" font-size="12">carga solúvel</text>
+  </g>
+    <g>
+    <rect x="192" y="50" width="118" height="50" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="251" y="71" font-weight="650">Lúmen do Golgi</text>
+    <text x="251" y="89" fill="var(--muted, #b3c4c7)" font-size="12">carga recebida</text>
+  </g>
+    <path d="M149 75H190" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-compartimenti-topologia-v)"/>
+    <path d="M251 101V124" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-compartimenti-topologia-v)"/>
+    <g>
+    <rect x="192" y="126" width="118" height="50" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="251" y="147" font-weight="650">Vesícula</text>
+    <text x="251" y="165" fill="var(--muted, #b3c4c7)" font-size="12">carga no lúmen</text>
+  </g>
+    <path d="M251 177V214" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-compartimenti-topologia-g)"/>
+    <text x="276" y="199" font-size="12" fill="var(--ok, #9bd9bf)">fusão</text>
+    <path d="M22 214H216 Q250 249 286 214H318" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="4"/>
+    <text x="88" y="203" font-size="12" fill="var(--muted, #b3c4c7)">citosol</text>
+    <text x="89" y="237" font-size="12" fill="var(--ok, #9bd9bf)">meio extracelular</text>
+    <circle cx="251" cy="253" r="5" fill="var(--eosin, #f395b1)"/>
+    <text x="251" y="274" font-size="12" fill="var(--eosin, #f395b1)">carga liberada</text>
+  </g>
+</svg>

@@ -1,0 +1,1203 @@
+{
+  "id": "l-mitocondri",
+  "versao": 2,
+  "abertura": "A maior parte das proteínas mitocondriais é produzida no citosol. Você vai acompanhar como os sinais de destino e os translocadores distribuem essas proteínas entre a matriz, as membranas e o espaço entre elas.",
+  "secoes": [
+    {
+      "titulo": "Como a mitocôndria se organiza",
+      "titulo_it": "Introduzione ai mitocondri",
+      "blocos": [
+        {
+          "texto": "A membrana externa (*membrana esterna*) contém porinas e delimita a mitocôndria. A membrana interna (*membrana interna*) envolve a matriz e forma dobras chamadas cristas (*creste*). O espaço intermembranar (*spazio intermembrana*) é contínuo com o interior das cristas através de suas junções."
+        },
+        {
+          "texto": "A mitocôndria produz ATP por fosforilação oxidativa e participa do metabolismo de lipídios e aminoácidos, da apoptose e da produção de calor em tecidos especializados. Está presente na maioria das células eucarióticas. Hemácias maduras de mamíferos são uma exceção entre as células animais. Procariotos não têm mitocôndrias."
+        },
+        {
+          "complemento": "Em um corte da organela, siga a membrana interna ao redor de uma crista. Seu relevo amplia a superfície, e o interior da dobra pertence ao espaço intermembranar."
+        },
+        {
+          "complemento": "Uma fibra muscular em contração usa ATP para mover filamentos e para recolher Ca²⁺ do citosol ao terminar o estímulo. Defeitos na produção de ATP ajudam a explicar por que intolerância ao esforço aparece em algumas doenças mitocondriais."
+        },
+        {
+          "figura": "cristas-em-micrografia"
+        },
+        {
+          "figura": "compartimentos-mitocondriais"
+        }
+      ]
+    },
+    {
+      "titulo": "DNA próprio e dependência do núcleo",
+      "titulo_it": "Caratteristiche generali degli organelli",
+      "blocos": [
+        {
+          "texto": "Mitocôndrias e cloroplastos têm dupla membrana, DNA e ribossomos próprios. A maior parte de suas proteínas, porém, é codificada no núcleo, produzida no citosol e importada. A mitocôndria utiliza energia da cadeia respiratória para produzir ATP. O cloroplasto utiliza energia luminosa e possui tilacoides, além do estroma, comparável à matriz mitocondrial (*matrice mitocondriale*) como compartimento interno."
+        },
+        {
+          "complemento": "DNA e ribossomos próprios ajudam a explicar a capacidade de produzir algumas proteínas dentro da organela e são pistas da origem endossimbiótica. Uma falha de importação ainda pode afetar grande parte de suas funções."
+        },
+        {
+          "complemento": "Na síndrome MELAS, uma variante patogênica pode coexistir com cópias de mtDNA sem a variante. Essa mistura é chamada heteroplasmia. A proporção varia entre tecidos e ajuda a explicar por que a mesma variante pode afetá-los com intensidades diferentes."
+        }
+      ]
+    },
+    {
+      "titulo": "Crescimento e translocação de proteínas",
+      "titulo_it": "Crescita e traslocazione delle proteine",
+      "blocos": [
+        {
+          "texto": "Mitocôndrias e cloroplastos podem aumentar de tamanho e então se dividir por fissão (*fissione*). A incorporação de novas proteínas contribui para o crescimento. Cada proteína precisa alcançar seu destino dentro da organela. O deslocamento através de uma membrana recebe o nome de translocação (*traslocazione*)."
+        },
+        {
+          "complemento": "Uma enzima solúvel da matriz precisa ultrapassar as duas membranas. Uma proteína da membrana externa precisa ser inserida na bicamada correta. A localização é parte do que torna a proteína funcional."
+        },
+        {
+          "complemento": "A expansão de uma mitocôndria exige proteínas e lipídios. Seus lipídios podem chegar do retículo por pontos de contato entre organelas, enquanto muitas proteínas chegam pelos translocadores. A lição de compartimentos ajuda a comparar essas formas de abastecimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Como o precursor indica seu destino",
+      "titulo_it": "Sequenze segnale e traslocatori",
+      "blocos": [
+        {
+          "texto": "Na rota apresentada para a mitocôndria, os ribossomos do citosol terminam a síntese do precursor antes de sua importação. Muitas proteínas da matriz trazem uma presequência (*presequenza*) N-terminal que pode formar uma hélice anfipática, com resíduos positivos de um lado e apolares do outro. A distribuição dessas propriedades ajuda os receptores a identificar a carga. Na matriz, uma peptidase pode remover o sinal."
+        },
+        {
+          "texto": "A subunidade IV da citocromo c oxidase é o exemplo da aula. Os 18 resíduos iniciais do precursor ilustrado funcionam como sinal de importação. A ligação de sinais de destino a outras proteínas, em experimentos, ajuda a demonstrar a função desse trecho."
+        },
+        {
+          "complemento": "Compare com muitas proteínas do RE, cuja translocação começa enquanto o ribossomo ainda produz a cadeia. A importação mitocondrial clássica exemplifica a rota pós-traducional (*post-traduzionale*)."
+        },
+        {
+          "complemento": "Uma hélice anfipática pode expor resíduos positivos de um lado e hidrofóbicos do outro. A disposição espacial das cadeias laterais ajuda a explicar como presequências com letras diferentes podem apresentar propriedades semelhantes para o reconhecimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Os complexos TOM, TIM23, TIM22, SAM e OXA",
+      "titulo_it": "Complessi TOM, TIM, SAM e OXA",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Complexo",
+              "Onde atua",
+              "O que faz"
+            ],
+            "linhas": [
+              [
+                "TOM",
+                "Membrana externa",
+                "Recebe a maioria dos precursores vindos do citosol e fornece uma via de entrada."
+              ],
+              [
+                "SAM",
+                "Membrana externa",
+                "Monta e insere proteínas em barril β, como porinas."
+              ],
+              [
+                "TIM23",
+                "Membrana interna",
+                "Conduz precursores com presequência à matriz ou libera proteínas na membrana interna."
+              ],
+              [
+                "TIM22",
+                "Membrana interna",
+                "Insere muitos transportadores multipasso com sinais internos."
+              ],
+              [
+                "OXA",
+                "Membrana interna",
+                "Insere proteínas a partir do lado da matriz, inclusive proteínas sintetizadas na organela."
+              ]
+            ]
+          }
+        },
+        {
+          "prova": "TOM e SAM atuam na membrana externa. TIM23, TIM22 e OXA atuam na interna. A mtHsp70 integra o motor associado ao lado matricial de TIM23."
+        },
+        {
+          "complemento": "Primeiro localize o destino. Um precursor solúvel da matriz pode seguir por TOM e TIM23. Uma porina entra pela via TOM e volta à membrana externa pelo complexo SAM."
+        },
+        {
+          "complemento": "Um ensaio pode marcar o precursor e medir a quantidade que chega à matriz. Diminuir a atividade de TIM23 deve afetar especialmente cargas que usam essa rota. Uma porina que usa TOM e SAM fornece uma carga de comparação com outro destino."
+        },
+        {
+          "diagrama": "l-mitocondri-rotas"
+        },
+        {
+          "modelo": "l-mitocondri",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Por que o precursor permanece desdobrado",
+      "titulo_it": "Precursori non ripiegati",
+      "blocos": [
+        {
+          "texto": "Chaperonas (*chaperoni*) do citosol, entre elas proteínas da família Hsp70, ajudam a manter precursores sem dobramento estável e evitam agregação. Receptores de TOM reconhecem o sinal. A cadeia se desprende das chaperonas e o precursor com presequência pode começar a atravessar pela ponta N-terminal."
+        },
+        {
+          "complemento": "Estudos com mitocôndrias isoladas e precursores marcados permitem variar as condições e localizar a etapa em que o transporte é interrompido. Assim, pode-se distinguir a ligação do precursor à superfície de sua entrada efetiva."
+        },
+        {
+          "complemento": "Na lição de peroxissomos, Pex5 entrega cargas que podem estar dobradas. Ao interpretar um experimento, pergunte qual é o destino da proteína e como ela entra. Uma mesma dobra estável pode dificultar a travessia de TOM e TIM23 e ser compatível com a entrada de uma carga peroxissomal."
+        }
+      ]
+    },
+    {
+      "titulo": "A cadeia pode atravessar as duas membranas ao mesmo tempo",
+      "titulo_it": "Passaggio attraverso le membrane mitocondriali",
+      "blocos": [
+        {
+          "texto": "A extremidade sinal passa por TOM e alcança TIM23 pelo espaço intermembranar. Na rota à matriz, os dois complexos podem conduzir simultaneamente regiões diferentes da mesma cadeia. Preparações experimentais mostram que TOM e TIM23 também têm atividade em condições nas quais a passagem pelas duas membranas é estudada em separado."
+        },
+        {
+          "complemento": "Quando a importação foi interrompida pelo resfriamento, a presequência de alguns precursores já tinha sido cortada na matriz, mas parte da mesma cadeia ainda estava acessível do lado de fora. As duas observações juntas sustentam a passagem simultânea."
+        },
+        {
+          "complemento": "Num ensaio com uma protease externa à mitocôndria íntegra, um trecho da cadeia exposto ao meio pode ser digerido. Se a ponta anterior já foi cortada pela peptidase da matriz, os dois resultados são compatíveis com um precursor que ainda está enfiado pelos canais."
+        }
+      ]
+    },
+    {
+      "titulo": "ATP e potencial elétrico na rota à matriz",
+      "titulo_it": "Energia necessaria per l’importazione",
+      "blocos": [
+        {
+          "lista": [
+            "No citosol, o ciclo de Hsp70 usa ATP e permite a entrega do precursor ao translocador.",
+            "Na membrana interna, o potencial elétrico (*potenziale di membrana*) favorece a passagem da presequência positiva rumo à matriz, que é eletricamente negativa em relação ao espaço intermembranar.",
+            "Na matriz, o ciclo da mtHsp70 usa ATP para completar a translocação."
+          ]
+        },
+        {
+          "prova": "A cadeia respiratória sustenta o gradiente eletroquímico de prótons. Para movimentar a presequência carregada, o componente relevante é o potencial elétrico através da membrana interna."
+        },
+        {
+          "complemento": "Se o potencial da membrana interna desaparecer, ainda pode haver ATP disponível para as chaperonas. Mesmo assim, a presequência perde a contribuição elétrica que favorecia seu avanço pelo TIM23."
+        },
+        {
+          "complemento": "A cadeia respiratória contribui para tornar o lado da matriz eletricamente negativo em relação ao espaço intermembranar. Na rota clássica, esse componente elétrico favorece a passagem da presequência positiva. Assim, o mesmo estado da membrana interna interessa à produção de ATP e à importação."
+        },
+        {
+          "diagrama": "l-mitocondri-energia"
+        }
+      ]
+    },
+    {
+      "titulo": "A mtHsp70 completa a importação",
+      "titulo_it": "Ruolo della Hsp70 mitocondriale",
+      "blocos": [
+        {
+          "texto": "Do lado da matriz, a mtHsp70 se liga ao polipeptídeo que emerge de TIM23. Ciclos de ligação e liberação, dependentes de ATP, favorecem o avanço da cadeia e limitam o retrocesso. A peptidase pode remover a presequência quando ela alcança a matriz. Após a translocação, a chaperonina Hsp60 pode auxiliar o dobramento de certas proteínas por ciclos que também usam ATP."
+        },
+        {
+          "complemento": "O ponto de atuação ajuda a distinguir as duas chaperonas. A mtHsp70 age junto ao canal durante a passagem. A Hsp60 pode agir depois, sobre a proteína que já está na matriz."
+        },
+        {
+          "complemento": "Uma proteína pode ter sequências que promovem a chegada à matriz e ainda precisar adquirir seu formato funcional depois da passagem. Na lição de dobramento, a atividade de chaperonas do RE oferece outro exemplo da diferença entre chegar ao compartimento e amadurecer nele."
+        },
+        {
+          "modelo": "l-mitocondri",
+          "etapa": 4
+        }
+      ]
+    },
+    {
+      "titulo": "Como as porinas chegam à membrana externa",
+      "titulo_it": "Inserimento nella membrana esterna: le porine",
+      "blocos": [
+        {
+          "texto": "Porinas (*porine*) formam canais em barril β na membrana externa e deixam passar pequenos metabólitos e íons. A cadeia precursora passa por TOM e é estabilizada por chaperonas no espaço intermembranar. SAM recebe a carga desse lado e favorece seu dobramento e inserção na membrana externa."
+        },
+        {
+          "complemento": "A maquinaria bacteriana de montagem de barris β atua do lado do periplasma, comparável ao espaço intermembranar nessa rota. A homologia entre componentes dessas máquinas é uma pista a favor da endossimbiose."
+        },
+        {
+          "complemento": "A VDAC é uma porina da membrana externa. Seu barril β envolve um canal que permite a passagem de metabólitos como ATP e ADP. Na membrana interna, a troca dessas duas moléculas depende de um transportador específico."
+        }
+      ]
+    },
+    {
+      "titulo": "Rotas para a membrana interna e o espaço intermembranar",
+      "titulo_it": "Vie della membrana interna e dello spazio intermembrana",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Via",
+              "Resultado"
+            ],
+            "linhas": [
+              [
+                "TIM23 com sinal de parada (*segnale di arresto del trasferimento*)",
+                "Um trecho hidrofóbico para a transferência. A proteína pode ficar ancorada na membrana interna ou ser liberada por clivagem no espaço intermembranar."
+              ],
+              [
+                "OXA",
+                "A cadeia alcança a matriz e é inserida na membrana interna desse lado. Algumas cargas importadas passam por corte do sinal antes de seguir por OXA."
+              ],
+              [
+                "Mia40",
+                "No espaço intermembranar, Mia40 captura proteínas com motivos de cisteína por uma ligação dissulfeto transitória e favorece seu dobramento oxidativo e sua retenção."
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Mia40 volta ao estado oxidado por meio de um sistema de transferência de elétrons, podendo receber outra carga. A posição do trecho hidrofóbico muda o resultado da rota. Se ele atuar como parada durante a passagem por TIM23, parte da cadeia pode ficar do lado intermembranar. Com OXA, a inserção começa no lado matricial."
+        },
+        {
+          "complemento": "A rota de Mia40 usa a formação de pontes dissulfeto para ajudar a reter certas proteínas no espaço intermembranar. Compare com o RE, onde pontes dissulfeto também estabilizam proteínas. Os sistemas de oxidação e as rotas de chegada são próprios de cada compartimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Transportadores da membrana interna e a via TIM22",
+      "titulo_it": "Trasporto di metaboliti e proteine trasportatrici",
+      "blocos": [
+        {
+          "texto": "As porinas da membrana externa dão acesso ao espaço intermembranar a pequenos solutos. A membrana interna é muito mais seletiva e recorre a transportadores para movimentar moléculas como ADP, ATP e fosfato. Muitos desses transportadores atravessam a membrana interna várias vezes e contêm sinais internos."
+        },
+        {
+          "texto": "Na via TIM22, o precursor passa por TOM como uma alça, é acompanhado por chaperonas no espaço intermembranar e então é inserido na membrana interna por TIM22. Essa etapa de inserção depende do potencial da membrana interna e dispensa o motor matricial de mtHsp70."
+        },
+        {
+          "complemento": "Uma coisa é importar a proteína transportadora. Outra é usar essa proteína, depois de inserida, para mover metabólitos. TIM22 atua na primeira etapa."
+        },
+        {
+          "complemento": "Um exemplo de carga de TIM22 é o transportador de ADP e ATP. Uma vez na membrana interna, ele troca ADP citosólico disponível no espaço intermembranar por ATP da matriz. Sua inserção correta conecta a produção de ATP ao consumo no restante da célula."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A matriz é delimitada pela membrana interna. O espaço intermembranar se comunica com o interior das cristas.",
+    "Precursores da matriz geralmente têm uma presequência N-terminal positiva e anfipática.",
+    "TOM recebe a maioria das proteínas do citosol. TIM23, SAM, TIM22 e OXA encaminham cargas a destinos diferentes.",
+    "A rota clássica à matriz combina ATP no citosol, potencial na membrana interna e ATP na matriz.",
+    "Porinas na membrana externa e transportadores na interna dão propriedades de permeabilidade diferentes às duas membranas."
+  ],
+  "vocabulario": [
+    [
+      "mitocondrio",
+      "mitocôndria"
+    ],
+    [
+      "membrana esterna",
+      "membrana externa"
+    ],
+    [
+      "membrana interna",
+      "membrana interna"
+    ],
+    [
+      "spazio intermembrana",
+      "espaço intermembranar"
+    ],
+    [
+      "cresta",
+      "crista mitocondrial"
+    ],
+    [
+      "matrice mitocondriale",
+      "matriz mitocondrial"
+    ],
+    [
+      "fosforilazione ossidativa",
+      "fosforilação oxidativa"
+    ],
+    [
+      "fissione",
+      "fissão"
+    ],
+    [
+      "traslocazione",
+      "translocação"
+    ],
+    [
+      "traslocatore",
+      "translocador"
+    ],
+    [
+      "precursore",
+      "precursor"
+    ],
+    [
+      "sequenza segnale",
+      "sequência-sinal"
+    ],
+    [
+      "presequenza",
+      "presequência",
+      "Sinal inicial típico de muitas proteínas da matriz."
+    ],
+    [
+      "elica anfipatica",
+      "hélice anfipática"
+    ],
+    [
+      "post-traduzionale",
+      "pós-traducional"
+    ],
+    [
+      "chaperone",
+      "chaperona"
+    ],
+    [
+      "ripiegamento",
+      "dobramento"
+    ],
+    [
+      "potenziale di membrana",
+      "potencial de membrana",
+      "Na importação, é o componente elétrico do gradiente."
+    ],
+    [
+      "idrolisi",
+      "hidrólise"
+    ],
+    [
+      "peptidasi",
+      "peptidase"
+    ],
+    [
+      "barile β",
+      "barril β"
+    ],
+    [
+      "porina",
+      "porina"
+    ],
+    [
+      "segnale di arresto del trasferimento",
+      "sinal de parada da transferência"
+    ],
+    [
+      "legame disolfuro",
+      "ligação dissulfeto"
+    ],
+    [
+      "trasportatore multipasso",
+      "transportador multipasso"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "cristas-em-micrografia",
+      "titulo": "File:Mitochondria - TEM.jpg",
+      "busca": "Louisa Howard mitochondrial cristae mammalian lung transmission electron micrograph",
+      "legenda": "Micrografia eletrônica de transmissão de uma mitocôndria em tecido pulmonar de mamífero. As dobras internas são cristas.",
+      "alt": "Corte em tons de cinza de uma mitocôndria com dobras visíveis da membrana interna.",
+      "secao": 0
+    },
+    {
+      "id": "compartimentos-mitocondriais",
+      "titulo": "File:Animal mitochondrion diagram pt.svg",
+      "busca": "LadyofHats animal mitochondrion diagram Portuguese Felipe Fontoura",
+      "legenda": "Corte esquemático em português para localizar as duas membranas e a matriz. Compare suas dobras com as cristas da micrografia.",
+      "alt": "Mitocôndria em corte com a membrana interna dobrada, o espaço intermembranar e a matriz identificados.",
+      "secao": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-mitocondri-01",
+      "tipo": "mc",
+      "q": "Um marcador atravessa a membrana mitocondrial externa e fica retido antes de cruzar a interna. Em que compartimento ele está?",
+      "q_it": "Un tracciante si trova oltre la prima membrana del mitocondrio ma non oltre la seconda. Dove si trova?",
+      "opts": [
+        "Espaço intermembrana",
+        "Matriz",
+        "Citosol",
+        "Bicamada da membrana interna",
+        "Bicamada da membrana externa"
+      ],
+      "opts_it": [
+        "Spazio intermembrana",
+        "Matrice",
+        "Citosol",
+        "Doppio strato della membrana interna",
+        "Doppio strato della membrana esterna"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O espaço intermembrana está entre as duas barreiras.",
+      "exp": [
+        "Espaço intermembrana — é o primeiro compartimento interno encontrado.",
+        "Matriz — fica depois da membrana interna.",
+        "Citosol — fica antes da membrana externa.",
+        "Bicamada da membrana interna — é a própria barreira seguinte.",
+        "Bicamada da membrana externa — é a barreira já cruzada."
+      ]
+    },
+    {
+      "id": "q-mitocondri-02",
+      "tipo": "mc",
+      "q": "Que observação mostra que a mitocôndria tem maquinaria genética própria e ainda depende do núcleo?",
+      "q_it": "Quale osservazione è compatibile con un apparato genetico mitocondriale proprio ma parziale?",
+      "opts": [
+        "Uma parte das proteínas é sintetizada na organela e muitas outras são importadas",
+        "Todas as proteínas são sintetizadas na matriz",
+        "Todas as proteínas chegam do citosol",
+        "O genoma mitocondrial codifica a maioria das proteínas da organela",
+        "O aparato genético mitocondrial fica no estroma"
+      ],
+      "opts_it": [
+        "Una quota di proteine è sintetizzata nell’organello, molte altre sono importate",
+        "Tutte le proteine sono sintetizzate nella matrice",
+        "Tutte le proteine arrivano dal citosol",
+        "Il genoma mitocondriale codifica la maggioranza delle proteine dell’organello",
+        "L’apparato genetico mitocondriale si trova nello stroma"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A maior parte das proteínas mitocondriais é codificada pelo núcleo.",
+      "exp": [
+        "Uma parte das proteínas é sintetizada na organela e muitas outras são importadas — combina síntese própria com dependência nuclear.",
+        "Todas as proteínas são sintetizadas na matriz — elimina a necessidade de importação nuclear.",
+        "Todas as proteínas chegam do citosol — ignora a síntese mitocondrial.",
+        "O genoma mitocondrial codifica a maioria das proteínas da organela — inverte a contribuição relativa.",
+        "O aparato genético mitocondrial fica no estroma — confunde a organela com o cloroplasto."
+      ]
+    },
+    {
+      "id": "q-mitocondri-03",
+      "tipo": "mc",
+      "q": "Que etapa precede a fissão na multiplicação das mitocôndrias?",
+      "q_it": "Che cosa precede la fissione nella proliferazione mitocondriale descritta?",
+      "opts": [
+        "Crescimento de uma mitocôndria preexistente",
+        "Construção independente de uma organela preexistente",
+        "Conversão de um estroma em matriz",
+        "Brotamento de uma mitocôndria do Golgi",
+        "Fissão antes do crescimento"
+      ],
+      "opts_it": [
+        "Crescita di un mitocondrio preesistente",
+        "Costruzione indipendente da un organello preesistente",
+        "Conversione di uno stroma in matrice",
+        "Gemmazione di un mitocondrio dal Golgi",
+        "Fissione prima dell’accrescimento"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Mitocôndrias preexistentes crescem antes de se dividir.",
+      "exp": [
+        "Crescimento de uma mitocôndria preexistente — aumenta a organela que vai se dividir.",
+        "Construção independente de uma organela preexistente — contraria o modelo apresentado.",
+        "Conversão de um estroma em matriz — confunde mitocôndria e cloroplasto.",
+        "Brotamento de uma mitocôndria do Golgi — não corresponde à proliferação descrita.",
+        "Fissão antes do crescimento — inverte a relação entre as etapas."
+      ]
+    },
+    {
+      "id": "q-mitocondri-04",
+      "tipo": "mc",
+      "q": "Qual característica é típica da presequência de uma proteína destinada à matriz?",
+      "q_it": "Quale proprietà corrisponde a una presequenza tipica per l’importazione nella matrice?",
+      "opts": [
+        "α-hélice anfipática na extremidade N-terminal",
+        "α-hélice anfipática na extremidade C-terminal",
+        "Barril β terminal",
+        "Ausência de cargas positivas na face polar",
+        "Apenas sinais internos de um transportador multipasso"
+      ],
+      "opts_it": [
+        "α-elica anfipatica all’estremità N-terminale",
+        "α-elica anfipatica all’estremità C-terminale",
+        "Barile β terminale",
+        "Assenza di cariche positive sulla faccia polare",
+        "Solo segnali interni di un trasportatore multipasso"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Uma hélice anfipática pode apresentar resíduos positivos de um lado e hidrofóbicos do outro.",
+      "exp": [
+        "α-hélice anfipática na extremidade N-terminal — corresponde à presequência típica.",
+        "α-hélice anfipática na extremidade C-terminal — muda a ponta típica do sinal.",
+        "Barril β terminal — é uma geometria associada às porinas.",
+        "Ausência de cargas positivas na face polar — remove uma propriedade relevante à translocação.",
+        "Apenas sinais internos de um transportador multipasso — descreve outra rota."
+      ]
+    },
+    {
+      "id": "q-mitocondri-05",
+      "tipo": "mc",
+      "q": "Quais complexos de importação ou montagem atuam na membrana mitocondrial externa?",
+      "q_it": "Quale combinazione di complessi va assegnata alla membrana mitocondriale esterna?",
+      "opts": [
+        "TOM e SAM",
+        "TOM e TIM22",
+        "TIM23 e SAM",
+        "SAM e OXA",
+        "TIM23 e TIM22"
+      ],
+      "opts_it": [
+        "TOM e SAM",
+        "TOM e TIM22",
+        "TIM23 e SAM",
+        "SAM e OXA",
+        "TIM23 e TIM22"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "TOM e SAM atuam na membrana externa com funções distintas.",
+      "exp": [
+        "TOM e SAM — correspondem à porta de entrada e à montagem de barris β.",
+        "TOM e TIM22 — TIM22 é interno.",
+        "TIM23 e SAM — TIM23 é interno.",
+        "SAM e OXA — OXA é interno.",
+        "TIM23 e TIM22 — ambos são internos."
+      ]
+    },
+    {
+      "id": "q-mitocondri-06",
+      "tipo": "mc",
+      "q": "Que complexo insere na membrana interna uma proteína que já está na matriz?",
+      "q_it": "Una proteina già nella matrice deve essere inserita nella membrana interna dal lato della matrice. Quale complesso è adatto?",
+      "opts": [
+        "OXA",
+        "SAM",
+        "TOM",
+        "TIM22",
+        "TIM23"
+      ],
+      "opts_it": [
+        "OXA",
+        "SAM",
+        "TOM",
+        "TIM22",
+        "TIM23"
+      ],
+      "secao": 4,
+      "nivel": "cri-cri",
+      "ex": "OXA atua a partir da matriz sobre a membrana interna.",
+      "exp": [
+        "OXA — atua no lado e na membrana pedidos.",
+        "SAM — insere barris β na membrana externa.",
+        "TOM — transloca pela membrana externa.",
+        "TIM22 — recebe transportadores vindos pelo espaço intermembrana.",
+        "TIM23 — é associado à chegada da carga do lado intermembrana."
+      ]
+    },
+    {
+      "id": "q-mitocondri-07",
+      "tipo": "mc",
+      "q": "Em que estado as chaperonas citosólicas ajudam a manter a cadeia antes de sua entrada em TOM?",
+      "q_it": "Quale stato della catena al momento dell’ingresso in TOM è favorito dagli chaperoni citosolici?",
+      "opts": [
+        "Cadeia não dobrada",
+        "Oligômero já montado",
+        "Barril β totalmente montado",
+        "Cadeia dobrada por Hsp60 no citosol",
+        "Polipeptídeo sem presequência antes do reconhecimento"
+      ],
+      "opts_it": [
+        "Catena non ripiegata",
+        "Oligomero già assemblato",
+        "Barile β completamente assemblato",
+        "Catena ripiegata da Hsp60 nel citosol",
+        "Polipeptide privo del presegnale già prima del riconoscimento"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "As chaperonas protegem o precursor da agregação e mantêm a cadeia apta à passagem.",
+      "exp": [
+        "Cadeia não dobrada — permite entrada no canal.",
+        "Oligômero já montado — não corresponde ao precursor mantido pelas chaperonas.",
+        "Barril β totalmente montado — a montagem ocorre depois, com SAM.",
+        "Cadeia dobrada por Hsp60 no citosol — Hsp60 atua depois na mitocôndria.",
+        "Polipeptídeo sem presequência antes do reconhecimento — o reconhecimento da via para matriz requer o sinal."
+      ]
+    },
+    {
+      "id": "q-mitocondri-08",
+      "tipo": "mc",
+      "q": "Um precursor ainda está parcialmente acessível pelo lado externo, mas já perdeu a presequência. O que se conclui dessa observação?",
+      "q_it": "Un precursore arrestato durante l’importazione ha già perso il presegnale, ma una parte è ancora fuori dal mitocondrio. Quale conclusione è sostenuta?",
+      "opts": [
+        "Uma mesma cadeia pode ocupar TOM e TIM simultaneamente",
+        "A presequência foi removida no citosol",
+        "Toda a cadeia está na matriz",
+        "TIM precede TOM no trajeto",
+        "TOM e TIM precisam sempre funcionar separadamente"
+      ],
+      "opts_it": [
+        "Una stessa catena può impegnare TOM e TIM simultaneamente",
+        "Il presegnale è stato rimosso nel citosol",
+        "Tutta la catena è nella matrice",
+        "TIM precede TOM nel percorso",
+        "TOM e TIM devono sempre funzionare separatamente"
+      ],
+      "secao": 6,
+      "nivel": "cri-cri",
+      "ex": "A ponta do precursor chegou à peptidase da matriz enquanto o restante ainda atravessava as membranas.",
+      "exp": [
+        "Uma mesma cadeia pode ocupar TOM e TIM simultaneamente — explica como as duas extremidades ocupam espaços distantes.",
+        "A presequência foi removida no citosol — a peptidase desse exemplo está na matriz.",
+        "Toda a cadeia está na matriz — contradiz a fração detectada fora da organela.",
+        "TIM precede TOM no trajeto — troca a ordem das membranas.",
+        "TOM e TIM precisam sempre funcionar separadamente — o intermediário oferece evidência de cooperação."
+      ]
+    },
+    {
+      "id": "q-mitocondri-09",
+      "tipo": "mc",
+      "q": "O potencial da membrana interna se dissipa, mas ainda há ATP. Que contribuição para a importação se perde de imediato?",
+      "q_it": "Si perde il potenziale della membrana interna, ma l’ATP rimane disponibile. Quale contributo viene meno direttamente?",
+      "opts": [
+        "Tração elétrica sobre a presequência positiva através de TIM",
+        "Desprendimento da Hsp70 citosólica por hidrólise de ATP",
+        "Ciclos da mtHsp70 dependentes de ATP",
+        "Corte da presequência que já está na matriz",
+        "Reconhecimento inicial do sinal por TOM"
+      ],
+      "opts_it": [
+        "Trazione elettrica sulla presequenza positiva attraverso TIM",
+        "Distacco della Hsp70 citosolica mediante idrolisi di ATP",
+        "Cicli ATP-dipendenti di mtHsp70",
+        "Taglio della presequenza già nella matrice",
+        "Riconoscimento iniziale del segnale da TOM"
+      ],
+      "secao": 7,
+      "nivel": "prova",
+      "ex": "O potencial ajuda a direcionar a presequência positiva pela membrana interna.",
+      "exp": [
+        "Tração elétrica sobre a presequência positiva através de TIM — depende do potencial perdido.",
+        "Desprendimento da Hsp70 citosólica por hidrólise de ATP — depende do ATP preservado.",
+        "Ciclos da mtHsp70 dependentes de ATP — usam outra contribuição de energia.",
+        "Corte da presequência que já está na matriz — é catalisado por peptidase.",
+        "Reconhecimento inicial do sinal por TOM — ocorre na membrana externa."
+      ]
+    },
+    {
+      "id": "q-mitocondri-10",
+      "tipo": "mc",
+      "q": "Em que duas etapas da rota clássica de importação para a matriz as chaperonas usam ATP?",
+      "q_it": "Quale coppia identifica due usi distinti di ATP nel percorso verso la matrice?",
+      "opts": [
+        "Desprendimento da Hsp70 citosólica e ciclos de mtHsp70 na matriz",
+        "Potencial de membrana e ligação da presequência a TOM",
+        "Corte citosólico da presequência e abertura de SAM",
+        "Ligação de Ran-GTP e hidrólise citosólica de GTP",
+        "Inserção de porina e entrada da presequência em TOM"
+      ],
+      "opts_it": [
+        "Distacco di Hsp70 citosolica e cicli di mtHsp70 nella matrice",
+        "Potenziale di membrana e legame della presequenza a TOM",
+        "Taglio citosolico della presequenza e apertura di SAM",
+        "Legame di Ran-GTP e idrolisi citosolica di GTP",
+        "Inserimento di una porina e ingresso della presequenza in TOM"
+      ],
+      "secao": 7,
+      "nivel": "cri-cri",
+      "ex": "Há etapas dependentes de ATP em ambos os lados da organela.",
+      "exp": [
+        "Desprendimento da Hsp70 citosólica e ciclos de mtHsp70 na matriz — separam as duas chaperonas e suas localizações.",
+        "Potencial de membrana e ligação da presequência a TOM — não são os dois ciclos de hidrólise.",
+        "Corte citosólico da presequência e abertura de SAM — troca local e via.",
+        "Ligação de Ran-GTP e hidrólise citosólica de GTP — pertencem ao transporte nuclear.",
+        "Inserção de porina e entrada da presequência em TOM — misturam destinos e não localizam os usos de ATP."
+      ]
+    },
+    {
+      "id": "q-mitocondri-11",
+      "tipo": "mc",
+      "q": "Na rota à matriz, como a função da mtHsp70 se distingue da função da Hsp60?",
+      "q_it": "Quale funzione distingue mtHsp70 da Hsp60 nel percorso per la matrice?",
+      "opts": [
+        "mtHsp70 favorece a entrada da cadeia e Hsp60 auxilia seu dobramento",
+        "Hsp60 puxa a cadeia e mtHsp70 a dobra depois",
+        "Ambas cortam a presequência",
+        "mtHsp70 forma o poro TOM e Hsp60 forma SAM",
+        "mtHsp70 atua somente no citosol"
+      ],
+      "opts_it": [
+        "mtHsp70 favorisce l’ingresso della catena; Hsp60 ne aiuta il ripiegamento",
+        "Hsp60 tira la catena; mtHsp70 la ripiega dopo",
+        "Entrambe tagliano la presequenza",
+        "mtHsp70 forma il poro TOM e Hsp60 forma SAM",
+        "mtHsp70 agisce solo nel citosol"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "mtHsp70 participa da translocação. Hsp60 pode auxiliar o dobramento posterior.",
+      "exp": [
+        "mtHsp70 favorece a entrada da cadeia e Hsp60 auxilia seu dobramento — mantém a ordem funcional das chaperonas.",
+        "Hsp60 puxa a cadeia e mtHsp70 a dobra depois — inverte as funções descritas.",
+        "Ambas cortam a presequência — o corte é feito por peptidase.",
+        "mtHsp70 forma o poro TOM e Hsp60 forma SAM — confunde chaperonas com complexos de membrana.",
+        "mtHsp70 atua somente no citosol — a forma indicada atua na matriz."
+      ]
+    },
+    {
+      "id": "q-mitocondri-12",
+      "tipo": "mc",
+      "q": "TOM continua funcionando, mas SAM está inativo. Que etapa da rota das porinas fica comprometida?",
+      "q_it": "Se SAM è inattivo e TOM funziona, quale passaggio delle porine è compromesso direttamente?",
+      "opts": [
+        "Montagem do barril β na membrana externa",
+        "Acesso inicial por TOM",
+        "Inserção multipasso via TIM22",
+        "Clivagem da presequência na matriz",
+        "Inserção a partir da matriz por OXA"
+      ],
+      "opts_it": [
+        "Assemblaggio del barile β nella membrana esterna",
+        "Accesso iniziale attraverso TOM",
+        "Inserimento multipasso via TIM22",
+        "Clivaggio del presegnale nella matrice",
+        "Inserimento dalla matrice mediante OXA"
+      ],
+      "secao": 9,
+      "nivel": "prova",
+      "ex": "SAM recebe o precursor que passou por TOM e monta o barril β na membrana externa, a partir do espaço intermembranar.",
+      "exp": [
+        "Montagem do barril β na membrana externa — depende do complexo inativo.",
+        "Acesso inicial por TOM — usa o complexo que funciona.",
+        "Inserção multipasso via TIM22 — é a rota dos transportadores da interna.",
+        "Clivagem da presequência na matriz — pertence à via para matriz.",
+        "Inserção a partir da matriz por OXA — ocorre na membrana interna."
+      ]
+    },
+    {
+      "id": "q-mitocondri-13",
+      "tipo": "mc",
+      "q": "Um trecho hidrofóbico logo após a presequência interrompe a passagem completa por TIM23. Qual destino é compatível com esse sinal?",
+      "q_it": "Un segmento idrofobico subito dopo il presegnale blocca il trasferimento completo in matrice. Quale esito è compatibile?",
+      "opts": [
+        "Inserção na membrana interna na altura de TIM",
+        "Retenção na membrana externa via SAM",
+        "Acúmulo da proteína solúvel inteira na matriz",
+        "Retorno obrigatório ao citosol",
+        "Inserção obrigatória por OXA"
+      ],
+      "opts_it": [
+        "Inserimento nella membrana interna al livello di TIM",
+        "Ritenzione nella membrana esterna via SAM",
+        "Accumulo della proteina solubile interamente in matrice",
+        "Ritorno obbligatorio nel citosol",
+        "Inserimento obbligatorio da parte di OXA"
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "O segmento stop-transfer pode reter a proteína na membrana interna.",
+      "exp": [
+        "Inserção na membrana interna na altura de TIM — corresponde ao sinal de parada nesse trajeto.",
+        "Retenção na membrana externa via SAM — caracteriza a rota dos barris β.",
+        "Acúmulo da proteína solúvel inteira na matriz — exigiria completar a transferência.",
+        "Retorno obrigatório ao citosol — não é o destino indicado pelo segmento de parada.",
+        "Inserção obrigatória por OXA — a via OXA pode começar na matriz e é distinta."
+      ]
+    },
+    {
+      "id": "q-mitocondri-14",
+      "tipo": "mc",
+      "q": "Um transportador multipasso sem presequência N-terminal já passou por TOM. Por qual complexo ele pode ser inserido na membrana interna?",
+      "q_it": "Un trasportatore multipasso privo di presegnale N-terminale attraversa TOM. A quale complesso viene indirizzato nella via della lezione?",
+      "opts": [
+        "TIM22",
+        "TIM23",
+        "SAM",
+        "OXA",
+        "Mia40"
+      ],
+      "opts_it": [
+        "TIM22",
+        "TIM23",
+        "SAM",
+        "OXA",
+        "Mia40"
+      ],
+      "secao": 11,
+      "nivel": "prova",
+      "ex": "Chaperonas no espaço intermembrana acompanham o precursor a TIM22.",
+      "exp": [
+        "TIM22 — insere transportadores multipasso na membrana interna.",
+        "TIM23 — atua na via clássica com presequência.",
+        "SAM — monta barris β externos.",
+        "OXA — insere a partir da matriz.",
+        "Mia40 — atua na formação de dissulfetos no espaço intermembrana."
+      ]
+    },
+    {
+      "id": "q-mitocondri-15",
+      "tipo": "mc",
+      "q": "Por que a presença de porinas na membrana externa não dispensa transportadores de metabólitos na membrana interna?",
+      "q_it": "Perché le porine non eliminano la necessità di trasportatori selettivi per i metaboliti nella membrana interna?",
+      "opts": [
+        "As porinas facilitam a passagem pela membrana externa, enquanto a interna é uma barreira independente.",
+        "As porinas fornecem uma única passagem que atravessa as duas membranas.",
+        "As porinas entram na membrana interna pelo complexo TIM22.",
+        "A membrana externa é mais seletiva do que a interna.",
+        "Os transportadores de metabólitos da membrana interna se encarregam de montar as porinas."
+      ],
+      "opts_it": [
+        "Le porine facilitano la permeabilità della membrana esterna",
+        "Le porine attraversano allo stesso tempo entrambe le membrane",
+        "Le porine sono inserite nella membrana interna tramite TIM22",
+        "La membrana esterna è più selettiva della membrana interna",
+        "I trasportatori della membrana interna assemblano le porine"
+      ],
+      "secao": 11,
+      "nivel": "base",
+      "ex": "As duas membranas impõem barreiras distintas.",
+      "exp": [
+        "As porinas facilitam a permeabilidade da membrana externa — continuam deixando a interna como uma barreira separada.",
+        "As porinas atravessam as duas membranas simultaneamente — sua inserção fica restrita à externa.",
+        "As porinas são inseridas na membrana interna por TIM22 — TIM22 insere transportadores, não porinas.",
+        "A externa é mais seletiva que a interna — inverte a permeabilidade relativa.",
+        "Os transportadores da interna montam as porinas — cabe a SAM na membrana externa."
+      ]
+    },
+    {
+      "id": "q-mitocondri-16",
+      "tipo": "mc",
+      "q": "Qual afirmação sobre as vias de importação mitocondrial é falsa?",
+      "q_it": "Quale delle seguenti affermazioni sulle vie mitocondriali è FALSA?",
+      "opts": [
+        "Mia40 insere as porinas na membrana externa.",
+        "SAM monta as porinas na membrana externa.",
+        "TIM22 insere transportadores multipasso na membrana interna.",
+        "OXA atua pelo lado da matriz.",
+        "Mia40 favorece a formação de dissulfetos no espaço intermembrana."
+      ],
+      "opts_it": [
+        "Mia40 inserisce le porine nella membrana esterna.",
+        "SAM assembla le porine nella membrana esterna.",
+        "TIM22 inserisce trasportatori multipasso nella membrana interna.",
+        "OXA opera dal versante della matrice.",
+        "Mia40 favorisce la formazione di disolfuri nello spazio intermembrana."
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "Mia40 catalisa oxidação no espaço intermembrana. A montagem de porinas depende de SAM.",
+      "exp": [
+        "Mia40 na montagem de porinas — falsa, essa tarefa cabe a SAM.",
+        "SAM na membrana externa — verdadeira, monta os barris β.",
+        "TIM22 para multipasso — verdadeira, faz a inserção na interna.",
+        "OXA pelo lado da matriz — verdadeira, essa é a direção de entrada.",
+        "Mia40 e dissulfetos — verdadeira, a via atua sobre cargas com cisteínas."
+      ]
+    },
+    {
+      "id": "q-mitocondri-17",
+      "tipo": "cp",
+      "q": "Em um precursor típico da matriz, a presequência fica na extremidade _____.",
+      "q_it": "Nella via tipica della matrice, la presequenza è all’estremità _____.",
+      "acc": [
+        "N-terminal"
+      ],
+      "acc_it": [
+        "N-terminale",
+        "ammino-terminale"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "O alvo é indicado por um sinal N-terminal.",
+      "exp": [
+        "Identifique a rota para a matriz.",
+        "A sequência costuma formar uma hélice anfipática.",
+        "Ela se situa na ponta aminoterminal."
+      ]
+    },
+    {
+      "id": "q-mitocondri-18",
+      "tipo": "cp",
+      "q": "O complexo que monta as porinas na membrana externa é _____.",
+      "q_it": "Il complesso che assembla le porine nella membrana esterna è _____.",
+      "acc": [
+        "SAM"
+      ],
+      "acc_it": [
+        "SAM"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "Após TOM, as porinas vão a SAM.",
+      "exp": [
+        "O precursor atravessa TOM.",
+        "O destino é a membrana externa.",
+        "SAM faz a inserção e a montagem."
+      ]
+    },
+    {
+      "id": "q-mitocondri-19",
+      "tipo": "cp",
+      "q": "A contribuição elétrica que favorece a passagem da presequência positiva é o _____ da membrana interna.",
+      "q_it": "L’energia del gradiente che agisce sulla presequenza positiva è il _____ della membrana interna.",
+      "acc": [
+        "potencial elétrico"
+      ],
+      "acc_it": [
+        "potenziale",
+        "potenziale elettrico",
+        "potenziale di membrana"
+      ],
+      "secao": 7,
+      "nivel": "base",
+      "ex": "O componente elétrico do gradiente favorece a translocação do sinal.",
+      "exp": [
+        "Identifique a carga positiva do sinal.",
+        "Localize a força na membrana interna.",
+        "O potencial elétrico é a contribuição que atua sobre a carga."
+      ]
+    },
+    {
+      "id": "q-mitocondri-20",
+      "tipo": "cp",
+      "q": "Na matriz, a chaperonina _____ pode auxiliar o dobramento após a importação.",
+      "q_it": "Dopo la traslocazione, la chaperonina _____ può aiutare la proteina a ripiegarsi nella matrice.",
+      "acc": [
+        "Hsp60"
+      ],
+      "acc_it": [
+        "Hsp60"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "Hsp60 age no dobramento após a entrada.",
+      "exp": [
+        "Separe entrada de dobramento.",
+        "mtHsp70 atua sobre a cadeia em trânsito.",
+        "Hsp60 ajuda proteínas já importadas a adquirir a forma final."
+      ]
+    },
+    {
+      "id": "q-mitocondri-21",
+      "tipo": "ordem",
+      "q": "Ordene a rota clássica de importação para a matriz conforme as etapas destacadas no modelo 3D.",
+      "q_it": "Ordina le tappe della via classica di importazione nella matrice.",
+      "opts": [
+        "Precursor desdobrado com presequência no citosol",
+        "Reconhecimento e entrada em TOM",
+        "Passagem da presequência por TIM23 favorecida pelo potencial",
+        "Ação de mtHsp70 dependente de ATP",
+        "Remoção da presequência pela peptidase da matriz"
+      ],
+      "opts_it": [
+        "Precursore non ripiegato con presegnale nel citosol",
+        "Riconoscimento e ingresso in TOM",
+        "Passaggio del presegnale attraverso TIM23 favorito dal potenziale",
+        "Intervento ATP-dipendente di mtHsp70",
+        "Rimozione della presequenza da parte della peptidasi della matrice"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "As etapas mostram o avanço da cadeia e a clivagem da presequência quando ela está acessível na matriz. O corte pode ocorrer antes de toda a cadeia terminar de atravessar.",
+      "exp": [
+        "Chaperonas citosólicas mantêm a cadeia apta à entrada.",
+        "TOM reconhece o sinal na membrana externa.",
+        "O componente elétrico favorece o trânsito do sinal positivo.",
+        "A chaperona da matriz favorece a translocação.",
+        "O corte ocorre quando o sinal chega à matriz."
+      ]
+    },
+    {
+      "id": "q-mitocondri-22",
+      "tipo": "ordem",
+      "q": "Ordene a rota TIM22, da síntese citosólica à inserção do transportador na membrana interna.",
+      "q_it": "Ordina la via TIM22, dalla sintesi all’inserimento del trasportatore.",
+      "opts": [
+        "O precursor é sintetizado no citosol",
+        "O precursor cruza TOM como uma alça",
+        "As chaperonas acompanham a cadeia no espaço intermembrana",
+        "TIM22 insere o transportador na membrana interna"
+      ],
+      "opts_it": [
+        "Il precursore è sintetizzato nel citosol",
+        "Il precursore attraversa TOM come un’ansa",
+        "Gli chaperoni accompagnano la catena nello spazio intermembrana",
+        "TIM22 inserisce il trasportatore nella membrana interna"
+      ],
+      "secao": 11,
+      "nivel": "base",
+      "ex": "A rota distingue a entrada externa da inserção na membrana interna.",
+      "exp": [
+        "O transportador é produzido antes da entrada.",
+        "TOM dá acesso ao espaço intermembrana.",
+        "Auxiliam a entrega a TIM22.",
+        "Completa o endereçamento do multipasso."
+      ]
+    },
+    {
+      "id": "q-mitocondri-23",
+      "tipo": "mc",
+      "q": "Em um caso de MELAS, a mesma variante de mtDNA está em 20% das cópias no sangue e em 80% das cópias no músculo. Qual conceito explica a diferença entre essas proporções?",
+      "q_it": "In un caso di MELAS, la stessa variante del mtDNA è presente nel 20% delle copie nel sangue e nell’80% delle copie nel muscolo. Quale concetto spiega la differenza tra queste proporzioni?",
+      "opts": [
+        "Heteroplasmia com proporções diferentes entre tecidos",
+        "Homoplasmia para a variante em ambos os tecidos",
+        "Heterozigose em um gene nuclear com duas cópias",
+        "Clivagem diferencial da presequência em cada tecido",
+        "Conversão de mtDNA em DNA nuclear durante a contração"
+      ],
+      "opts_it": [
+        "Eteroplasmia con proporzioni diverse tra i tessuti",
+        "Omoplasmia per la variante in entrambi i tessuti",
+        "Eterozigosi in un gene nucleare presente in due copie",
+        "Taglio differenziale della presequenza nei due tessuti",
+        "Conversione del mtDNA in DNA nucleare durante la contrazione"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "Cópias de mtDNA com e sem a variante coexistem. Sua proporção pode variar entre tecidos.",
+      "exp": [
+        "Em cada tecido, apenas parte das cópias tem a variante.",
+        "A coexistência define a heteroplasmia.",
+        "Um tecido pode ter uma proporção diferente de outro no mesmo indivíduo."
+      ]
+    },
+    {
+      "id": "q-mitocondri-24",
+      "tipo": "mc",
+      "q": "Em mitocôndrias isoladas, TIM23 perde atividade enquanto TOM e SAM continuam funcionais. Qual resultado é esperado para uma enzima que usa a rota clássica até a matriz e para uma porina da membrana externa?",
+      "q_it": "In mitocondri isolati, TIM23 perde attività mentre TOM e SAM restano funzionanti. Quale esito è atteso per un enzima che usa la via classica verso la matrice e per una porina della membrana esterna?",
+      "opts": [
+        "Menos enzima chega à matriz e a porina pode ser inserida.",
+        "A enzima chega à matriz e a porina deixa de ser inserida.",
+        "As duas cargas passam a usar TIM22 para alcançar seus destinos.",
+        "As duas cargas entram na matriz e ficam retidas por mtHsp70.",
+        "A porina é inserida na membrana interna e a enzima fica na matriz."
+      ],
+      "opts_it": [
+        "Meno enzima raggiunge la matrice e la porina può essere inserita.",
+        "L’enzima raggiunge la matrice e la porina non viene più inserita.",
+        "Entrambi i carichi usano TIM22 per raggiungere le rispettive destinazioni.",
+        "Entrambi i carichi entrano nella matrice e sono trattenuti da mtHsp70.",
+        "La porina viene inserita nella membrana interna e l’enzima rimane nella matrice."
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "TIM23 é necessário na rota clássica à matriz. A porina segue por TOM e SAM.",
+      "exp": [
+        "Os dois precursores podem usar TOM.",
+        "O precursor da matriz depende de TIM23 para cruzar a membrana interna.",
+        "A porina segue para SAM, que atua na membrana externa."
+      ]
+    },
+    {
+      "id": "q-mitocondri-25",
+      "tipo": "mc",
+      "q": "Em mitocôndrias intactas, a ponta N de um precursor já foi clivada pela peptidase da matriz, e sua ponta C ainda é digerida por uma protease adicionada do lado de fora. Qual estado do precursor explica os dois resultados?",
+      "q_it": "In mitocondri integri, l’estremità N di un precursore è già stata tagliata dalla peptidasi della matrice e l’estremità C è ancora digerita da una proteasi aggiunta all’esterno. Quale stato del precursore spiega entrambi i risultati?",
+      "opts": [
+        "A cadeia ocupa as duas vias de passagem, com uma região na matriz e outra exposta fora da organela.",
+        "A cadeia inteira já se encontra na matriz.",
+        "A cadeia inteira está no espaço intermembranar.",
+        "A cadeia só encosta na membrana externa e ainda não alcançou a matriz.",
+        "A cadeia já se encontra totalmente embutida na membrana interna."
+      ],
+      "opts_it": [
+        "La catena occupa entrambe le vie di passaggio, con una regione nella matrice e un’altra esposta fuori dall’organello.",
+        "L’intera catena si trova già nella matrice.",
+        "L’intera catena è nello spazio intermembrana.",
+        "La catena è solo a contatto con la membrana esterna e non ha ancora raggiunto la matrice.",
+        "La catena è già completamente inserita nella membrana interna."
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "A cadeia pode atravessar as duas membranas ao mesmo tempo durante a translocação.",
+      "exp": [
+        "A peptidase da matriz só alcança a presequência depois que a ponta N chega à matriz.",
+        "A protease externa indica que a ponta C continua exposta do lado de fora.",
+        "As duas pontas da mesma cadeia podem estar nesses locais enquanto a translocação está em andamento."
+      ]
+    },
+    {
+      "id": "q-mitocondri-26",
+      "tipo": "mc",
+      "q": "Um defeito impede que o transportador de ADP e ATP se instale na membrana interna. A membrana externa ainda tem porinas funcionais. Qual etapa é diretamente prejudicada?",
+      "q_it": "Un difetto impedisce al trasportatore di ADP e ATP di inserirsi nella membrana interna. La membrana esterna conserva porine funzionanti. Quale passaggio è direttamente compromesso?",
+      "opts": [
+        "A troca de ADP do espaço intermembranar por ATP da matriz",
+        "A passagem de ADP do citosol ao espaço intermembranar pelas porinas",
+        "A montagem de porinas na membrana externa por SAM",
+        "A liberação da presequência na matriz pela peptidase",
+        "A reciclagem de Pex5 na membrana peroxissomal"
+      ],
+      "opts_it": [
+        "Lo scambio di ADP dello spazio intermembrana con ATP della matrice",
+        "Il passaggio di ADP dal citosol allo spazio intermembrana attraverso le porine",
+        "L’assemblaggio delle porine nella membrana esterna tramite SAM",
+        "Il distacco della presequenza nella matrice tramite la peptidasi",
+        "Il riciclo di Pex5 nella membrana perossisomiale"
+      ],
+      "secao": 11,
+      "nivel": "prova",
+      "ex": "A troca de nucleotídeos pela membrana interna depende do transportador de ADP e ATP.",
+      "exp": [
+        "As porinas dão acesso ao espaço intermembranar.",
+        "A membrana interna exige um transportador específico para a troca de ADP e ATP.",
+        "Se ele não for inserido, a etapa diretamente prejudicada é a troca através da membrana interna."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "O que as duas membranas delimitam?",
+      "verso": "A matriz e o espaço intermembranar."
+    },
+    {
+      "frente": "O que são as cristas?",
+      "verso": "Invaginações da membrana interna."
+    },
+    {
+      "frente": "Onde é codificada a maior parte das proteínas mitocondriais?",
+      "verso": "No núcleo."
+    },
+    {
+      "frente": "Quando entra um precursor mitocondrial?",
+      "verso": "Depois da tradução."
+    },
+    {
+      "frente": "Qual é a forma típica do sinal para a matriz?",
+      "verso": "Uma hélice anfipática com uma face positiva."
+    },
+    {
+      "frente": "Qual translocador o precursor encontra primeiro?",
+      "verso": "TOM."
+    },
+    {
+      "frente": "Qual complexo monta os barris β?",
+      "verso": "SAM."
+    },
+    {
+      "frente": "Qual TIM está associado à entrada na matriz?",
+      "verso": "TIM23."
+    },
+    {
+      "frente": "Qual TIM insere transportadores multipasso na membrana interna?",
+      "verso": "TIM22."
+    },
+    {
+      "frente": "O que Hsp70 faz no citosol?",
+      "verso": "Mantém o precursor sem dobrar."
+    },
+    {
+      "frente": "O que favorece a passagem do sinal positivo?",
+      "verso": "O potencial elétrico da membrana interna."
+    },
+    {
+      "frente": "De que lado TIM23 encontra a Hsp70 mitocondrial?",
+      "verso": "No lado da matriz."
+    },
+    {
+      "frente": "Qual chaperona ajuda no dobramento final?",
+      "verso": "Hsp60."
+    },
+    {
+      "frente": "De qual lado OXA atua?",
+      "verso": "Pelo lado da matriz."
+    },
+    {
+      "frente": "Onde Mia40 atua nas cargas com cisteínas?",
+      "verso": "No espaço intermembranar."
+    }
+  ]
+}

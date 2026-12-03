@@ -1,0 +1,75 @@
+{
+  "id": "l-diffusione",
+  "titulo": "Difusão e volume da hemácia",
+  "licao": "l-diffusione",
+  "secao": 3,
+  "estruturas": {
+    "bicamada": {
+      "id": "bicamada",
+      "secao": 0,
+      "nome": "Bicamada",
+      "nome_it": "doppio strato lipidico",
+      "pt": "A região apolar permite a passagem direta de certas moléculas pequenas."
+    },
+    "oxigenio": {
+      "id": "oxigenio",
+      "secao": 3,
+      "nome": "Oxigênio",
+      "nome_it": "ossigeno",
+      "pt": "As partículas se movem nos dois sentidos. A face com mais O₂ contribui com mais travessias."
+    },
+    "hemacia": {
+      "id": "hemacia",
+      "secao": 4,
+      "nome": "Hemácia",
+      "nome_it": "globulo rosso",
+      "pt": "Seu volume depende da entrada e saída de água."
+    },
+    "agua": {
+      "id": "agua",
+      "secao": 4,
+      "nome": "Água",
+      "nome_it": "acqua",
+      "pt": "O deslocamento líquido pode ocorrer em qualquer sentido conforme a tonicidade."
+    }
+  },
+  "percursos": {
+    "transporte": {
+      "pt": "Difusão e osmose",
+      "etapas": [
+        {
+          "id": "difusao",
+          "destaque": [
+            "bicamada",
+            "oxigenio"
+          ],
+          "pt": "A região acima da bicamada tem mais O₂. Há travessias em ambos os sentidos, com saldo para baixo."
+        },
+        {
+          "id": "hipotonico",
+          "destaque": [
+            "hemacia",
+            "agua"
+          ],
+          "pt": "Em meio hipotônico, a hemácia ganha água e aumenta de volume. A expansão intensa pode causar hemólise."
+        },
+        {
+          "id": "isotonico",
+          "destaque": [
+            "hemacia",
+            "agua"
+          ],
+          "pt": "Em meio isotônico, a água cruza nos dois sentidos e o volume médio permanece estável."
+        },
+        {
+          "id": "hipertonico",
+          "destaque": [
+            "hemacia",
+            "agua"
+          ],
+          "pt": "Em meio hipertônico, o fluxo líquido de água sai da hemácia, que encolhe e apresenta crenação."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1215 @@
+{
+  "id": "l-perossisomi",
+  "versao": 2,
+  "abertura": "Os peroxissomos (*perossisomi*) oxidam moléculas, controlam o peróxido de hidrogênio e participam do metabolismo de lipídios. A atividade da organela depende de enzimas produzidas no citosol e importadas por vias específicas.",
+  "secoes": [
+    {
+      "titulo": "Uma membrana, muitas enzimas",
+      "titulo_it": "Caratteristiche generali dei perossisomi",
+      "blocos": [
+        {
+          "texto": "Cada peroxissomo tem uma única membrana. Como a organela não tem genoma nem ribossomos, suas proteínas são codificadas no núcleo e sintetizadas fora dela. A maior parte chega por importação a partir do citosol. Parte dos componentes de membrana pode passar pelo retículo endoplasmático (RE)."
+        },
+        {
+          "texto": "Essas organelas são comuns em eucariotos e concentram enzimas oxidativas. Em certas espécies e tecidos, enzimas como a urato oxidase se acumulam a ponto de formar um núcleo cristaloide (*nucleo cristalloide*) visível por microscopia eletrônica."
+        },
+        {
+          "complemento": "Uma hipótese histórica propõe que compartimentos oxidativos ancestrais ajudaram a lidar com o aumento do oxigênio ambiental. Nos eucariotos atuais, mitocôndrias acoplam a respiração à síntese de ATP e peroxissomos usam oxigênio em outras rotas metabólicas."
+        },
+        {
+          "complemento": "Em uma micrografia, o centro denso de certos peroxissomos corresponde a enzimas organizadas. Em uma marcação de PMP70, por sua vez, o alvo está na membrana. A técnica e o marcador determinam o que se pode concluir da imagem."
+        },
+        {
+          "figura": "peroxissomos-por-fluorescencia"
+        },
+        {
+          "figura": "peroxissomo-em-corte"
+        }
+      ]
+    },
+    {
+      "titulo": "Oxidases produzem peróxido e a catalase o consome",
+      "titulo_it": "Reazioni ossidative nei perossisomi",
+      "blocos": [
+        {
+          "texto": "Oxidases (*ossidasi*) transferem equivalentes redutores de substratos orgânicos para o oxigênio molecular. Um dos produtos é o peróxido de hidrogênio (*perossido di idrogeno*). A catalase (*catalasi*) pode usar o peróxido para oxidar outro substrato ou decompô-lo em água e oxigênio."
+        },
+        {
+          "formula": "RH₂ + O₂ → R + H₂O₂",
+          "legenda": "Uma oxidase transforma o substrato RH₂ e produz peróxido."
+        },
+        {
+          "formula": "H₂O₂ + RH₂ → R + 2H₂O",
+          "legenda": "Na reação peroxidativa, a catalase usa peróxido para oxidar outro substrato."
+        },
+        {
+          "formula": "2H₂O₂ → 2H₂O + O₂",
+          "legenda": "Na reação catalática, o peróxido é convertido em água e oxigênio."
+        },
+        {
+          "texto": "No fígado e nos rins, a atividade peroxidativa pode contribuir para a oxidação de compostos como formaldeído, ácido fórmico e etanol. Uma fração do etanol pode ser convertida em acetaldeído por essa via."
+        },
+        {
+          "complemento": "A mesma molécula aparece como produto em uma equação e como reagente nas outras. Acompanhar o destino do H₂O₂ distingue a função das oxidases da função protetora da catalase."
+        },
+        {
+          "complemento": "A espuma que se forma quando água oxigenada toca um tecido rico em catalase contém O₂. Esse gás aparece quando duas moléculas de peróxido são convertidas em água e oxigênio, a mesma reação representada na lição."
+        },
+        {
+          "diagrama": "l-perossisomi-peroxido"
+        }
+      ]
+    },
+    {
+      "titulo": "Encurtamento de ácidos graxos e síntese de lipídios",
+      "titulo_it": "Ossidazione degli acidi grassi e biosintesi",
+      "blocos": [
+        {
+          "texto": "Na β-oxidação (*β-ossidazione*), ciclos sucessivos encurtam a cadeia do ácido graxo em unidades de dois carbonos e geram acetil-CoA. Produtos da degradação podem sair da organela e alimentar outras vias. Mamíferos realizam β-oxidação em mitocôndrias e peroxissomos, com destaque para cadeias muito longas na via peroxissomal. Em plantas e leveduras, a β-oxidação dos ácidos graxos ocorre nos peroxissomos."
+        },
+        {
+          "texto": "Em células animais, etapas iniciais da síntese de plasmalogênios (*plasmalogeni*) ocorrem na organela. Esses fosfolipídios são abundantes na mielina. Alterações nessa via podem comprometer a mielinização."
+        },
+        {
+          "complemento": "O encurtamento muda o tipo de substrato disponível. Produtos menores podem seguir para outras vias metabólicas, inclusive para oxidação adicional em mitocôndrias de mamíferos."
+        },
+        {
+          "complemento": "Compare o começo da β-oxidação nos dois compartimentos. No peroxissomo, a acil-CoA oxidase transfere elétrons ao O₂ e forma peróxido. Na mitocôndria, as acil-CoA desidrogenases passam elétrons a um sistema ligado à cadeia respiratória."
+        }
+      ]
+    },
+    {
+      "titulo": "Adaptações em leveduras e plantas",
+      "titulo_it": "Adattabilità e funzioni nei vegetali",
+      "blocos": [
+        {
+          "texto": "O conjunto de enzimas, o tamanho e a abundância dos peroxissomos variam com o tipo de célula e os nutrientes. Alguns tipos de levedura apresentam peroxissomos maiores em meios com metanol ou ácidos graxos, que passam a ser metabolizados por vias oxidativas."
+        },
+        {
+          "texto": "Nas folhas, peroxissomos participam da fotorrespiração (*fotorespirazione*). Em sementes oleaginosas que germinam, peroxissomos especializados chamados glioxissomos (*gliossisomi*) usam acetil-CoA derivado dos lipídios no ciclo do glioxilato. Dois acetil-CoA fornecem carbono para formar succinato, que sai da organela e pode contribuir para a síntese de açúcares."
+        },
+        {
+          "complemento": "A plântula pode usar o carbono das reservas antes de depender da fotossíntese. Células animais não têm ciclo do glioxilato e não obtêm produção líquida de glicose a partir do acetil-CoA gerado por ácidos graxos de cadeia par."
+        },
+        {
+          "complemento": "Durante a germinação de sementes oleaginosas, o ciclo do glioxilato preserva carbono que pode seguir para a produção de açúcares. Isso permite que a reserva armazenada como óleo sustente o crescimento inicial da plântula."
+        }
+      ]
+    },
+    {
+      "titulo": "Três classes de funções peroxissomais",
+      "titulo_it": "Funzioni biosintetiche, cataboliche e detossificanti",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Função",
+              "Exemplos"
+            ],
+            "linhas": [
+              [
+                "Biossíntese",
+                "Primeiras etapas dos plasmalogênios e etapas finais da formação de ácidos biliares no fígado. Em sementes, o ciclo do glioxilato ajuda a abastecer a síntese de açúcares."
+              ],
+              [
+                "Catabolismo",
+                "β-oxidação dos ácidos graxos e, em certas leveduras, oxidação do metanol."
+              ],
+              [
+                "Desintoxicação (*detossificazione*)",
+                "Remoção de peróxido pela catalase e oxidação peroxidativa de certos compostos."
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "As classes descrevem o resultado de cada processo. Em sementes, degradar a reserva lipídica é uma etapa catabólica que fornece carbono para a síntese de carboidratos."
+        },
+        {
+          "complemento": "Os plasmalogênios são lipídios de membrana cuja síntese começa no peroxissomo e termina no RE. O exemplo conecta esta lição à de lipídios de membrana e mostra como uma rota de síntese pode depender de duas organelas."
+        }
+      ]
+    },
+    {
+      "titulo": "Importação de proteínas dobradas e reciclagem de Pex5",
+      "titulo_it": "Importazione proteica e biogenesi dei perossisomi",
+      "blocos": [
+        {
+          "texto": "As peroxinas (*perossine*) reconhecem cargas e participam de sua passagem pela membrana. Muitas proteínas da matriz apresentam um sinal PTS1 no C-terminal. O exemplo clássico é Ser–Lys–Leu (SKL), reconhecido por Pex5 no citosol. O sinal PTS2, próximo ao N-terminal de outras proteínas, é reconhecido por Pex7. Um sinal acessível pode redirecionar uma proteína que ficaria no citosol."
+        },
+        {
+          "lista": [
+            "Pex5 ligado à carga se associa à maquinaria peroxissomal.",
+            "Um poro transitório admite cargas dobradas e, em alguns casos, oligoméricas. A carga é liberada na matriz.",
+            "Pex5 é marcado com ubiquitina. As ATPases Pex1 e Pex6 usam ATP para extraí-lo e permitir um novo ciclo."
+          ]
+        },
+        {
+          "prova": "Associe PTS1 e SKL a Pex5. A hidrólise de ATP por Pex1/Pex6 é usada na recuperação do receptor."
+        },
+        {
+          "complemento": "Resultados diferentes são esperados se a carga perder o sinal ou se o receptor deixar de ser reciclado. No primeiro caso, falha a captura. No segundo, a disponibilidade de receptor pode cair após ciclos de entrega."
+        },
+        {
+          "complemento": "Em uma proteína marcadora da matriz, manter a sequência SKL exposta na extremidade C-terminal permite seu reconhecimento por Pex5. Em seguida, o ATP consumido por Pex1/Pex6 recupera o receptor para novos ciclos. Captura e reciclagem podem falhar separadamente."
+        },
+        {
+          "diagrama": "l-perossisomi-pex5"
+        },
+        {
+          "modelo": "l-perossisomi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "O que são as peroxissomopatias",
+      "titulo_it": "Patologie legate ai perossisomi",
+      "blocos": [
+        {
+          "texto": "Peroxissomopatias (*perossisomopatie*) são doenças em que uma ou mais funções da organela ficam comprometidas. Defeitos de biogênese podem afetar várias enzimas de uma vez. Outros defeitos afetam uma rota de importação ou um transportador específico, com consequências distintas."
+        },
+        {
+          "complemento": "Imagine dois pacientes com alterações em peroxinas diferentes. Se uma variante compromete vários caminhos de importação e a outra afeta um conjunto menor de cargas, o padrão dos metabólitos alterados pode ser diferente."
+        },
+        {
+          "complemento": "Um defeito de biogênese pode diminuir a quantidade de várias enzimas na matriz ao mesmo tempo. Um defeito em uma única enzima pode afetar sobretudo os substratos daquela via. Por isso, combinações de marcadores metabólicos ajudam a distinguir as duas situações."
+        }
+      ]
+    },
+    {
+      "titulo": "Síndrome de Zellweger",
+      "titulo_it": "Sindrome di Zellweger",
+      "blocos": [
+        {
+          "texto": "A síndrome de Zellweger (*sindrome di Zellweger*) corresponde ao extremo grave de um espectro de alterações de biogênese peroxissomal. Variantes em vários genes PEX podem causar esse espectro, e PEX1 e PEX6 estão entre as causas frequentes. PEX5 é outro exemplo e ajuda a entender o que acontece quando falha o reconhecimento de um sinal de importação."
+        },
+        {
+          "prova": "Zellweger pode resultar de alterações em mais de um gene PEX. Pex5 reconhece a carga com PTS1. Pex1 e Pex6 participam da reciclagem de Pex5."
+        },
+        {
+          "complemento": "Alterações no reconhecimento da carga e na reciclagem do receptor afetam pontos diferentes do mesmo ciclo. As duas podem reduzir o suprimento de enzimas peroxissomais."
+        },
+        {
+          "complemento": "No espectro de Zellweger, os ácidos graxos de cadeia muito longa podem se acumular porque a β-oxidação peroxissomal está prejudicada. O organismo também produz esses lipídios por alongamento de cadeias. O acúmulo reflete um defeito metabólico, e reduzir a ingestão desses lipídios tem benefício clínico incerto."
+        }
+      ]
+    },
+    {
+      "titulo": "A organela pode estar presente e perder função",
+      "titulo_it": "Perdita della funzione perossisomale nella sindrome di Zellweger",
+      "blocos": [
+        {
+          "texto": "Em formas graves do espectro de Zellweger, estruturas com membrana peroxissomal podem persistir com baixo conteúdo de enzimas funcionais. A perda de atividade afeta várias rotas. Podem se acumular ácidos graxos de cadeia muito longa, intermediários de ácidos biliares e ácido fitânico."
+        },
+        {
+          "texto": "A apresentação grave pode incluir alterações da migração neuronal, hipotonia, convulsões, comprometimento hepático e renal e alterações de visão e audição. A forma clássica grave começa cedo e tem baixa sobrevida. A intensidade dos sinais varia no espectro."
+        },
+        {
+          "complemento": "Uma marcação de proteínas de membrana pode revelar estruturas peroxissomais. Para saber se elas funcionam, é preciso observar também as enzimas da matriz ou as consequências metabólicas de sua ausência."
+        },
+        {
+          "complemento": "Se uma célula tem pontos de PMP70 e catalase distribuída no citosol, os dois sinais contam partes diferentes da história. Há estruturas com um marcador peroxissomal de membrana, enquanto parte da catalase ficou fora da matriz."
+        }
+      ]
+    },
+    {
+      "titulo": "O que muda quando Pex5 deixa de reconhecer SKL",
+      "titulo_it": "Meccanismo molecolare della malattia",
+      "blocos": [
+        {
+          "lista": [
+            "A alteração em PEX5 compromete, neste exemplo, a ligação entre Pex5 e proteínas com sinal SKL.",
+            "As cargas dependentes desse reconhecimento ficam fora da matriz peroxissomal.",
+            "Com menos enzimas funcionais no interior, as reações correspondentes diminuem e seus substratos podem se acumular."
+          ]
+        },
+        {
+          "prova": "Para explicar o fenótipo, siga do defeito de reconhecimento à falha de importação, depois à alteração metabólica."
+        },
+        {
+          "complemento": "Em um esquema, compare a posição de um marcador de membrana com a de uma enzima dependente de Pex5. A membrana ainda pode aparecer em pequenos pontos, enquanto a enzima permanece difusa no citosol."
+        },
+        {
+          "complemento": "SKL é um tipo de PTS1, reconhecido por Pex5. Uma enzima que usa a via PTS2 depende do reconhecimento por Pex7, embora em mamíferos essa via também use uma forma de Pex5 como correceptor. O efeito de uma falha depende da etapa atingida."
+        },
+        {
+          "modelo": "l-perossisomi",
+          "etapa": 2
+        }
+      ]
+    },
+    {
+      "titulo": "PEX7 e ABCD1 afetam rotas diferentes",
+      "titulo_it": "Altre perossisomopatie",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Alteração",
+              "Processo afetado",
+              "Quadro associado"
+            ],
+            "linhas": [
+              [
+                "PEX7",
+                "Reconhecimento de cargas com PTS2 e redução da síntese de plasmalogênios",
+                "Condrodisplasia puntuada rizomélica, com alterações esqueléticas e de desenvolvimento que variam em gravidade."
+              ],
+              [
+                "ABCD1",
+                "Transporte de substratos derivados de ácidos graxos de cadeia muito longa para o peroxissomo",
+                "Adrenoleucodistrofia ligada ao X, que pode se manifestar com desmielinização e perda de função neurológica."
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "PEX7 codifica um receptor de importação de proteínas. ABCD1 codifica um transportador de membrana que ajuda a fornecer substratos lipídicos ao metabolismo peroxissomal. Essa distinção ajuda a prever quais vias se alteram primeiro."
+        },
+        {
+          "complemento": "Em um defeito de ABCD1, a entrega dos substratos lipídicos é prejudicada mesmo quando as enzimas chegaram à matriz. Esse caso retoma a diferença, estudada na lição de compartimentos, entre localizar uma proteína e fazer chegar ao local as moléculas sobre as quais ela atua."
+        }
+      ]
+    },
+    {
+      "titulo": "Como surgem novos peroxissomos",
+      "titulo_it": "Origine e proliferazione dei perossisomi",
+      "blocos": [
+        {
+          "texto": "Peroxissomos existentes podem incorporar proteínas e lipídios, crescer e se dividir por fissão (*fissione*). Também há formação a partir de precursores de membrana, com contribuição do RE. Certas proteínas de membrana seguem primeiro para o RE e entram em vesículas precursoras. Outras são encaminhadas diretamente a peroxissomos existentes."
+        },
+        {
+          "texto": "Vesículas precursoras podem contribuir para formar novos compartimentos ou abastecer organelas existentes. À medida que se estabelece a maquinaria de importação, o compartimento passa a receber proteínas da matriz a partir do citosol."
+        },
+        {
+          "complemento": "Formar uma delimitação de membrana e preencher a matriz com enzimas são etapas distintas. Essa diferença ajuda a entender por que defeitos de importação podem deixar estruturas membranosas com pouca atividade."
+        },
+        {
+          "complemento": "Imagine acompanhar uma organela marcada ao longo do tempo. Durante a fissão, uma estrutura cresce e se separa em duas. Em uma rota a partir de precursores, a chegada de componentes de membrana precede a formação de um compartimento com atividade enzimática."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "O peroxissomo tem membrana simples e importa as proteínas que usa.",
+    "Oxidases produzem H₂O₂, que a catalase pode usar ou decompor.",
+    "Peroxissomos encurtam ácidos graxos e participam da síntese de lipídios como os plasmalogênios.",
+    "Pex5 reconhece SKL. Após a entrega, Pex1 e Pex6 usam ATP para recuperar o receptor marcado com ubiquitina.",
+    "Defeitos de reconhecimento, reciclagem ou transporte de lipídios podem gerar quadros diferentes."
+  ],
+  "vocabulario": [
+    [
+      "perossisoma",
+      "peroxissomo"
+    ],
+    [
+      "membrana singola",
+      "membrana simples"
+    ],
+    [
+      "nucleo cristalloide",
+      "núcleo cristaloide",
+      "É um agregado enzimático, sem relação com o núcleo celular."
+    ],
+    [
+      "ossidasi",
+      "oxidase"
+    ],
+    [
+      "urato ossidasi",
+      "urato oxidase"
+    ],
+    [
+      "perossido di idrogeno",
+      "peróxido de hidrogênio",
+      "Também chamado acqua ossigenata."
+    ],
+    [
+      "catalasi",
+      "catalase"
+    ],
+    [
+      "reazione perossidativa",
+      "reação peroxidativa"
+    ],
+    [
+      "β-ossidazione",
+      "β-oxidação"
+    ],
+    [
+      "acidi grassi a catena molto lunga",
+      "ácidos graxos de cadeia muito longa"
+    ],
+    [
+      "plasmalogeni",
+      "plasmalogênios"
+    ],
+    [
+      "mielina",
+      "mielina"
+    ],
+    [
+      "fotorespirazione",
+      "fotorrespiração"
+    ],
+    [
+      "gliossisoma",
+      "glioxissomo"
+    ],
+    [
+      "ciclo del gliossilato",
+      "ciclo do glioxilato"
+    ],
+    [
+      "detossificazione",
+      "desintoxicação"
+    ],
+    [
+      "perossina",
+      "peroxina"
+    ],
+    [
+      "segnale C-terminale",
+      "sinal C-terminal",
+      "SKL é um exemplo clássico do sinal PTS1."
+    ],
+    [
+      "segnale N-terminale",
+      "sinal N-terminal",
+      "O sinal PTS2 fica próximo dessa extremidade."
+    ],
+    [
+      "traslocatore",
+      "translocador"
+    ],
+    [
+      "ubiquitinazione",
+      "ubiquitinação"
+    ],
+    [
+      "perossisomopatia",
+      "peroxissomopatia"
+    ],
+    [
+      "sindrome di Zellweger",
+      "síndrome de Zellweger"
+    ],
+    [
+      "fissione",
+      "fissão"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "peroxissomos-por-fluorescencia",
+      "titulo": "File:Peroxisome .jpg",
+      "busca": "Evgeniy Ukraine peroxisomes rat neonatal cardiomyocyte PMP70 fluorescence micrograph",
+      "legenda": "Peroxissomos em cardiomiócito neonatal de rato, identificados por fluorescência com marcação da proteína de membrana PMP70.",
+      "alt": "Sinal fluorescente pontilhado identifica estruturas marcadas para a proteína de membrana peroxissomal PMP70.",
+      "secao": 0
+    },
+    {
+      "id": "peroxissomo-em-corte",
+      "titulo": "File:0316 Peroxisome.jpg",
+      "busca": "OpenStax 0316 peroxisome crystalline core diagram",
+      "legenda": "O corte esquemático mostra uma membrana e um núcleo cristaloide, observado em alguns peroxissomos.",
+      "alt": "Corte de um peroxissomo com uma bicamada lipídica no contorno e um cristaloide no interior.",
+      "secao": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-perossisomi-01",
+      "tipo": "mc",
+      "q": "Qual conjunto de características diferencia um peroxissomo de uma mitocôndria?",
+      "q_it": "Quale insieme di proprietà distingue il perossisoma dal mitocondrio?",
+      "opts": [
+        "Uma membrana, ausência de DNA e ribossomos",
+        "Duas membranas, DNA e ribossomos",
+        "Uma membrana com DNA e sem ribossomos",
+        "Uma membrana com ribossomos internos e sem DNA",
+        "Duas membranas sem DNA nem ribossomos"
+      ],
+      "opts_it": [
+        "Una membrana, nessun DNA e nessun ribosoma",
+        "Due membrane, DNA e ribosomi",
+        "Una membrana con DNA ma senza ribosomi",
+        "Una membrana con ribosomi interni ma senza DNA",
+        "Due membrane senza DNA né ribosomi"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O peroxissomo tem uma membrana e depende da importação das suas proteínas.",
+      "exp": [
+        "Uma membrana, ausência de DNA e ribossomos — reúne as três características peroxissomais.",
+        "Duas membranas, DNA e ribossomos — são características mitocondriais.",
+        "Uma membrana com DNA e sem ribossomos — atribui à organela um genoma ausente.",
+        "Uma membrana com ribossomos internos e sem DNA — atribui à organela tradução própria.",
+        "Duas membranas sem DNA nem ribossomos — acerta as ausências, mas erra a membrana."
+      ]
+    },
+    {
+      "id": "q-perossisomi-02",
+      "tipo": "mc",
+      "q": "Que alternativa associa corretamente a formação e a decomposição do peróxido de hidrogênio às respectivas enzimas?",
+      "q_it": "Quale associazione fra reazione ed enzima è corretta per il perossido di idrogeno?",
+      "opts": [
+        "Produção por oxidase e consumo por catalase",
+        "Produção por catalase e consumo por oxidase",
+        "Consumo de H₂O₂ para produzir O₂ por Pex5",
+        "Produção direta de H₂O₂ por Pex1/Pex6",
+        "Consumo de H₂O₂ por ABCD1"
+      ],
+      "opts_it": [
+        "Produzione tramite ossidasi e consumo tramite catalasi",
+        "Produzione tramite catalasi e consumo tramite ossidasi",
+        "Consumo di H₂O₂ per produrre O₂ tramite Pex5",
+        "Produzione diretta di H₂O₂ da Pex1/Pex6",
+        "Consumo di H₂O₂ tramite ABCD1"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Oxidases podem produzir H₂O₂. A catalase pode consumi-lo.",
+      "exp": [
+        "Produção por oxidase e consumo por catalase — distingue as funções.",
+        "Produção por catalase e consumo por oxidase — inverte as funções.",
+        "Consumo de H₂O₂ para produzir O₂ por Pex5 — Pex5 é receptor de importação.",
+        "Produção direta de H₂O₂ por Pex1/Pex6 — o complexo recicla Pex5.",
+        "Consumo de H₂O₂ por ABCD1 — ABCD1 está associado ao transporte de ácidos graxos."
+      ]
+    },
+    {
+      "id": "q-perossisomi-03",
+      "tipo": "mc",
+      "q": "Como a síntese peroxissomal de plasmalogênios se relaciona com o sistema nervoso?",
+      "q_it": "Quale conseguenza collega la sintesi perossisomale dei plasmalogeni al sistema nervoso?",
+      "opts": [
+        "Uma falha em sua síntese pode comprometer a mielinização",
+        "Um aumento necessário da síntese de mielina sem plasmalogênios",
+        "A substituição completa dos plasmalogênios por acetil-CoA na mielina",
+        "A síntese de plasmalogênios no cristaloide de urato oxidase",
+        "A independência das etapas iniciais em relação aos peroxissomos"
+      ],
+      "opts_it": [
+        "Un difetto nella loro sintesi può compromettere la mielinizzazione",
+        "Un aumento necessario della sintesi di mielina in assenza di plasmalogeni",
+        "La sostituzione completa dei plasmalogeni con acetil-CoA nella mielina",
+        "La sintesi dei plasmalogeni nel cristalloide di urato ossidasi",
+        "L’indipendenza delle tappe iniziali dai perossisomi"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Os plasmalogênios são abundantes na mielina.",
+      "exp": [
+        "Uma falha em sua síntese pode comprometer a mielinização — relaciona o componente à estrutura.",
+        "Um aumento necessário da síntese de mielina sem plasmalogênios — inverte a consequência descrita.",
+        "A substituição completa dos plasmalogênios por acetil-CoA na mielina — confunde um produto metabólico com fosfolipídios estruturais.",
+        "A síntese de plasmalogênios no cristaloide de urato oxidase — atribui a função à estrutura errada.",
+        "A independência das etapas iniciais em relação aos peroxissomos — o início da via ocorre nessa organela."
+      ]
+    },
+    {
+      "id": "q-perossisomi-04",
+      "tipo": "mc",
+      "q": "Qual produto do ciclo do glioxilato pode fornecer carbono para a síntese de glicose em uma semente em germinação?",
+      "q_it": "Quale prodotto del ciclo del gliossilato fornisce al citosol un intermedio per formare glucosio nei semi?",
+      "opts": [
+        "Succinato",
+        "Acetil-CoA",
+        "Glicose",
+        "Peróxido de hidrogênio",
+        "Acetaldeído"
+      ],
+      "opts_it": [
+        "Succinato",
+        "Acetil-CoA",
+        "Glucosio",
+        "Perossido di idrogeno",
+        "Acetaldeide"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Nos glioxissomos, a via converte unidades de acetil-CoA em succinato.",
+      "exp": [
+        "Succinato — sai da via para a produção de glicose.",
+        "Acetil-CoA — é a molécula de partida na conversão citada.",
+        "Glicose — é o produto posterior no citosol.",
+        "Peróxido de hidrogênio — é associado às oxidases.",
+        "Acetaldeído — é produto da oxidação de etanol."
+      ]
+    },
+    {
+      "id": "q-perossisomi-05",
+      "tipo": "mc",
+      "q": "Qual função do peroxissomo é de biossíntese?",
+      "q_it": "Quale funzione è biosintetica anziché catabolica o detossificante?",
+      "opts": [
+        "Etapas finais da síntese de ácidos biliares",
+        "Decomposição do peróxido",
+        "Oxidação de ácidos graxos de cadeia muito longa",
+        "Oxidação de metanol em leveduras",
+        "Oxidação de etanol a acetaldeído"
+      ],
+      "opts_it": [
+        "Tappe finali della sintesi degli acidi biliari",
+        "Decomposizione del perossido",
+        "Ossidazione degli acidi grassi a catena molto lunga",
+        "Ossidazione del metanolo nei lieviti",
+        "Ossidazione dell’etanolo ad acetaldeide"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "O peroxissomo também participa de vias de síntese.",
+      "exp": [
+        "Etapas finais da síntese de ácidos biliares — completam a produção de moléculas biliares.",
+        "Decomposição do peróxido — é destoxificação.",
+        "Oxidação de ácidos graxos de cadeia muito longa — encurta cadeias.",
+        "Oxidação de metanol em leveduras — é degradativa.",
+        "Oxidação de etanol a acetaldeído — integra a destoxificação descrita."
+      ]
+    },
+    {
+      "id": "q-perossisomi-06",
+      "tipo": "mc",
+      "q": "Uma proteína que depende do sinal SKL perde essa trinca no C-terminal. Qual etapa da importação falha primeiro?",
+      "q_it": "Una proteina perde soltanto la tripletta SKL terminale da cui dipende la sua importazione. Quale evento viene meno per primo?",
+      "opts": [
+        "Reconhecimento da carga por Pex5",
+        "Extração de Pex5 dependente de ATP",
+        "Associação de Pex7 à sua carga",
+        "Decomposição de H₂O₂ pela catalase",
+        "Brotamento de vesícula do RE"
+      ],
+      "opts_it": [
+        "Riconoscimento del carico da Pex5",
+        "Estrazione ATP-dipendente di Pex5",
+        "Associazione di Pex7 al proprio carico",
+        "Decomposizione di H₂O₂ da parte della catalasi",
+        "Gemmazione di una vescicola dal RE"
+      ],
+      "secao": 5,
+      "nivel": "prova",
+      "ex": "SKL na ponta C é reconhecida pelo receptor Pex5.",
+      "exp": [
+        "Reconhecimento da carga por Pex5 — é a primeira relação dependente do sinal.",
+        "Extração de Pex5 dependente de ATP — recicla o receptor depois da entrega.",
+        "Associação de Pex7 à sua carga — usa um sinal diferente.",
+        "Decomposição de H₂O₂ pela catalase — é reação metabólica, não o primeiro passo de importação.",
+        "Brotamento de vesícula do RE — pertence à biogênese de membrana."
+      ]
+    },
+    {
+      "id": "q-perossisomi-07",
+      "tipo": "mc",
+      "q": "Pex5 reconhece e entrega a carga, mas Pex1 e Pex6 não conseguem usar ATP. Qual etapa do ciclo é afetada de imediato?",
+      "q_it": "Pex5 riconosce il carico e lo rilascia, ma il complesso Pex1/Pex6 non può usare ATP. Quale passo è colpito direttamente?",
+      "opts": [
+        "Retorno de Pex5 ao citosol",
+        "Síntese de SKL na carga",
+        "Reconhecimento inicial de SKL",
+        "Reconhecimento do sinal N-terminal por Pex7",
+        "Adição do sinal ao C-terminal pela catalase"
+      ],
+      "opts_it": [
+        "Ritorno di Pex5 al citosol",
+        "Sintesi di SKL sul carico",
+        "Riconoscimento iniziale di SKL",
+        "Riconoscimento del segnale N-terminale da parte di Pex7",
+        "Aggiunta del segnale al C-terminale da parte della catalasi"
+      ],
+      "secao": 5,
+      "nivel": "cri-cri",
+      "ex": "Pex1 e Pex6 usam ATP para extrair Pex5 da membrana após sua ubiquitinação, permitindo o retorno do receptor ao citosol.",
+      "exp": [
+        "Retorno de Pex5 ao citosol — exige a ação dessa ATPase.",
+        "Síntese de SKL na carga — ocorre antes e faz parte da proteína.",
+        "Reconhecimento inicial de SKL — é feito por Pex5 antes da extração.",
+        "Reconhecimento do sinal N-terminal por Pex7 — é outra interação receptor-carga.",
+        "Adição do sinal ao C-terminal pela catalase — a catalase não instala SKL."
+      ]
+    },
+    {
+      "id": "q-perossisomi-08",
+      "tipo": "mc",
+      "q": "Por que alterações em peroxinas diferentes podem causar manifestações clínicas distintas?",
+      "q_it": "Perché difetti in diverse perossine possono causare quadri clinici differenti?",
+      "opts": [
+        "As peroxinas têm papéis diferentes no reconhecimento, transporte e inserção",
+        "Cada peroxina é a mesma oxidase com um nome distinto",
+        "Toda falha elimina necessariamente toda a membrana",
+        "Os genes PEX ficam todos no DNA peroxissomal",
+        "As peroxinas funcionam só na síntese de mielina"
+      ],
+      "opts_it": [
+        "Le perossine svolgono ruoli differenti nel riconoscimento, trasporto e inserimento",
+        "Ogni perossina è la stessa ossidasi con un nome diverso",
+        "Ogni difetto elimina necessariamente l’intera membrana",
+        "I geni PEX sono tutti nel DNA perossisomale",
+        "Le perossine funzionano solo nella sintesi della mielina"
+      ],
+      "secao": 6,
+      "nivel": "base",
+      "ex": "As peroxinas participam de diferentes etapas de importação e organização.",
+      "exp": [
+        "As peroxinas têm papéis diferentes no reconhecimento, transporte e inserção — a etapa comprometida muda conforme o gene.",
+        "Cada peroxina é a mesma oxidase com um nome distinto — confunde organização da organela com oxidação.",
+        "Toda falha elimina necessariamente toda a membrana — organelas podem continuar identificáveis.",
+        "Os genes PEX ficam todos no DNA peroxissomal — a organela não tem DNA próprio.",
+        "As peroxinas funcionam só na síntese de mielina — sua função abrange importação e biogênese."
+      ]
+    },
+    {
+      "id": "q-perossisomi-09",
+      "tipo": "mc",
+      "q": "Qual afirmação descreve corretamente a base genética da síndrome de Zellweger?",
+      "q_it": "Quale interpretazione genetica è coerente con la sindrome di Zellweger descritta?",
+      "opts": [
+        "Falhas em vários genes PEX são possíveis, com PEX1 e PEX6 frequentes",
+        "A síndrome exige sempre falha de PEX5",
+        "A síndrome depende exclusivamente de ABCD1",
+        "A síndrome é definida só por deficiência de PEX7",
+        "A síndrome exige sempre mutações simultâneas de PEX1 e PEX6"
+      ],
+      "opts_it": [
+        "Difetti in più geni PEX sono possibili, con PEX1 e PEX6 frequenti",
+        "La sindrome richiede sempre un difetto di PEX5",
+        "La sindrome dipende esclusivamente da ABCD1",
+        "La sindrome è definita soltanto da deficit di PEX7",
+        "La sindrome richiede sempre che PEX1 e PEX6 siano entrambi mutati"
+      ],
+      "secao": 7,
+      "nivel": "prova",
+      "ex": "O fenótipo pode decorrer de alterações em diferentes genes PEX.",
+      "exp": [
+        "Falhas em vários genes PEX são possíveis, com PEX1 e PEX6 frequentes — reflete a diversidade genética.",
+        "A síndrome exige sempre falha de PEX5 — PEX5 é um exemplo entre outros.",
+        "A síndrome depende exclusivamente de ABCD1 — ABCD1 é associado à X-ALD.",
+        "A síndrome é definida só por deficiência de PEX7 — PEX7 é o exemplo da RCDP.",
+        "A síndrome exige sempre mutações simultâneas de PEX1 e PEX6 — frequência dos dois genes não implica mutação conjunta."
+      ]
+    },
+    {
+      "id": "q-perossisomi-10",
+      "tipo": "mc",
+      "q": "Em um caso de Zellweger, o reconhecimento de SKL funciona, mas a recuperação do receptor falha. Que par de genes codifica as ATPases dessa recuperação?",
+      "q_it": "In un caso di Zellweger, il riconoscimento di SKL è conservato mentre il recupero del recettore è selettivamente difettoso. Quale coppia è più coerente?",
+      "opts": [
+        "PEX1 e PEX6",
+        "PEX5 e PEX7",
+        "PEX5 e ABCD1",
+        "PEX7 e ABCD1",
+        "ABCD1 e o gene da catalase"
+      ],
+      "opts_it": [
+        "PEX1 e PEX6",
+        "PEX5 e PEX7",
+        "PEX5 e ABCD1",
+        "PEX7 e ABCD1",
+        "ABCD1 e il gene della catalasi"
+      ],
+      "secao": 7,
+      "nivel": "cri-cri",
+      "ex": "O complexo Pex1/Pex6 atua na recuperação do receptor.",
+      "exp": [
+        "PEX1 e PEX6 — codificam os componentes da ATPase de reciclagem.",
+        "PEX5 e PEX7 — codificam receptores para sinais diferentes.",
+        "PEX5 e ABCD1 — combinam reconhecimento de carga e transporte de lipídios.",
+        "PEX7 e ABCD1 — relacionam-se a outras funções afetadas em RCDP e X-ALD.",
+        "ABCD1 e o gene da catalase — não codificam a ATPase de recuperação."
+      ]
+    },
+    {
+      "id": "q-perossisomi-11",
+      "tipo": "mc",
+      "q": "Estruturas peroxissomais são visíveis, mas perderam função oxidativa. Qual alteração metabólica é compatível com esse quadro?",
+      "q_it": "Perossisomi riconoscibili al microscopio sono privi di attività ossidativa. Quale alterazione metabolica è compatibile?",
+      "opts": [
+        "Acúmulo de ácidos graxos de cadeia muito longa",
+        "Queda de intermediários biliares por excesso de atividade",
+        "Consumo acelerado de ácido fitânico",
+        "Aumento da capacidade de oxidar substratos na mesma estrutura",
+        "Aparecimento de síntese proteica peroxissomal autônoma"
+      ],
+      "opts_it": [
+        "Accumulo di acidi grassi a catena molto lunga",
+        "Deplezione di intermedi degli acidi biliari per eccesso di attività",
+        "Consumo accelerato di acido fitanico",
+        "Aumento della capacità di ossidare substrati nella stessa struttura",
+        "Comparsa di sintesi proteica perossisomale autonoma"
+      ],
+      "secao": 8,
+      "nivel": "prova",
+      "ex": "A presença da membrana não garante enzimas funcionais em seu interior.",
+      "exp": [
+        "Acúmulo de ácidos graxos de cadeia muito longa — é consequência da perda de vias que os degradam.",
+        "Queda de intermediários biliares por excesso de atividade — contraria a deficiência metabólica.",
+        "Consumo acelerado de ácido fitânico — inverte a tendência de acúmulo.",
+        "Aumento da capacidade de oxidar substratos na mesma estrutura — contradiz a perda funcional.",
+        "Aparecimento de síntese proteica peroxissomal autônoma — não decorre da perda de importação."
+      ]
+    },
+    {
+      "id": "q-perossisomi-12",
+      "tipo": "mc",
+      "q": "Que sequência de eventos explica a falta de enzimas no peroxissomo quando Pex5 deixa de reconhecer a carga?",
+      "q_it": "Quale sequenza causale spiega un perossisoma vuoto in presenza di un difetto di riconoscimento di Pex5?",
+      "opts": [
+        "Falha no reconhecimento de SKL, importação reduzida e acúmulo de substratos",
+        "Falha de SKL, aumento da importação e consumo de substratos",
+        "Acúmulo de substratos, aumento de síntese no peroxissomo e perda da membrana",
+        "Falha de reconhecimento N-terminal por Pex7, defeito primário de ABCD1",
+        "Falha de oxidação, maior recuperação de Pex5 e correção da importação"
+      ],
+      "opts_it": [
+        "Mancato riconoscimento di SKL, ridotta importazione, accumulo dei substrati",
+        "Difetto di SKL, aumento dell’importazione, consumo dei substrati",
+        "Accumulo dei substrati, aumento della sintesi nel perossisoma, perdita della membrana",
+        "Mancato riconoscimento N-terminale da Pex7, difetto primario di ABCD1",
+        "Mancata ossidazione, maggiore recupero di Pex5, correzione dell’importazione"
+      ],
+      "secao": 9,
+      "nivel": "prova",
+      "ex": "Se Pex5 perde a capacidade de reconhecer SKL, diminui a importação de enzimas que dependem desse sinal.",
+      "exp": [
+        "Falha no reconhecimento de SKL, importação reduzida e acúmulo de substratos — liga a alteração ao desfecho metabólico.",
+        "Falha de SKL, aumento da importação e consumo de substratos — inverte a resposta ao defeito.",
+        "Acúmulo de substratos, aumento de síntese no peroxissomo e perda da membrana — a organela não traduz proteínas.",
+        "Falha de reconhecimento N-terminal por Pex7, defeito primário de ABCD1 — mistura mecanismos diferentes do de Pex5.",
+        "Falha de oxidação, maior recuperação de Pex5 e correção da importação — não explica a falha primária de reconhecimento."
+      ]
+    },
+    {
+      "id": "q-perossisomi-13",
+      "tipo": "mc",
+      "q": "Que resultado distingue uma falha de importação por Pex5 da ausência das estruturas delimitadas por membrana?",
+      "q_it": "Quale risultato distingue più direttamente un difetto di riconoscimento di Pex5 dalla semplice assenza strutturale dell’organello?",
+      "opts": [
+        "Membrana peroxissomal presente e pouca importação de carga SKL",
+        "Nenhuma membrana identificável e carga SKL ausente",
+        "Importação SKL eficiente e oxidação normal",
+        "Reconhecimento seletivo do sinal N-terminal por Pex5",
+        "Acúmulo isolado de ácidos graxos com defeito documentado em ABCD1"
+      ],
+      "opts_it": [
+        "Membrana perossisomale presente e carico SKL poco importato",
+        "Nessuna membrana identificabile e carico SKL assente",
+        "Importazione SKL efficiente con normale ossidazione",
+        "Riconoscimento selettivo del segnale N-terminale da Pex5",
+        "Accumulazione isolata di acidi grassi con difetto documentato di ABCD1"
+      ],
+      "secao": 9,
+      "nivel": "cri-cri",
+      "ex": "A membrana pode permanecer identificável enquanto cargas com SKL deixam de chegar.",
+      "exp": [
+        "Membrana peroxissomal presente e pouca importação de carga SKL — separa o defeito funcional da ausência da estrutura.",
+        "Nenhuma membrana identificável e carga SKL ausente — não sustenta a presença estrutural.",
+        "Importação SKL eficiente e oxidação normal — não mostra a falha proposta.",
+        "Reconhecimento seletivo do sinal N-terminal por Pex5 — atribui a Pex5 a especificidade de Pex7.",
+        "Acúmulo isolado de ácidos graxos com defeito documentado em ABCD1 — aponta para o transporte desses lipídios."
+      ]
+    },
+    {
+      "id": "q-perossisomi-14",
+      "tipo": "mc",
+      "q": "Qual alternativa associa corretamente um gene, a rota afetada e o quadro clínico?",
+      "q_it": "Quale associazione tra gene, processo e patologia corrisponde alla lezione?",
+      "opts": [
+        "ABCD1 – transporte lipídico – X-ALD",
+        "PEX7 – ancoragem GPI – RCDP",
+        "PEX5 – transporte lipídico – X-ALD",
+        "ABCD1 – reconhecimento de SKL – X-ALD",
+        "PEX1 – síntese de DNA peroxissomal – Zellweger"
+      ],
+      "opts_it": [
+        "ABCD1 – trasporto lipidico – X-ALD",
+        "PEX7 – ancoraggio GPI – RCDP",
+        "PEX5 – trasporto lipidico – X-ALD",
+        "ABCD1 – riconoscimento di SKL – X-ALD",
+        "PEX1 – sintesi di DNA perossisomale – Zellweger"
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "A X-ALD envolve o transporte peroxissomal de ácidos graxos muito longos.",
+      "exp": [
+        "ABCD1 – transporte lipídico – X-ALD — combina gene, função e doença.",
+        "PEX7 – ancoragem GPI – RCDP — PEX7 reconhece sinal de importação N-terminal.",
+        "PEX5 – transporte lipídico – X-ALD — o receptor reconhece cargas proteicas com SKL.",
+        "ABCD1 – reconhecimento de SKL – X-ALD — associa a doença correta a uma função de Pex5.",
+        "PEX1 – síntese de DNA peroxissomal – Zellweger — PEX1 integra a ATPase de recuperação de Pex5."
+      ]
+    },
+    {
+      "id": "q-perossisomi-15",
+      "tipo": "mc",
+      "q": "Que observação é compatível com as duas vias de formação de peroxissomos?",
+      "q_it": "Quale osservazione è compatibile con entrambe le modalità di biogenesi descritte?",
+      "opts": [
+        "Observam-se divisão de organelas existentes e vesículas precursoras do RE",
+        "A divisão exclui qualquer contribuição do RE",
+        "As vesículas brotam exclusivamente do Golgi",
+        "Só proteínas sintetizadas na organela permitem crescimento",
+        "Peroxissomos maduros nunca se dividem"
+      ],
+      "opts_it": [
+        "Si osservano divisione di organelli esistenti e vescicole precursori dal RE",
+        "La divisione esclude qualunque contributo del RE",
+        "Le vescicole gemmano esclusivamente dal Golgi",
+        "Solo le proteine sintetizzate nell’organello ne consentono la crescita",
+        "I perossisomi maturi non si dividono mai"
+      ],
+      "secao": 11,
+      "nivel": "prova",
+      "ex": "Há crescimento com fissão e contribuição de vesículas precursoras do RE.",
+      "exp": [
+        "Observam-se divisão de organelas existentes e vesículas precursoras do RE — reúne os dois mecanismos.",
+        "A divisão exclui qualquer contribuição do RE — uma via não impede a outra.",
+        "As vesículas brotam exclusivamente do Golgi — a origem descrita é o RE.",
+        "Só proteínas sintetizadas na organela permitem crescimento — a tradução ocorre fora do peroxissomo.",
+        "Peroxissomos maduros nunca se dividem — omite a fissão de organelas preexistentes."
+      ]
+    },
+    {
+      "id": "q-perossisomi-16",
+      "tipo": "mc",
+      "q": "Em que estado uma carga pode atravessar o translocador peroxissomal?",
+      "q_it": "Quale stato del carico può essere accettato dal traslocatore perossisomale?",
+      "opts": [
+        "Uma proteína dobrada em complexo oligomérico",
+        "Só um monômero totalmente desdobrado",
+        "Só uma proteína recém-sintetizada na organela",
+        "Só uma proteína sem o sinal antes de ligar o receptor",
+        "Só um transportador multipasso reconhecido por TIM22"
+      ],
+      "opts_it": [
+        "Una proteina ripiegata in complesso oligomerico",
+        "Solo un monomero completamente non ripiegato",
+        "Solo una proteina appena sintetizzata dentro l’organello",
+        "Solo una proteina privata del suo segnale prima del legame con il recettore",
+        "Solo un trasportatore multipasso riconosciuto da TIM22"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "O translocador dinâmico pode aceitar cargas dobradas até em oligômeros.",
+      "exp": [
+        "Uma proteína dobrada em complexo oligomérico — é compatível com essa via.",
+        "Só um monômero totalmente desdobrado — impõe o requisito de outra rota de importação.",
+        "Só uma proteína recém-sintetizada na organela — a organela não tem ribossomos.",
+        "Só uma proteína sem o sinal antes de ligar o receptor — retira a informação de reconhecimento.",
+        "Só um transportador multipasso reconhecido por TIM22 — é um precursor de outra organela."
+      ]
+    },
+    {
+      "id": "q-perossisomi-17",
+      "tipo": "cp",
+      "q": "A enzima que decompõe o peróxido de hidrogênio em água e oxigênio é a _____.",
+      "q_it": "L’enzima che può convertire due molecole di H₂O₂ in acqua e ossigeno è la _____.",
+      "acc": [
+        "catalase"
+      ],
+      "acc_it": [
+        "catalasi"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A catalase remove peróxido de hidrogênio nessa reação.",
+      "exp": [
+        "Separe a formação de peróxido do seu consumo.",
+        "Reconheça a produção de água e oxigênio.",
+        "A enzima que catalisa essa rota é a catalase."
+      ]
+    },
+    {
+      "id": "q-perossisomi-18",
+      "tipo": "cp",
+      "q": "O composto de dois carbonos liberado na β-oxidação e aproveitado em outras vias é o _____.",
+      "q_it": "La β-ossidazione libera unità di _____ utilizzabili nella biosintesi.",
+      "acc": [
+        "acetil-CoA"
+      ],
+      "acc_it": [
+        "acetil-CoA",
+        "acetilcoenzima A"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "O encurtamento das cadeias dá origem a acetil-CoA.",
+      "exp": [
+        "A β-oxidação encurta a cadeia em dois carbonos por ciclo.",
+        "A unidade liberada é carregada pela coenzima A.",
+        "Acetil-CoA pode alimentar vias biossintéticas."
+      ]
+    },
+    {
+      "id": "q-perossisomi-19",
+      "tipo": "cp",
+      "q": "O receptor que reconhece o sinal SKL na extremidade C-terminal é _____.",
+      "q_it": "Il recettore del segnale SKL C-terminale è _____.",
+      "acc": [
+        "Pex5"
+      ],
+      "acc_it": [
+        "Pex5"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "Pex5 liga a carga no citosol.",
+      "exp": [
+        "Localize SKL na ponta carboxiterminal.",
+        "Identifique o receptor solúvel desse sinal.",
+        "Pex5 recebe a carga e é reciclado depois da entrega."
+      ]
+    },
+    {
+      "id": "q-perossisomi-20",
+      "tipo": "cp",
+      "q": "Na condrodisplasia puntuada rizomélica por falha no reconhecimento de PTS2, o receptor afetado é _____.",
+      "q_it": "Nella RCDP legata al riconoscimento di un segnale N-terminale, il recettore alterato è _____.",
+      "acc": [
+        "Pex7"
+      ],
+      "acc_it": [
+        "Pex7"
+      ],
+      "secao": 10,
+      "nivel": "base",
+      "ex": "Pex7 participa de uma rota diferente da rota de SKL.",
+      "exp": [
+        "Identifique a ponta N-terminal do sinal.",
+        "A via contribui para a síntese de plasmalogênios.",
+        "O receptor descrito nesse caso é Pex7."
+      ]
+    },
+    {
+      "id": "q-perossisomi-21",
+      "tipo": "ordem",
+      "q": "Ordene o ciclo de Pex5, do reconhecimento da carga à recuperação do receptor no citosol.",
+      "q_it": "Ordina il ciclo di Pex5 dalla cattura del carico al recupero citosolico.",
+      "opts": [
+        "Pex5 liga o sinal SKL",
+        "A carga passa pelo translocador",
+        "A carga é liberada no peroxissomo",
+        "Pex5 recebe ubiquitina",
+        "Pex1/Pex6 recuperam Pex5 com ATP"
+      ],
+      "opts_it": [
+        "Pex5 lega il segnale SKL",
+        "Il carico passa tramite il traslocatore",
+        "Il carico è rilasciato nel perossisoma",
+        "Pex5 viene ubiquitinata",
+        "Pex1/Pex6 recuperano Pex5 con ATP"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "A importação usa o receptor novamente após sua retirada da membrana.",
+      "exp": [
+        "A associação inicia no citosol.",
+        "O complexo de peroxinas permite a passagem.",
+        "A entrega precede a reciclagem.",
+        "A marca prepara o receptor para a extração.",
+        "O receptor retorna ao citosol."
+      ]
+    },
+    {
+      "id": "q-perossisomi-22",
+      "tipo": "ordem",
+      "q": "Ordene as consequências de um defeito em Pex5 que impede o reconhecimento de SKL.",
+      "q_it": "Ordina la conseguenza di un difetto di Pex5 che impedisce il riconoscimento di SKL.",
+      "opts": [
+        "Pex5 deixa de reconhecer o sinal SKL",
+        "Entram menos enzimas que dependem desse sinal",
+        "A atividade oxidativa da organela diminui",
+        "Acumulam-se os substratos que deixam de ser oxidados"
+      ],
+      "opts_it": [
+        "Pex5 non riconosce il segnale SKL",
+        "Gli enzimi che dipendono da quel segnale entrano meno nel perossisoma",
+        "Diminuisce l’attività ossidativa dell’organello",
+        "Si accumulano i substrati che non vengono ossidati"
+      ],
+      "secao": 9,
+      "nivel": "prova",
+      "ex": "A alteração de reconhecimento tem efeitos sobre a importação, a capacidade oxidativa e o acúmulo de substratos.",
+      "exp": [
+        "O defeito inicial afeta a interação do receptor com a carga.",
+        "A falha de reconhecimento impede o encaminhamento normal ao translocador.",
+        "A deficiência de enzimas reduz as reações que dependem delas.",
+        "A perda de atividade permite o acúmulo dos substratos."
+      ]
+    },
+    {
+      "id": "q-perossisomi-23",
+      "tipo": "mc",
+      "q": "Uma amostra rica em catalase produz bolhas ao entrar em contato com peróxido de hidrogênio. Que produto explica as bolhas e de que reação ele vem?",
+      "q_it": "Un campione ricco di catalasi produce bolle a contatto con il perossido di idrogeno. Quale prodotto spiega le bolle e da quale reazione proviene?",
+      "opts": [
+        "O₂, formado na decomposição catalática de H₂O₂",
+        "CO₂, liberado na decomposição catalática de H₂O₂",
+        "O₂, consumido na formação de H₂O₂ pela oxidase",
+        "H₂, liberado na redução de H₂O₂ a água",
+        "CO₂, liberado pela reação peroxidativa da catalase"
+      ],
+      "opts_it": [
+        "O₂, formato nella decomposizione catalatica di H₂O₂",
+        "CO₂, liberato nella decomposizione catalatica di H₂O₂",
+        "O₂, consumato nella formazione di H₂O₂ da parte dell’ossidasi",
+        "H₂, liberato nella riduzione di H₂O₂ ad acqua",
+        "CO₂, liberato dalla reazione perossidatica della catalasi"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O oxigênio gasoso é um dos produtos da reação catalática.",
+      "exp": [
+        "O substrato adicionado é o peróxido de hidrogênio.",
+        "A catalase pode converter duas moléculas de H₂O₂ em água e O₂.",
+        "O O₂ se desprende do líquido na forma de bolhas."
+      ]
+    },
+    {
+      "id": "q-perossisomi-24",
+      "tipo": "mc",
+      "q": "Ao comparar a primeira etapa da β-oxidação em peroxissomos e mitocôndrias, qual diferença explica a formação direta de H₂O₂ na via peroxissomal?",
+      "q_it": "Confrontando la prima tappa della β-ossidazione nei perossisomi e nei mitocondri, quale differenza spiega la formazione diretta di H₂O₂ nella via perossisomiale?",
+      "opts": [
+        "A oxidase peroxissomal transfere elétrons diretamente ao O₂.",
+        "A desidrogenase mitocondrial transfere elétrons diretamente ao O₂.",
+        "A catalase peroxissomal inicia a oxidação do acil-CoA produzindo H₂O₂.",
+        "A ATP sintase peroxissomal transfere elétrons ao O₂.",
+        "A oxidase peroxissomal entrega elétrons à cadeia respiratória mitocondrial."
+      ],
+      "opts_it": [
+        "L’ossidasi perossisomiale trasferisce elettroni direttamente all’O₂.",
+        "La deidrogenasi mitocondriale trasferisce elettroni direttamente all’O₂.",
+        "La catalasi perossisomiale inizia l’ossidazione dell’acil-CoA producendo H₂O₂.",
+        "L’ATP sintasi perossisomiale trasferisce elettroni all’O₂.",
+        "L’ossidasi perossisomiale cede elettroni alla catena respiratoria mitocondriale."
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O O₂ recebe elétrons diretamente da acil-CoA oxidase peroxissomal, formando peróxido.",
+      "exp": [
+        "A etapa inicial peroxissomal é catalisada por uma oxidase.",
+        "O₂ é o aceptor direto de elétrons nessa reação.",
+        "A via mitocondrial começa com desidrogenases que alimentam um sistema ligado à cadeia respiratória."
+      ]
+    },
+    {
+      "id": "q-perossisomi-25",
+      "tipo": "mc",
+      "q": "Por que a redução da ingestão de ácidos graxos de cadeia muito longa, por si só, não corrige o defeito metabólico do espectro de Zellweger?",
+      "q_it": "Perché la sola riduzione dell’assunzione di acidi grassi a catena molto lunga non corregge il difetto metabolico dello spettro di Zellweger?",
+      "opts": [
+        "O organismo também produz esses lipídios e a falha peroxissomal persiste.",
+        "Esses lipídios vêm apenas da dieta, e reduzi-los impede a biogênese dos peroxissomos.",
+        "Esses lipídios são degradados apenas nos lisossomos, cuja formação está bloqueada.",
+        "A dieta recupera a β-oxidação peroxissomal, mas impede a divisão da mitocôndria.",
+        "A deficiência primária é o excesso de atividade das enzimas peroxissomais."
+      ],
+      "opts_it": [
+        "L’organismo produce anche questi lipidi e il difetto perossisomiale persiste.",
+        "Questi lipidi provengono soltanto dalla dieta e ridurli impedisce la biogenesi dei perossisomi.",
+        "Questi lipidi vengono degradati soltanto nei lisosomi, la cui formazione è bloccata.",
+        "La dieta ripristina la β-ossidazione perossisomiale, ma impedisce la divisione del mitocondrio.",
+        "Il difetto primario è l’eccessiva attività degli enzimi perossisomiali."
+      ],
+      "secao": 7,
+      "nivel": "prova",
+      "ex": "O alongamento de ácidos graxos fornece uma fonte interna, enquanto a capacidade de oxidação peroxissomal continua comprometida.",
+      "exp": [
+        "As células podem alongar cadeias e formar esses ácidos graxos.",
+        "A β-oxidação peroxissomal ajuda a encurtá-los.",
+        "Mudar a ingestão altera uma fonte, enquanto a falha da organela permanece."
+      ]
+    },
+    {
+      "id": "q-perossisomi-26",
+      "tipo": "mc",
+      "q": "Uma célula apresenta marcação pontilhada de PMP70 e catalase difusa no citosol. Qual interpretação é compatível com o conjunto?",
+      "q_it": "Una cellula presenta una marcatura puntiforme di PMP70 e catalasi diffusa nel citosol. Quale interpretazione è compatibile con questi risultati?",
+      "opts": [
+        "Há estruturas com marcador de membrana peroxissomal, e parte da catalase ficou fora da matriz.",
+        "A catalase está concentrada na matriz e PMP70 é uma enzima citosólica.",
+        "Os pontos de PMP70 comprovam que toda a catalase entrou na matriz.",
+        "A marcação de PMP70 indica que os peroxissomos perderam suas membranas.",
+        "A catalase difusa demonstra que PMP70 foi importada para dentro da matriz."
+      ],
+      "opts_it": [
+        "Sono presenti strutture con un marcatore della membrana perossisomiale e parte della catalasi è rimasta fuori dalla matrice.",
+        "La catalasi è concentrata nella matrice e PMP70 è un enzima citosolico.",
+        "I punti di PMP70 dimostrano che tutta la catalasi è entrata nella matrice.",
+        "La marcatura di PMP70 indica che i perossisomi hanno perso le loro membrane.",
+        "La catalasi diffusa dimostra che PMP70 è stata importata all’interno della matrice."
+      ],
+      "secao": 8,
+      "nivel": "prova",
+      "ex": "PMP70 informa sobre estruturas de membrana. O sinal da catalase informa sobre a localização dessa enzima.",
+      "exp": [
+        "Sinal pontilhado de PMP70 revela estruturas que contêm o marcador de membrana.",
+        "Catalase difusa indica presença da enzima no citosol.",
+        "Os dois resultados são compatíveis com membranas presentes e importação de catalase prejudicada."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Quantas membranas delimitam o peroxissomo?",
+      "verso": "Uma."
+    },
+    {
+      "frente": "O que pode contribuir para um cristaloide peroxissomal?",
+      "verso": "A urato oxidase, em alguns peroxissomos."
+    },
+    {
+      "frente": "O que as oxidases produzem a partir de O₂?",
+      "verso": "Peróxido de hidrogênio."
+    },
+    {
+      "frente": "O que resulta da decomposição do peróxido?",
+      "verso": "Água e oxigênio."
+    },
+    {
+      "frente": "Qual composto deriva do etanol na reação peroxidativa?",
+      "verso": "Acetaldeído."
+    },
+    {
+      "frente": "Qual é o produto de dois carbonos da beta-oxidação?",
+      "verso": "Acetil-CoA."
+    },
+    {
+      "frente": "De qual processo participam os peroxissomos foliares?",
+      "verso": "Da fotorrespiração."
+    },
+    {
+      "frente": "Como se chamam os peroxissomos das sementes que realizam o ciclo do glioxilato?",
+      "verso": "Glioxissomos."
+    },
+    {
+      "frente": "Quais lipídios da mielina dependem de uma etapa peroxissomal inicial?",
+      "verso": "Os plasmalogênios."
+    },
+    {
+      "frente": "Em qual extremidade fica SKL?",
+      "verso": "Na extremidade C-terminal."
+    },
+    {
+      "frente": "Quem reconhece SKL?",
+      "verso": "Pex5."
+    },
+    {
+      "frente": "O que precede o retorno de Pex5 ao citosol?",
+      "verso": "A ubiquitinação do receptor."
+    },
+    {
+      "frente": "Qual ATPase recupera Pex5?",
+      "verso": "O complexo Pex1/Pex6."
+    },
+    {
+      "frente": "Qual receptor reconhece um sinal próximo da ponta N-terminal?",
+      "verso": "Pex7."
+    },
+    {
+      "frente": "Que via pode se somar ao crescimento e à divisão na biogênese?",
+      "verso": "A formação de precursores vesiculares a partir do RE."
+    }
+  ]
+}

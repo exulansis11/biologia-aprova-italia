@@ -1,0 +1,902 @@
+{
+  "id": "l-genetica",
+  "versao": 2,
+  "abertura": "Use proporções, padrões de transmissão e contagens cromossômicas para resolver questões de genética.",
+  "secoes": [
+    {
+      "titulo": "Mendel e fenótipos",
+      "titulo_it": "Mendel e fenotipi",
+      "blocos": [
+        {
+          "texto": "Homozigotos (*omozigoti*) têm alelos iguais no locus e heterozigotos (*eterozigoti*) têm alelos diferentes. Genótipo é a composição alélica e fenótipo é o caráter observado. Pela primeira lei, dois alelos de um locus segregam na formação dos gametas. Aa × Aa dá 1 AA:2 Aa:1 aa, com 3:1 fenotípico sob dominância completa. Com dominância incompleta, o heterozigoto é intermediário. Na codominância ambos os alelos se manifestam, como Iᴬ e Iᴮ no grupo AB. O sistema AB0 tem alelos múltiplos na população."
+        },
+        {
+          "complemento": "A população pode ter três ou mais alelos para um locus, embora cada indivíduo diploide tenha, em geral, dois naquele locus."
+        },
+        {
+          "complemento": "A segunda lei prevê distribuição independente para loci não ligados. AaBb × AaBb dá 9:3:3:1 com dominância completa e sem interação entre loci."
+        },
+        {
+          "prova": "No **cruzamento-teste** Aa × aa, a proporção é 1:1. O padrão 9:3:3:1 exige distribuição independente e as condições de dominância indicadas."
+        }
+      ]
+    },
+    {
+      "titulo": "Interações e heredogramas",
+      "titulo_it": "Interazioni e alberi genealogici",
+      "blocos": [
+        {
+          "texto": "Pleiotropia (*pleiotropia*) ocorre quando um gene influencia vários caracteres. Epistasia (*epistasi*) ocorre quando um locus modifica a expressão de outro. Penetrância (*penetranza*) é a fração de portadores de um genótipo que manifesta o fenótipo. Heredogramas (*alberi genealogici*) permitem propor um padrão de transmissão com base nos parentes afetados."
+        },
+        {
+          "complemento": "Na forma autossômica recessiva, dois pais portadores sem o fenótipo podem ter um filho afetado. Penetrância incompleta também pode esconder um alelo dominante em certa geração."
+        },
+        {
+          "complemento": "Na transmissão ligada ao X, um pai fornece seu X às filhas e o Y aos filhos. Procure transmissão pai–filho quando precisar avaliar uma hipótese ligada ao X."
+        },
+        {
+          "prova": "**Pleiotropia** é um gene afetando vários caracteres. Na herança **mitocondriale** típica, a transmissão é materna. Um homem afetado não transmite seu DNA mitocondrial aos filhos."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Padrão",
+              "Indício em modelo mendeliano simples"
+            ],
+            "linhas": [
+              [
+                "Autossômico dominante",
+                "Ambos os sexos e transmissão entre gerações"
+              ],
+              [
+                "Autossômico recessivo",
+                "Pais portadores sem fenótipo podem ter filhos afetados"
+              ],
+              [
+                "Recessivo ligado ao X",
+                "Mãe portadora pode ter filhos homens afetados"
+              ],
+              [
+                "Dominante ligado ao X",
+                "Pai afetado transmite a todas as filhas e a nenhum filho"
+              ],
+              [
+                "Ligado ao Y",
+                "Passa do pai aos filhos homens"
+              ],
+              [
+                "Mitocondrial",
+                "Via materna; heteroplasmia pode mudar a manifestação"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Meiose e ploidia",
+      "titulo_it": "Meiosi e ploidia",
+      "blocos": [
+        {
+          "texto": "A meiose (*meiosi*) tem uma replicação seguida de duas divisões. Na prófase I, homólogos pareiam e ocorre crossing-over entre cromátides não irmãs. Na anáfase I, separam-se os homólogos. Na anáfase II, separam-se as irmãs. Em humanos, uma célula após S e antes da meiose I é 2n = 46 com 92 cromátides. Após meiose I, cada célula é n = 23 com 46 cromátides. Após meiose II, é n = 23 com 23 cromátides."
+        },
+        {
+          "complemento": "Ploidia conta conjuntos de homólogos, e quantidade de DNA mede o material duplicado. A fase S duplica DNA com a mesma ploidia."
+        },
+        {
+          "complemento": "O crossing-over explica por que uma cromátide pode combinar segmentos vindos de ambos os avós da geração seguinte."
+        },
+        {
+          "prova": "**Anafase I** separa homólogos. O crossing-over é na **profase I**. As cromátides irmãs se separam na segunda divisão."
+        },
+        {
+          "diagrama": "l-genetica-meiose"
+        }
+      ]
+    },
+    {
+      "titulo": "Alterações cromossômicas",
+      "titulo_it": "Alterazioni cromosomiche",
+      "blocos": [
+        {
+          "texto": "Aneuploidia (*aneuploidia*) é ganho ou perda de cromossomos individuais. Trissomia 21, 45,X (Turner) e 47,XXY (Klinefelter) são exemplos. Poliploidia (*poliploidia*) adiciona conjuntos inteiros. Translocação muda a localização de um segmento, inversão reverte a orientação de um trecho e deleção remove material cromossômico."
+        },
+        {
+          "complemento": "Na não disjunção, os membros que deveriam ir para polos opostos vão para o mesmo polo. O desequilíbrio pode surgir na meiose I ou II."
+        },
+        {
+          "complemento": "Uma translocação equilibrada pode conservar a quantidade total de DNA na pessoa portadora e ainda assim produzir gametas desequilibrados."
+        },
+        {
+          "prova": "**Trisomia** é 2n + 1. **Poliploidia** envolve conjuntos inteiros. **Inversione** muda a orientação de um segmento."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Segregação separa os alelos de um locus nos gametas.",
+    "Pleiotropia e epistasia descrevem relações distintas.",
+    "A meiose I separa homólogos e a II separa irmãs.",
+    "Aneuploidias alteram cromossomos individuais."
+  ],
+  "vocabulario": [
+    [
+      "omozigote",
+      "homozigoto",
+      "Tem alelos iguais no locus."
+    ],
+    [
+      "eterozigote",
+      "heterozigoto",
+      "Tem alelos diferentes no locus."
+    ],
+    [
+      "genotipo",
+      "genótipo",
+      "É a constituição genética considerada."
+    ],
+    [
+      "fenotipo",
+      "fenótipo",
+      "É o caráter observável ou mensurável."
+    ],
+    [
+      "codominanza",
+      "codominância",
+      "Ambos os alelos se manifestam no heterozigoto."
+    ],
+    [
+      "incrocio di prova",
+      "cruzamento-teste",
+      "Emprega um parceiro homozigoto recessivo."
+    ],
+    [
+      "assortimento indipendente",
+      "distribuição independente",
+      "A segregação em um locus não prediz a do outro."
+    ],
+    [
+      "pleiotropia",
+      "pleiotropia",
+      "Um gene influencia vários caracteres."
+    ],
+    [
+      "epistasi",
+      "epistasia",
+      "Um locus altera o efeito fenotípico de outro."
+    ],
+    [
+      "penetranza",
+      "penetrância",
+      "Fração de portadores que manifesta o fenótipo."
+    ],
+    [
+      "albero genealogico",
+      "heredograma",
+      "Diagrama de transmissão na família."
+    ],
+    [
+      "eredità mitocondriale",
+      "herança mitocondrial",
+      "Segue tipicamente a linhagem materna."
+    ],
+    [
+      "cromatidio",
+      "cromátide",
+      "Uma unidade de DNA de um cromossomo duplicado."
+    ],
+    [
+      "aneuploidia",
+      "aneuploidia",
+      "Ganho ou perda de cromossomos individuais."
+    ],
+    [
+      "poliploidia",
+      "poliploidia",
+      "Presença de mais de dois conjuntos inteiros."
+    ],
+    [
+      "dominanza incompleta",
+      "dominância incompleta"
+    ],
+    [
+      "segregazione",
+      "segregação"
+    ],
+    [
+      "alleli multipli",
+      "alelos múltiplos"
+    ],
+    [
+      "autosomico recessivo",
+      "autossômico recessivo"
+    ],
+    [
+      "legato all’X",
+      "ligado ao X"
+    ],
+    [
+      "crossing over",
+      "permuta"
+    ],
+    [
+      "anafase I",
+      "anáfase I"
+    ],
+    [
+      "trisomia",
+      "trissomia"
+    ],
+    [
+      "inversione",
+      "inversão"
+    ],
+    [
+      "traslocazione",
+      "translocação"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-genetica-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual proporção genotípica resulta de Aa × Aa?",
+      "q_it": "Quale rapporto genotipico deriva da Aa × Aa?",
+      "nivel": "base",
+      "opts": [
+        "1:2:1",
+        "3:1",
+        "1:1",
+        "9:3:3:1",
+        "2:1"
+      ],
+      "opts_it": [
+        "1:2:1",
+        "3:1",
+        "1:1",
+        "9:3:3:1",
+        "2:1"
+      ],
+      "ex": "A proporção genotípica é 1:2:1.",
+      "exp": [
+        "Cada genitor produz gametas A ou a.",
+        "Há quatro combinações equiprováveis e duas dão Aa.",
+        "A proporção genotípica é 1:2:1."
+      ]
+    },
+    {
+      "id": "q-genetica-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Que resultado se espera de Aa × aa em dominância completa?",
+      "q_it": "Quale risultato si attende da Aa × aa con dominanza completa?",
+      "nivel": "prova",
+      "opts": [
+        "Metade dominante e metade recessiva",
+        "Três quartos dominantes",
+        "Todos dominantes",
+        "Três quartos recessivos",
+        "Um genótipo AA a cada quatro"
+      ],
+      "opts_it": [
+        "Metà dominante e metà recessiva",
+        "Tre quarti dominanti",
+        "Tutti dominanti",
+        "Tre quarti recessivi",
+        "Un genotipo AA su quattro"
+      ],
+      "ex": "Metade é Aa e metade é aa.",
+      "exp": [
+        "O genitor aa fornece a em todos os gametas.",
+        "O heterozigoto fornece A ou a com igual chance.",
+        "Metade é Aa e metade é aa."
+      ]
+    },
+    {
+      "id": "q-genetica-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Em que condições AaBb × AaBb pode dar 9:3:3:1?",
+      "q_it": "In quali condizioni AaBb × AaBb può dare 9:3:3:1?",
+      "nivel": "prova",
+      "opts": [
+        "Distribuição independente e dominância completa nos dois loci",
+        "Ligação completa dos loci",
+        "Codominância nos dois loci",
+        "Epistasia recessiva entre loci",
+        "Um alelo letal em homozigose"
+      ],
+      "opts_it": [
+        "Assortimento indipendente e dominanza completa in entrambi i loci",
+        "Associazione completa dei loci",
+        "Codominanza in entrambi i loci",
+        "Epistasi recessiva tra loci",
+        "Un allele letale in omozigosi"
+      ],
+      "ex": "Sem interação entre loci surgem as classes 9:3:3:1.",
+      "exp": [
+        "A distribuição independente permite multiplicar as proporções.",
+        "Cada locus contribui com 3:1 fenotípico.",
+        "Sem interação entre loci surgem as classes 9:3:3:1."
+      ]
+    },
+    {
+      "id": "q-genetica-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "O padrão que expressa Iᴬ e Iᴮ simultaneamente é a ……",
+      "q_it": "Il modello che consente l’espressione simultanea di Iᴬ e Iᴮ è la ……",
+      "nivel": "base",
+      "acc": [
+        "codominância"
+      ],
+      "acc_it": [
+        "codominanza"
+      ],
+      "ex": "**codominanza** (codominância). O padrão é codominância.",
+      "exp": [
+        "O grupo AB exibe ambos os antígenos.",
+        "O heterozigoto expressa os dois alelos.",
+        "O padrão é codominância."
+      ]
+    },
+    {
+      "id": "q-genetica-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "Um indivíduo AA é classificado no locus como ……",
+      "q_it": "Un individuo AA è classificato, a quel locus, come ……",
+      "nivel": "base",
+      "acc": [
+        "homozigoto",
+        "homozigoto dominante"
+      ],
+      "acc_it": [
+        "omozigote"
+      ],
+      "ex": "**omozigote** (homozigoto). O indivíduo é homozigoto.",
+      "exp": [
+        "A anotação contém duas cópias A.",
+        "Elas são iguais.",
+        "O indivíduo é homozigoto."
+      ]
+    },
+    {
+      "id": "q-genetica-06",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A composição alélica de um indivíduo é o ……",
+      "q_it": "La composizione allelica di un individuo è il ……",
+      "nivel": "base",
+      "acc": [
+        "genótipo"
+      ],
+      "acc_it": [
+        "genotipo"
+      ],
+      "ex": "**genotipo** (genótipo). Essa composição é o genótipo.",
+      "exp": [
+        "Separe a constituição genética do caráter observado.",
+        "A pergunta pede a combinação de alelos.",
+        "Essa composição é o genótipo."
+      ]
+    },
+    {
+      "id": "q-genetica-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Um pai afetado e uma mãe sem o alelo têm todas as filhas afetadas e nenhum filho afetado. Que modelo simples combina com o padrão?",
+      "q_it": "Un padre affetto e una madre senza l’allele hanno tutte le figlie affette e nessun figlio affetto. Quale modello semplice è compatibile?",
+      "nivel": "prova",
+      "opts": [
+        "Dominante ligada ao X",
+        "Recessiva ligada ao X",
+        "Ligada ao Y",
+        "Mitocondrial",
+        "Autossômica recessiva"
+      ],
+      "opts_it": [
+        "Dominante legata all’X",
+        "Recessiva legata all’X",
+        "Legata all’Y",
+        "Mitocondriale",
+        "Autosomica recessiva"
+      ],
+      "ex": "Um alelo dominante no X paterno explica esse padrão.",
+      "exp": [
+        "O pai dá a todas as filhas o seu X.",
+        "Os filhos recebem dele o Y.",
+        "Um alelo dominante no X paterno explica esse padrão."
+      ]
+    },
+    {
+      "id": "q-genetica-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "O que mede a penetrância?",
+      "q_it": "Che cosa misura la penetranza?",
+      "nivel": "base",
+      "opts": [
+        "Fração de portadores com o fenótipo",
+        "Intensidade do fenótipo em cada portador",
+        "Número de genes por caráter",
+        "Número de caracteres por gene",
+        "Frequência de recombinação"
+      ],
+      "opts_it": [
+        "Frazione dei portatori con il fenotipo",
+        "Intensità del fenotipo in ciascun portatore",
+        "Numero di geni per carattere",
+        "Numero di caratteri per gene",
+        "Frequenza di ricombinazione"
+      ],
+      "ex": "A fração obtida é a penetrância.",
+      "exp": [
+        "Escolha indivíduos com o genótipo em questão.",
+        "Conte quantos manifestam o fenótipo.",
+        "A fração obtida é a penetrância."
+      ]
+    },
+    {
+      "id": "q-genetica-09",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Um locus mascara o efeito de outro locus independente. Que relação descreve isso?",
+      "q_it": "Un locus maschera l’effetto di un altro locus indipendente. Quale relazione lo descrive?",
+      "nivel": "prova",
+      "opts": [
+        "Epistasia",
+        "Pleiotropia",
+        "Codominância",
+        "Segregação",
+        "Dominância incompleta"
+      ],
+      "opts_it": [
+        "Epistasi",
+        "Pleiotropia",
+        "Codominanza",
+        "Segregazione",
+        "Dominanza incompleta"
+      ],
+      "ex": "A interação descrita é epistasia.",
+      "exp": [
+        "Há interação entre loci diferentes.",
+        "Dominância descreve alelos no próprio locus.",
+        "A interação descrita é epistasia."
+      ]
+    },
+    {
+      "id": "q-genetica-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O efeito de um só gene sobre vários caracteres é chamado de ……",
+      "q_it": "L’effetto di un solo gene su più caratteri prende il nome di ……",
+      "nivel": "prova",
+      "acc": [
+        "pleiotropia"
+      ],
+      "acc_it": [
+        "pleiotropia"
+      ],
+      "ex": "**pleiotropia** (pleiotropia). O fenômeno é pleiotropia.",
+      "exp": [
+        "Compare o número de genes com o de caracteres afetados.",
+        "Há um gene e vários efeitos.",
+        "O fenômeno é pleiotropia."
+      ]
+    },
+    {
+      "id": "q-genetica-11",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A transmissão típica de variantes do DNA de um organelo exclusivamente pela linhagem materna é ……",
+      "q_it": "La trasmissione tipica delle varianti del DNA di un organello per sola via materna è ……",
+      "nivel": "base",
+      "acc": [
+        "mitocondrial"
+      ],
+      "acc_it": [
+        "mitocondriale"
+      ],
+      "ex": "**mitocondriale** (mitocondrial). A herança é mitocondrial.",
+      "exp": [
+        "O zigoto recebe a grande maioria de seu citoplasma do óvulo.",
+        "O organelo em questão tem DNA próprio.",
+        "A herança é mitocondrial."
+      ]
+    },
+    {
+      "id": "q-genetica-12",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A interação em que um locus mascara outro é a ……",
+      "q_it": "L’interazione in cui un locus maschera un altro locus è l’……",
+      "nivel": "base",
+      "acc": [
+        "epistasia"
+      ],
+      "acc_it": [
+        "epistasi"
+      ],
+      "ex": "**epistasi** (epistasia). A interação é epistasia.",
+      "exp": [
+        "O enunciado descreve dois loci distintos.",
+        "Um modifica a manifestação do outro.",
+        "A interação é epistasia."
+      ]
+    },
+    {
+      "id": "q-genetica-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Após a meiose I humana típica, qual contagem vale por célula?",
+      "q_it": "Dopo la meiosi I umana tipica, quali valori si contano per cellula?",
+      "nivel": "prova",
+      "opts": [
+        "23 cromossomos e 46 cromátides",
+        "46 cromossomos e 46 cromátides",
+        "46 cromossomos e 92 cromátides",
+        "23 cromossomos e 23 cromátides",
+        "92 cromossomos e 92 cromátides"
+      ],
+      "opts_it": [
+        "23 cromosomi e 46 cromatidi",
+        "46 cromosomi e 46 cromatidi",
+        "46 cromosomi e 92 cromatidi",
+        "23 cromosomi e 23 cromatidi",
+        "92 cromosomi e 92 cromatidi"
+      ],
+      "ex": "Cada célula tem 23 cromossomos e 46 cromátides.",
+      "exp": [
+        "A primeira divisão separa os membros do par.",
+        "Cada cromossomo mantém duas cromátides.",
+        "Cada célula tem 23 cromossomos e 46 cromátides."
+      ]
+    },
+    {
+      "id": "q-genetica-14",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Quais cromátides trocam segmentos no crossing-over típico?",
+      "q_it": "Quali cromatidi scambiano segmenti nel crossing over tipico?",
+      "nivel": "base",
+      "opts": [
+        "Não irmãs de cromossomos homólogos",
+        "Irmãs de um cromossomo",
+        "Cromátides de autossomos não homólogos",
+        "Quaisquer duas cromátides após meiose II",
+        "Cromátides já separadas na anáfase II"
+      ],
+      "opts_it": [
+        "Non fratelli di cromosomi omologhi",
+        "Fratelli di un cromosoma",
+        "Cromatidi di autosomi non omologhi",
+        "Due cromatidi qualsiasi dopo la meiosi II",
+        "Cromatidi già separati in anafase II"
+      ],
+      "ex": "Participam cromátides não irmãs.",
+      "exp": [
+        "O pareamento reúne homólogos na prófase I.",
+        "A troca ocorre entre membros distintos desse par.",
+        "Participam cromátides não irmãs."
+      ]
+    },
+    {
+      "id": "q-genetica-15",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Se as irmãs se separam antes da segunda divisão, o que ocorreu fora de hora?",
+      "q_it": "Se i cromatidi fratelli si separano prima della seconda divisione, quale evento è avvenuto fuori tempo?",
+      "nivel": "prova",
+      "opts": [
+        "Separação típica da anáfase II",
+        "Pareamento típico da prófase I",
+        "Separação típica dos homólogos",
+        "Duplicação típica da fase S",
+        "Alinhamento dos bivalentes"
+      ],
+      "opts_it": [
+        "Separazione tipica dell’anafase II",
+        "Appaiamento tipico della profase I",
+        "Separazione tipica degli omologhi",
+        "Duplicazione tipica della fase S",
+        "Allineamento dei bivalenti"
+      ],
+      "ex": "O evento antecipado é típico da anáfase II.",
+      "exp": [
+        "A meiose I preserva a união na região centromérica das irmãs.",
+        "A divisão seguinte desfaz essa união.",
+        "O evento antecipado é típico da anáfase II."
+      ]
+    },
+    {
+      "id": "q-genetica-16",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A separação dos cromossomos homólogos acontece durante a anáfase ……",
+      "q_it": "I cromosomi omologhi si separano durante l’anafase ……",
+      "nivel": "base",
+      "acc": [
+        "I",
+        "1"
+      ],
+      "acc_it": [
+        "I",
+        "1"
+      ],
+      "ex": "**I** (I). A separação dos homólogos marca a anáfase I.",
+      "exp": [
+        "A primeira divisão reduz a ploidia.",
+        "Cada conjunto recebe um membro do par.",
+        "A separação dos homólogos marca a anáfase I."
+      ]
+    },
+    {
+      "id": "q-genetica-17",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A troca entre cromátides não irmãs ocorre durante a prófase ……",
+      "q_it": "Lo scambio fra cromatidi non fratelli avviene durante la profase ……",
+      "nivel": "prova",
+      "acc": [
+        "I",
+        "1"
+      ],
+      "acc_it": [
+        "I",
+        "1"
+      ],
+      "ex": "**I** (I). O crossing-over se dá na prófase I.",
+      "exp": [
+        "A troca exige que os homólogos estejam pareados.",
+        "Esse pareamento precede a divisão reducional.",
+        "O crossing-over se dá na prófase I."
+      ]
+    },
+    {
+      "id": "q-genetica-18",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "Em um gameta humano típico, o número de cromossomos é ……",
+      "q_it": "In un gamete umano tipico, il numero di cromosomi è ……",
+      "nivel": "base",
+      "acc": [
+        "23"
+      ],
+      "acc_it": [
+        "23"
+      ],
+      "ex": "**23** (23). O gameta tem 23 cromossomos.",
+      "exp": [
+        "A meiose entrega um conjunto haploide.",
+        "O conjunto diploide humano típico tem 46.",
+        "O gameta tem 23 cromossomos."
+      ]
+    },
+    {
+      "id": "q-genetica-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual cariótipo corresponde a uma aneuploidia sexual do tipo Klinefelter?",
+      "q_it": "Quale cariotipo corrisponde all’aneuploidia sessuale di tipo Klinefelter?",
+      "nivel": "prova",
+      "opts": [
+        "47,XXY",
+        "45,X",
+        "47,XXX",
+        "47,XYY",
+        "46,XX"
+      ],
+      "opts_it": [
+        "47,XXY",
+        "45,X",
+        "47,XXX",
+        "47,XYY",
+        "46,XX"
+      ],
+      "ex": "O cariótipo típico de Klinefelter é 47,XXY.",
+      "exp": [
+        "Identifique o conjunto sexual com dois X e um Y.",
+        "O X extra aumenta a contagem cromossômica em uma unidade.",
+        "O cariótipo típico de Klinefelter é 47,XXY."
+      ]
+    },
+    {
+      "id": "q-genetica-20",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "O que distingue triploidia da trissomia?",
+      "q_it": "Che cosa distingue la triploidia dalla trisomia?",
+      "nivel": "base",
+      "opts": [
+        "Três conjuntos inteiros",
+        "Três cópias de um cromossomo apenas",
+        "Ausência de um cromossomo",
+        "Inversão de um segmento",
+        "Translocação equilibrada"
+      ],
+      "opts_it": [
+        "Tre assetti completi",
+        "Tre copie di un solo cromosoma",
+        "Assenza di un cromosoma",
+        "Inversione di un segmento",
+        "Traslocazione bilanciata"
+      ],
+      "ex": "A triploidia tem três conjuntos inteiros.",
+      "exp": [
+        "A ploidia se refere a conjuntos.",
+        "Na triploidia, toda a série está triplicada.",
+        "A triploidia tem três conjuntos inteiros."
+      ]
+    },
+    {
+      "id": "q-genetica-21",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Um trecho é recolocado no mesmo cromossomo com orientação oposta. Qual alteração ocorreu?",
+      "q_it": "Un tratto viene reinserito nello stesso cromosoma in orientamento opposto. Quale alterazione è avvenuta?",
+      "nivel": "base",
+      "opts": [
+        "Inversão",
+        "Deleção",
+        "Duplicação",
+        "Translocação recíproca",
+        "Monossomia"
+      ],
+      "opts_it": [
+        "Inversione",
+        "Delezione",
+        "Duplicazione",
+        "Traslocazione reciproca",
+        "Monosomia"
+      ],
+      "ex": "A alteração é uma inversão.",
+      "exp": [
+        "O trecho permanece presente.",
+        "A ordem se reverte naquele intervalo.",
+        "A alteração é uma inversão."
+      ]
+    },
+    {
+      "id": "q-genetica-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A perda de um segmento cromossômico é uma ……",
+      "q_it": "La perdita di un segmento cromosomico è una ……",
+      "nivel": "base",
+      "acc": [
+        "deleção",
+        "deleções"
+      ],
+      "acc_it": [
+        "delezione",
+        "delezioni"
+      ],
+      "ex": "**delezione** (deleção). A perda de material é uma deleção.",
+      "exp": [
+        "A quantidade de DNA cai no segmento.",
+        "O trecho não foi apenas reorientado ou movido.",
+        "A perda de material é uma deleção."
+      ]
+    },
+    {
+      "id": "q-genetica-23",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "Uma terceira cópia do cromossomo 21 configura uma ……",
+      "q_it": "Una terza copia del cromosoma 21 configura una ……",
+      "nivel": "prova",
+      "acc": [
+        "trissomia"
+      ],
+      "acc_it": [
+        "trisomia"
+      ],
+      "ex": "**trisomia** (trissomia). Isso é uma trissomia.",
+      "exp": [
+        "A alteração conta cromossomos individuais.",
+        "Há três cópias de um cromossomo particular.",
+        "Isso é uma trissomia."
+      ]
+    },
+    {
+      "id": "q-genetica-24",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O rearranjo que desloca um segmento para outro cromossomo é uma ……",
+      "q_it": "Il riarrangiamento che sposta un segmento su un altro cromosoma è una ……",
+      "nivel": "base",
+      "acc": [
+        "translocação"
+      ],
+      "acc_it": [
+        "traslocazione"
+      ],
+      "ex": "**traslocazione** (translocação). O rearranjo é uma translocação.",
+      "exp": [
+        "O segmento muda de cromossomo.",
+        "Pode haver troca recíproca ou simples transferência.",
+        "O rearranjo é uma translocação."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Tem alelos iguais no locus.",
+      "verso": "Homozigoto",
+      "it": "omozigote"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Tem alelos diferentes no locus.",
+      "verso": "Heterozigoto",
+      "it": "eterozigote"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? É a constituição genética considerada.",
+      "verso": "Genótipo",
+      "it": "genotipo"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? É o caráter observável ou mensurável.",
+      "verso": "Fenótipo",
+      "it": "fenotipo"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Ambos os alelos se manifestam no heterozigoto.",
+      "verso": "Codominância",
+      "it": "codominanza"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Emprega um parceiro homozigoto recessivo.",
+      "verso": "Cruzamento-teste",
+      "it": "incrocio di prova"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? A segregação em um locus não prediz a do outro.",
+      "verso": "Distribuição independente",
+      "it": "assortimento indipendente"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Um gene influencia vários caracteres.",
+      "verso": "Pleiotropia",
+      "it": "pleiotropia"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Um locus altera o efeito fenotípico de outro.",
+      "verso": "Epistasia",
+      "it": "epistasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Fração de portadores que manifesta o fenótipo.",
+      "verso": "Penetrância",
+      "it": "penetranza"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Diagrama de transmissão na família.",
+      "verso": "Heredograma",
+      "it": "albero genealogico"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Segue tipicamente a linhagem materna.",
+      "verso": "Herança mitocondrial",
+      "it": "eredità mitocondriale"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Uma unidade de DNA de um cromossomo duplicado.",
+      "verso": "Cromátide",
+      "it": "cromatidio"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Ganho ou perda de cromossomos individuais.",
+      "verso": "Aneuploidia",
+      "it": "aneuploidia"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Presença de mais de dois conjuntos inteiros.",
+      "verso": "Poliploidia",
+      "it": "poliploidia"
+    }
+  ]
+}

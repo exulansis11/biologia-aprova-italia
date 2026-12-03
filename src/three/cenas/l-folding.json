@@ -1,0 +1,179 @@
+{
+  "id": "l-folding",
+  "titulo": "Da cadeia nascente à inspeção no RE",
+  "secao": 3,
+  "percursos": {
+    "qualidade": {
+      "pt": "Translocação, dobramento e estresse",
+      "etapas": [
+        {
+          "id": "alvo",
+          "destaque": [
+            "ribossomo",
+            "srp",
+            "cadeia"
+          ],
+          "pt": "A SRP reconhece a cadeia nascente no citosol e encaminha o ribossomo para o RE."
+        },
+        {
+          "id": "entrada",
+          "destaque": [
+            "ribossomo",
+            "canal",
+            "cadeia",
+            "re"
+          ],
+          "pt": "A tradução continua acima da membrana. A cadeia cresce através do translocon em direção ao lúmen."
+        },
+        {
+          "id": "lateral",
+          "destaque": [
+            "canal",
+            "cadeia",
+            "re"
+          ],
+          "pt": "Um segmento de parada se desloca para a bicamada. A elongação seguinte pode ocorrer no lado citosólico."
+        },
+        {
+          "id": "glicosilacao",
+          "destaque": [
+            "cadeia",
+            "glicano",
+            "bip"
+          ],
+          "pt": "No lúmen, a cadeia recebe o glicano na asparagina. BiP ajuda a proteger trechos hidrofóbicos."
+        },
+        {
+          "id": "calnexina",
+          "destaque": [
+            "cadeia",
+            "glicano",
+            "calnexina"
+          ],
+          "pt": "A calnexina reconhece o glicano com uma glicose terminal. Sua retirada libera a carga."
+        },
+        {
+          "id": "nova-tentativa",
+          "destaque": [
+            "cadeia",
+            "glicano",
+            "calnexina"
+          ],
+          "pt": "Se o dobramento está incompleto, a reposição de uma glicose permite outra rodada de assistência."
+        },
+        {
+          "id": "exportacao",
+          "destaque": [
+            "cadeia",
+            "golgi"
+          ],
+          "pt": "Uma carga corretamente montada pode deixar o RE rumo ao Golgi."
+        },
+        {
+          "id": "descarte",
+          "destaque": [
+            "cadeia",
+            "erad",
+            "proteassoma"
+          ],
+          "pt": "Com erro persistente, a via ERAD extrai a carga para o citosol, onde ubiquitinação a encaminha ao proteassoma."
+        },
+        {
+          "id": "estresse",
+          "destaque": [
+            "re",
+            "bip",
+            "sensores"
+          ],
+          "pt": "Quando a carga de proteínas defeituosas aumenta, os sensores da UPR acionam respostas que aliviam a sobrecarga."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "ribossomo": {
+      "id": "ribossomo",
+      "secao": 3,
+      "nome": "Ribossomo",
+      "nome_it": "ribosoma",
+      "pt": "A cadeia emerge de um ribossomo na face citosólica do RE."
+    },
+    "srp": {
+      "id": "srp",
+      "secao": 4,
+      "nome": "SRP",
+      "nome_it": "particella di riconoscimento del segnale",
+      "pt": "Reconhece o trecho hidrofóbico e conduz o complexo ao receptor."
+    },
+    "re": {
+      "id": "re",
+      "secao": 3,
+      "nome": "Membrana do RE",
+      "nome_it": "membrana del reticolo",
+      "pt": "Separa o citosol redutor do lúmen em que as pontes dissulfeto são favorecidas."
+    },
+    "canal": {
+      "id": "canal",
+      "secao": 3,
+      "nome": "Translocon",
+      "nome_it": "traslocone",
+      "pt": "Permite que a cadeia atravesse a membrana ou que um segmento hidrofóbico saia lateralmente."
+    },
+    "cadeia": {
+      "id": "cadeia",
+      "secao": 5,
+      "nome": "Cadeia em maturação",
+      "nome_it": "catena in maturazione",
+      "pt": "O trajeto muda entre translocação, inserção lateral, assistência e extração."
+    },
+    "bip": {
+      "id": "bip",
+      "secao": 4,
+      "nome": "BiP",
+      "nome_it": "BiP",
+      "pt": "Chaperona luminal que protege regiões hidrofóbicas e participa da regulação do estresse."
+    },
+    "glicano": {
+      "id": "glicano",
+      "secao": 6,
+      "nome": "Glicano N-ligado",
+      "nome_it": "glicano N-legato",
+      "pt": "O precursor é montado sobre dolicol fosfato e transferido à asparagina."
+    },
+    "calnexina": {
+      "id": "calnexina",
+      "secao": 8,
+      "nome": "Calnexina",
+      "nome_it": "calnessina",
+      "pt": "A calnexina reconhece a glicoproteína com uma glicose terminal no glicano."
+    },
+    "golgi": {
+      "id": "golgi",
+      "secao": 8,
+      "nome": "Saída para o Golgi",
+      "nome_it": "uscita verso il Golgi",
+      "pt": "Uma carga que atingiu a conformação adequada pode prosseguir pela via secretora."
+    },
+    "erad": {
+      "id": "erad",
+      "secao": 8,
+      "nome": "Retrotranslocação",
+      "nome_it": "retrotraslocazione",
+      "pt": "Uma carga mal dobrada de forma persistente pode ser extraída para o citosol, onde recebe ubiquitina."
+    },
+    "proteassoma": {
+      "id": "proteassoma",
+      "secao": 8,
+      "nome": "Proteassoma",
+      "nome_it": "proteasoma",
+      "pt": "Degrada cadeias ubiquitinadas encaminhadas pela ERAD."
+    },
+    "sensores": {
+      "id": "sensores",
+      "secao": 9,
+      "nome": "Sensores da UPR",
+      "nome_it": "sensori della UPR",
+      "pt": "IRE1, PERK e ATF6 ativam ramos complementares da resposta ao estresse."
+    }
+  }
+}

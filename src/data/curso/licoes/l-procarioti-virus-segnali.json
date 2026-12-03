@@ -1,0 +1,926 @@
+{
+  "id": "l-procarioti-virus-segnali",
+  "versao": 2,
+  "abertura": "Diferencie reprodução e transferência de DNA em bactérias. Compare a comunicação entre células, os segundos mensageiros e a matriz extracelular.",
+  "secoes": [
+    {
+      "titulo": "Bactérias e transferência de DNA",
+      "titulo_it": "Batteri e trasferimento di DNA",
+      "blocos": [
+        {
+          "texto": "Na fissão binária (*scissione binaria*), uma bactéria duplica o cromossomo e divide a célula. Transferência gênica horizontal (*trasferimento genico orizzontale*) é a passagem de informação genética fora da relação parental. Na transformação, uma célula competente capta DNA livre. Na conjugação, plasmídeos como o fator F codificam estruturas, entre elas um pilus, ligadas ao contato e à transferência. Na transdução, bacteriófagos mediam a passagem de DNA bacteriano."
+        },
+        {
+          "complemento": "Na transdução generalizada, diferentes regiões do DNA bacteriano podem ser empacotadas por engano. Na especializada, podem viajar genes junto ao sítio onde estava integrado o DNA do fago."
+        },
+        {
+          "complemento": "Competência é a capacidade de captar DNA do ambiente. Já divisão de uma célula com seu cromossomo duplicado é transmissão vertical."
+        },
+        {
+          "prova": "**Trasformazione** envolve DNA livre, **coniugazione** envolve contato, e **trasduzione** envolve bacteriófago."
+        }
+      ]
+    },
+    {
+      "titulo": "Genomas virais e envelope",
+      "titulo_it": "Genomi virali e involucro",
+      "blocos": [
+        {
+          "texto": "Vírus (*virus*) têm genoma de DNA ou RNA, de fita simples ou dupla, protegido por um capsídeo (*capside*). Alguns vírus têm também um envelope lipídico (*involucro lipidico*). Durante o brotamento (*gemmazione*), um vírus envelopado adquire uma bicamada derivada de uma membrana da célula hospedeira. Podem incorporar proteínas virais à bicamada. Classes virais podem ser distinguidas pelo tipo de genoma e pela estratégia de produção de mRNA. Por exemplo, retrovírus têm RNA no vírion e passam por um intermediário de DNA."
+        },
+        {
+          "complemento": "O capsídeo é proteico e fica associado ao genoma. O envelope é uma camada adicional que envolve o conjunto nos vírus envelopados."
+        },
+        {
+          "complemento": "Um vírus pode adquirir envelope em uma membrana interna ou na membrana plasmática, conforme a classe. Brotamento descreve a aquisição da membrana."
+        },
+        {
+          "prova": "**Gemmazione** é brotamento. O envelope inclui uma bicamada da célula; o **capside** é a cobertura proteica."
+        }
+      ]
+    },
+    {
+      "titulo": "Sinais, receptores e mensageiros",
+      "titulo_it": "Segnali, recettori e messaggeri",
+      "blocos": [
+        {
+          "texto": "Na sinalização endócrina (*endocrina*), o sinal é levado pelo sangue. A parácrina atua nas vizinhas, a autócrina retorna à própria célula e a justácrina requer contato. Receptores de superfície reconhecem muitos ligantes hidrofílicos. Hormônios esteroides podem atravessar a membrana e atuar por receptores intracelulares. cAMP, IP₃, DAG e Ca²⁺ são segundos mensageiros. Cascatas amplificam o sinal quando um componente ativo gera ou ativa várias moléculas a jusante."
+        },
+        {
+          "complemento": "IP₃ promove liberação de Ca²⁺ de estoques intracelulares. DAG pode ficar associado à membrana, onde participa da ativação de proteínas como PKC."
+        },
+        {
+          "complemento": "Na sinapse química, a despolarização abre canais de Ca²⁺ no terminal pré-sináptico. O aumento local do íon dispara a fusão de vesículas e a secreção de neurotransmissor."
+        },
+        {
+          "prova": "**Calcio** dispara a fusão na sinapse. cAMP, IP₃, DAG e Ca²⁺ são segundos **messaggeri**. No sistema de endomembranas, as vesículas que levam carga entre RE, Golgi, membrana e lisossomos são as **vescicole di trasporto** (resposta do 2º appello 2025)."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Sinal",
+              "Alcance ou exemplo"
+            ],
+            "linhas": [
+              [
+                "Endócrino",
+                "Via circulação"
+              ],
+              [
+                "Parácrino",
+                "Células próximas"
+              ],
+              [
+                "Autócrino",
+                "A própria célula emissora"
+              ],
+              [
+                "Justácrino",
+                "Contato com a célula vizinha"
+              ]
+            ]
+          }
+        },
+        {
+          "diagrama": "l-procarioti-virus-segnali-sinapse"
+        }
+      ]
+    },
+    {
+      "titulo": "Junções, matriz e revisão de organelas",
+      "titulo_it": "Giunzioni, matrice e ripasso degli organelli",
+      "blocos": [
+        {
+          "texto": "Junções comunicantes (*giunzioni comunicanti*) unem canais formados por conexinas e deixam passar íons e pequenos segundos mensageiros entre células adjacentes. Na matriz extracelular (*matrice extracellulare*), colágeno oferece resistência à tração, fibronectina liga integrinas à matriz e metaloproteases de matriz degradam componentes extracelulares."
+        },
+        {
+          "complemento": "Uma junção comunicante liga diretamente os citoplasmas. Uma célula pode receber íons da vizinha sem que o sinal precise atravessar o meio extracelular."
+        },
+        {
+          "complemento": "Na rota secretora, proteínas seguem do RE rugoso ao Golgi antes da secreção. Já o RE liso participa, entre outras funções, da síntese de lipídios. Uma rota diferente importa proteínas ao peroxissomo: PEX5 reconhece sinais PTS1."
+        },
+        {
+          "prova": "**Metalloproteasi** remodelam a matriz. Na revisão de organelas, **liscio** é “liso” e **PEX5** reconhece PTS1. Em enunciados, **vero/falso** significa “verdadeiro/falso”."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Transformação envolve DNA livre e transdução envolve fagos.",
+    "O envelope viral tem lipídios de membranas da hospedeira.",
+    "O Ca²⁺ liga despolarização à fusão de vesículas.",
+    "Junções comunicantes conduzem íons; as integrinas conectam célula e matriz."
+  ],
+  "vocabulario": [
+    [
+      "scissione binaria",
+      "fissão binária",
+      "Uma célula bacteriana origina duas células filhas."
+    ],
+    [
+      "trasferimento orizzontale",
+      "transferência horizontal",
+      "DNA passa fora da relação parental."
+    ],
+    [
+      "trasformazione",
+      "transformação",
+      "Aquisição de DNA livre por uma célula competente."
+    ],
+    [
+      "coniugazione",
+      "conjugação",
+      "Transferência que depende de contato entre parceiros."
+    ],
+    [
+      "trasduzione",
+      "transdução",
+      "Transferência mediada por bactérias e seus vírus, os fagos."
+    ],
+    [
+      "capside",
+      "capsídeo",
+      "Cobertura proteica associada ao genoma viral."
+    ],
+    [
+      "involucro lipidico",
+      "envelope lipídico",
+      "Bicamada que envolve certos vírus."
+    ],
+    [
+      "gemmazione",
+      "brotamento",
+      "A partícula adquire membrana durante sua saída."
+    ],
+    [
+      "segnalazione endocrina",
+      "sinalização endócrina",
+      "O sinal circula até o alvo."
+    ],
+    [
+      "segnalazione paracrina",
+      "sinalização parácrina",
+      "O sinal atua em células próximas."
+    ],
+    [
+      "segnalazione autocrina",
+      "sinalização autócrina",
+      "A própria célula emissora recebe o sinal."
+    ],
+    [
+      "secondo messaggero",
+      "segundo mensageiro",
+      "Transmite o sinal dentro da célula."
+    ],
+    [
+      "giunzione comunicante",
+      "junção comunicante",
+      "Canal que liga citoplasmas vizinhos."
+    ],
+    [
+      "fibronectina",
+      "fibronectina",
+      "Glicoproteína de matriz que se liga a integrinas."
+    ],
+    [
+      "metalloproteasi",
+      "metaloprotease",
+      "Protease dependente de metal, como as de matriz."
+    ],
+    [
+      "pilo",
+      "pilus"
+    ],
+    [
+      "batteriofago",
+      "bacteriófago"
+    ],
+    [
+      "competenza",
+      "competência"
+    ],
+    [
+      "profago",
+      "profago"
+    ],
+    [
+      "calcio",
+      "cálcio"
+    ],
+    [
+      "secrezione",
+      "secreção"
+    ],
+    [
+      "connessina",
+      "conexina"
+    ],
+    [
+      "matrice extracellulare",
+      "matriz extracelular"
+    ],
+    [
+      "collagene",
+      "colágeno"
+    ],
+    [
+      "reticolo endoplasmatico liscio",
+      "retículo endoplasmático liso"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-procarioti-virus-segnali-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual mecanismo envolve captação de DNA livre por uma bactéria?",
+      "q_it": "Quale meccanismo comporta la captazione di DNA libero da parte di un batterio?",
+      "nivel": "base",
+      "opts": [
+        "Transformação",
+        "Conjugação",
+        "Transdução especializada",
+        "Transdução generalizada",
+        "Fissão binária"
+      ],
+      "opts_it": [
+        "Trasformazione",
+        "Coniugazione",
+        "Trasduzione specializzata",
+        "Trasduzione generalizzata",
+        "Scissione binaria"
+      ],
+      "ex": "O mecanismo é transformação.",
+      "exp": [
+        "O DNA vem do ambiente, fora de uma partícula viral.",
+        "A célula deve ser competente.",
+        "O mecanismo é transformação."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual indício distingue transdução especializada da generalizada?",
+      "q_it": "Quale indizio distingue la trasduzione specializzata da quella generalizzata?",
+      "nivel": "prova",
+      "opts": [
+        "Os genes transferidos são vizinhos ao sítio de integração do profago",
+        "Genes dispersos podem ser empacotados ao acaso",
+        "DNA nu entra em célula competente",
+        "Dois parceiros se unem por contato direto",
+        "O DNA passa a células filhas na divisão"
+      ],
+      "opts_it": [
+        "I geni trasferiti sono vicini al sito d’integrazione del profago",
+        "Geni dispersi possono essere impacchettati a caso",
+        "DNA nudo entra in una cellula competente",
+        "Due partner si uniscono per contatto diretto",
+        "Il DNA passa alle cellule figlie con la divisione"
+      ],
+      "ex": "A proximidade ao sítio de integração é o indício.",
+      "exp": [
+        "A via especializada deriva de um profago integrado.",
+        "A saída imprecisa pode carregar DNA vizinho.",
+        "A proximidade ao sítio de integração é o indício."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Em qual processo o fator F participa mais diretamente?",
+      "q_it": "In quale processo interviene più direttamente il fattore F?",
+      "nivel": "prova",
+      "opts": [
+        "Conjugação",
+        "Fissão binária",
+        "Transformação",
+        "Transdução bacteriana",
+        "Tradução da Pol III"
+      ],
+      "opts_it": [
+        "Coniugazione",
+        "Scissione binaria",
+        "Trasformazione",
+        "Trasduzione batterica",
+        "Traduzione della Pol III"
+      ],
+      "ex": "O mecanismo é conjugação.",
+      "exp": [
+        "F é um plasmídeo conjugativo clássico.",
+        "Seus genes codificam componentes para estabelecer contato e transferir material.",
+        "O mecanismo é conjugação."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A aquisição de DNA livre do ambiente por bactéria competente chama-se ……",
+      "q_it": "L’acquisizione di DNA libero dall’ambiente da parte di un batterio competente prende il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "transformação"
+      ],
+      "acc_it": [
+        "trasformazione"
+      ],
+      "ex": "**trasformazione** (transformação). O processo é transformação.",
+      "exp": [
+        "O DNA fica disponível no meio.",
+        "A entrada depende da competência da célula.",
+        "O processo é transformação."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A transferência de DNA bacteriano mediada por fagos chama-se ……",
+      "q_it": "Il trasferimento di DNA batterico mediato da fagi prende il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "transdução",
+        "transducção"
+      ],
+      "acc_it": [
+        "trasduzione"
+      ],
+      "ex": "**trasduzione** (transdução). O mecanismo é transdução.",
+      "exp": [
+        "Uma partícula de fago é o veículo.",
+        "O DNA bacteriano é levado entre células.",
+        "O mecanismo é transdução."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-06",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A reprodução bacteriana típica por divisão ao meio é a fissão ……",
+      "q_it": "La riproduzione batterica tipica per divisione in due è la scissione ……",
+      "nivel": "base",
+      "acc": [
+        "binária"
+      ],
+      "acc_it": [
+        "binaria"
+      ],
+      "ex": "**binaria** (binária). É fissão binária.",
+      "exp": [
+        "O cromossomo é copiado dentro de uma célula.",
+        "Depois, a célula se divide em duas filhas.",
+        "É fissão binária."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Uma partícula adquire uma bicamada na saída da célula. De onde vêm os lipídios?",
+      "q_it": "Una particella acquisisce un doppio strato uscendo dalla cellula. Da dove provengono i lipidi?",
+      "nivel": "prova",
+      "opts": [
+        "De uma membrana da hospedeira",
+        "Do interior do capsídeo proteico",
+        "Da tradução direta do genoma",
+        "Da parede celular de peptidoglicano",
+        "Da matriz extracelular de colágeno"
+      ],
+      "opts_it": [
+        "Da una membrana dell’ospite",
+        "Dall’interno del capside proteico",
+        "Dalla traduzione diretta del genoma",
+        "Dalla parete di peptidoglicano",
+        "Dalla matrice extracellulare di collagene"
+      ],
+      "ex": "Os lipídios vêm de uma membrana hospedeira.",
+      "exp": [
+        "O genoma está protegido pelo capsídeo.",
+        "A bicamada se dobra em torno da partícula durante a saída.",
+        "Os lipídios vêm de uma membrana hospedeira."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Que tipo de intermediário é característico dos retrovírus?",
+      "q_it": "Quale tipo di intermedio è caratteristico dei retrovirus?",
+      "nivel": "base",
+      "opts": [
+        "DNA copiado a partir de RNA",
+        "RNA copiado a partir de proteína",
+        "Polipeptídeo copiado a partir de DNA diretamente",
+        "Polissacarídeo copiado a partir de RNA",
+        "tRNA fabricado a partir de lipídios"
+      ],
+      "opts_it": [
+        "DNA copiato a partire da RNA",
+        "RNA copiato a partire da proteina",
+        "Polipeptide copiato direttamente da DNA",
+        "Polisaccaride copiato a partire da RNA",
+        "tRNA prodotto a partire da lipidi"
+      ],
+      "ex": "O intermediário característico é DNA.",
+      "exp": [
+        "O genoma no vírion é RNA.",
+        "A transcrição reversa copia informação para DNA.",
+        "O intermediário característico é DNA."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-09",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual é a estrutura formada por proteínas que envolve o genoma viral?",
+      "q_it": "Quale struttura formata da proteine circonda il genoma virale?",
+      "nivel": "prova",
+      "opts": [
+        "Capsídeo",
+        "Envelope lipídico",
+        "Pilus",
+        "Ribossomo",
+        "Parede bacteriana"
+      ],
+      "opts_it": [
+        "Capside",
+        "Involucro lipidico",
+        "Pilo",
+        "Ribosoma",
+        "Parete batterica"
+      ],
+      "ex": "A cobertura proteica é o capsídeo.",
+      "exp": [
+        "A estrutura pedida é proteica.",
+        "O envelope, quando presente, é uma camada adicional.",
+        "A cobertura proteica é o capsídeo."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O processo pelo qual uma partícula em formação adquire membrana da hospedeira chama-se ……",
+      "q_it": "Il processo con cui una particella in formazione acquisisce membrana dell’ospite si chiama ……",
+      "nivel": "base",
+      "acc": [
+        "brotamento",
+        "gemação"
+      ],
+      "acc_it": [
+        "gemmazione"
+      ],
+      "ex": "**gemmazione** (brotamento). O processo é brotamento.",
+      "exp": [
+        "A membrana se curva ao redor da partícula.",
+        "Uma bicamada circunda a partícula que se desprende.",
+        "O processo é brotamento."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-11",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A cobertura proteica do genoma viral chama-se ……",
+      "q_it": "Il rivestimento proteico del genoma virale prende il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "capsídeo",
+        "capsídeos"
+      ],
+      "acc_it": [
+        "capside",
+        "capsidi"
+      ],
+      "ex": "**capside** (capsídeo). Trata-se do capsídeo.",
+      "exp": [
+        "A cobertura é feita de subunidades proteicas.",
+        "Ela protege e organiza o genoma.",
+        "Trata-se do capsídeo."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-12",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A camada lipídica externa de certos vírus recebe o nome de ……",
+      "q_it": "Lo strato lipidico esterno di alcuni virus prende il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "envelope",
+        "envoltório"
+      ],
+      "acc_it": [
+        "involucro",
+        "envelope"
+      ],
+      "ex": "**involucro** (envelope). É o envelope viral.",
+      "exp": [
+        "A camada adicional deriva de membrana celular.",
+        "Fica fora do capsídeo ou nucleocapsídeo.",
+        "É o envelope viral."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Uma célula responde a um ligante que ela própria secretou. Como classificar o circuito?",
+      "q_it": "Una cellula risponde a un ligando che essa stessa ha secreto. Come si classifica il circuito?",
+      "nivel": "prova",
+      "opts": [
+        "Autócrino",
+        "Parácrino",
+        "Endócrino",
+        "Justácrino",
+        "Conjugativo"
+      ],
+      "opts_it": [
+        "Autocrino",
+        "Paracrino",
+        "Endocrino",
+        "Iuxtacrino",
+        "Coniugativo"
+      ],
+      "ex": "O circuito é autócrino.",
+      "exp": [
+        "Identifique emissora e alvo.",
+        "Neste caso são a mesma célula.",
+        "O circuito é autócrino."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-14",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "O bloqueio dos canais de Ca²⁺ pré-sinápticos reduz qual evento mais diretamente?",
+      "q_it": "Il blocco dei canali del Ca²⁺ presinaptici riduce più direttamente quale evento?",
+      "nivel": "prova",
+      "opts": [
+        "Fusão de vesículas sinápticas",
+        "Reconhecimento nuclear de esteroides",
+        "Síntese de colágeno",
+        "Fosforilação do receptor nuclear por ligação de ligante",
+        "Montagem das conexinas"
+      ],
+      "opts_it": [
+        "Fusione delle vescicole sinaptiche",
+        "Riconoscimento nucleare degli steroidi",
+        "Sintesi del collagene",
+        "Fosforilazione del recettore nucleare al legame del ligando",
+        "Assemblaggio delle connessine"
+      ],
+      "ex": "Bloquear a entrada reduz a exocitose sináptica.",
+      "exp": [
+        "O potencial abre os canais no terminal.",
+        "O Ca²⁺ local estimula a maquinaria de fusão.",
+        "Bloquear a entrada reduz a exocitose sináptica."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-15",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual receptor é compatível com sinal clássico de um esteroide permeável à membrana?",
+      "q_it": "Quale recettore è compatibile con il segnale classico di uno steroide permeabile alla membrana?",
+      "nivel": "base",
+      "opts": [
+        "Receptor intracelular",
+        "Integrina da matriz",
+        "Conexina da junção",
+        "Canal pré-sináptico de Ca²⁺",
+        "Receptor luminal de Golgi"
+      ],
+      "opts_it": [
+        "Recettore intracellulare",
+        "Integrina della matrice",
+        "Connessina della giunzione",
+        "Canale presinaptico del Ca²⁺",
+        "Recettore luminale del Golgi"
+      ],
+      "ex": "O receptor clássico é intracelular.",
+      "exp": [
+        "O hormônio atravessa a bicamada.",
+        "Ele pode alcançar uma proteína receptora dentro da célula.",
+        "O receptor clássico é intracelular."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-16",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O íon cuja entrada no terminal pré-sináptico dispara a fusão é ……",
+      "q_it": "Lo ione il cui ingresso nel terminale presinaptico innesca la fusione è il ……",
+      "nivel": "base",
+      "acc": [
+        "cálcio",
+        "Ca2+",
+        "Ca²⁺"
+      ],
+      "acc_it": [
+        "calcio",
+        "Ca2+",
+        "Ca²⁺"
+      ],
+      "ex": "**calcio** (cálcio). O íon é cálcio.",
+      "exp": [
+        "O terminal abre canais dependentes de voltagem.",
+        "O aumento local do íon aproxima a etapa de fusão.",
+        "O íon é cálcio."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-17",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "Quando o sinal liberado atua na própria célula emissora, a sinalização é ……",
+      "q_it": "Quando il segnale rilasciato agisce sulla stessa cellula emittente, la segnalazione è ……",
+      "nivel": "base",
+      "acc": [
+        "autócrina",
+        "autócrino"
+      ],
+      "acc_it": [
+        "autocrina",
+        "autocrino"
+      ],
+      "ex": "**autocrina** (autócrina). A sinalização é autócrina.",
+      "exp": [
+        "O alvo expressa o receptor.",
+        "Quem recebe e quem secreta é a mesma célula.",
+        "A sinalização é autócrina."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-18",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O segundo mensageiro abreviado como AMP cíclico é ……",
+      "q_it": "Il secondo messaggero abbreviato come AMP ciclico è ……",
+      "nivel": "prova",
+      "acc": [
+        "cAMP",
+        "AMPc"
+      ],
+      "acc_it": [
+        "cAMP",
+        "AMPc"
+      ],
+      "ex": "**cAMP** (cAMP). A sigla é cAMP.",
+      "exp": [
+        "A molécula é um nucleotídeo com fosfato cíclico.",
+        "Funciona dentro da célula em resposta a estímulos.",
+        "A sigla é cAMP."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-25",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A liberação de neurotransmissor por fusão das vesículas sinápticas é um exemplo de ……",
+      "q_it": "Il rilascio del neurotrasmettitore per fusione delle vescicole sinaptiche è un esempio di ……",
+      "nivel": "base",
+      "acc": [
+        "secreção",
+        "exocitose"
+      ],
+      "acc_it": [
+        "secrezione",
+        "esocitosi"
+      ],
+      "ex": "**secrezione** (secreção). O fenômeno é secreção por exocitose.",
+      "exp": [
+        "As vesículas se fundem com a membrana pré-sináptica.",
+        "O conteúdo é lançado no meio extracelular.",
+        "O fenômeno é secreção por exocitose."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Que componente liga integrinas a outros elementos da matriz?",
+      "q_it": "Quale componente collega le integrine ad altri elementi della matrice?",
+      "nivel": "prova",
+      "opts": [
+        "Fibronectina",
+        "Conexina",
+        "Actina citosólica",
+        "PEX5",
+        "CDK4"
+      ],
+      "opts_it": [
+        "Fibronectina",
+        "Connessina",
+        "Actina citosolica",
+        "PEX5",
+        "CDK4"
+      ],
+      "ex": "Fibronectina faz essa ponte.",
+      "exp": [
+        "A conexão pedida fica no exterior da célula.",
+        "As integrinas se ligam a uma glicoproteína adesiva da matriz.",
+        "Fibronectina faz essa ponte."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-20",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual proteína constitui os canais das junções comunicantes em vertebrados?",
+      "q_it": "Quale proteina costituisce i canali delle giunzioni comunicanti nei vertebrati?",
+      "nivel": "base",
+      "opts": [
+        "Conexina",
+        "Integrina",
+        "Colágeno",
+        "Fibronectina",
+        "Metaloprotease de matriz"
+      ],
+      "opts_it": [
+        "Connessina",
+        "Integrina",
+        "Collagene",
+        "Fibronectina",
+        "Metalloproteasi della matrice"
+      ],
+      "ex": "Essas subunidades são conexinas.",
+      "exp": [
+        "As células alinham dois hemicanais.",
+        "Cada hemicanal é composto por subunidades proteicas.",
+        "Essas subunidades são conexinas."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-21",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "A passagem rápida de pequenos íons diretamente entre citoplasmas vizinhos indica qual estrutura?",
+      "q_it": "Il passaggio rapido di piccoli ioni direttamente fra citoplasmi adiacenti indica quale struttura?",
+      "nivel": "prova",
+      "opts": [
+        "Junção comunicante",
+        "Junção oclusiva",
+        "Desmossomo",
+        "Hemidesmossomo",
+        "Fibra de colágeno"
+      ],
+      "opts_it": [
+        "Giunzione comunicante",
+        "Giunzione occludente",
+        "Desmosoma",
+        "Emidesmosoma",
+        "Fibra di collagene"
+      ],
+      "ex": "O canal pertence à junção comunicante.",
+      "exp": [
+        "O fluxo conecta dois citoplasmas.",
+        "Uma junção de ancoragem prende células ou matriz, e uma oclusiva sela o espaço entre células.",
+        "O canal pertence à junção comunicante."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "As enzimas de matriz dependentes de metal que degradam componentes extracelulares são ……",
+      "q_it": "Gli enzimi della matrice dipendenti da metalli che degradano componenti extracellulari sono le ……",
+      "nivel": "base",
+      "acc": [
+        "metaloproteases",
+        "metaloprotease"
+      ],
+      "acc_it": [
+        "metalloproteasi"
+      ],
+      "ex": "**metalloproteasi** (metaloproteases). São metaloproteases.",
+      "exp": [
+        "A matriz pode ser remodelada por proteólise.",
+        "A classe pedida depende de um metal no sítio ativo.",
+        "São metaloproteases."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-23",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O retículo sem ribossomos aderidos, ligado à síntese de lipídios, é o retículo endoplasmático ……",
+      "q_it": "Il reticolo privo di ribosomi aderenti e coinvolto nella sintesi lipidica è il reticolo endoplasmatico ……",
+      "nivel": "prova",
+      "acc": [
+        "liso"
+      ],
+      "acc_it": [
+        "liscio"
+      ],
+      "ex": "**liscio** (liso). É o retículo liso.",
+      "exp": [
+        "A ausência de ribossomos produz aparência lisa em microscopia eletrônica.",
+        "Esse domínio inclui enzimas do metabolismo lipídico.",
+        "É o retículo liso."
+      ]
+    },
+    {
+      "id": "q-procarioti-virus-segnali-24",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O receptor peroxissômico de cargas com sinal PTS1 é ……",
+      "q_it": "Il recettore perossisomiale dei carichi con segnale PTS1 è ……",
+      "nivel": "base",
+      "acc": [
+        "PEX5",
+        "Pex5"
+      ],
+      "acc_it": [
+        "PEX5",
+        "Pex5"
+      ],
+      "ex": "**PEX5** (PEX5). O receptor é PEX5.",
+      "exp": [
+        "O sinal PTS1 costuma ficar na ponta C-terminal.",
+        "Uma peroxina citosólica reconhece a carga e a leva à membrana.",
+        "O receptor é PEX5."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Uma célula bacteriana origina duas células filhas.",
+      "verso": "Fissão binária",
+      "it": "scissione binaria"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? DNA passa fora da relação parental.",
+      "verso": "Transferência horizontal",
+      "it": "trasferimento orizzontale"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Aquisição de DNA livre por uma célula competente.",
+      "verso": "Transformação",
+      "it": "trasformazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Transferência que depende de contato entre parceiros.",
+      "verso": "Conjugação",
+      "it": "coniugazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Transferência mediada por bactérias e seus vírus, os fagos.",
+      "verso": "Transdução",
+      "it": "trasduzione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Cobertura proteica associada ao genoma viral.",
+      "verso": "Capsídeo",
+      "it": "capside"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Bicamada que envolve certos vírus.",
+      "verso": "Envelope lipídico",
+      "it": "involucro lipidico"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? A partícula adquire membrana durante sua saída.",
+      "verso": "Brotamento",
+      "it": "gemmazione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? O sinal circula até o alvo.",
+      "verso": "Sinalização endócrina",
+      "it": "segnalazione endocrina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? O sinal atua em células próximas.",
+      "verso": "Sinalização parácrina",
+      "it": "segnalazione paracrina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? A própria célula emissora recebe o sinal.",
+      "verso": "Sinalização autócrina",
+      "it": "segnalazione autocrina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Transmite o sinal dentro da célula.",
+      "verso": "Segundo mensageiro",
+      "it": "secondo messaggero"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Canal que liga citoplasmas vizinhos.",
+      "verso": "Junção comunicante",
+      "it": "giunzione comunicante"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Glicoproteína de matriz que se liga a integrinas.",
+      "verso": "Fibronectina",
+      "it": "fibronectina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Protease dependente de metal, como as de matriz.",
+      "verso": "Metaloprotease",
+      "it": "metalloproteasi"
+    }
+  ]
+}

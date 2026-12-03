@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 314" role="img" aria-label="Ativação de SREBP" focusable="false">
+  <title>Ativação de SREBP</title>
+  <desc>Com pouco colesterol, SCAP e SREBP seguem do retículo ao Golgi. S1P e S2P liberam a região N-terminal que entra no núcleo e regula genes.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif">
+    <g stroke="none"><text x="160" y="23" font-size="18" font-weight="650" text-anchor="middle" fill="currentColor">Ativação de SREBP</text></g>
+    <rect x="27" y="39" width="266" height="42" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="27" y="39" width="266" height="42" rx="8"/><text stroke="none" x="160.0" y="65.0" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">RE · queda de colesterol</text>
+    <path d="M160 82 L160 107 M164 100 L160 107 L156 100"/>
+    <rect x="27" y="108" width="266" height="45" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="27" y="108" width="266" height="45" rx="8"/><text stroke="none" x="160.0" y="135.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">SCAP + SREBP vão ao Golgi</text>
+    <path d="M160 154 L160 179 M164 172 L160 179 L156 172"/>
+    <rect x="27" y="180" width="266" height="45" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="27" y="180" width="266" height="45" rx="8"/><text stroke="none" x="160.0" y="207.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">S1P e S2P cortam SREBP</text>
+    <path d="M160 226 L160 251 M164 244 L160 251 L156 244"/>
+    <rect x="27" y="252" width="266" height="54" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="27" y="252" width="266" height="54" rx="8"/><text stroke="none" x="160.0" y="274.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Domínio N-terminal no núcleo</text><text stroke="none" x="160.0" y="293.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Regulação de genes</text>
+  </g>
+</svg>

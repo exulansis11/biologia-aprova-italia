@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 211" role="img" aria-label="Proteínas ribossômicas são produzidas no citosol e entram pelo poro. Associam-se ao RNA ribossômico no nucléolo. Partículas precursoras saem pelo poro para amadurecer no citosol.">
+  <title>Montagem e exportação de subunidades ribossômicas</title>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">
+    <text x="160" y="20" font-weight="600">Citosol</text>
+    <text x="79" y="46">Proteínas</text>
+    <text x="79" y="64">ribossômicas</text>
+    <text x="240" y="46">Partículas</text>
+    <text x="240" y="64">precursoras</text>
+    <text x="160" y="100">Poros</text>
+    <text x="160" y="145" font-weight="600">Núcleo</text>
+    <text x="160" y="178">Nucléolo</text>
+    <text x="160" y="197">Proteínas + RNA ribossômico</text>
+    <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 89h56q5 0 5 5t-5 5H8m86-10h33m-33 10h33m66-10h33m-33 10h33m30-10h56m-56 10h56m-218-10q-5 0-5 5t5 5m132-10q5 0 5 5t-5 5m30-10q-5 0-5 5t5 5"/>
+      <path d="M79 72v55l28 24m-6 0h6v-6m105 6 29-24V72m-4 4 4-4 4 4"/>
+      <rect x="36" y="158" width="248" height="47" rx="8"/>
+    </g>
+  </g>
+</svg>

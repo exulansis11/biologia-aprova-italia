@@ -1,0 +1,151 @@
+{
+  "id": "l-mitocondri-struttura",
+  "titulo": "Mitocôndria em corte e origem endossimbiótica",
+  "titulo_it": "Mitocondrio in sezione e origine endosimbiotica",
+  "secao": 3,
+  "percursos": {
+    "forma": {
+      "it": "Struttura e scala",
+      "pt": "Estrutura e escala",
+      "etapas": [
+        {
+          "id": "membranes",
+          "destaque": [
+            "outer",
+            "inter",
+            "inner",
+            "por"
+          ],
+          "it": "Le porine aprono un passaggio nella membrana esterna; quella interna forma le creste.",
+          "pt": "As porinas abrem passagens na membrana externa. A interna forma cristas."
+        },
+        {
+          "id": "matrix",
+          "destaque": [
+            "mat",
+            "dna",
+            "ribo"
+          ],
+          "it": "Nella matrice si distinguono gli anelli di DNA e i ribosomi di origine batterica.",
+          "pt": "Na matriz, aparecem anéis de DNA e ribossomos de origem bacteriana."
+        },
+        {
+          "id": "scale",
+          "destaque": [
+            "outer",
+            "chl"
+          ],
+          "it": "Confronto indicativo: circa 1 µm per il mitocondrio e 3–10 µm per il cloroplasto.",
+          "pt": "Comparação de referência: cerca de 1 µm para a mitocôndria e 3–10 µm para o cloroplasto."
+        }
+      ]
+    },
+    "origine": {
+      "it": "Endosimbiosi",
+      "pt": "Endossimbiose",
+      "etapas": [
+        {
+          "id": "capture",
+          "destaque": [
+            "host",
+            "bact"
+          ],
+          "it": "L’ospite ancestrale ingloba un batterio aerobio.",
+          "pt": "O hospedeiro ancestral engloba uma bactéria aeróbia."
+        },
+        {
+          "id": "integration",
+          "destaque": [
+            "outer",
+            "dna",
+            "ribo"
+          ],
+          "it": "Nell’ipotesi endosimbiotica il batterio integrato dà origine all’organello, che conserva componenti di origine batterica.",
+          "pt": "Na hipótese endossimbiótica, a bactéria integrada dá origem à organela, que conserva componentes de origem bacteriana."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "outer": {
+      "id": "outer",
+      "secao": 0,
+      "it": "La prima barriera contiene porine.",
+      "pt": "A primeira barreira contém porinas.",
+      "nome": "Membrana externa",
+      "nome_it": "Membrana esterna"
+    },
+    "por": {
+      "id": "por",
+      "secao": 0,
+      "it": "Il canale acquoso comunica con lo spazio intermembrana.",
+      "pt": "O canal aquoso se comunica com o espaço intermembranar.",
+      "nome": "Porinas",
+      "nome_it": "Porine"
+    },
+    "inner": {
+      "id": "inner",
+      "secao": 0,
+      "it": "La membrana selettiva forma pieghe rivolte verso il centro dell’organello.",
+      "pt": "A membrana seletiva forma dobras voltadas ao centro da organela.",
+      "nome": "Membrana interna e cristas",
+      "nome_it": "Membrana interna e creste"
+    },
+    "inter": {
+      "id": "inter",
+      "secao": 0,
+      "it": "Sottile regione delimitata dalle due membrane.",
+      "pt": "Região estreita delimitada pelas duas membranas.",
+      "nome": "Espaço intermembranar",
+      "nome_it": "Spazio intermembrana"
+    },
+    "mat": {
+      "id": "mat",
+      "secao": 1,
+      "it": "Compartimento racchiuso dalla membrana interna.",
+      "pt": "Compartimento delimitado pela membrana interna.",
+      "nome": "Matriz",
+      "nome_it": "Matrice"
+    },
+    "dna": {
+      "id": "dna",
+      "secao": 1,
+      "it": "La matrice ospita copie del DNA proprio del mitocondrio.",
+      "pt": "A matriz contém cópias do DNA da própria mitocôndria.",
+      "nome": "DNA circular",
+      "nome_it": "DNA circolare"
+    },
+    "ribo": {
+      "id": "ribo",
+      "secao": 3,
+      "it": "70S è il riferimento didattico dei lucidi; i mitoribosomi possono differire.",
+      "pt": "A maquinaria de tradução da matriz tem origem bacteriana. A sedimentação dos mitorribossomos varia.",
+      "nome": "Ribossomos mitocondriais",
+      "nome_it": "Ribosomi mitocondriali"
+    },
+    "host": {
+      "id": "host",
+      "secao": 3,
+      "it": "Nel modello l’ospite conserva il batterio incorporato.",
+      "pt": "No modelo, o hospedeiro retém a bactéria incorporada.",
+      "nome": "Hospedeiro ancestral",
+      "nome_it": "Ospite ancestrale"
+    },
+    "bact": {
+      "id": "bact",
+      "secao": 3,
+      "it": "Il batterio viene integrato fino a dare origine al mitocondrio.",
+      "pt": "A bactéria é integrada, dando origem à mitocôndria.",
+      "nome": "Bactéria englobada",
+      "nome_it": "Batterio inglobato"
+    },
+    "chl": {
+      "id": "chl",
+      "secao": 0,
+      "it": "Il cloroplasto è usato come riferimento di dimensione maggiore.",
+      "pt": "O cloroplasto serve de referência de tamanho maior.",
+      "nome": "Cloroplasto",
+      "nome_it": "Cloroplasto"
+    }
+  }
+}

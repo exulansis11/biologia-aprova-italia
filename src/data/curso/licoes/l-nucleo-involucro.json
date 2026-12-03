@@ -1,0 +1,997 @@
+{
+  "id": "l-nucleo-involucro",
+  "versao": 2,
+  "abertura": "Aprenda a identificar o interior do núcleo e a orientar um corte do envoltório nuclear. Use o poro, os ribossomos e a lâmina como referências para localizar cada lado.",
+  "secoes": [
+    {
+      "titulo": "O que se vê no interior do núcleo",
+      "titulo_it": "Strutture interne del nucleo",
+      "blocos": [
+        {
+          "texto": "O núcleo (*nucleo*) abriga a cromatina (*cromatina*), associação de DNA e proteínas. Em um esquema em corte, ela aparece como material filamentoso distribuído no nucleoplasma (*nucleoplasma*), o meio interno nuclear. O nucléolo (*nucleolo*) se destaca como uma região mais densa."
+        },
+        {
+          "texto": "A carioteca (*carioteca*), também chamada de envoltório nuclear (*involucro nucleare*), delimita o núcleo. Os cortes dos slides mostram a cromatina e o nucléolo no interior e o retículo associado à sua superfície externa."
+        },
+        {
+          "complemento": "O nucléolo reúne etapas da produção de RNA ribossômico e da montagem das subunidades dos ribossomos. Essa função ajuda a ligar a região densa do núcleo aos ribossomos que atuam no citosol."
+        },
+        {
+          "complemento": "A montagem de um ribossomo liga esta lição à de retículo e ribossomos. Muitas proteínas ribossômicas são produzidas por ribossomos livres no citosol, atravessam os poros e se associam ao RNA ribossômico no núcleo. As partículas precursoras das subunidades saem pelos poros para completar sua maturação e participar da tradução."
+        },
+        {
+          "figura": "l-nucleo-involucro-commons"
+        },
+        {
+          "diagrama": "l-nucleo-involucro-rota-subunidades"
+        }
+      ]
+    },
+    {
+      "titulo": "As duas membranas e a lâmina",
+      "titulo_it": "Membrane e lamina nucleare",
+      "blocos": [
+        {
+          "texto": "A membrana nuclear externa (*membrana nucleare esterna*) olha para o citosol e pode carregar ribossomos na superfície. O espaço perinuclear (*spazio perinucleare*) separa essa membrana da interna. Do lado nuclear, a membrana interna é vizinha à lâmina nuclear (*lamina nucleare*), uma rede de filamentos intermediários."
+        },
+        {
+          "texto": "A membrana externa é contínua com o retículo endoplasmático (*reticolo endoplasmatico*). Assim, o espaço perinuclear se comunica com o lúmen do RE. Em micrografias, os perfis paralelos da carioteca podem ser seguidos até as cisternas próximas."
+        },
+        {
+          "prova": "Para orientar o esquema, use **ribossomos na face citosólica da membrana externa** e **lâmina junto à face nuclear da membrana interna**. O espaço entre elas é perinuclear."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Característica",
+              "Membrana externa",
+              "Membrana interna"
+            ],
+            "linhas": [
+              [
+                "Face fora do espaço perinuclear",
+                "Voltada ao citosol",
+                "Voltada ao nucleoplasma"
+              ],
+              [
+                "Estrutura vizinha",
+                "Ribossomos podem aderir",
+                "Lâmina nuclear junto à face nucleoplasmática"
+              ],
+              [
+                "Continuidade",
+                "Prolonga-se na membrana do RE",
+                "Une-se à externa ao redor dos poros"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Imagine um marcador solúvel retido no lúmen do RE. Ele pode circular até o espaço perinuclear pela rota interna da rede. A passagem ao nucleoplasma exigiria cruzar outra barreira."
+        },
+        {
+          "complemento": "Na mitose aberta típica das células animais, a fosforilação das laminas ajuda a desmontar a lâmina nuclear. Com a reorganização do envoltório, os microtúbulos do fuso podem alcançar os cromossomos. Ao fim da divisão, a lâmina volta a se organizar em torno dos núcleos filhos."
+        },
+        {
+          "diagrama": "l-nucleo-involucro-envoltorio"
+        }
+      ]
+    },
+    {
+      "titulo": "Complexo do poro nuclear",
+      "titulo_it": "Complesso del poro nucleare",
+      "blocos": [
+        {
+          "texto": "Nos locais dos poros, as membranas interna e externa se unem ao redor de uma abertura. O complexo do poro nuclear (*complesso del poro nucleare*) ocupa a abertura e fornece uma passagem seletiva entre nucleoplasma e citosol."
+        },
+        {
+          "texto": "No desenho detalhado, subunidades em anel (*subunità ad anello*) circundam o canal. Fibrilas citosólicas (*fibrille citosoliche*) se projetam para fora do núcleo, enquanto a cesta nuclear (*cestello nucleare*) se estende para o nucleoplasma. Essa assimetria permite orientar o complexo em um corte."
+        },
+        {
+          "prova": "A **cesta nuclear** marca o lado do nucleoplasma. As **fibrilas citosólicas** marcam o lado do citosol."
+        },
+        {
+          "complemento": "A passagem pelo poro pode ser seletiva para proteínas grandes e complexos de RNA. Em uma importação regulada, sinais na carga são reconhecidos por transportadores. A lição de importação nuclear acompanha esse percurso com Ran."
+        },
+        {
+          "complemento": "O mesmo poro permite rotas nos dois sentidos. Uma proteína nuclear grande pode entrar ligada a uma importina, enquanto uma partícula ribossômica precursora pode sair associada a fatores de exportação. A lição sobre o ciclo de Ran mostra como certos receptores liberam a carga no lado certo."
+        },
+        {
+          "complemento": "Moléculas pequenas, como íons e muitos metabólitos, podem passar pelo poro por difusão. Para macromoléculas, compare uma proteína grande portadora de sinal de localização nuclear com outra de tamanho semelhante sem o sinal. A primeira pode se acumular no núcleo porque seu sinal permite o reconhecimento por um receptor de importação."
+        },
+        {
+          "diagrama": "l-nucleo-involucro-poro"
+        },
+        {
+          "modelo": "l-nucleo-involucro",
+          "etapa": 4
+        },
+        {
+          "figura": "l-nucleo-involucro-poro-dbcls"
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Cromatina e nucléolo aparecem no nucleoplasma, cada um com aspecto distinto.",
+    "O espaço perinuclear comunica-se com o lúmen do RE. A lâmina nuclear acompanha o lado interno da carioteca.",
+    "O complexo do poro cruza a carioteca. Fibrilas citosólicas e cesta nuclear revelam a orientação."
+  ],
+  "vocabulario": [
+    [
+      "nucleo",
+      "núcleo"
+    ],
+    [
+      "nucleoplasma",
+      "nucleoplasma"
+    ],
+    [
+      "nucleolo",
+      "nucléolo",
+      "Acento diferente de núcleo em português."
+    ],
+    [
+      "cromatina",
+      "cromatina"
+    ],
+    [
+      "involucro nucleare",
+      "envoltório nuclear",
+      "Também chamado de carioteca."
+    ],
+    [
+      "carioteca",
+      "carioteca"
+    ],
+    [
+      "membrana nucleare esterna",
+      "membrana nuclear externa"
+    ],
+    [
+      "membrana nucleare interna",
+      "membrana nuclear interna"
+    ],
+    [
+      "spazio perinucleare",
+      "espaço perinuclear"
+    ],
+    [
+      "lamina nucleare",
+      "lâmina nuclear"
+    ],
+    [
+      "reticolo endoplasmatico",
+      "retículo endoplasmático"
+    ],
+    [
+      "cisterna",
+      "cisterna"
+    ],
+    [
+      "ribosoma",
+      "ribossomo"
+    ],
+    [
+      "poro nucleare",
+      "poro nuclear"
+    ],
+    [
+      "complesso del poro nucleare",
+      "complexo do poro nuclear"
+    ],
+    [
+      "subunità ad anello",
+      "subunidade em anel"
+    ],
+    [
+      "fibrille citosoliche",
+      "fibrilas citosólicas"
+    ],
+    [
+      "cestello nucleare",
+      "cesta nuclear"
+    ],
+    [
+      "citosol",
+      "citosol"
+    ],
+    [
+      "lume",
+      "lúmen"
+    ],
+    [
+      "trasporto nucleare",
+      "transporte nuclear"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-nucleo-involucro-commons",
+      "titulo": "File:Diagram human cell nucleus no text.png",
+      "busca": "LadyofHats human cell nucleus no text Mariana Ruiz Villarreal cutaway",
+      "legenda": "Vista em corte do núcleo. Compare o nucléolo com a cromatina e acompanhe o retículo ligado ao envoltório.",
+      "alt": "Ilustração de núcleo com nucléolo arredondado, cromatina e retículo endoplasmático junto à superfície externa.",
+      "secao": 0
+    },
+    {
+      "id": "l-nucleo-involucro-poro-dbcls",
+      "titulo": "File:202012 Nuclear pore complex.svg",
+      "busca": "DBCLS 202012 nuclear pore complex envelope",
+      "legenda": "Complexo do poro visto de lado. Localize o canal no ponto em que as duas membranas se unem.",
+      "alt": "Ilustração do canal do poro nuclear atravessando a região de encontro das duas membranas do envoltório.",
+      "secao": 2
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-l-nucleo-involucro-nova-01",
+      "tipo": "mc",
+      "q": "Num corte do núcleo um corpo compacto se destaca do material filamentoso. Qual rótulo identifica o corpo compacto?",
+      "q_it": "In una sezione del nucleo un corpo compatto si distingue dal materiale a filamenti. Quale etichetta va sul corpo compatto?",
+      "opts": [
+        "nucléolo",
+        "cromatina",
+        "nucleoplasma",
+        "lâmina nuclear",
+        "envoltório nuclear"
+      ],
+      "opts_it": [
+        "nucleolo",
+        "cromatina",
+        "nucleoplasma",
+        "lamina nucleare",
+        "involucro nucleare"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "No esquema, o nucléolo é o corpo denso distinto da cromatina.",
+      "exp": [
+        "No esquema, o nucléolo é o corpo denso distinto da cromatina.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Nucleoplasma: Meio interno do núcleo, junto ao lado nuclear do envoltório.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Envoltório nuclear: Limite do núcleo com membrana interna, membrana externa e complexos de poro."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-02",
+      "tipo": "mc",
+      "q": "No esquema, uma rede irregular circunda o nucléolo e não está restrita ao perímetro. Qual estrutura o traçado identifica?",
+      "q_it": "Nel disegno una trama irregolare circonda il nucleolo senza aderire esclusivamente al perimetro. Quale struttura identifica il tracciato?",
+      "opts": [
+        "cromatina",
+        "lâmina nuclear",
+        "cesta nuclear",
+        "fibrilas citosólicas",
+        "componentes em anel"
+      ],
+      "opts_it": [
+        "cromatina",
+        "lamina nucleare",
+        "cesto nucleare",
+        "fibrille citosoliche",
+        "componenti ad anello"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A cromatina aparece como material filamentoso no interior do núcleo.",
+      "exp": [
+        "A cromatina aparece como material filamentoso no interior do núcleo.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma.",
+        "Fibrilas citosólicas: Extensões do poro voltadas para o citosol.",
+        "Componentes em anel: Partes circulares do complexo dispostas ao redor da abertura."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-03",
+      "tipo": "mc",
+      "q": "Qual compartimento abriga tanto o nucléolo quanto a cromatina?",
+      "q_it": "Quale compartimento ospita sia il nucleolo sia la cromatina?",
+      "opts": [
+        "nucleoplasma",
+        "espaço perinuclear",
+        "envoltório nuclear",
+        "retículo endoplasmático",
+        "complexo do poro"
+      ],
+      "opts_it": [
+        "nucleoplasma",
+        "spazio perinucleare",
+        "involucro nucleare",
+        "reticolo endoplasmatico",
+        "complesso del poro"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O nucleoplasma é o meio interno em que aparecem ambas as estruturas.",
+      "exp": [
+        "O nucleoplasma é o meio interno em que aparecem ambas as estruturas.",
+        "Espaço perinuclear: Espaço entre as membranas do envoltório.",
+        "Envoltório nuclear: Limite do núcleo com membrana interna, membrana externa e complexos de poro.",
+        "Retículo endoplasmático: Sistema membranoso contínuo com a membrana nuclear externa.",
+        "Complexo do poro: Estrutura que atravessa o envoltório onde há uma abertura."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-04",
+      "tipo": "mc",
+      "q": "Qual termo é sinônimo de carioteca no contexto da figura?",
+      "q_it": "Quale termine è sinonimo di carioteca nel contesto della figura?",
+      "opts": [
+        "envoltório nuclear",
+        "lâmina nuclear",
+        "nucléolo",
+        "nucleoplasma",
+        "cromatina"
+      ],
+      "opts_it": [
+        "involucro nucleare",
+        "lamina nucleare",
+        "nucleolo",
+        "nucleoplasma",
+        "cromatina"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Carioteca e envoltório nuclear designam o limite membranoso do núcleo.",
+      "exp": [
+        "Carioteca e envoltório nuclear designam o limite membranoso do núcleo.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Nucléolo: Corpo denso que se distingue nas imagens do nucleoplasma.",
+        "Nucleoplasma: Meio interno do núcleo, junto ao lado nuclear do envoltório.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-05",
+      "tipo": "cp",
+      "q": "Como se chama o material filamentoso distribuído no nucleoplasma?",
+      "q_it": "Come si chiama il materiale filamentoso distribuito nel nucleoplasma?",
+      "acc": [
+        "cromatina"
+      ],
+      "acc_it": [
+        "cromatina"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Material filamentoso visível no compartimento nuclear.",
+      "exp": [
+        "Trata-se do componente com aspecto filamentoso.",
+        "Ele aparece no interior, e não apenas junto à membrana.",
+        "O nucléolo é o corpo denso distinto desse material."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-06",
+      "tipo": "mc",
+      "q": "Um marcador fica confinado no estreito espaço entre os dois perfis de membrana da carioteca. Qual região está marcada?",
+      "q_it": "Un marcatore resta confinato nel sottile spazio tra i due profili membranosi della carioteca. Quale regione è marcata?",
+      "opts": [
+        "espaço perinuclear",
+        "nucleoplasma",
+        "lâmina nuclear",
+        "membrana nuclear interna",
+        "membrana nuclear externa"
+      ],
+      "opts_it": [
+        "spazio perinucleare",
+        "nucleoplasma",
+        "lamina nucleare",
+        "membrana nucleare interna",
+        "membrana nucleare esterna"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O espaço entre as duas membranas é o espaço perinuclear.",
+      "exp": [
+        "O espaço entre as duas membranas é o espaço perinuclear.",
+        "Nucleoplasma: Meio interno do núcleo, junto ao lado nuclear do envoltório.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Membrana nuclear interna: Membrana do envoltório voltada para o nucleoplasma e junto à lâmina.",
+        "Membrana nuclear externa: Membrana do envoltório contínua com o RE, com ribossomos na face citosólica."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-07",
+      "tipo": "mc",
+      "q": "Numa figura falta o rótulo da rede imediatamente junto à membrana interna, do lado nuclear. Qual rótulo você acrescenta?",
+      "q_it": "In una figura manca l’etichetta sulla rete subito adiacente alla membrana interna, dal lato nucleare. Quale etichetta aggiungi?",
+      "opts": [
+        "lâmina nuclear",
+        "cromatina",
+        "componentes em anel",
+        "fibrilas citosólicas",
+        "cesta nuclear"
+      ],
+      "opts_it": [
+        "lamina nucleare",
+        "cromatina",
+        "componenti ad anello",
+        "fibrille citosoliche",
+        "cesto nucleare"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A lâmina nuclear é a rede na face interna do envoltório.",
+      "exp": [
+        "A lâmina nuclear é a rede na face interna do envoltório.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Componentes em anel: Partes circulares do complexo dispostas ao redor da abertura.",
+        "Fibrilas citosólicas: Extensões do poro voltadas para o citosol.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-08",
+      "tipo": "mc",
+      "q": "Qual membrana do envoltório está em contato com o lado nuclear, junto à lâmina?",
+      "q_it": "Quale lamella dell’involucro è a contatto con il lato nucleare, presso la lamina?",
+      "opts": [
+        "membrana nuclear interna",
+        "membrana nuclear externa",
+        "envoltório nuclear",
+        "componentes em anel",
+        "retículo endoplasmático"
+      ],
+      "opts_it": [
+        "membrana nucleare interna",
+        "membrana nucleare esterna",
+        "involucro nucleare",
+        "componenti ad anello",
+        "reticolo endoplasmatico"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A lâmina fica junto ao lado nucleoplasmático da membrana interna.",
+      "exp": [
+        "A lâmina fica junto ao lado nucleoplasmático da membrana interna.",
+        "Membrana nuclear externa: Membrana do envoltório contínua com o RE, com ribossomos na face citosólica.",
+        "Envoltório nuclear: Limite do núcleo com membrana interna, membrana externa e complexos de poro.",
+        "Componentes em anel: Partes circulares do complexo dispostas ao redor da abertura.",
+        "Retículo endoplasmático: Sistema membranoso contínuo com a membrana nuclear externa."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-09",
+      "tipo": "mc",
+      "q": "Algumas partículas pontilham a face citosólica do envoltório sem atravessar as duas membranas. O que elas indicam no esquema?",
+      "q_it": "Alcune particelle punteggiano il versante citosolico dell’involucro senza attraversarne entrambe le membrane. Che cosa indicano nello schema?",
+      "opts": [
+        "ribossomos",
+        "complexo do poro",
+        "cromatina",
+        "lâmina nuclear",
+        "componentes em anel"
+      ],
+      "opts_it": [
+        "ribosomi",
+        "complesso del poro",
+        "cromatina",
+        "lamina nucleare",
+        "componenti ad anello"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "O pontilhado na face externa representa ribossomos.",
+      "exp": [
+        "O pontilhado na face externa representa ribossomos.",
+        "Complexo do poro: Estrutura que atravessa o envoltório onde há uma abertura.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Componentes em anel: Partes circulares do complexo dispostas ao redor da abertura."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-10",
+      "tipo": "cp",
+      "q": "Como se chama o intervalo entre as membranas da carioteca?",
+      "q_it": "Come si chiama l’intervallo compreso fra le membrane della carioteca?",
+      "acc": [
+        "espaço perinuclear"
+      ],
+      "acc_it": [
+        "spazio perinucleare",
+        "spazio perinucleare"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Espaço entre as membranas do envoltório.",
+      "exp": [
+        "Duas membranas delimitam a região.",
+        "O espaço fica fora do nucleoplasma.",
+        "Seu nome é espaço perinuclear."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-11",
+      "tipo": "mc",
+      "q": "Uma marcação contínua segue a membrana nuclear externa e prossegue em cisternas com ribossomos. A qual sistema ela chegou?",
+      "q_it": "Una marcatura continua segue la membrana nucleare esterna e prosegue in cisterne con ribosomi. In quale sistema è arrivata?",
+      "opts": [
+        "retículo endoplasmático",
+        "cromatina",
+        "membrana nuclear interna",
+        "cesta nuclear",
+        "complexo do poro"
+      ],
+      "opts_it": [
+        "reticolo endoplasmatico",
+        "cromatina",
+        "membrana nucleare interna",
+        "cesto nucleare",
+        "complesso del poro"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "As cisternas membranosas contínuas com o envoltório externo são do retículo.",
+      "exp": [
+        "As cisternas membranosas contínuas com o envoltório externo são do retículo.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Membrana nuclear interna: Membrana do envoltório voltada para o nucleoplasma e junto à lâmina.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma.",
+        "Complexo do poro: Estrutura que atravessa o envoltório onde há uma abertura."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-12",
+      "tipo": "mc",
+      "q": "Qual elemento se localiza numa abertura que atravessa toda a espessura do envoltório?",
+      "q_it": "Quale elemento si trova precisamente in un’apertura che attraversa l’intero spessore dell’involucro?",
+      "opts": [
+        "complexo do poro",
+        "ribossomos",
+        "lâmina nuclear",
+        "cromatina",
+        "nucléolo"
+      ],
+      "opts_it": [
+        "complesso del poro",
+        "ribosomi",
+        "lamina nucleare",
+        "cromatina",
+        "nucleolo"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O poro nuclear atravessa o envoltório. Os ribossomos vistos perto dele aderem à superfície citosólica.",
+      "exp": [
+        "O poro nuclear atravessa o envoltório. Os ribossomos vistos perto dele aderem à superfície citosólica.",
+        "Ribossomos: Partículas visíveis na face citosólica do envoltório externo.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Nucléolo: Corpo denso que se distingue nas imagens do nucleoplasma."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-13",
+      "tipo": "mc",
+      "q": "Na vista do complexo, qual rótulo identifica as extensões voltadas para o citosol?",
+      "q_it": "Nella vista del complesso, quale etichetta identifica le estensioni dirette verso il citosol?",
+      "opts": [
+        "fibrilas citosólicas",
+        "cesta nuclear",
+        "componentes em anel",
+        "lâmina nuclear",
+        "nucleoplasma"
+      ],
+      "opts_it": [
+        "fibrille citosoliche",
+        "cesto nucleare",
+        "componenti ad anello",
+        "lamina nucleare",
+        "nucleoplasma"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "As fibrilas citosólicas se projetam no lado externo do complexo.",
+      "exp": [
+        "As fibrilas citosólicas se projetam no lado externo do complexo.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma.",
+        "Componentes em anel: Partes circulares do complexo dispostas ao redor da abertura.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Nucleoplasma: Meio interno do núcleo, junto ao lado nuclear do envoltório."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-14",
+      "tipo": "mc",
+      "q": "Quais componentes circundam a abertura do poro no desenho detalhado?",
+      "q_it": "Quali componenti circondano l’apertura del poro nel disegno dettagliato?",
+      "opts": [
+        "componentes em anel",
+        "cesta nuclear",
+        "cromatina",
+        "fibrilas citosólicas",
+        "lâmina nuclear"
+      ],
+      "opts_it": [
+        "componenti ad anello",
+        "cesto nucleare",
+        "cromatina",
+        "fibrille citosoliche",
+        "lamina nucleare"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Os componentes em anel ficam concentrados ao redor da abertura.",
+      "exp": [
+        "Os componentes em anel ficam concentrados ao redor da abertura.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Fibrilas citosólicas: Extensões do poro voltadas para o citosol.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-15",
+      "tipo": "mc",
+      "q": "Um complexo tem uma cesta voltada para uma região sem rótulo. Qual lado está indicado?",
+      "q_it": "Un complesso è orientato con un cesto verso una regione non etichettata. Quale lato è indicato?",
+      "opts": [
+        "nucleoplasma",
+        "espaço perinuclear",
+        "membrana nuclear externa",
+        "retículo endoplasmático",
+        "fibrilas citosólicas"
+      ],
+      "opts_it": [
+        "nucleoplasma",
+        "spazio perinucleare",
+        "membrana nucleare esterna",
+        "reticolo endoplasmatico",
+        "fibrille citosoliche"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "A cesta aponta para o nucleoplasma e permite identificar o lado nuclear.",
+      "exp": [
+        "A cesta aponta para o nucleoplasma e permite identificar o lado nuclear.",
+        "Espaço perinuclear: Espaço entre as membranas do envoltório.",
+        "Membrana nuclear externa: Membrana do envoltório contínua com o RE, com ribossomos na face citosólica.",
+        "Retículo endoplasmático: Sistema membranoso contínuo com a membrana nuclear externa.",
+        "Fibrilas citosólicas: Extensões do poro voltadas para o citosol."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-16",
+      "tipo": "mc",
+      "q": "Um observador segue o retículo até a membrana contínua com ele. Qual parte do núcleo encontra primeiro?",
+      "q_it": "Un osservatore segue il reticolo fino alla membrana continua con esso. Quale parte del nucleo incontra per prima?",
+      "opts": [
+        "membrana nuclear externa",
+        "membrana nuclear interna",
+        "lâmina nuclear",
+        "cromatina",
+        "cesta nuclear"
+      ],
+      "opts_it": [
+        "membrana nucleare esterna",
+        "membrana nucleare interna",
+        "lamina nucleare",
+        "cromatina",
+        "cesto nucleare"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "A membrana nuclear externa é contínua com o retículo endoplasmático.",
+      "exp": [
+        "A membrana nuclear externa é contínua com o retículo endoplasmático.",
+        "Membrana nuclear interna: Membrana do envoltório voltada para o nucleoplasma e junto à lâmina.",
+        "Lâmina nuclear: Rede adjacente ao lado nuclear da membrana interna.",
+        "Cromatina: Material filamentoso visível no compartimento nuclear.",
+        "Cesta nuclear: Porção do complexo do poro voltada ao nucleoplasma."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-17",
+      "tipo": "cp",
+      "q": "Complete com o nome da estrutura em forma de cesta voltada ao nucleoplasma.",
+      "q_it": "Completa con il nome della struttura del poro rivolta verso il nucleoplasma che ha forma di cesto.",
+      "acc": [
+        "cesta nuclear"
+      ],
+      "acc_it": [
+        "cesto nucleare",
+        "cesto"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Porção do complexo do poro voltada ao nucleoplasma.",
+      "exp": [
+        "Localize as fibrilas no lado citosólico.",
+        "Atravesse o nível do envoltório.",
+        "Do lado nuclear, a estrutura forma a cesta."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-18",
+      "tipo": "cp",
+      "q": "Um marcador é colocado no lúmen do RE. Em qual região do envoltório ele pode chegar sem atravessar uma membrana?",
+      "q_it": "Un tracciante viene inserito nel lume del reticolo. In quale regione dell’involucro può arrivare senza attraversare una membrana?",
+      "acc": [
+        "retículo endoplasmático"
+      ],
+      "acc_it": [
+        "reticolo endoplasmatico",
+        "RE",
+        "reticolo"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O lúmen do RE e o espaço entre as membranas nucleares se comunicam.",
+      "exp": [
+        "A membrana nuclear externa prolonga-se no retículo.",
+        "O marcador solúvel segue pelo interior, sem sair para a face citosólica.",
+        "A membrana nuclear interna o separa do nucleoplasma, onde ficam a lâmina e a cesta."
+      ],
+      "opts": [
+        "Espaço perinuclear",
+        "Nucleoplasma",
+        "Lâmina nuclear",
+        "Face citosólica da carioteca",
+        "Cesta nuclear"
+      ],
+      "opts_it": [
+        "Spazio perinucleare",
+        "Nucleoplasma",
+        "Lamina nucleare",
+        "Faccia citosolica dell’involucro",
+        "Cestello nucleare"
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-19",
+      "tipo": "mc",
+      "q": "Qual par atribui cada estrutura ao lado correto do envoltório?",
+      "q_it": "Quale coppia assegna ogni struttura al versante giusto dell’involucro?",
+      "opts": [
+        "Lâmina no lado nuclear e ribossomos na face citosólica da membrana externa",
+        "Lâmina no lado citosólico e ribossomos entre as duas membranas",
+        "Ribossomos no nucleoplasma e lâmina no espaço perinuclear",
+        "Ribossomos na membrana interna e lâmina na face externa",
+        "Lâmina e ribossomos somente no espaço perinuclear"
+      ],
+      "opts_it": [
+        "Lamina sul versante nucleare e ribosomi sul lato citosolico della membrana esterna",
+        "Lamina sul lato citosolico e ribosomi tra le due membrane",
+        "Ribosomi nel nucleoplasma e lamina nello spazio perinucleare",
+        "Ribosomi sulla membrana interna e lamina sulla faccia esterna",
+        "Lamina e ribosomi soltanto nello spazio perinucleare"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A lâmina aparece voltada ao núcleo, enquanto os ribossomos do envoltório ficam expostos ao citosol.",
+      "exp": [
+        "As combinações que põem a lâmina no lado citosólico ou externo invertem sua posição.",
+        "O espaço perinuclear separa as membranas e não abriga nenhuma das duas estruturas na figura.",
+        "As opções que situam esses ribossomos no nucleoplasma ou na membrana interna trocam o lado correto."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-nova-20",
+      "tipo": "mc",
+      "q": "Qual par de indícios permite orientar um corte do poro mesmo sem rótulos nas membranas?",
+      "q_it": "Da quale coppia di indizi puoi orientare una sezione del poro anche senza etichette sulle membrane?",
+      "opts": [
+        "Fibrilas voltadas ao citosol e cesta ao nucleoplasma",
+        "Cesta voltada ao citosol e fibrilas ao nucleoplasma",
+        "Cesta no espaço perinuclear e fibrilas dos dois lados",
+        "Fibrilas entre as membranas e cesta no retículo",
+        "Ribossomos e lâmina voltados ao citosol"
+      ],
+      "opts_it": [
+        "Fibrille verso il citosol e cesto verso il nucleoplasma",
+        "Cesto verso il citosol e fibrille verso il nucleoplasma",
+        "Cesto nello spazio perinucleare e fibrille su entrambi i lati",
+        "Fibrille confinate tra le membrane e cesto nel reticolo",
+        "Ribosomi e lamina entrambi verso il citosol"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O cesto e as fibrilas identificam os lados opostos do poro.",
+      "exp": [
+        "Trocar fibrilas e cesta inverte a orientação do complexo.",
+        "O espaço perinuclear e o retículo não abrigam as extremidades representadas do poro.",
+        "A lâmina aponta para o nucleoplasma, não para o citosol."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Uma proteína ribossômica produzida no citosol perde o sinal necessário à importação nuclear e deixa de se acumular no nucléolo. Que etapa será afetada mais diretamente?",
+      "q_it": "Una proteina ribosomiale prodotta nel citosol perde il segnale necessario all’importazione nucleare e smette di accumularsi nel nucleolo. Quale fase sarà più direttamente compromessa?",
+      "opts": [
+        "Associação dessa proteína ao RNA ribossômico na montagem de subunidades",
+        "Entrada dessa proteína no lúmen do retículo para secreção",
+        "Reconhecimento de manose-6-fosfato pelo Golgi",
+        "Carregamento de aminoácidos nos RNAs transportadores citosólicos",
+        "Degradação de RNA por hidrolases lisossômicas"
+      ],
+      "opts_it": [
+        "Associazione di questa proteina all’RNA ribosomiale durante l’assemblaggio delle subunità",
+        "Ingresso di questa proteina nel lume del reticolo per la secrezione",
+        "Riconoscimento del mannosio-6-fosfato nel Golgi",
+        "Legame degli amminoacidi agli RNA di trasporto citosolici",
+        "Degradazione dell’RNA da parte delle idrolasi lisosomiali"
+      ],
+      "nivel": "prova",
+      "ex": "A montagem fica prejudicada se a proteína ribossômica não alcança o local onde se associa ao RNA ribossômico.",
+      "exp": [
+        "A proteína foi produzida, mas perdeu o sinal necessário para a entrada no núcleo.",
+        "Retículo, Golgi e lisossomo executam processos de outras rotas.",
+        "O carregamento de aminoácidos em RNAs transportadores ocorre no citosol e não depende da chegada dessa proteína ao nucléolo."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-complemento-02",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Em uma célula animal no início da mitose aberta, uma alteração dificulta a fosforilação das laminas. Qual evento pode ficar prejudicado por essa alteração?",
+      "q_it": "In una cellula animale all’inizio della mitosi aperta, un’alterazione ostacola la fosforilazione delle lamine. Quale evento può risultare compromesso?",
+      "opts": [
+        "Desmontagem da rede junto à membrana nuclear interna",
+        "Tradução por ribossomos na face externa da carioteca",
+        "Acidificação do lúmen dos lisossomos",
+        "Montagem de actina em microvilos",
+        "Glicosilação inicial de proteínas no retículo"
+      ],
+      "opts_it": [
+        "Smontaggio della rete adiacente alla membrana nucleare interna",
+        "Traduzione da parte dei ribosomi sulla faccia esterna dell’involucro",
+        "Acidificazione del lume dei lisosomi",
+        "Assemblaggio dell’actina nei microvilli",
+        "Glicosilazione iniziale delle proteine nel reticolo"
+      ],
+      "nivel": "prova",
+      "ex": "A fosforilação ajuda a desmontar a lâmina nuclear no início da mitose.",
+      "exp": [
+        "As laminas são os componentes da rede na face nucleoplasmática da membrana interna.",
+        "Os ribossomos da face externa e a glicosilação no retículo pertencem à via de síntese de proteínas.",
+        "Acidificação lisossômica e feixes de actina dos microvilos dependem de outras estruturas."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-complemento-03",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Duas proteínas grandes têm tamanho e forma semelhantes, mas apenas uma tem sinal de localização nuclear funcional. Em uma célula em intérfase com poros e receptores funcionais, qual observação indica importação seletiva?",
+      "q_it": "Due proteine grandi hanno dimensioni e forma simili, ma solo una possiede un segnale di localizzazione nucleare funzionale. In una cellula in interfase con pori e recettori funzionanti, quale osservazione indica importazione selettiva?",
+      "opts": [
+        "A proteína com o sinal se acumula no nucleoplasma",
+        "Ambas se acumulam no espaço perinuclear",
+        "A proteína sem sinal se acumula mais no nucleoplasma",
+        "A proteína com sinal sai em vesículas do RE",
+        "Ambas precisam de manose-6-fosfato para atravessar o poro"
+      ],
+      "opts_it": [
+        "La proteina con il segnale si accumula nel nucleoplasma",
+        "Entrambe si accumulano nello spazio perinucleare",
+        "La proteina senza segnale si accumula maggiormente nel nucleoplasma",
+        "La proteina con il segnale esce dal RE in vescicole",
+        "Entrambe richiedono mannosio-6-fosfato per attraversare il poro"
+      ],
+      "nivel": "prova",
+      "ex": "O sinal é reconhecido por um receptor de importação e favorece o acúmulo nuclear da proteína.",
+      "exp": [
+        "Com tamanho e forma semelhantes, o sinal explica o reconhecimento diferencial.",
+        "O poro leva ao nucleoplasma, separado do espaço perinuclear.",
+        "Vesículas do RE e marcas para a via lisossômica não participam dessa importação."
+      ]
+    },
+    {
+      "id": "q-l-nucleo-involucro-complemento-04",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "O transporte mediado por receptores foi bloqueado, mantendo a difusão de moléculas pequenas pelos poros. Qual observação é mais compatível com esse bloqueio?",
+      "q_it": "Il trasporto mediato da recettori è stato bloccato, mentre la diffusione di piccole molecole attraverso i pori è conservata. Quale osservazione è più compatibile con questo blocco?",
+      "opts": [
+        "Um traçador pequeno ainda atravessa o poro, mas a exportação de partículas ribossômicas diminui",
+        "O traçador pequeno para de atravessar, mas a exportação de partículas ribossômicas aumenta",
+        "Os poros passam a levar partículas ao espaço perinuclear",
+        "As partículas saem do núcleo pela membrana interna por difusão simples",
+        "A entrada de proteínas grandes continua porque seus sinais substituem os receptores"
+      ],
+      "opts_it": [
+        "Un piccolo tracciante attraversa ancora il poro, ma l’esportazione delle particelle ribosomiali diminuisce",
+        "Il piccolo tracciante smette di passare, ma l’esportazione delle particelle ribosomiali aumenta",
+        "I pori iniziano a trasferire le particelle nello spazio perinucleare",
+        "Le particelle escono dal nucleo per diffusione semplice attraverso la membrana interna",
+        "L’ingresso delle proteine grandi continua perché i loro segnali sostituiscono i recettori"
+      ],
+      "nivel": "prova",
+      "ex": "A difusão de solutos pequenos e a exportação regulada de partículas grandes respondem de modo diferente ao bloqueio.",
+      "exp": [
+        "O traçador pequeno pode difundir sem receptor.",
+        "Partículas ribossômicas precursoras usam fatores de exportação pelo poro até o citosol.",
+        "O espaço perinuclear não é o destino da exportação. Sinais precisam ser reconhecidos por receptores para mediar o transporte."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Envoltório nuclear",
+      "verso": "Limite do núcleo com membrana interna, membrana externa e complexos de poro.",
+      "it": "involucro nucleare"
+    },
+    {
+      "frente": "Membrana nuclear interna",
+      "verso": "Membrana do envoltório voltada para o nucleoplasma e junto à lâmina.",
+      "it": "membrana nucleare interna"
+    },
+    {
+      "frente": "Membrana nuclear externa",
+      "verso": "Membrana do envoltório contínua com o RE, com ribossomos na face citosólica.",
+      "it": "membrana nucleare esterna"
+    },
+    {
+      "frente": "Espaço perinuclear",
+      "verso": "Espaço entre as membranas do envoltório.",
+      "it": "spazio perinucleare"
+    },
+    {
+      "frente": "Lâmina nuclear",
+      "verso": "Rede adjacente ao lado nuclear da membrana interna.",
+      "it": "lamina nucleare"
+    },
+    {
+      "frente": "Nucléolo",
+      "verso": "Corpo denso que se distingue nas imagens do nucleoplasma.",
+      "it": "nucleolo"
+    },
+    {
+      "frente": "Cromatina",
+      "verso": "Material filamentoso visível no compartimento nuclear.",
+      "it": "cromatina"
+    },
+    {
+      "frente": "Nucleoplasma",
+      "verso": "Meio interno do núcleo, junto ao lado nuclear do envoltório.",
+      "it": "nucleoplasma"
+    },
+    {
+      "frente": "Ribossomos",
+      "verso": "Partículas visíveis na face citosólica do envoltório externo.",
+      "it": "ribosomi"
+    },
+    {
+      "frente": "Retículo endoplasmático",
+      "verso": "Sistema membranoso contínuo com a membrana nuclear externa.",
+      "it": "reticolo endoplasmatico"
+    },
+    {
+      "frente": "Complexo do poro",
+      "verso": "Estrutura que atravessa o envoltório onde há uma abertura.",
+      "it": "complesso del poro"
+    },
+    {
+      "frente": "Fibrilas citosólicas",
+      "verso": "Extensões do poro voltadas para o citosol.",
+      "it": "fibrille citosoliche"
+    },
+    {
+      "frente": "Para onde se projeta a cesta nuclear?",
+      "verso": "Para o nucleoplasma. As fibrilas citosólicas apontam para fora do núcleo.",
+      "it": "cestello nucleare"
+    },
+    {
+      "frente": "Qual é a continuidade entre o espaço perinuclear e o RE?",
+      "verso": "O espaço entre as membranas nucleares se comunica com o lúmen do RE.",
+      "it": "spazio perinucleare"
+    },
+    {
+      "frente": "De que é feita a cromatina?",
+      "verso": "De DNA associado a proteínas.",
+      "it": "cromatina"
+    }
+  ],
+  "relacionadas": [
+    {
+      "id": "l-nucleo",
+      "pt": "Aprofundar o transporte nuclear e o ciclo de Ran"
+    }
+  ]
+}

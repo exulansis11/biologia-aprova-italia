@@ -1,0 +1,1122 @@
+{
+  "id": "l-mosaico",
+  "versao": 2,
+  "abertura": "O modelo do mosaico fluido (*modello a mosaico fluido*) explica como uma membrana pode ser móvel e ainda manter proteínas e açúcares em posições funcionais. Use a orientação de cada domínio para prever onde ele vai atuar.",
+  "secoes": [
+    {
+      "titulo": "Formação, fechamento e fluidez da bicamada",
+      "titulo_it": "Formazione spontanea e proprietà dinamiche",
+      "blocos": [
+        {
+          "texto": "As cabeças dos fosfolipídios fazem interações favoráveis com a água, enquanto o agrupamento das caudas apolares reduz sua exposição ao solvente. Fosfolipídios de duas caudas e formato aproximadamente cilíndrico favorecem a bicamada (*doppio strato lipidico*). Anfipáticos de cabeça relativamente larga podem favorecer micelas. Pequenas descontinuidades tendem a se fechar e uma bicamada pode se curvar até formar uma vesícula."
+        },
+        {
+          "texto": "A temperatura e a composição determinam quanto as moléculas se movem. Caudas com duplas ligações cis se alinham com dificuldade. Algumas bactérias e leveduras aumentam a insaturação de seus lipídios no frio. O colesterol pode limitar o movimento em membranas mais fluidas e dificultar o ordenamento excessivo em temperaturas baixas."
+        },
+        {
+          "complemento": "As cabeças polares de dois lipossomos próximos continuam hidratadas. Para fundir as bicamadas, é preciso superar essa barreira e rearranjar os lipídios. Na célula, proteínas de fusão facilitam essas etapas."
+        },
+        {
+          "complemento": "Em água, quebrar uma vesícula de bicamada expõe as caudas nas bordas dos fragmentos. Os lipídios móveis podem se rearranjar e voltar a fechar essas bordas. Na lição de lipídios, o mesmo princípio explica a formação de lipossomos."
+        }
+      ]
+    },
+    {
+      "titulo": "Movimento lateral no mosaico fluido",
+      "titulo_it": "Il modello a mosaico fluido",
+      "blocos": [
+        {
+          "texto": "A bicamada é a base fluida na qual se distribuem proteínas de vários tipos. Lipídios e muitas proteínas mudam de posição no plano da membrana por difusão lateral (*diffusione laterale*). Certas proteínas permanecem em áreas restritas por sua associação ao citoesqueleto (*citoscheletro*), à matriz extracelular ou a outras estruturas. A mesma membrana pode receber sinais, transportar substâncias, sustentar a adesão e apresentar marcadores de reconhecimento."
+        },
+        {
+          "complemento": "Imagine acompanhar duas proteínas marcadas ao longo do tempo. A que está ligada ao citoesqueleto tende a explorar uma área menor. Seu movimento limitado é compatível com a fluidez dos lipídios vizinhos."
+        },
+        {
+          "complemento": "Em um experimento de recuperação de fluorescência, apaga-se a marca de uma pequena região da membrana com luz intensa. Se a região voltar a brilhar, moléculas marcadas da vizinhança entraram nela. Uma recuperação parcial pode indicar que parte das moléculas ficou imóvel durante a observação."
+        },
+        {
+          "modelo": "l-mosaico",
+          "etapa": 1
+        },
+        {
+          "figura": "membrana-em-corte"
+        }
+      ]
+    },
+    {
+      "titulo": "Por que as duas faces são diferentes",
+      "titulo_it": "Asimmetria della membrana",
+      "blocos": [
+        {
+          "texto": "A assimetria (*asimmetria*) começa pela composição da bicamada. Cada folheto (*foglietto*) tem uma composição lipídica própria. Uma proteína que atravessa a bicamada pode expor domínios diferentes ao citosol e ao meio extracelular. Os glicanos do glicocálix (*glicocalice*) ficam na face externa da membrana plasmática."
+        },
+        {
+          "prova": "Difusão lateral muda a vizinhança e conserva o folheto. Flip-flop muda o folheto em que o lipídio se encontra."
+        },
+        {
+          "complemento": "Um receptor pode captar um sinal pelo domínio externo e recrutar proteínas pelo domínio interno. Mesmo que ele se desloque lateralmente, as duas partes continuam acessíveis a parceiros diferentes."
+        },
+        {
+          "complemento": "Em um enterócito, manter transportadores distintos nas faces apical e basolateral permite captar nutrientes de um lado e liberá-los do outro. Junções que dificultam a mistura lateral de componentes ajudam a sustentar essa polaridade."
+        }
+      ]
+    },
+    {
+      "titulo": "Como as proteínas se prendem à membrana",
+      "titulo_it": "Ancoraggio delle proteine di membrana",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Associação",
+              "Posição na bicamada"
+            ],
+            "linhas": [
+              [
+                "Hélice α de passagem única",
+                "Uma hélice hidrofóbica atravessa os dois folhetos."
+              ],
+              [
+                "Multipasso",
+                "Várias hélices cruzam a bicamada."
+              ],
+              [
+                "Barril β (*barile β*)",
+                "Uma folha β enrolada atravessa a bicamada."
+              ],
+              [
+                "Hélice anfipática (*elica anfipatica*)",
+                "A face apolar da hélice se insere em um folheto, geralmente o citosólico no exemplo da aula."
+              ],
+              [
+                "Âncora lipídica (*ancora lipidica*)",
+                "Uma cadeia de ácido graxo ou grupo prenila ligado covalentemente prende a proteína ao folheto citosólico no esquema."
+              ],
+              [
+                "Âncora GPI (*ancora GPI*)",
+                "Um elo com açúcares conecta a proteína ao fosfatidilinositol da face não citosólica."
+              ],
+              [
+                "Proteína periférica (*proteina periferica*)",
+                "Interações não covalentes com outra proteína ou com a superfície da bicamada."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "Uma proteína transmembrana também pode ter uma cadeia de ácido graxo adicional no folheto citosólico. Durante o dobramento de uma proteína multipasso, as hélices entram em contato umas com as outras e deslocam parte dos lipídios que inicialmente as separavam."
+        },
+        {
+          "complemento": "Para localizar uma proteína no esquema, descubra qual parte toca o núcleo apolar. Nas três primeiras linhas, é a própria cadeia proteica que atravessa a membrana. Em uma proteína presa só por GPI, o segmento que se insere na bicamada pertence à âncora."
+        },
+        {
+          "complemento": "Os domínios lipídicos chamados rafts são pequenos e dinâmicos, com enriquecimento em colesterol e esfingolipídios. Algumas proteínas ligadas a GPI podem se concentrar temporariamente nesses domínios. A âncora GPI fixa a proteína no folheto externo, e a composição local pode influenciar onde ela se concentra."
+        },
+        {
+          "diagrama": "l-mosaico-ancoragens"
+        },
+        {
+          "figura": "dominios-lipidicos"
+        },
+        {
+          "modelo": "l-mosaico",
+          "etapa": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Glicosilação e pontes dissulfeto",
+      "titulo_it": "Glicosilazione delle proteine transmembrana",
+      "blocos": [
+        {
+          "texto": "Na via secretora (*via secretoria*), a glicosilação (*glicosilazione*) modifica muitos domínios de membrana. Eles recebem cadeias de açúcares ou têm essas cadeias modificadas no lúmen do RE e do Golgi. No transporte em vesículas, o domínio luminal continua voltado para dentro. Quando a vesícula se funde à membrana plasmática, esse domínio fica exposto ao espaço extracelular. Os glicolipídios do glicocálix também apresentam seus açúcares do lado de fora."
+        },
+        {
+          "texto": "O ambiente redutor do citosol favorece cisteínas com grupos –SH. No lúmen da via secretora, podem se formar pontes dissulfeto (*legami disolfuro*) estáveis entre cisteínas na mesma cadeia ou em cadeias diferentes."
+        },
+        {
+          "prova": "Nos exemplos da via secretora, procure os oligossacarídeos de superfície e as pontes S–S nos domínios luminais ou extracelulares."
+        },
+        {
+          "complemento": "Uma ponte S–S pode unir duas regiões que ficaram próximas após o dobramento. A proteína pode preservar essa ligação quando chega à superfície celular."
+        },
+        {
+          "complemento": "Para prever a orientação de um glicano, acompanhe o domínio da proteína que o carrega. Um domínio exposto ao lúmen do RE pode continuar voltado ao lúmen durante a passagem pelo Golgi. Na exocitose, esse lado se torna acessível a partir do exterior da célula."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Modificação na via secretora",
+              "O que muda na proteína",
+              "Onde ocorre"
+            ],
+            "linhas": [
+              [
+                "Glicosilação",
+                "Glicanos são adicionados ou modificados.",
+                "Lúmen do RE e do Golgi, conforme a etapa."
+              ],
+              [
+                "Formação de pontes dissulfeto",
+                "Duas cisteínas ficam ligadas por uma ponte S–S.",
+                "Lúmen do RE durante o dobramento."
+              ]
+            ]
+          }
+        },
+        {
+          "diagrama": "l-mosaico-glicosilacao"
+        }
+      ]
+    },
+    {
+      "titulo": "Do que é feito o glicocálix",
+      "titulo_it": "Il rivestimento carboidratico",
+      "blocos": [
+        {
+          "texto": "O glicocálix reúne glicanos de glicoproteínas e glicolipídios, além de cadeias longas de glicosaminoglicanos ligadas às proteínas centrais dos proteoglicanos (*proteoglicani*). Alguns proteoglicanos atravessam a membrana ou se prendem por GPI. Moléculas secretadas também podem aderir à superfície, criando uma transição entre o glicocálix e a matriz extracelular. As integrinas ajudam a conectar essa matriz ao citoesqueleto."
+        },
+        {
+          "texto": "O revestimento protege contra agressões mecânicas e químicas, limita aproximações indesejadas entre células e fornece sítios de reconhecimento. Mesmo poucos monossacarídeos podem dar origem a muitos glicanos quando mudam a ordem, a posição ou a configuração das ligações e o padrão de ramificações."
+        },
+        {
+          "complemento": "Dois glicanos compostos pelos mesmos açúcares podem ter formas diferentes. Mudar o ponto de ligação ou uma ramificação pode alterar o encaixe em uma lectina ou em um anticorpo."
+        },
+        {
+          "complemento": "Glicanos da superfície podem participar do primeiro contato de um agente infeccioso com a célula. Na gripe, a hemaglutinina do vírus reconhece glicanos que terminam em ácido siálico. Isso ilustra como um açúcar exposto pode ser um ponto de ligação na superfície celular."
+        }
+      ]
+    },
+    {
+      "titulo": "Como observar os carboidratos de superfície",
+      "titulo_it": "Osservazioni microscopiche del glicocalice",
+      "blocos": [
+        {
+          "texto": "Na microscopia eletrônica, o vermelho de rutênio (*rosso rutenio*) ajuda a revelar uma faixa externa rica em carboidratos. A aula ilustra essa abordagem com um linfócito. Também é possível usar lectinas (*lectine*) marcadas, por exemplo, com um fluoróforo. Cada lectina reconhece determinados motivos de açúcar."
+        },
+        {
+          "complemento": "Uma faixa corada indica onde está o revestimento. Para investigar se um motivo específico está presente, escolha uma lectina que reconheça esse motivo e localize a marcação."
+        },
+        {
+          "complemento": "Em duas amostras que têm espessuras semelhantes de glicocálix, uma lectina pode marcar somente uma delas. A espessura descreve o revestimento como um todo. A lectina informa se há um motivo químico acessível que ela consegue reconhecer."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Lipídios e proteínas podem difundir lateralmente, com mobilidade limitada para algumas proteínas ancoradas.",
+    "Os dois folhetos têm composição própria e os domínios proteicos conservam sua orientação na via secretora.",
+    "Hélices transmembrana, barris β, âncoras covalentes e associações periféricas prendem proteínas de maneiras diferentes.",
+    "Glicanos de superfície e pontes dissulfeto dos exemplos da aula ficam do lado não citosólico.",
+    "O glicocálix protege a superfície e apresenta estruturas variadas para reconhecimento."
+  ],
+  "vocabulario": [
+    [
+      "modello a mosaico fluido",
+      "modelo do mosaico fluido"
+    ],
+    [
+      "doppio strato lipidico",
+      "bicamada lipídica"
+    ],
+    [
+      "foglietto",
+      "folheto"
+    ],
+    [
+      "diffusione laterale",
+      "difusão lateral"
+    ],
+    [
+      "faccia non citosolica",
+      "face não citosólica",
+      "É luminal na via secretora e extracelular na membrana plasmática."
+    ],
+    [
+      "citoscheletro",
+      "citoesqueleto"
+    ],
+    [
+      "proteina transmembrana",
+      "proteína transmembrana"
+    ],
+    [
+      "singolo passaggio",
+      "passagem única"
+    ],
+    [
+      "passaggi multipli",
+      "múltiplas passagens"
+    ],
+    [
+      "barile β",
+      "barril β"
+    ],
+    [
+      "elica anfipatica",
+      "hélice anfipática"
+    ],
+    [
+      "ancora lipidica",
+      "âncora lipídica"
+    ],
+    [
+      "glicosilfosfatidilinositolo",
+      "glicosilfosfatidilinositol",
+      "Corresponde à sigla GPI."
+    ],
+    [
+      "proteina periferica",
+      "proteína periférica"
+    ],
+    [
+      "glicosilazione",
+      "glicosilação"
+    ],
+    [
+      "legame disolfuro",
+      "ligação dissulfeto"
+    ],
+    [
+      "glicocalice",
+      "glicocálix"
+    ],
+    [
+      "proteoglicano",
+      "proteoglicano"
+    ],
+    [
+      "glicosamminoglicano",
+      "glicosaminoglicano"
+    ],
+    [
+      "lectina",
+      "lectina"
+    ],
+    [
+      "rosso rutenio",
+      "vermelho de rutênio"
+    ],
+    [
+      "ripiegamento",
+      "dobramento",
+      "Refere-se à organização tridimensional da proteína."
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "membrana-em-corte",
+      "titulo": "File:Cell membrane detailed diagram pt.svg",
+      "busca": "LadyofHats cell membrane detailed diagram Portuguese",
+      "legenda": "A bicamada acomoda proteínas de membrana e expõe cadeias de açúcares para fora da célula.",
+      "alt": "Corte da membrana com duas fileiras de fosfolipídios, proteínas inseridas e açúcares na superfície externa.",
+      "secao": 1
+    },
+    {
+      "id": "dominios-lipidicos",
+      "titulo": "File:Lipid raft organisation scheme.svg",
+      "busca": "WarX lipid raft organisation scheme cholesterol GPI anchor",
+      "legenda": "Esquema de um domínio lipídico e seus componentes. A proteína presa por GPI se projeta para fora da célula.",
+      "alt": "Bicamada com um domínio destacado, colesterol e uma proteína ligada a uma âncora no folheto externo.",
+      "secao": 3
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-mosaico-01",
+      "tipo": "mc",
+      "q": "Dois lipossomos se aproximam. Que barreira ainda dificulta a fusão de suas bicamadas?",
+      "q_it": "Due membrane della stessa composizione entrano in contatto, senza le proteine necessarie alla fusione. Quale ostacolo rimane?",
+      "opts": [
+        "A hidratação das superfícies polares",
+        "A difusão lateral",
+        "O dobramento de um barril β",
+        "A glicosilação no Golgi",
+        "O surgimento de duas caudas nos fosfolipídios"
+      ],
+      "opts_it": [
+        "L’idratazione delle superfici polari",
+        "La diffusione laterale",
+        "Il ripiegamento di un barile β",
+        "La glicosilazione nel Golgi",
+        "La comparsa di due code nei fosfolipidi"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "O fechamento da bicamada e a fusão de duas bicamadas são processos distintos.",
+      "exp": [
+        "A hidratação das superfícies polares — dificulta o contato necessário à fusão.",
+        "A difusão lateral — ocorre no próprio folheto.",
+        "O dobramento de um barril β — diz respeito à estrutura proteica.",
+        "A glicosilação no Golgi — processa carboidratos da via secretora.",
+        "O surgimento de duas caudas nos fosfolipídios — é uma questão de geometria molecular."
+      ]
+    },
+    {
+      "id": "q-mosaico-02",
+      "tipo": "mc",
+      "q": "Em uma membrana que tende a se ordenar no frio, que efeito o colesterol pode ter?",
+      "q_it": "Che cosa può fare il colesterolo al freddo in un doppio strato che tende a ordinarsi?",
+      "opts": [
+        "Dificultar o empacotamento ordenado",
+        "Promover a cristalização",
+        "Eliminar as duplas ligações cis",
+        "Inverter a orientação das glicoproteínas",
+        "Transformar a bicamada em monocamada"
+      ],
+      "opts_it": [
+        "Ostacolare l’impacchettamento ordinato",
+        "Promuovere la cristallizzazione",
+        "Eliminare i doppi legami cis",
+        "Invertire l’orientamento delle glicoproteine",
+        "Trasformare il doppio strato in monostrato"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "O colesterol modula a fluidez conforme as condições da membrana.",
+      "exp": [
+        "Dificultar o empacotamento ordenado — contraria a tendência das caudas no frio.",
+        "Promover a cristalização — inverte o efeito discutido para o frio.",
+        "Eliminar as duplas ligações cis — não faz parte da modulação pelo colesterol.",
+        "Inverter a orientação das glicoproteínas — é uma mudança de topologia.",
+        "Transformar a bicamada em monocamada — não decorre da inserção do colesterol."
+      ]
+    },
+    {
+      "id": "q-mosaico-03",
+      "tipo": "mc",
+      "q": "Que mudança na composição dos lipídios pode ajudar algumas leveduras a manter a fluidez da membrana no frio?",
+      "q_it": "Quale variazione può aiutare alcuni lieviti ad adattare la membrana al freddo?",
+      "opts": [
+        "Aumentar as caudas com insaturações cis",
+        "Aumentar caudas saturadas à custa das cis",
+        "Aumentar pontes dissulfeto extracelulares",
+        "Aumentar a adsorção de proteoglicanos",
+        "Imobilizar proteínas no citoesqueleto"
+      ],
+      "opts_it": [
+        "Aumentare le code con insaturazioni cis",
+        "Aumentare le code sature a scapito di quelle cis",
+        "Incrementare i ponti disolfuro extracellulari",
+        "Aumentare l’adsorbimento di proteoglicani",
+        "Immobilizzare le proteine sul citoscheletro"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Mais insaturações cis podem reduzir o empacotamento excessivo.",
+      "exp": [
+        "Aumentar as caudas com insaturações cis — introduz dobras que dificultam o alinhamento.",
+        "Aumentar caudas saturadas à custa das cis — facilita o alinhamento das cadeias.",
+        "Aumentar pontes dissulfeto extracelulares — modifica proteínas e não a composição das caudas.",
+        "Aumentar a adsorção de proteoglicanos — afeta o revestimento externo.",
+        "Imobilizar proteínas no citoesqueleto — restringe mobilidade proteica local."
+      ]
+    },
+    {
+      "id": "q-mosaico-04",
+      "tipo": "mc",
+      "q": "Duas proteínas transmembrana estão na mesma bicamada. Como a ligação de uma delas ao citoesqueleto pode afetar sua mobilidade?",
+      "q_it": "Due proteine transmembrana occupano lo stesso doppio strato. Una è legata al citoscheletro. Quale differenza si prevede?",
+      "opts": [
+        "Menor mobilidade lateral para a proteína ligada",
+        "Maior mobilidade lateral para a proteína ligada",
+        "Troca de lado pela proteína ligada",
+        "Perda da estrutura transmembrana da proteína livre",
+        "Imobilidade de ambas por serem integrais"
+      ],
+      "opts_it": [
+        "Minore mobilità laterale per la proteina legata",
+        "Maggiore mobilità laterale per la proteina legata",
+        "Cambio di lato per la proteina legata",
+        "Perdita della struttura transmembrana della proteina libera",
+        "Immobilità di entrambe perché integrali"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Uma ligação ao citoesqueleto pode limitar o deslocamento lateral.",
+      "exp": [
+        "Menor mobilidade lateral para a proteína ligada — é consequência da restrição mecânica.",
+        "Maior mobilidade lateral para a proteína ligada — inverte o efeito da restrição.",
+        "Troca de lado pela proteína ligada — não decorre do vínculo com o citoesqueleto.",
+        "Perda da estrutura transmembrana da proteína livre — mobilidade e inserção são compatíveis.",
+        "Imobilidade de ambas por serem integrais — proteínas integrais podem difundir no plano."
+      ]
+    },
+    {
+      "id": "q-mosaico-05",
+      "tipo": "mc",
+      "q": "Uma proteína perde sua ligação ao citoesqueleto. Que mudança se espera em seu movimento na membrana?",
+      "q_it": "Se si perde un legame che vincola una proteina al citoscheletro, quale cambiamento è più direttamente compatibile con il mosaico fluido?",
+      "opts": [
+        "Aumento da difusão lateral da proteína",
+        "Inversão dos domínios intra e extracelulares",
+        "Conversão em proteína com GPI",
+        "Desaparecimento do glicocálix",
+        "Perda das pontes dissulfeto luminais"
+      ],
+      "opts_it": [
+        "Aumento della diffusione laterale della proteina",
+        "Inversione dei domini intra- ed extracellulari",
+        "Conversione in una proteina con GPI",
+        "Scomparsa del glicocalice",
+        "Perdita dei ponti disolfuro luminali"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "Retirar um vínculo pode ampliar a área acessível à proteína no plano.",
+      "exp": [
+        "Aumento da difusão lateral da proteína — resulta da redução do confinamento.",
+        "Inversão dos domínios intra e extracelulares — não é exigida para se mover no plano.",
+        "Conversão em proteína com GPI — seria outro modo de associação.",
+        "Desaparecimento do glicocálix — não depende desse vínculo individual.",
+        "Perda das pontes dissulfeto luminais — depende da química local e não desse vínculo."
+      ]
+    },
+    {
+      "id": "q-mosaico-06",
+      "tipo": "mc",
+      "q": "Um glicolipídio marcado muda de posição, mas seu açúcar continua exposto no exterior. Que tipo de movimento ocorreu?",
+      "q_it": "Un glicolipide marcato si allontana dal punto iniziale mantenendo lo zucchero all’esterno. Che cosa dimostra il risultato?",
+      "opts": [
+        "Difusão lateral no mesmo folheto",
+        "Transferência para o folheto citosólico",
+        "Fusão seguida por inversão do glicano",
+        "Desprendimento do açúcar e difusão só da cauda",
+        "Ligação imobilizante à matriz extracelular"
+      ],
+      "opts_it": [
+        "Diffusione laterale nel medesimo foglietto",
+        "Trasferimento al foglietto citosolico",
+        "Fusione seguita da inversione del glicano",
+        "Distacco dello zucchero e diffusione della sola coda",
+        "Legame immobilizzante alla matrice extracellulare"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "Difusão lateral muda a posição sem alterar o folheto.",
+      "exp": [
+        "Difusão lateral no mesmo folheto — explica o deslocamento e a orientação preservada.",
+        "Transferência para o folheto citosólico — mudaria a face do açúcar.",
+        "Fusão seguida por inversão do glicano — contradiz a orientação observada.",
+        "Desprendimento do açúcar e difusão só da cauda — não explica a observação do glicolipídio intacto.",
+        "Ligação imobilizante à matriz extracelular — seria incompatível com o deslocamento."
+      ]
+    },
+    {
+      "id": "q-mosaico-07",
+      "tipo": "mc",
+      "q": "Que observação demonstra diretamente que um lipídio trocou de folheto?",
+      "q_it": "Quale osservazione, da sola, dimostrerebbe uno scambio tra foglietti anziché semplice diffusione laterale?",
+      "opts": [
+        "O mesmo lipídio aparece no folheto oposto",
+        "O mesmo lipídio aparece mais distante na face inicial",
+        "Uma proteína perde mobilidade junto ao citoesqueleto",
+        "Uma lectina liga um glicano exposto",
+        "Um receptor se move para a área vizinha"
+      ],
+      "opts_it": [
+        "Il medesimo lipide compare nel foglietto opposto",
+        "Il medesimo lipide compare più lontano sul lato iniziale",
+        "Una proteina perde mobilità accanto al citoscheletro",
+        "Una lectina lega un glicano esposto",
+        "Un recettore si sposta nell’area vicina"
+      ],
+      "secao": 2,
+      "nivel": "cri-cri",
+      "ex": "O critério é a mudança de face do lipídio rastreado.",
+      "exp": [
+        "O mesmo lipídio aparece no folheto oposto — a mudança de face foi registrada.",
+        "O mesmo lipídio aparece mais distante na face inicial — é difusão no plano.",
+        "Uma proteína perde mobilidade junto ao citoesqueleto — diz respeito a confinamento.",
+        "Uma lectina liga um glicano exposto — localiza um açúcar sem seguir sua trajetória.",
+        "Um receptor se move para a área vizinha — não evidencia troca de folheto."
+      ]
+    },
+    {
+      "id": "q-mosaico-08",
+      "tipo": "mc",
+      "q": "Que característica identifica uma proteína de passagem única com uma hélice α?",
+      "q_it": "Quale descrizione identifica una proteina con una sola α-elica transmembrana?",
+      "opts": [
+        "Um segmento helicoidal hidrofóbico cruza a bicamada",
+        "Várias hélices cruzam a bicamada",
+        "Uma folha β se fecha em barril",
+        "Uma cadeia lipídica a liga à face citosólica",
+        "Liga-se a outra proteína sem entrar na bicamada"
+      ],
+      "opts_it": [
+        "Un segmento elicoidale idrofobico attraversa il doppio strato",
+        "Più eliche attraversano il doppio strato",
+        "Un foglietto β si chiude in un barile",
+        "Una catena lipidica la lega al lato citosolico",
+        "Si lega a una proteina senza entrare nel doppio strato"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Uma hélice hidrofóbica pode cruzar a bicamada uma vez.",
+      "exp": [
+        "Um segmento helicoidal hidrofóbico cruza a bicamada — satisfaz a topologia pedida.",
+        "Várias hélices cruzam a bicamada — caracterizam uma proteína multipasso.",
+        "Uma folha β se fecha em barril — define outra arquitetura.",
+        "Uma cadeia lipídica a liga à face citosólica — dispensa uma hélice atravessando a membrana.",
+        "Liga-se a outra proteína sem entrar na bicamada — descreve associação periférica."
+      ]
+    },
+    {
+      "id": "q-mosaico-09",
+      "tipo": "mc",
+      "q": "Ao perder sua âncora GPI, de que face da membrana plasmática a proteína se desprende?",
+      "q_it": "Una proteina non attraversa la membrana e si stacca quando perde un’ancora GPI. Da quale lato si stacca?",
+      "opts": [
+        "Da face extracelular da membrana plasmática",
+        "Da face citosólica da membrana plasmática",
+        "Do centro apolar da bicamada",
+        "Dos dois lados simultaneamente",
+        "Da face citosólica do RE"
+      ],
+      "opts_it": [
+        "Dal versante extracellulare della membrana plasmatica",
+        "Dal versante citosolico della membrana plasmatica",
+        "Dal centro apolare del doppio strato",
+        "Da entrambi i lati contemporaneamente",
+        "Dal lato citosolico del RE"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "GPI prende proteínas na face não citosólica.",
+      "exp": [
+        "Da face extracelular da membrana plasmática — é a posição da GPI.",
+        "Da face citosólica da membrana plasmática — corresponde a outras ancoragens lipídicas.",
+        "Do centro apolar da bicamada — a proteína fica na superfície.",
+        "Dos dois lados simultaneamente — a proteína é unilateral.",
+        "Da face citosólica do RE — a topologia não citosólica corresponde ao lúmen do RE."
+      ]
+    },
+    {
+      "id": "q-mosaico-10",
+      "tipo": "mc",
+      "q": "Qual modo de associação prende uma proteína a outra por interações não covalentes, sem inserir a primeira na bicamada?",
+      "q_it": "Quale associazione dipende dal legame non covalente con un’altra proteina di membrana, senza penetrare nel doppio strato?",
+      "opts": [
+        "Associação periférica",
+        "Ancoragem GPI",
+        "Hélice transmembrana simples",
+        "Inserção de um barril β",
+        "Ancoragem a uma cadeia lipídica citosólica"
+      ],
+      "opts_it": [
+        "Associazione periferica",
+        "Ancoraggio GPI",
+        "Elica transmembrana singola",
+        "Inserzione di un barile β",
+        "Ancoraggio a una catena lipidica citosolica"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Uma proteína periférica pode se prender por contato com outra proteína.",
+      "exp": [
+        "Associação periférica — atende aos critérios.",
+        "Ancoragem GPI — usa uma âncora lipídica.",
+        "Hélice transmembrana simples — cruza a bicamada.",
+        "Inserção de um barril β — ocupa o interior da membrana.",
+        "Ancoragem a uma cadeia lipídica citosólica — depende de lipídio associado."
+      ]
+    },
+    {
+      "id": "q-mosaico-11",
+      "tipo": "mc",
+      "q": "Qual modo de associação, entre os listados, expõe a proteína aos dois lados da membrana?",
+      "q_it": "Le seguenti associazioni espongono la proteina su un solo lato, TRANNE una. Quale?",
+      "opts": [
+        "Barril β transmembrana",
+        "Hélice α anfipática paralela à face citosólica",
+        "Proteína presa por GPI",
+        "Proteína presa por cadeia lipídica citosólica",
+        "Proteína periférica associada a um domínio citosólico"
+      ],
+      "opts_it": [
+        "Barile β transmembrana",
+        "α-elica anfipatica parallela alla superficie citosolica",
+        "Proteina legata tramite GPI",
+        "Proteina legata tramite una catena lipidica citosolica",
+        "Proteina periferica associata a un dominio citosolico"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "O barril β atravessa os dois folhetos e expõe partes da proteína nos dois lados. As outras associações listadas confinam a proteína a uma face.",
+      "exp": [
+        "Barril β — cruza a bicamada, portanto é a exceção.",
+        "Hélice α anfipática — insere sua face apolar no folheto citosólico.",
+        "GPI — ancora a proteína na face externa.",
+        "Cadeia lipídica citosólica — prende a proteína na face citosólica.",
+        "Proteína periférica — interage na superfície sem cruzar a bicamada."
+      ]
+    },
+    {
+      "id": "q-mosaico-12",
+      "tipo": "mc",
+      "q": "Um domínio recebe açúcares no lúmen do Golgi. Para onde ele ficará voltado após a fusão da vesícula com a membrana plasmática?",
+      "q_it": "Un dominio viene glicosilato nel lume del Golgi. Dove si troverà dopo la fusione della vescicola con la membrana plasmatica?",
+      "opts": [
+        "Na face extracelular",
+        "Na face citosólica",
+        "Entre as caudas dos fosfolipídios",
+        "Nas duas faces",
+        "No lúmen do RE"
+      ],
+      "opts_it": [
+        "Sul versante extracellulare",
+        "Sul versante citosolico",
+        "Tra le code dei fosfolipidi",
+        "Su entrambe le facce",
+        "Nel lume del RE"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "O espaço luminal da vesícula comunica-se com o meio extracelular na fusão.",
+      "exp": [
+        "Na face extracelular — preserva a topologia não citosólica.",
+        "Na face citosólica — exigiria inverter a orientação.",
+        "Entre as caudas dos fosfolipídios — é a região apolar que o glicano não ocupa.",
+        "Nas duas faces — o domínio acompanha uma face.",
+        "No lúmen do RE — está fora da etapa descrita."
+      ]
+    },
+    {
+      "id": "q-mosaico-13",
+      "tipo": "mc",
+      "q": "Uma proteína tem cisteínas em um domínio voltado ao citosol e em outro voltado ao lúmen do RE. Qual domínio favorece pontes dissulfeto estáveis?",
+      "q_it": "Due domini della stessa proteina contengono cisteine: uno è citosolico, l’altro è luminale nel RE. Dove sono favoriti ponti disolfuro stabili?",
+      "opts": [
+        "No domínio luminal",
+        "No domínio citosólico",
+        "Igualmente nos dois",
+        "Na cauda lipídica de uma âncora",
+        "Só após inversão para o citosol"
+      ],
+      "opts_it": [
+        "Nel dominio luminale",
+        "Nel dominio citosolico",
+        "In entrambi allo stesso modo",
+        "Nella coda lipidica di un’ancora",
+        "Solo dopo inversione verso il citosol"
+      ],
+      "secao": 4,
+      "nivel": "cri-cri",
+      "ex": "O citosol redutor favorece grupos tiol. A face luminal favorece pontes dissulfeto.",
+      "exp": [
+        "No domínio luminal — o ambiente permite estabilizar as pontes.",
+        "No domínio citosólico — o meio favorece grupos SH.",
+        "Igualmente nos dois — ignora diferenças entre os ambientes.",
+        "Na cauda lipídica de uma âncora — não é um domínio com as cisteínas descritas.",
+        "Só após inversão para o citosol — troca o ambiente favorável pelo redutor."
+      ]
+    },
+    {
+      "id": "q-mosaico-14",
+      "tipo": "mc",
+      "q": "Que conjunto de moléculas contribui para o glicocálix?",
+      "q_it": "Quale composizione descrive il glicocalice?",
+      "opts": [
+        "Glicanos de glicoproteínas, glicolipídios e proteoglicanos",
+        "Só glicanos de glicoproteínas transmembrana",
+        "Só açúcares dos glicolipídios",
+        "Caudas dos fosfolipídios e âncoras citosólicas",
+        "Domínios proteicos citosólicos e matriz extracelular"
+      ],
+      "opts_it": [
+        "Glicani di glicoproteine, glicolipidi e proteoglicani",
+        "Solo glicani delle glicoproteine transmembrana",
+        "Solo zuccheri dei glicolipidi",
+        "Code dei fosfolipidi e ancore citosoliche",
+        "Domini proteici citosolici e matrice extracellulare"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "O revestimento de carboidratos tem mais de uma origem molecular.",
+      "exp": [
+        "Glicanos de glicoproteínas, glicolipídios e proteoglicanos — contribuem para a cobertura externa.",
+        "Só glicanos de glicoproteínas transmembrana — deixa de fora outras contribuições.",
+        "Só açúcares dos glicolipídios — omite glicoproteínas e proteoglicanos.",
+        "Caudas dos fosfolipídios e âncoras citosólicas — ficam em regiões diferentes da cobertura externa.",
+        "Domínios proteicos citosólicos e matriz extracelular — mistura faces e não identifica os glicanos."
+      ]
+    },
+    {
+      "id": "q-mosaico-15",
+      "tipo": "mc",
+      "q": "Como duas cadeias feitas dos mesmos tipos de monossacarídeos podem apresentar sinais de reconhecimento diferentes?",
+      "q_it": "Quale proprietà permette a due catene glucidiche con gli stessi monomeri di presentare segnali di riconoscimento differenti?",
+      "opts": [
+        "Ordem, ligações ou ramificação diferentes",
+        "Mesma ordem e ligações idênticas",
+        "Mesmo grau de ramificação e mesma estrutura",
+        "Presença da mesma quantidade de açúcar",
+        "Mesma configuração de todas as ligações"
+      ],
+      "opts_it": [
+        "Diverso ordine, legami o ramificazione",
+        "Stesso ordine e identici legami",
+        "Identico grado di ramificazione e stessa struttura",
+        "Presenza della medesima quantità di zucchero",
+        "Stessa configurazione di tutti i legami"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "Os monômeros podem ser conectados de formas e ordens distintas.",
+      "exp": [
+        "Ordem, ligações ou ramificação diferentes — mudam a estrutura reconhecível.",
+        "Mesma ordem e ligações idênticas — conservam a estrutura descrita.",
+        "Mesmo grau de ramificação e mesma estrutura — não cria diferenças entre as cadeias.",
+        "Presença da mesma quantidade de açúcar — por si só não diferencia a estrutura.",
+        "Mesma configuração de todas as ligações — não explica por si só sinais diferentes."
+      ]
+    },
+    {
+      "id": "q-mosaico-16",
+      "tipo": "mc",
+      "q": "Que tipo de sonda pode reconhecer motivos glicídicos expostos no glicocálix?",
+      "q_it": "Per localizzare i carboidrati in superficie mediante una sonda che li riconosca, quale scelta è appropriata?",
+      "opts": [
+        "Uma lectina marcada",
+        "Uma proteína do citoesqueleto marcada",
+        "Colesterol marcado",
+        "Uma cauda fosfolipídica marcada",
+        "Um barril β marcado"
+      ],
+      "opts_it": [
+        "Una lectina marcata",
+        "Una proteina del citoscheletro marcata",
+        "Colesterolo marcato",
+        "Una coda fosfolipidica marcata",
+        "Un barile β marcato"
+      ],
+      "secao": 6,
+      "nivel": "base",
+      "ex": "Lectinas marcadas podem revelar açúcares expostos.",
+      "exp": [
+        "Uma lectina marcada — explora a afinidade por carboidratos.",
+        "Uma proteína do citoesqueleto marcada — rastreia estruturas internas.",
+        "Colesterol marcado — acompanha um componente da bicamada.",
+        "Uma cauda fosfolipídica marcada — marca a parte apolar.",
+        "Um barril β marcado — rastreia a proteína usada."
+      ]
+    },
+    {
+      "id": "q-mosaico-17",
+      "tipo": "mc",
+      "q": "Qual corante mencionado na lição é usado para evidenciar o glicocálix na microscopia eletrônica?",
+      "q_it": "Quale trattamento della lezione è indicato per evidenziare il glicocalice in microscopia elettronica?",
+      "opts": [
+        "Coloração com vermelho de rutênio",
+        "Aumento do colesterol",
+        "Resfriamento da bicamada",
+        "Desprendimento das proteínas periféricas",
+        "Alteração das pontes dissulfeto"
+      ],
+      "opts_it": [
+        "Colorazione con rosso rutenio",
+        "Aumento del colesterolo",
+        "Raffreddamento del doppio strato",
+        "Distacco delle proteine periferiche",
+        "Alterazione dei ponti disolfuro"
+      ],
+      "secao": 6,
+      "nivel": "base",
+      "ex": "A aula descreve o uso de vermelho de rutênio.",
+      "exp": [
+        "Coloração com vermelho de rutênio — realça o revestimento na técnica mencionada.",
+        "Aumento do colesterol — modifica a composição lipídica.",
+        "Resfriamento da bicamada — altera o empacotamento.",
+        "Desprendimento das proteínas periféricas — manipula associações à membrana.",
+        "Alteração das pontes dissulfeto — modifica a estrutura de proteínas."
+      ]
+    },
+    {
+      "id": "q-mosaico-18",
+      "tipo": "mc",
+      "q": "Que formato de lipídio favorece a formação de uma bicamada em vez de uma micela?",
+      "q_it": "Quale geometria lipidica favorisce un doppio strato rispetto a una micella?",
+      "opts": [
+        "Um par de caudas com seção adequada à bicamada",
+        "Uma forma que favorece fortemente a curvatura micelar",
+        "Um grupo polar sem porção hidrofóbica",
+        "Uma região apolar sem cabeça exposta à água",
+        "Um barril β cercado de água"
+      ],
+      "opts_it": [
+        "Una coppia di code con sezione adatta al doppio strato",
+        "Una forma che favorisce fortemente la curvatura micellare",
+        "Un gruppo polare senza porzione idrofobica",
+        "Una porzione apolare senza testa esposta all’acqua",
+        "Un barile β circondato d’acqua"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Duas caudas e uma cabeça com área semelhante à das caudas dão à molécula um formato que favorece a bicamada.",
+      "exp": [
+        "Um par de caudas com seção adequada à bicamada — favorece um arranjo em folhetos.",
+        "Uma forma que favorece fortemente a curvatura micelar — favorece outro agregado.",
+        "Um grupo polar sem porção hidrofóbica — não fornece as caudas da bicamada.",
+        "Uma região apolar sem cabeça exposta à água — não reproduz a arquitetura anfipática.",
+        "Um barril β cercado de água — é uma estrutura de proteína."
+      ]
+    },
+    {
+      "id": "q-mosaico-19",
+      "tipo": "cp",
+      "q": "Na face externa da membrana plasmática, uma proteína pode ficar presa por uma âncora _____.",
+      "q_it": "Una proteina esposta all’esterno può essere fissata al foglietto esterno tramite un’ancora _____.",
+      "acc": [
+        "GPI"
+      ],
+      "acc_it": [
+        "GPI",
+        "glicosilfosfatidilinositolo"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "GPI é a ancoragem indicada para esse lado.",
+      "exp": [
+        "A proteína é unilateral.",
+        "A face indicada é a não citosólica.",
+        "GPI é a âncora associada a essa posição."
+      ]
+    },
+    {
+      "id": "q-mosaico-20",
+      "tipo": "cp",
+      "q": "Os domínios glicosilados que chegam ao exterior por fusão estavam voltados para o _____ da vesícula.",
+      "q_it": "Prima di diventare extracellulari dopo fusione, i domini glicosilati guardavano il _____ della vescicola.",
+      "acc": [
+        "lúmen"
+      ],
+      "acc_it": [
+        "lume"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "O lado interno da vesícula é topologicamente equivalente ao exterior na membrana plasmática.",
+      "exp": [
+        "Identifique a posição da glicosilação na via secretora.",
+        "Siga a face que contorna a carga na vesícula.",
+        "A fusão expõe essa face para fora da célula."
+      ]
+    },
+    {
+      "id": "q-mosaico-21",
+      "tipo": "cp",
+      "q": "O revestimento celular externo rico em glicanos se chama _____.",
+      "q_it": "Il rivestimento esterno ricco di glicani si chiama _____.",
+      "acc": [
+        "glicocálix"
+      ],
+      "acc_it": [
+        "glicocalice"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "O glicocálix forma uma interface de proteção e reconhecimento.",
+      "exp": [
+        "Localize os açúcares na face externa.",
+        "Eles são ligados a diferentes lipídios e proteínas.",
+        "O conjunto constitui o glicocálix."
+      ]
+    },
+    {
+      "id": "q-mosaico-22",
+      "tipo": "cp",
+      "q": "Para identificar motivos de açúcar na superfície, podem ser usadas _____ marcadas.",
+      "q_it": "Per riconoscere zuccheri esposti si possono usare _____ marcate.",
+      "acc": [
+        "lectinas"
+      ],
+      "acc_it": [
+        "lectine",
+        "lectina"
+      ],
+      "secao": 6,
+      "nivel": "base",
+      "ex": "A marcação torna detectável a ligação de lectinas aos açúcares.",
+      "exp": [
+        "Determine o grupo que será detectado.",
+        "Escolha uma molécula com afinidade por carboidratos.",
+        "Lectinas servem como sondas quando marcadas."
+      ]
+    },
+    {
+      "id": "q-mosaico-23",
+      "tipo": "mc",
+      "q": "Após apagar o sinal fluorescente de uma pequena área da membrana, pesquisadores observam recuperação parcial, sem síntese de moléculas marcadas. Qual interpretação é compatível com o resultado?",
+      "q_it": "Dopo aver spento il segnale fluorescente in una piccola area della membrana, i ricercatori osservano un recupero parziale in assenza di sintesi di molecole marcate. Quale interpretazione è compatibile con il risultato?",
+      "opts": [
+        "Parte das moléculas entra por difusão lateral e parte permanece imóvel durante a observação.",
+        "As moléculas apagadas voltam a brilhar porque mudam de folheto.",
+        "Todas as moléculas permanecem imóveis e são substituídas por síntese local.",
+        "A fluorescência só se recupera se os dois folhetos trocarem de posição.",
+        "A recuperação demonstra que as moléculas saíram da bicamada para o meio aquoso."
+      ],
+      "opts_it": [
+        "Una parte delle molecole entra per diffusione laterale e una parte resta immobile durante l’osservazione.",
+        "Le molecole sbiancate tornano fluorescenti perché cambiano foglietto.",
+        "Tutte le molecole restano immobili e vengono sostituite per sintesi locale.",
+        "La fluorescenza si recupera solo se i due foglietti si scambiano di posizione.",
+        "Il recupero dimostra che le molecole hanno lasciato il doppio strato per passare in acqua."
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A recuperação parcial é compatível com uma fração móvel que se mistura com a região apagada e uma fração imóvel na escala observada.",
+      "exp": [
+        "A marca permanece nas moléculas vizinhas que ficaram fora da iluminação intensa.",
+        "Essas moléculas podem entrar na área por difusão lateral.",
+        "A fração imóvel durante a medida pode limitar a recuperação."
+      ]
+    },
+    {
+      "id": "q-mosaico-24",
+      "tipo": "mc",
+      "q": "Uma proteína presa apenas por GPI está enriquecida em um domínio rico em colesterol. Qual descrição concorda com sua topologia e com a natureza desse domínio?",
+      "q_it": "Una proteina legata soltanto tramite GPI è arricchita in un dominio ricco di colesterolo. Quale descrizione concorda con la sua topologia e con la natura del dominio?",
+      "opts": [
+        "A proteína fica do lado externo e pode se concentrar temporariamente no domínio.",
+        "A proteína fica do lado citosólico e atravessa o domínio durante a exportação.",
+        "A proteína cruza os dois folhetos por hélices próprias e compõe uma estrutura fixa.",
+        "A proteína se torna solúvel no citosol quando entra num domínio rico em esfingolipídios.",
+        "A proteína fica exposta dos dois lados porque a GPI forma um canal."
+      ],
+      "opts_it": [
+        "La proteina si trova sul lato esterno e può concentrarsi temporaneamente nel dominio.",
+        "La proteina si trova sul lato citosolico e attraversa il dominio durante l’esportazione.",
+        "La proteina attraversa entrambi i foglietti con le proprie eliche e forma parte di una struttura fissa.",
+        "La proteina diventa solubile nel citosol quando entra in un dominio ricco di sfingolipidi.",
+        "La proteina è esposta su entrambi i lati perché il GPI forma un canale."
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "GPI ancora a proteína no folheto externo. A associação ao domínio lipídico pode ser transitória.",
+      "exp": [
+        "A porção lipídica da âncora se insere na bicamada.",
+        "O polipeptídio ligado a ela permanece no lado externo.",
+        "Rafts são domínios dinâmicos que podem concentrar algumas dessas proteínas."
+      ]
+    },
+    {
+      "id": "q-mosaico-25",
+      "tipo": "mc",
+      "q": "Uma glicoproteína tem um domínio voltado ao lúmen do RE. Ela atravessa o Golgi e chega à membrana por exocitose. De onde seus glicanos nesse domínio se tornam acessíveis?",
+      "q_it": "Una glicoproteina ha un dominio rivolto verso il lume del RE. Attraversa il Golgi e raggiunge la membrana per esocitosi. Da dove diventano accessibili i glicani di quel dominio?",
+      "opts": [
+        "Do meio extracelular",
+        "Do citosol",
+        "Do interior apolar da bicamada",
+        "Do espaço intermembranar mitocondrial",
+        "Do nucleoplasma"
+      ],
+      "opts_it": [
+        "Dall’ambiente extracellulare",
+        "Dal citosol",
+        "Dal nucleo apolare del doppio strato",
+        "Dallo spazio intermembrana mitocondriale",
+        "Dal nucleoplasma"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "O lúmen da vesícula se abre para o meio extracelular durante a fusão.",
+      "exp": [
+        "Os glicanos acompanham o domínio voltado ao lúmen do RE.",
+        "O domínio preserva sua orientação na via secretora.",
+        "O antigo lado luminal fica exposto ao exterior depois da fusão."
+      ]
+    },
+    {
+      "id": "q-mosaico-26",
+      "tipo": "mc",
+      "q": "Qual interação ilustra o papel dos glicanos de superfície no contato inicial do vírus da gripe com uma célula?",
+      "q_it": "Quale interazione illustra il ruolo dei glicani di superficie nel contatto iniziale del virus dell’influenza con una cellula?",
+      "opts": [
+        "Hemaglutinina viral com ácido siálico terminal em glicanos celulares",
+        "Hemaglutinina viral com fosfatidilserina do folheto citosólico",
+        "Nucleoproteína viral com colesterol do folheto externo",
+        "Hemaglutinina viral com o domínio citosólico de uma integrina",
+        "Nucleoproteína viral com cadeias apolares da âncora GPI"
+      ],
+      "opts_it": [
+        "Emoagglutinina virale con acido sialico terminale nei glicani cellulari",
+        "Emoagglutinina virale con fosfatidilserina del foglietto citosolico",
+        "Nucleoproteina virale con colesterolo del foglietto esterno",
+        "Emoagglutinina virale con il dominio citosolico di un’integrina",
+        "Nucleoproteina virale con catene apolari dell’ancora GPI"
+      ],
+      "secao": 5,
+      "nivel": "prova",
+      "ex": "A hemaglutinina reconhece glicanos que terminam em ácido siálico na superfície celular.",
+      "exp": [
+        "O primeiro contato ocorre na face externa da célula.",
+        "Os glicanos expostos podem oferecer sítios de ligação.",
+        "Na gripe, a proteína que reconhece o ácido siálico é a hemaglutinina."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Onde se agrupam as caudas dos fosfolipídios na bicamada?",
+      "verso": "No centro, longe da água."
+    },
+    {
+      "frente": "Que fator evita a fusão espontânea generalizada?",
+      "verso": "A barreira que inclui a hidratação das cabeças polares."
+    },
+    {
+      "frente": "Quais duplas ligações dificultam o empacotamento?",
+      "verso": "As duplas ligações cis."
+    },
+    {
+      "frente": "Que efeito o colesterol pode ter no frio?",
+      "verso": "Dificultar o empacotamento ordenado das caudas."
+    },
+    {
+      "frente": "O que significa difusão lateral?",
+      "verso": "Movimento no plano do folheto."
+    },
+    {
+      "frente": "Como a mobilidade de uma proteína pode ser limitada?",
+      "verso": "Com uma ancoragem ao citoesqueleto ou à matriz extracelular."
+    },
+    {
+      "frente": "Quais regiões de uma proteína tocam as caudas lipídicas?",
+      "verso": "As regiões hidrofóbicas."
+    },
+    {
+      "frente": "Como fica disposta a âncora GPI na membrana plasmática?",
+      "verso": "Associa-se ao folheto externo."
+    },
+    {
+      "frente": "Como se orienta uma hélice anfipática na face citosólica?",
+      "verso": "Corre paralela à superfície, com a face apolar inserida no folheto citosólico."
+    },
+    {
+      "frente": "O que acontece com um domínio luminal após a fusão com a membrana plasmática?",
+      "verso": "Fica voltado para o exterior."
+    },
+    {
+      "frente": "Que forma é favorecida para os grupos tiol no citosol?",
+      "verso": "A forma reduzida –SH."
+    },
+    {
+      "frente": "Que componentes levam glicanos ao revestimento celular?",
+      "verso": "Glicoproteínas, glicolipídios e proteoglicanos."
+    },
+    {
+      "frente": "Como uma glicoproteína secretada pode contribuir para o glicocálix?",
+      "verso": "Por adsorção na superfície celular."
+    },
+    {
+      "frente": "Quais proteínas marcadas evidenciam os glicanos?",
+      "verso": "As lectinas."
+    },
+    {
+      "frente": "Que função cumpre a variedade de estruturas glicídicas expostas?",
+      "verso": "Favorece o reconhecimento específico."
+    }
+  ]
+}

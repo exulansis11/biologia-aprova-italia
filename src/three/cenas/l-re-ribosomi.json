@@ -1,0 +1,153 @@
+{
+  "id": "l-re-ribosomi",
+  "titulo": "Do ribossomo à via secretória",
+  "titulo_it": "Dal ribosoma alla via secretoria",
+  "secao": 2,
+  "percursos": {
+    "via": {
+      "it": "Via secretoria",
+      "pt": "Via secretória",
+      "etapas": [
+        {
+          "id": "synthesis",
+          "destaque": [
+            "envelope",
+            "bound",
+            "free",
+            "rer"
+          ],
+          "it": "Sul RER, le due subunità assemblate sintetizzano la catena dalla faccia citosolica. Altri ribosomi sono liberi.",
+          "pt": "Juntas, as duas subunidades do ribossomo ligado sintetizam a cadeia na face citosólica. Outros ribossomos ficam livres."
+        },
+        {
+          "id": "lumen",
+          "destaque": [
+            "envelope",
+            "rer",
+            "cargo"
+          ],
+          "it": "La catena entra nel lume, in continuità con lo spazio dell’involucro.",
+          "pt": "A cadeia entra no lúmen, que se comunica com o espaço perinuclear."
+        },
+        {
+          "id": "glyco",
+          "destaque": [
+            "sugar",
+            "cargo",
+            "rer"
+          ],
+          "it": "Nel lume si evidenziano gli zuccheri associati a un’asparagina.",
+          "pt": "No lúmen, o destaque mostra açúcares associados a uma asparagina."
+        },
+        {
+          "id": "bud",
+          "destaque": [
+            "ves",
+            "rel",
+            "cargo"
+          ],
+          "it": "Alla transizione, una vescicola si separa dal reticolo con il suo carico.",
+          "pt": "Na região de transição, uma vesícula se separa do retículo levando a carga."
+        },
+        {
+          "id": "departure",
+          "destaque": [
+            "ves",
+            "cargo",
+            "golgi"
+          ],
+          "it": "La vescicola parte verso il Golgi.",
+          "pt": "A vesícula sai em direção ao Golgi."
+        }
+      ]
+    },
+    "liscio": {
+      "it": "Funzioni del reticolo liscio",
+      "pt": "Funções do retículo liso",
+      "etapas": [
+        {
+          "id": "smooth",
+          "destaque": [
+            "rel"
+          ],
+          "it": "I tubuli lisci sintetizzano lipidi e steroidi, modificano sostanze tossiche e regolano il rilascio di Ca²⁺ nel muscolo striato.",
+          "pt": "Os túbulos lisos produzem lipídios e esteroides, modificam substâncias tóxicas e regulam a liberação de Ca²⁺ no músculo estriado."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "envelope": {
+      "id": "envelope",
+      "secao": 0,
+      "it": "La membrana esterna e il reticolo delimitano spazi comunicanti.",
+      "pt": "A face externa do envoltório continua no retículo. O espaço perinuclear comunica-se com o lúmen do RE.",
+      "nome": "Envoltório e lúmen",
+      "nome_it": "Involucro e lume"
+    },
+    "bound": {
+      "id": "bound",
+      "secao": 1,
+      "it": "Le due subunità lavorano sulla faccia citosolica del RER.",
+      "pt": "Duas subunidades formam o ribossomo ligado à face citosólica.",
+      "nome": "Ribossomo ligado",
+      "nome_it": "Ribosoma legato"
+    },
+    "free": {
+      "id": "free",
+      "secao": 1,
+      "it": "Il ribosoma libero traduce nel citosol. L’associazione con il reticolo dipende dalla proteina in sintesi.",
+      "pt": "O ribossomo livre traduz no citosol. A associação com o retículo pode mudar conforme a proteína que está sendo sintetizada.",
+      "nome": "Ribossomo livre",
+      "nome_it": "Ribosoma libero"
+    },
+    "rer": {
+      "id": "rer",
+      "secao": 0,
+      "it": "Il lume è lo spazio racchiuso dalle superfici della cisterna.",
+      "pt": "O lúmen é o espaço delimitado pelas superfícies da cisterna.",
+      "nome": "Cisterna rugosa",
+      "nome_it": "Cisterna rugosa"
+    },
+    "rel": {
+      "id": "rel",
+      "secao": 3,
+      "it": "I tubuli lisci sono privi di ribosomi associati.",
+      "pt": "Não há ribossomos associados aos túbulos lisos.",
+      "nome": "Retículo liso",
+      "nome_it": "Reticolo liscio"
+    },
+    "cargo": {
+      "id": "cargo",
+      "secao": 2,
+      "it": "La catena nascente entra nel lume del RER.",
+      "pt": "A cadeia em formação entra no lúmen do RER.",
+      "nome": "Carga proteica",
+      "nome_it": "Carico proteico"
+    },
+    "sugar": {
+      "id": "sugar",
+      "secao": 2,
+      "it": "L’asparagina può ricevere una catena glucidica.",
+      "pt": "Uma asparagina pode receber uma cadeia de açúcares.",
+      "nome": "Açúcares na Asn",
+      "nome_it": "Zuccheri su Asn"
+    },
+    "ves": {
+      "id": "ves",
+      "secao": 2,
+      "it": "Il carico raggiunge il Golgi in una vescicola formata al reticolo.",
+      "pt": "A vesícula formada no retículo leva a carga ao Golgi.",
+      "nome": "Vesícula de transição",
+      "nome_it": "Vescicola di transizione"
+    },
+    "golgi": {
+      "id": "golgi",
+      "secao": 2,
+      "it": "La vescicola trasporta il carico dal reticolo alla faccia di ingresso del Golgi.",
+      "pt": "A vesícula leva a carga do retículo à face de entrada do Golgi.",
+      "nome": "Golgi",
+      "nome_it": "Golgi"
+    }
+  }
+}

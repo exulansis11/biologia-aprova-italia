@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 193" role="img" aria-label="Cinco cisternas compõem a pilha esquemática. Uma vesícula chega do RE pela face cis e a carga sai pela face trans.">
+<title>Faces e cisternas do Golgi</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<text x="75" y="25" font-size="14" text-anchor="start">Entrada do RE</text>
+<circle cx="53" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M53 34v20m-4-5 4 5 4-5" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M39 60q62 12 124 0q-62 25 -124 0Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M39 75q62 14 124 0q-62 27 -124 0Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M39 90q62 16 124 0q-62 29 -124 0Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M39 105q62 18 124 0q-62 31 -124 0Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M39 120q62 20 124 0q-62 33 -124 0Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M167 62h26M167 97h26M167 132h26" fill="none" stroke="currentColor" stroke-width="1" opacity="1"/>
+<text x="199" y="65" font-size="14" text-anchor="start">Face cis</text>
+<text x="199" y="101" font-size="14" text-anchor="start">Cisternas mediais</text>
+<text x="199" y="137" font-size="14" text-anchor="start">Face trans</text>
+<path d="M52 143v17m-4-5 4 5 4-5" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<circle cx="52" cy="176" r="7" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<text x="76" y="180" font-size="14" text-anchor="start">Saída da carga</text>
+</g>
+</svg>

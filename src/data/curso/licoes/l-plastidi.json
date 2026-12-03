@@ -1,0 +1,1062 @@
+{
+  "id": "l-plastidi",
+  "versao": 2,
+  "abertura": "Reconheça os plastídios pelo que fazem e pelo que armazenam. No cloroplasto, localize as membranas da fotossíntese e relacione o número de membranas à origem evolutiva.",
+  "secoes": [
+    {
+      "titulo": "O cloroplasto no contexto vegetal",
+      "titulo_it": "Il cloroplasto nella cellula vegetale",
+      "blocos": [
+        {
+          "texto": "Cloroplastos (*cloroplasti*) são plastídios (*plastidi*) especializados em fotossíntese (*fotosintesi*). Em cortes de tecidos vegetais, podem aparecer perto da periferia, onde o citoplasma é deslocado pelo grande vacúolo. Um mesmo tecido pode conter cloroplastos para a fotossíntese e mitocôndrias para a respiração celular."
+        },
+        {
+          "prova": "Na comparação de escalas dos slides, espere **3–10 µm** para o cloroplasto e **cerca de 1 µm** para o diâmetro mitocondrial."
+        },
+        {
+          "complemento": "Uma folha iluminada usa energia da luz para produzir compostos orgânicos e continua consumindo ATP em suas células. Fotossíntese e respiração são atividades compatíveis e podem ocorrer na mesma célula."
+        },
+        {
+          "complemento": "Durante a noite, células de uma folha continuam usando ATP. Parte do amido acumulado durante o dia é mobilizada, e os açúcares resultantes podem alimentar a respiração. O exemplo liga a reserva temporária do cloroplasto à produção de ATP que você viu na lição de mitocôndrias."
+        }
+      ]
+    },
+    {
+      "titulo": "Diferenciação e reservas dos plastídios",
+      "titulo_it": "Differenziamento dei plastidi",
+      "blocos": [
+        {
+          "texto": "O proplastídio (*proplastidio*) é uma forma indiferenciada pequena, típica de tecidos meristemáticos e reprodutivos. Conforme o tecido e o desenvolvimento, os plastídios adquirem estruturas internas e funções distintas. No escuro pode surgir um etioplasto (*ezioplasto*), com corpo prolamelar, capaz de se transformar em cloroplasto quando recebe luz."
+        },
+        {
+          "texto": "Cromoplastos (*cromoplasti*) sintetizam ou acumulam carotenoides e podem se formar a partir de cloroplastos durante o amadurecimento de frutos. O gerontoplasto (*gerontoplasto*) corresponde à forma senescente de um cloroplasto. Leucoplastos (*leucoplasti*) são incolores, ocorrem em tecidos como raízes e participam de sínteses metabólicas ou do armazenamento."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Leucoplasto",
+              "Reserva característica"
+            ],
+            "linhas": [
+              [
+                "Amiloplasto (*amiloplasto*)",
+                "Amido"
+              ],
+              [
+                "Proteinoplasto (*proteinoplasto*)",
+                "Proteínas"
+              ],
+              [
+                "Elaioplasto (*elaioplasto*)",
+                "Lipídios, como óleos"
+              ]
+            ]
+          }
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Plastídio",
+              "Onde ou quando aparece",
+              "Característica"
+            ],
+            "linhas": [
+              [
+                "Proplastídio",
+                "Tecidos meristemáticos",
+                "Forma precursora"
+              ],
+              [
+                "Etioplasto",
+                "Tecidos que formariam cloroplastos quando mantidos no escuro",
+                "Corpo prolamelar"
+              ],
+              [
+                "Cloroplasto",
+                "Tecidos fotossintéticos",
+                "Tilacoides e clorofila"
+              ],
+              [
+                "Cromoplasto",
+                "Por exemplo, frutos maduros",
+                "Acúmulo de carotenoides"
+              ],
+              [
+                "Leucoplasto",
+                "Por exemplo, tecidos de reserva",
+                "Incolor. Amiloplastos armazenam amido"
+              ],
+              [
+                "Gerontoplasto",
+                "Folhas em senescência",
+                "Deriva do cloroplasto em desmonte"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "O amadurecimento de um fruto é um exemplo de mudança no mesmo plastídio. A transformação de cloroplastos em cromoplastos ajuda a explicar a troca da cor verde por tons associados aos carotenoides."
+        },
+        {
+          "complemento": "Ao contrário do amido temporário das folhas, o amido da batata fica armazenado em **amiloplastos** do tubérculo. O lugol torna os grânulos bem visíveis pela coloração azul-escura a quase preta. A coloração indica a reserva de amido e ajuda a reconhecer a especialização desse tecido."
+        },
+        {
+          "diagrama": "l-plastidi-diferenciacao"
+        },
+        {
+          "modelo": "l-plastidi",
+          "etapa": 2
+        },
+        {
+          "figura": "l-plastidi-amido-batata"
+        }
+      ]
+    },
+    {
+      "titulo": "Envoltório, estroma e tilacoides",
+      "titulo_it": "Involucro, stroma e tilacoidi",
+      "blocos": [
+        {
+          "texto": "Duas membranas formam o envoltório (*involucro*) de um cloroplasto primário. Dentro da membrana mais interna fica o estroma (*stroma*), meio que circunda os tilacoides (*tilacoidi*). Discos empilhados formam um *granum*, no plural *grana*. Nos cloroplastos das plantas, lamelas do estroma interligam as pilhas e a rede delimita um lúmen tilacoidal contínuo."
+        },
+        {
+          "texto": "Os pigmentos das reações dependentes de luz ficam nas membranas dos tilacoides, que contêm galactolipídios. Os slides também mostram cloroplastos em diferentes fases de divisão e estreitamento, até a separação em duas unidades."
+        },
+        {
+          "prova": "O **estroma** fica ao redor das pilhas. O **lúmen tilacoidal** fica dentro dos tilacoides. A **membrana tilacoidal** é o local das reações dependentes de luz."
+        },
+        {
+          "complemento": "Em um corte esquemático, o interior de um disco corresponde a uma porção do lúmen tilacoidal. As conexões com outros discos podem ficar fora do plano do corte. O contorno interno do envoltório delimita o conjunto que contém estroma e tilacoides."
+        },
+        {
+          "complemento": "As reações dependentes de luz acumulam prótons no lúmen tilacoidal. Os prótons retornam ao estroma pela ATP sintase, e o ATP produzido pode ser usado na fixação de carbono no estroma. Compare com a mitocôndria, onde a ATP sintase fica na membrana interna e o ATP é produzido do lado da matriz."
+        },
+        {
+          "diagrama": "l-plastidi-tilacoides"
+        },
+        {
+          "figura": "l-plastidi-commons"
+        },
+        {
+          "diagrama": "l-plastidi-gradiente-tilacoidal"
+        }
+      ]
+    },
+    {
+      "titulo": "Dois tipos de endossimbiose",
+      "titulo_it": "Endosimbiosi primaria e secondaria",
+      "blocos": [
+        {
+          "texto": "Na endossimbiose primária (*endosimbiosi primaria*), um hospedeiro eucariótico integrou uma cianobactéria (*cianobatterio*). O plastídio primário conserva duas membranas de origem cianobacteriana. Com a integração, muitos genes foram perdidos ou transferidos ao núcleo do hospedeiro, e proteínas produzidas no citosol passaram a ser importadas."
+        },
+        {
+          "texto": "Na endossimbiose secundária (*endosimbiosi secondaria*), o organismo incorporado é uma alga que já tem cloroplasto. Em alguns casos restam membranas adicionais e um vestígio do núcleo algal chamado nucleomorfo (*nucleomorfo*)."
+        },
+        {
+          "prova": "Plastídios primários têm **duas membranas no envoltório**. Os exemplos secundários dos slides têm **três ou quatro**, incluindo **três na euglena**."
+        },
+        {
+          "complemento": "Para classificar o evento, siga o que foi englobado. Uma cianobactéria explica a origem primária. Uma alga com plastídio explica a origem secundária e a possibilidade de camadas adicionais em torno do par original."
+        },
+        {
+          "complemento": "Em algumas algas com plastídios secundários, o **nucleomorfo** preserva parte do genoma do núcleo da alga incorporada. Nesse caso, o vestígio de um núcleo eucariótico fornece outra pista sobre o organismo englobado, além do número de membranas."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Proplastídios se diferenciam conforme o tecido e as condições de desenvolvimento. Leucoplastos podem acumular amido, proteínas ou óleos.",
+    "Os grana são pilhas de tilacoides. Os pigmentos da etapa luminosa ficam na membrana tilacoidal.",
+    "A incorporação de uma cianobactéria explica a origem primária. A incorporação de uma alga com cloroplasto explica a secundária."
+  ],
+  "vocabulario": [
+    [
+      "plastidio",
+      "plastídio"
+    ],
+    [
+      "proplastidio",
+      "proplastídio"
+    ],
+    [
+      "cloroplasto",
+      "cloroplasto"
+    ],
+    [
+      "cromoplasto",
+      "cromoplasto"
+    ],
+    [
+      "leucoplasto",
+      "leucoplasto"
+    ],
+    [
+      "amiloplasto",
+      "amiloplasto",
+      "Acumula amido."
+    ],
+    [
+      "proteinoplasto",
+      "proteinoplasto",
+      "Acumula proteínas."
+    ],
+    [
+      "elaioplasto",
+      "elaioplasto",
+      "Acumula lipídios."
+    ],
+    [
+      "ezioplasto",
+      "etioplasto",
+      "Forma precursora associada ao escuro."
+    ],
+    [
+      "gerontoplasto",
+      "gerontoplasto"
+    ],
+    [
+      "corpo prolamellare",
+      "corpo prolamelar"
+    ],
+    [
+      "carotenoidi",
+      "carotenoides"
+    ],
+    [
+      "amido",
+      "amido"
+    ],
+    [
+      "involucro plastidiale",
+      "envoltório plastidial"
+    ],
+    [
+      "stroma",
+      "estroma"
+    ],
+    [
+      "tilacoide",
+      "tilacoide"
+    ],
+    [
+      "lume tilacoidale",
+      "lúmen tilacoidal"
+    ],
+    [
+      "granum",
+      "granum",
+      "Uma pilha de tilacoides. O plural é grana."
+    ],
+    [
+      "fotosintesi",
+      "fotossíntese"
+    ],
+    [
+      "galattolipidi",
+      "galactolipídios"
+    ],
+    [
+      "cianobatterio",
+      "cianobactéria"
+    ],
+    [
+      "endosimbiosi primaria",
+      "endossimbiose primária"
+    ],
+    [
+      "endosimbiosi secondaria",
+      "endossimbiose secundária"
+    ],
+    [
+      "nucleomorfo",
+      "nucleomorfo"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-plastidi-commons",
+      "titulo": "File:Chloroplast in leaf of Anemone sp TEM 30000x.png",
+      "busca": "chloroplast Anemone leaf 30000x electron microscopy grana and3k Caper437",
+      "legenda": "Cloroplasto em uma folha de anêmona. As linhas paralelas mais escuras ajudam a localizar os grana.",
+      "alt": "Micrografia com um cloroplasto alongado e várias pequenas pilhas de faixas escuras em seu interior.",
+      "secao": 2
+    },
+    {
+      "id": "l-plastidi-amido-batata",
+      "titulo": "File:Starch granules of potato01.jpg",
+      "busca": "Ganímedes starch granules of potato microscopy 400x",
+      "legenda": "Grânulos de amido em uma célula da batata, vistos por microscopia óptica sem coloração.",
+      "alt": "Micrografia com vários grânulos arredondados de amido de tamanhos diferentes no tecido da batata.",
+      "secao": 1
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o1-5",
+      "tipo": "mc",
+      "q": "Em cada linha, a primeira descrição é de P e a segunda é de Q. Qual linha descreve melhor uma célula vegetal típica (P) e uma procariótica (Q)? 1) Gene da Rubisco / sensibilidade à penicilina. 2) Plasmídeos / par de centríolos. 3) Camada externa seletivamente permeável / REL. 4) Possível presença de glicogênio / parede celular. 5) Organelas com grana / possível presença de nucléolo.",
+      "q_it": "In ciascuna riga, la prima descrizione riguarda P e la seconda Q. Quale riga descrive meglio una tipica cellula vegetale (P) e una procariotica (Q)? 1) Gene per la Rubisco / sensibilità alla penicillina. 2) Plasmidi / coppia di centrioli. 3) Strato esterno selettivamente permeabile / REL. 4) Possibile presenza di glicogeno / parete cellulare. 5) Organelli con grana / possibile presenza del nucleolo.",
+      "opts": [
+        "Linha 1",
+        "Linha 2",
+        "Linha 5",
+        "Linha 4",
+        "Linha 3"
+      ],
+      "opts_it": [
+        "Riga 1",
+        "Riga 2",
+        "Riga 5",
+        "Riga 4",
+        "Riga 3"
+      ],
+      "secao": 0,
+      "ex": "A linha 1 é a resposta do material. A sensibilidade à penicilina é possível em bactérias, mas varia.",
+      "exp": [
+        "A linha 2 atribui centríolos a Q; a linha 3 atribui retículo a Q.",
+        "A linha 4 associa o vegetal ao glicogênio, em vez do amido que o material apresenta como reserva.",
+        "Na linha 5, os grana são compatíveis com P, mas um procarionte não tem nucléolo."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o1 n.5",
+      "correta": 0
+    },
+    {
+      "id": "q-l-plastidi-nova-01",
+      "tipo": "mc",
+      "q": "Os slides comparam o diâmetro do cloroplasto ao da mitocôndria. Qual é a faixa para o primeiro?",
+      "q_it": "I lucidi confrontano il diametro del cloroplasto con quello del mitocondrio. Qual è l’intervallo per il primo?",
+      "opts": [
+        "3–10 µm",
+        "Cerca de 1 µm",
+        "0,1–0,5 µm",
+        "Cerca de 25 nm",
+        "5–6 nm"
+      ],
+      "opts_it": [
+        "3–10 µm",
+        "Circa 1 µm",
+        "0,1–0,5 µm",
+        "Circa 25 nm",
+        "5–6 nm"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A faixa do cloroplasto é 3–10 µm no material.",
+      "exp": [
+        "Cerca de 1 µm se refere à mitocôndria.",
+        "0,1–0,5 µm cabe a túbulos do RE e lisossomos nos slides.",
+        "As alternativas em nanômetros são da escala de ribossomos ou membranas."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-02",
+      "tipo": "mc",
+      "q": "Entre duas organelas com os tamanhos de referência dos slides, a maior contém pilhas de tilacoides. Qual organela é?",
+      "q_it": "Tra due organelli delle dimensioni di riferimento dei lucidi, il più grande contiene pile di tilacoidi. Quale organello è?",
+      "opts": [
+        "cloroplasto",
+        "cromoplasto",
+        "leucoplasto",
+        "gerontoplasto",
+        "proplastídio"
+      ],
+      "opts_it": [
+        "cloroplasto",
+        "cromoplasto",
+        "leucoplasto",
+        "gerontoplasto",
+        "proplastidio"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A presença de grana identifica o cloroplasto. Na comparação com a mitocôndria de cerca de 1 µm, ele aparece na faixa de 3–10 µm.",
+      "exp": [
+        "A presença de grana identifica o cloroplasto. Na comparação com a mitocôndria de cerca de 1 µm, ele aparece na faixa de 3–10 µm.",
+        "Cromoplasto: Plastídio que sintetiza e acumula pigmentos como os carotenoides.",
+        "Leucoplasto: Família de plastídios incolores que inclui diferentes formas de reserva.",
+        "Gerontoplasto: Forma associada à senescência do cloroplasto.",
+        "Proplastídio: Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-03",
+      "tipo": "mc",
+      "q": "Num meristema observa-se um plastídio antes da especialização. Qual a denominação mais adequada?",
+      "q_it": "In un meristema si osserva un plastidio prima della specializzazione. Quale denominazione è più adatta?",
+      "opts": [
+        "proplastídio",
+        "cloroplasto",
+        "etioplasto",
+        "gerontoplasto",
+        "amiloplasto"
+      ],
+      "opts_it": [
+        "proplastidio",
+        "cloroplasto",
+        "ezioplasto",
+        "gerontoplasto",
+        "amiloplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "O proplastídio é a forma indiferenciada comum no tecido meristemático.",
+      "exp": [
+        "O proplastídio é a forma indiferenciada comum no tecido meristemático.",
+        "Cloroplasto: Plastídio especializado em fotossíntese.",
+        "Etioplasto: Precursor associado ao desenvolvimento no escuro.",
+        "Gerontoplasto: Forma associada à senescência do cloroplasto.",
+        "Amiloplasto: Leucoplasto especializado na reserva de amido."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-04",
+      "tipo": "mc",
+      "q": "Num fruto em amadurecimento aparecem depósitos de carotenoides. Qual plastídio se reconhece?",
+      "q_it": "In un frutto in maturazione compaiono depositi di carotenoidi. Quale plastidio si riconosce?",
+      "opts": [
+        "cromoplasto",
+        "proplastídio",
+        "leucoplasto",
+        "cloroplasto",
+        "gerontoplasto"
+      ],
+      "opts_it": [
+        "cromoplasto",
+        "proplastidio",
+        "leucoplasto",
+        "cloroplasto",
+        "gerontoplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A síntese e o acúmulo de carotenoides caracterizam cromoplastos.",
+      "exp": [
+        "A síntese e o acúmulo de carotenoides caracterizam cromoplastos.",
+        "Proplastídio: Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos.",
+        "Leucoplasto: Família de plastídios incolores que inclui diferentes formas de reserva.",
+        "Cloroplasto: Plastídio especializado em fotossíntese.",
+        "Gerontoplasto: Forma associada à senescência do cloroplasto."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-05",
+      "tipo": "mc",
+      "q": "Qual plastídio sem pigmentos se reconhece pelas reservas de amido?",
+      "q_it": "Quale plastidio non pigmentato riconosci dalle riserve di amido?",
+      "opts": [
+        "amiloplasto",
+        "proteinoplasto",
+        "elaioplasto",
+        "cromoplasto",
+        "etioplasto"
+      ],
+      "opts_it": [
+        "amiloplasto",
+        "proteinoplasto",
+        "elaioplasto",
+        "cromoplasto",
+        "ezioplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A reserva específica de amido identifica o amiloplasto.",
+      "exp": [
+        "A reserva específica de amido identifica o amiloplasto.",
+        "Proteinoplasto: Leucoplasto com reservas proteicas.",
+        "Elaioplasto: Leucoplasto com depósitos de gorduras e óleos.",
+        "Cromoplasto: Plastídio que sintetiza e acumula pigmentos como os carotenoides.",
+        "Etioplasto: Precursor associado ao desenvolvimento no escuro."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-06",
+      "tipo": "mc",
+      "q": "Numa semente há um depósito plastidial principalmente proteico. Qual tipo é o mais compatível?",
+      "q_it": "In un seme un deposito plastidiale è prevalentemente proteico. Quale tipo è più compatibile?",
+      "opts": [
+        "proteinoplasto",
+        "amiloplasto",
+        "elaioplasto",
+        "gerontoplasto",
+        "cromoplasto"
+      ],
+      "opts_it": [
+        "proteinoplasto",
+        "amiloplasto",
+        "elaioplasto",
+        "gerontoplasto",
+        "cromoplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "O proteinoplasto armazena proteínas.",
+      "exp": [
+        "O proteinoplasto armazena proteínas.",
+        "Amiloplasto: Leucoplasto especializado na reserva de amido.",
+        "Elaioplasto: Leucoplasto com depósitos de gorduras e óleos.",
+        "Gerontoplasto: Forma associada à senescência do cloroplasto.",
+        "Cromoplasto: Plastídio que sintetiza e acumula pigmentos como os carotenoides."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-07",
+      "tipo": "mc",
+      "q": "Dois plastídios incolores armazenam, respectivamente, óleos e amido. Como se chama o primeiro?",
+      "q_it": "Due plastidi incolori immagazzinano, rispettivamente, oli e amido. Come si chiama il primo?",
+      "opts": [
+        "elaioplasto",
+        "amiloplasto",
+        "proteinoplasto",
+        "proplastídio",
+        "etioplasto"
+      ],
+      "opts_it": [
+        "elaioplasto",
+        "amiloplasto",
+        "proteinoplasto",
+        "proplastidio",
+        "ezioplasto"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O elaioplasto abriga reservas de óleos; o amiloplasto abriga amido.",
+      "exp": [
+        "O elaioplasto abriga reservas de óleos; o amiloplasto abriga amido.",
+        "Amiloplasto: Leucoplasto especializado na reserva de amido.",
+        "Proteinoplasto: Leucoplasto com reservas proteicas.",
+        "Proplastídio: Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos.",
+        "Etioplasto: Precursor associado ao desenvolvimento no escuro."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-08",
+      "tipo": "cp",
+      "q": "Como se chama a forma associada à senescência do cloroplasto?",
+      "q_it": "Come si chiama la forma associata alla senescenza del cloroplasto?",
+      "acc": [
+        "gerontoplasto"
+      ],
+      "acc_it": [
+        "gerontoplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Forma associada à senescência do cloroplasto.",
+      "exp": [
+        "A questão trata de envelhecimento.",
+        "A forma inicial era um cloroplasto.",
+        "A forma senescente recebe um nome específico."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-09",
+      "tipo": "cp",
+      "q": "Indique o plastídio precursor observado durante o desenvolvimento no escuro.",
+      "q_it": "Indica il plastidio precursore osservato durante lo sviluppo al buio.",
+      "acc": [
+        "etioplasto"
+      ],
+      "acc_it": [
+        "ezioplasto",
+        "etioplasto"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Precursor associado ao desenvolvimento no escuro.",
+      "exp": [
+        "A ausência de luz indica a condição de desenvolvimento.",
+        "A forma é um precursor do cloroplasto.",
+        "O gerontoplasto está associado à senescência, uma etapa diferente."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-10",
+      "tipo": "mc",
+      "q": "Uma proteína permanece no espaço ao redor das pilhas de discos, dentro do envelope e fora dos discos. Onde ela está?",
+      "q_it": "Una proteina resta nello spazio che circonda le pile di dischi all’interno dell’involucro, senza entrare nei dischi. Dove si trova?",
+      "opts": [
+        "estroma",
+        "lúmen tilacoidal",
+        "membrana tilacoidal",
+        "grana",
+        "envelope do cloroplasto"
+      ],
+      "opts_it": [
+        "stroma",
+        "lume tilacoidale",
+        "membrana tilacoidale",
+        "grana",
+        "involucro del cloroplasto"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O estroma envolve os tilacoides dentro do envelope.",
+      "exp": [
+        "O estroma envolve os tilacoides dentro do envelope.",
+        "Lúmen tilacoidal: Espaço delimitado pela membrana do tilacoide.",
+        "Membrana tilacoidal: Local dos pigmentos e das reações dependentes de luz.",
+        "Grana: Pilhas de tilacoides.",
+        "Envelope do cloroplasto: Membrana dupla que delimita um cloroplasto de origem primária."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-11",
+      "tipo": "mc",
+      "q": "Um inibidor atua na bicamada que contém os pigmentos das reações dependentes de luz. Em qual local ele age?",
+      "q_it": "Un inibitore agisce proprio nel doppio strato che ospita i pigmenti delle reazioni dipendenti dalla luce. Su quale sede agisce?",
+      "opts": [
+        "membrana tilacoidal",
+        "envelope do cloroplasto",
+        "lúmen tilacoidal",
+        "estroma",
+        "grana"
+      ],
+      "opts_it": [
+        "membrana tilacoidale",
+        "involucro del cloroplasto",
+        "lume tilacoidale",
+        "stroma",
+        "grana"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "Os pigmentos são inseridos na membrana tilacoidal. “Grana” indica as pilhas e é menos preciso.",
+      "exp": [
+        "Os pigmentos são inseridos na membrana tilacoidal. “Grana” indica as pilhas e é menos preciso.",
+        "Envelope do cloroplasto: Membrana dupla que delimita um cloroplasto de origem primária.",
+        "Lúmen tilacoidal: Espaço delimitado pela membrana do tilacoide.",
+        "Estroma: Compartimento onde se encontram os tilacoides, dentro do envelope.",
+        "Grana: Pilhas de tilacoides."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-12",
+      "tipo": "mc",
+      "q": "Qual estrutura se reconhece por um conjunto de discos tilacoidais empilhados?",
+      "q_it": "Quale struttura si riconosce da un insieme di dischi tilacoidali sovrapposti?",
+      "opts": [
+        "grana",
+        "estroma",
+        "lúmen tilacoidal",
+        "envelope do cloroplasto",
+        "cloroplasto"
+      ],
+      "opts_it": [
+        "grana",
+        "stroma",
+        "lume tilacoidale",
+        "involucro del cloroplasto",
+        "cloroplasto"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Uma pilha é um granum; grana é o plural usado para o conjunto de pilhas.",
+      "exp": [
+        "Uma pilha é um granum; grana é o plural usado para o conjunto de pilhas.",
+        "Estroma: Compartimento onde se encontram os tilacoides, dentro do envelope.",
+        "Lúmen tilacoidal: Espaço delimitado pela membrana do tilacoide.",
+        "Envelope do cloroplasto: Membrana dupla que delimita um cloroplasto de origem primária.",
+        "Cloroplasto: Plastídio especializado em fotossíntese."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-13",
+      "tipo": "cp",
+      "q": "Como se chama o espaço delimitado pela membrana de cada tilacoide?",
+      "q_it": "Come si chiama lo spazio racchiuso dalla membrana di ciascun tilacoide?",
+      "acc": [
+        "lúmen tilacoidal"
+      ],
+      "acc_it": [
+        "lume tilacoidale",
+        "lume"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Espaço delimitado pela membrana do tilacoide.",
+      "exp": [
+        "Localize a membrana do tilacoide dentro do estroma.",
+        "A face externa do tilacoide fica voltada para o estroma.",
+        "O espaço pedido fica do outro lado da membrana."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-14",
+      "tipo": "mc",
+      "q": "Uma célula engloba uma alga que já tem cloroplasto. Qual processo explica a origem do plastídio resultante?",
+      "q_it": "Una cellula ingloba un’alga già dotata di un cloroplasto. Quale processo spiega l’origine del plastidio risultante?",
+      "opts": [
+        "endossimbiose secundária",
+        "endossimbiose primária",
+        "proplastídio",
+        "envelope do cloroplasto",
+        "nucleomorfo"
+      ],
+      "opts_it": [
+        "endosimbiosi secondaria",
+        "endosimbiosi primaria",
+        "proplastidio",
+        "involucro del cloroplasto",
+        "nucleomorfo"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "O endossimbionte incorporado já era um eucarionte com cloroplasto, característica da endossimbiose secundária.",
+      "exp": [
+        "O endossimbionte incorporado já era um eucarionte com cloroplasto, característica da endossimbiose secundária.",
+        "Endossimbiose primária: Origem do plastídio pela integração de uma cianobactéria.",
+        "Proplastídio: Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos.",
+        "Envelope do cloroplasto: Membrana dupla que delimita um cloroplasto de origem primária.",
+        "Nucleomorfo: Remanescente do núcleo da alga em alguns plastídios secundários."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-15",
+      "tipo": "mc",
+      "q": "Em um plastídio de quatro membranas aparece um pequeno vestígio do núcleo da alga incorporada. Qual é a estrutura?",
+      "q_it": "In un plastidio a quattro membrane si osserva un piccolo residuo del nucleo dell’alga inglobata. Quale struttura è?",
+      "opts": [
+        "nucleomorfo",
+        "grana",
+        "membrana tilacoidal",
+        "estroma",
+        "proplastídio"
+      ],
+      "opts_it": [
+        "nucleomorfo",
+        "grana",
+        "membrana tilacoidale",
+        "stroma",
+        "proplastidio"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "O nucleomorfo é esse vestígio nuclear.",
+      "exp": [
+        "O nucleomorfo é esse vestígio nuclear.",
+        "Grana: Pilhas de tilacoides.",
+        "Membrana tilacoidal: Local dos pigmentos e das reações dependentes de luz.",
+        "Estroma: Compartimento onde se encontram os tilacoides, dentro do envelope.",
+        "Proplastídio: Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-16",
+      "tipo": "mc",
+      "q": "Qual relação entre origem e número de membranas está correta para os exemplos apresentados?",
+      "q_it": "Quale rapporto tra origine e numero di membrane è corretto per gli esempi riportati?",
+      "opts": [
+        "Duas no plastídio primário, três na euglena",
+        "Três no plastídio primário, duas na euglena",
+        "Quatro em todo plastídio secundário",
+        "Uma no plastídio primário",
+        "Três em todo plastídio secundário"
+      ],
+      "opts_it": [
+        "Due nel plastidio primario, tre nell’euglena",
+        "Tre nel plastidio primario, due nell’euglena",
+        "Quattro in ogni plastidio secondario",
+        "Una nel plastidio primario",
+        "Tre in ogni plastidio secondario"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "Os plastídios primários têm duas membranas. A euglena é um exemplo com três.",
+      "exp": [
+        "A primeira contagem não pode ser invertida com a da euglena.",
+        "Uma membrana não descreve o envelope primário.",
+        "Generalizar três ou quatro membranas ignora a variação entre plastídios secundários."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-17",
+      "tipo": "cp",
+      "q": "Complete com o nome do evento que integrou uma cianobactéria a um hospedeiro eucariótico.",
+      "q_it": "Completa con il nome dell’evento che ha integrato un cianobatterio in un ospite eucariotico.",
+      "acc": [
+        "endossimbiose primária"
+      ],
+      "acc_it": [
+        "endosimbiosi primaria"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Origem do plastídio pela integração de uma cianobactéria.",
+      "exp": [
+        "O organismo incorporado era uma cianobactéria.",
+        "O evento dá origem ao plastídio primário.",
+        "Na etapa secundária, a célula incorporada já tem cloroplasto."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-18",
+      "tipo": "ordem",
+      "q": "Reconstrua a sequência que liga uma cianobactéria a um plastídio secundário em outro hospedeiro.",
+      "q_it": "Ricostruisci la successione che collega un cianobatterio a un plastidio secondario in un nuovo ospite.",
+      "opts": [
+        "Englobamento da cianobactéria",
+        "Integração como plastídio primário",
+        "Englobamento da alga que possui o plastídio",
+        "Permanência do plastídio no novo hospedeiro"
+      ],
+      "opts_it": [
+        "Inglobamento del cianobatterio",
+        "Integrazione come plastidio primario",
+        "Inglobamento dell’alga che possiede il plastidio",
+        "Persistenza del plastidio nel nuovo ospite"
+      ],
+      "secao": 3,
+      "nivel": "cri-cri",
+      "ex": "A origem primária vem antes do evento secundário.",
+      "exp": [
+        "O primeiro evento envolve uma cianobactéria.",
+        "O plastídio já está na alga quando ela é incorporada.",
+        "No novo hospedeiro permanece o plastídio da origem secundária."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-19",
+      "tipo": "ordem",
+      "q": "Siga o ramo que leva um plastídio de folha iluminada da forma indiferenciada à senescência.",
+      "q_it": "Segui il ramo che porta un plastidio di una foglia con luce dalla forma indifferenziata alla senescenza.",
+      "opts": [
+        "Proplastídio",
+        "Diferenciação fotossintética",
+        "Cloroplasto maduro",
+        "Gerontoplasto na senescência"
+      ],
+      "opts_it": [
+        "Proplastidio",
+        "Differenziazione fotosintetica",
+        "Cloroplasto maturo",
+        "Gerontoplasto in senescenza"
+      ],
+      "secao": 1,
+      "nivel": "cri-cri",
+      "ex": "O gerontoplasto desse ramo é formado a partir do cloroplasto envelhecido.",
+      "exp": [
+        "O proplastídio é a forma anterior à especialização.",
+        "A diferenciação fotossintética precede o cloroplasto maduro.",
+        "A senescência vem após a maturação, sem passar pelos ramos de reserva."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-nova-20",
+      "tipo": "mc",
+      "secao": 3,
+      "q": "Dois plastídios têm, respectivamente, duas e três membranas no envoltório. Qual é compatível com o exemplo da euglena?",
+      "q_it": "Due plastidi sono delimitati rispettivamente da due e tre membrane. Quale è compatibile con l’esempio dell’euglena?",
+      "opts": [
+        "O de três membranas, de origem secundária",
+        "O de duas membranas, de origem secundária",
+        "O de três membranas, de origem primária",
+        "O de duas membranas, de origem mitocondrial",
+        "Ambos, porque o número se refere aos tilacoides"
+      ],
+      "opts_it": [
+        "Quello con tre membrane, di origine secondaria",
+        "Quello con due membrane, di origine secondaria",
+        "Quello con tre membrane, di origine primaria",
+        "Quello con due membrane, di origine mitocondriale",
+        "Entrambi, perché il numero si riferisce ai tilacoidi"
+      ],
+      "nivel": "base",
+      "ex": "O plastídio da euglena tem três membranas e vem da incorporação de uma alga com plastídio.",
+      "exp": [
+        "A endossimbiose primária explica o par inicial de membranas.",
+        "Em certos plastídios secundários, uma ou duas camadas adicionais ficam fora desse par.",
+        "A contagem é do envoltório. Tilacoides são membranas internas da fotossíntese."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Numa folha mantida no escuro durante uma noite, diminui o amido acumulado no cloroplasto durante o dia. Qual interpretação explica a manutenção da respiração celular?",
+      "q_it": "In una foglia tenuta al buio per una notte diminuisce l’amido accumulato nel cloroplasto durante il giorno. Quale interpretazione spiega il mantenimento della respirazione cellulare?",
+      "opts": [
+        "A mobilização do amido fornece açúcares que podem alimentar a respiração",
+        "A ATP sintase tilacoidal usa luz armazenada no amido",
+        "Os grânulos escuros indicam bloqueio da respiração",
+        "A fixação de carbono passa a ocorrer na membrana mitocondrial interna",
+        "A degradação do amido depende de formar novos cromoplastos"
+      ],
+      "opts_it": [
+        "La mobilizzazione dell’amido fornisce zuccheri che possono alimentare la respirazione",
+        "L’ATP sintasi tilacoidale usa luce conservata nell’amido",
+        "I granuli scuri indicano un blocco della respirazione",
+        "La fissazione del carbonio si sposta sulla membrana mitocondriale interna",
+        "La degradazione dell’amido dipende dalla formazione di nuovi cromoplasti"
+      ],
+      "nivel": "prova",
+      "ex": "O amido temporário funciona como reserva de carbono e pode fornecer açúcares à noite.",
+      "exp": [
+        "Os produtos da mobilização podem entrar no metabolismo respiratório.",
+        "A ATP sintase tilacoidal usa um gradiente, e a fixação fotossintética de carbono ocorre no estroma.",
+        "A presença de grânulos informa sobre a reserva. A mobilização não exige diferenciação em cromoplastos."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-complemento-02",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Um corte de tubérculo tem grânulos que escurecem com lugol dentro de plastídios incolores. Qual combinação é a mais provável?",
+      "q_it": "Una sezione di tubero contiene granuli che diventano scuri con il Lugol all’interno di plastidi incolori. Quale associazione è la più probabile?",
+      "opts": [
+        "Amiloplasto e amido",
+        "Elaioplasto e óleo",
+        "Proteinoplasto e proteínas",
+        "Cromoplasto e carotenoides",
+        "Etioplasto e corpo prolamelar"
+      ],
+      "opts_it": [
+        "Amiloplasto e amido",
+        "Elaioplasto e olio",
+        "Proteinoplasto e proteine",
+        "Cromoplasto e carotenoidi",
+        "Ezioplasto e corpo prolamellare"
+      ],
+      "nivel": "prova",
+      "ex": "O escurecimento com lugol aponta para amido, armazenado em amiloplastos no tubérculo.",
+      "exp": [
+        "Amiloplastos são leucoplastos de reserva presentes no tecido da batata.",
+        "Elaioplastos e proteinoplastos armazenam outras classes de moléculas.",
+        "Carotenoides conferem cor a cromoplastos. O corpo prolamelar caracteriza etioplastos."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-complemento-03",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Uma alteração abre uma passagem para prótons através da membrana tilacoidal que contorna a ATP sintase. Sob iluminação, qual efeito direto é esperado?",
+      "q_it": "Una modifica apre nella membrana tilacoidale un passaggio per protoni che aggira l’ATP sintasi. In presenza di luce, quale effetto diretto ci si aspetta?",
+      "opts": [
+        "Menor gradiente de prótons e redução da produção de ATP no lado do estroma",
+        "Maior gradiente de prótons e aumento de ATP no estroma",
+        "Acúmulo de ATP no lúmen no lugar do estroma",
+        "Deslocamento da ATP sintase para o envoltório",
+        "Aumento do gradiente entre citosol e estroma"
+      ],
+      "opts_it": [
+        "Minore gradiente protonico e diminuzione della produzione di ATP sul lato dello stroma",
+        "Maggiore gradiente protonico e aumento dell’ATP nello stroma",
+        "Accumulo di ATP nel lume anziché nello stroma",
+        "Spostamento dell’ATP sintasi verso l’involucro",
+        "Aumento del gradiente tra citosol e stroma"
+      ],
+      "nivel": "prova",
+      "ex": "Uma via de retorno que contorna a ATP sintase reduz o gradiente que impulsiona a síntese de ATP.",
+      "exp": [
+        "Os prótons se acumulam no lúmen durante as reações dependentes de luz.",
+        "Ao escapar para o estroma, eles dissipam parte desse gradiente sem passar pela ATP sintase.",
+        "A síntese ocorre do lado do estroma. O gradiente do enunciado está na membrana tilacoidal, separada do envoltório."
+      ]
+    },
+    {
+      "id": "q-l-plastidi-complemento-04",
+      "tipo": "mc",
+      "secao": 3,
+      "q": "Em um plastídio com quatro membranas, há um pequeno compartimento com DNA identificado como remanescente de um núcleo algal. Qual evento explica as duas observações em conjunto?",
+      "q_it": "In un plastidio con quattro membrane si osserva un piccolo compartimento con DNA identificato come residuo di un nucleo algale. Quale evento spiega entrambe le osservazioni?",
+      "opts": [
+        "Incorporação de uma alga eucariótica que já possuía plastídio",
+        "Incorporação direta de uma cianobactéria como único evento",
+        "Divisão de um cloroplasto em dois plastídios",
+        "Transformação de um cloroplasto em cromoplasto",
+        "Empilhamento de tilacoides em um cloroplasto"
+      ],
+      "opts_it": [
+        "Incorporazione di un’alga eucariotica già dotata di plastidio",
+        "Incorporazione diretta di un cianobatterio come unico evento",
+        "Divisione di un cloroplasto in due plastidi",
+        "Trasformazione di un cloroplasto in cromoplasto",
+        "Impilamento dei tilacoidi in un cloroplasto"
+      ],
+      "nivel": "prova",
+      "ex": "O remanescente nuclear da alga é um nucleomorfo e aponta para endossimbiose secundária.",
+      "exp": [
+        "Uma alga eucariótica já carrega um plastídio e possui núcleo próprio.",
+        "A endossimbiose primária incorpora uma cianobactéria, que não tem núcleo.",
+        "Divisão, diferenciação e empilhamento de tilacoides não fornecem um núcleo algal residual."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Proplastídio",
+      "verso": "Forma indiferenciada, encontrada em tecidos meristemáticos e reprodutivos.",
+      "it": "proplastidio"
+    },
+    {
+      "frente": "Cloroplasto",
+      "verso": "Plastídio especializado em fotossíntese.",
+      "it": "cloroplasto"
+    },
+    {
+      "frente": "Cromoplasto",
+      "verso": "Plastídio que sintetiza e acumula pigmentos como os carotenoides.",
+      "it": "cromoplasto"
+    },
+    {
+      "frente": "Leucoplasto",
+      "verso": "Família de plastídios incolores que inclui diferentes formas de reserva.",
+      "it": "leucoplasto"
+    },
+    {
+      "frente": "Amiloplasto",
+      "verso": "Leucoplasto especializado na reserva de amido.",
+      "it": "amiloplasto"
+    },
+    {
+      "frente": "Proteinoplasto",
+      "verso": "Leucoplasto com reservas proteicas.",
+      "it": "proteinoplasto"
+    },
+    {
+      "frente": "Elaioplasto",
+      "verso": "Leucoplasto com depósitos de gorduras e óleos.",
+      "it": "elaioplasto"
+    },
+    {
+      "frente": "Etioplasto",
+      "verso": "Precursor associado ao desenvolvimento no escuro.",
+      "it": "ezioplasto"
+    },
+    {
+      "frente": "Gerontoplasto",
+      "verso": "Forma associada à senescência do cloroplasto.",
+      "it": "gerontoplasto"
+    },
+    {
+      "frente": "Envelope do cloroplasto",
+      "verso": "Membrana dupla que delimita um cloroplasto de origem primária.",
+      "it": "involucro del cloroplasto"
+    },
+    {
+      "frente": "Estroma",
+      "verso": "Compartimento onde se encontram os tilacoides, dentro do envelope.",
+      "it": "stroma"
+    },
+    {
+      "frente": "Membrana tilacoidal",
+      "verso": "Local dos pigmentos e das reações dependentes de luz.",
+      "it": "membrana tilacoidale"
+    },
+    {
+      "frente": "O que é um granum?",
+      "verso": "Uma pilha de tilacoides. O plural é grana.",
+      "it": "granum"
+    },
+    {
+      "frente": "Qual a diferença entre endossimbiose primária e secundária?",
+      "verso": "Na primeira é incorporada uma cianobactéria. Na segunda é incorporada uma alga que já contém plastídio.",
+      "it": "endosimbiosi primaria e secondaria"
+    },
+    {
+      "frente": "Quantas membranas rodeiam o plastídio da euglena?",
+      "verso": "Três. É um exemplo de origem secundária.",
+      "it": "euglena"
+    }
+  ]
+}

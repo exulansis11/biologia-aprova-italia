@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" viewBox="0 0 340 290" role="img" aria-label="O endossomo separa cargas">
+  <title>O endossomo separa cargas</title>
+  <desc>LDL e receptor chegam juntos ao endossomo precoce. O receptor retorna à superfície e a LDL segue por endossomos em direção ao lisossomo.</desc>
+  <defs>
+    <marker id="l-esocitosi-triagem-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-esocitosi-triagem-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+    <marker id="l-esocitosi-triagem-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="288" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">O endossomo separa cargas</text>
+    <g>
+    <rect x="89" y="46" width="162" height="47" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="65.5" font-weight="650">LDL ligada a LDLR</text>
+    <text x="170" y="83.5" fill="var(--muted, #b3c4c7)" font-size="12">captação pela superfície</text>
+  </g>
+    <path d="M170 94V119" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-esocitosi-triagem-v)"/>
+    <g>
+    <rect x="76" y="121" width="188" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="142.5" font-weight="650">Endossomo precoce</text>
+    <text x="170" y="160.5" fill="var(--muted, #b3c4c7)" font-size="12">pH ácido separa o par</text>
+  </g>
+    <path d="M118 174L78 215" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-esocitosi-triagem-g)"/>
+    <path d="M222 174L262 215" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-esocitosi-triagem-r)"/>
+    <g>
+    <rect x="15" y="217" width="139" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="84.5" y="238.5" font-weight="650">LDLR retorna</text>
+    <text x="84.5" y="256.5" fill="var(--muted, #b3c4c7)" font-size="12">túbulo de reciclagem</text>
+  </g>
+    <g>
+    <rect x="186" y="217" width="139" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="255.5" y="238.5" font-weight="650">LDL é degradada</text>
+    <text x="255.5" y="256.5" fill="var(--muted, #b3c4c7)" font-size="12">via lisossômica</text>
+  </g>
+  </g>
+</svg>

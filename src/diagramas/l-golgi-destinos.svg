@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 169" role="img" aria-label="A rede trans encaminha cargas à secreção, à membrana plasmática e à via lisossômica.">
+<title>Triagem na rede trans</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<rect x="85" y="11" width="150" height="37" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="160" y="35" font-size="15" text-anchor="middle" font-weight="650">Rede trans</text>
+<path d="M160 48v28M57 76h206M57 76v30M160 76v30M263 76v30" fill="none" stroke="currentColor" stroke-width="1.5" opacity="1"/>
+<path d="M57 97v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<path d="M160 97v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<path d="M263 97v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" opacity="1"/>
+<rect x="8" y="110" width="98" height="46" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<rect x="111" y="110" width="98" height="46" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<rect x="214" y="110" width="98" height="46" rx="8" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="57" y="138" font-size="13" text-anchor="middle">Secreção</text>
+<text x="160" y="129" font-size="13" text-anchor="middle">Membrana</text>
+<text x="160" y="146" font-size="13" text-anchor="middle">plasmática</text>
+<text x="263" y="129" font-size="13" text-anchor="middle">Via</text>
+<text x="263" y="146" font-size="13" text-anchor="middle">lisossômica</text>
+</g>
+</svg>

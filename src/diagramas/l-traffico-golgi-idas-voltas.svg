@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="295" viewBox="0 0 340 295" role="img" aria-label="Ida e recuperação RE–Golgi">
+  <title>Ida e recuperação RE–Golgi</title>
+  <desc>COPII promove a saída do RE. No Golgi a carga progride de cis a trans. COPI permite recuperação de cargas e componentes para o RE.</desc>
+  <defs>
+    <marker id="l-traffico-golgi-idas-voltas-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-traffico-golgi-idas-voltas-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+    <marker id="l-traffico-golgi-idas-voltas-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="293" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Ida e recuperação RE–Golgi</text>
+    <g>
+    <rect x="16" y="66" width="110" height="54" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="71" y="89" font-weight="650">RE</text>
+    <text x="71" y="107" fill="var(--muted, #b3c4c7)" font-size="12">sítio de saída</text>
+  </g>
+    <g>
+    <rect x="214" y="66" width="110" height="54" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="269" y="89" font-weight="650">Golgi cis</text>
+    <text x="269" y="107" fill="var(--muted, #b3c4c7)" font-size="12">entrada</text>
+  </g>
+    <path d="M127 82H211" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-idas-voltas-g)"/>
+    <text x="170" y="72" font-size="12" fill="var(--ok, #9bd9bf)">COPII</text>
+    <path d="M214 109H128" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-idas-voltas-r)"/>
+    <text x="170" y="124" font-size="12" fill="var(--eosin, #f395b1)">COPI</text>
+    <path d="M269 121V154" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-idas-voltas-v)"/>
+    <g>
+    <rect x="214" y="156" width="110" height="46" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="269" y="184" font-weight="650">Golgi medial</text>
+  </g>
+    <path d="M269 203V234" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-traffico-golgi-idas-voltas-v)"/>
+    <g>
+    <rect x="214" y="236" width="110" height="45" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="269" y="254.5" font-weight="650">Golgi trans</text>
+    <text x="269" y="272.5" fill="var(--muted, #b3c4c7)" font-size="12">triagem</text>
+  </g>
+    <text x="89" y="165" font-size="12" fill="var(--muted, #b3c4c7)">KDEL favorece</text>
+    <text x="89" y="182" font-size="12" fill="var(--muted, #b3c4c7)">o retorno ao RE</text>
+    <text x="89" y="199" font-size="12" fill="var(--muted, #b3c4c7)">de residentes solúveis</text>
+  </g>
+</svg>

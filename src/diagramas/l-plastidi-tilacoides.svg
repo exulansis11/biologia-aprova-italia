@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="O envoltório tem duas membranas. O estroma fica ao redor dos grana. Cada granum reúne tilacoides empilhados. O lúmen fica dentro do tilacoide.">
+<title>Compartimentos do cloroplasto</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="47" width="300" height="137" rx="56" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+<rect x="18" y="55" width="284" height="121" rx="51" fill-opacity="0.02" stroke="currentColor" stroke-width="1.5"/>
+<rect x="60" y="87" width="67" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="60" y="96" width="67" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="60" y="105" width="67" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="60" y="114" width="67" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="174" y="88" width="66" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="174" y="97" width="66" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="174" y="106" width="66" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="174" y="115" width="66" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<rect x="174" y="124" width="66" height="8" rx="4" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<path d="M127 109h47M240 91h20v-12M95 122v25M29 57L53 29H84" fill="none" stroke="currentColor" stroke-width="1.5" opacity="1"/>
+<text x="88" y="29" font-size="14" text-anchor="start">Envoltório duplo</text>
+<text x="62" y="162" font-size="14" text-anchor="start">Granum</text>
+<text x="163" y="154" font-size="14" text-anchor="start">Estroma</text>
+<text x="213" y="75" font-size="13" text-anchor="start">Tilacoide</text>
+<text x="148" y="197" font-size="13" text-anchor="middle">Lúmen dentro de cada disco</text>
+</g>
+</svg>

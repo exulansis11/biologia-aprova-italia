@@ -1,0 +1,901 @@
+{
+  "id": "l-genoma-cromatina",
+  "versao": 2,
+  "abertura": "Relacione a organização do genoma à compactação do DNA e ao controle da expressão gênica.",
+  "secoes": [
+    {
+      "titulo": "Genes e cromossomos",
+      "titulo_it": "Geni e cromosomi",
+      "blocos": [
+        {
+          "texto": "Um gene (*gene*) é uma unidade de DNA cuja expressão gera um RNA funcional ou, via RNA mensageiro, um polipeptídeo. Alelos (*alleli*) são variantes de um mesmo locus. Os cromossomos nucleares eucarióticos são geralmente lineares. Telômeros (*telomeri*) protegem as pontas, e o centrômero (*centromero*) organiza o cinetócoro que se liga ao fuso."
+        },
+        {
+          "complemento": "Uma diferença de base entre cromossomos homólogos pode mudar o alelo sem mudar a posição do gene."
+        },
+        {
+          "complemento": "Após a fase S, cada cromossomo tem duas cromátides irmãs. É a separação delas que muda a contagem de cromossomos durante a anáfase."
+        },
+        {
+          "prova": "Em uma célula somática humana diploide típica, o cariótipo tem **46 cromossomos**. Homólogos têm loci correspondentes, mas podem portar **alleli** diferentes."
+        }
+      ]
+    },
+    {
+      "titulo": "Repetição no genoma",
+      "titulo_it": "Sequenze ripetute",
+      "blocos": [
+        {
+          "texto": "O DNA altamente repetitivo (*DNA altamente ripetitivo*) inclui satélites, com repetições em tandem. As classes moderadamente repetitivas incluem famílias dispersas de elementos como LINE e SINE, entre eles Alu. Retrotransposons se propagam por um intermediário de RNA. Retrovírus endógenos são vestígios de integrações antigas herdadas pela linhagem germinativa. Sequências de cópia única são outra fração do genoma."
+        },
+        {
+          "complemento": "Depois de separar as duas fitas de DNA, uma sequência muito abundante reencontra uma parceira complementar com mais frequência. Por isso a fração muito repetitiva renatura primeiro."
+        },
+        {
+          "complemento": "Alu usa maquinaria fornecida por outros elementos, como LINE-1, para a retrotransposição. Herança de uma inserção germinativa dispensa uma infecção a cada geração."
+        },
+        {
+          "prova": "**Ripetitiva** (*frazione altamente ripetitiva*, resposta do 2º appello 2025) qualifica DNA representado por muitas cópias. No experimento de renaturação, a fração satélite costuma reassociar cedo."
+        }
+      ]
+    },
+    {
+      "titulo": "Nucleossomos e compactação",
+      "titulo_it": "Nucleosomi e compattamento",
+      "blocos": [
+        {
+          "texto": "O nucleossomo (*nucleosoma*) organiza cerca de 147 pares de bases de DNA em torno de um octâmero de histonas (*ottamero istonico*), com duas H2A, duas H2B, duas H3 e duas H4. A histona H1 interage com o DNA ligante e com a região de entrada e saída do nucleossomo. No modelo clássico, a cadeia de 11 nm se dobra numa fibra de 30 nm e depois em alças de escala maior, por volta de 300 nm. O cromossomo metafásico representa o máximo de compactação no ciclo mitótico."
+        },
+        {
+          "complemento": "A fibra regular de 30 nm ajuda a visualizar níveis de compactação e aparece em certas condições. Dentro das células, grande parte da cromatina tem arranjo irregular."
+        },
+        {
+          "complemento": "Coesinas mantêm as cromátides irmãs juntas e participam da organização de alças. Condensinas organizam e compactam as cromátides na mitose."
+        },
+        {
+          "prova": "Conte **oito** histonas no núcleo do nucleossomo. A histona de ligação é H1. Para o máximo de compactação, pense em **cromosoma metafasico**."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Escala",
+              "Organização no modelo clássico"
+            ],
+            "linhas": [
+              [
+                "11 nm",
+                "Cadeia de nucleossomos"
+              ],
+              [
+                "30 nm",
+                "Arranjo mais espesso da cadeia"
+              ],
+              [
+                "Cerca de 300 nm",
+                "Alças e organização de ordem superior"
+              ],
+              [
+                "Metáfase",
+                "Cromossomo altamente condensado"
+              ]
+            ]
+          }
+        },
+        {
+          "modelo": "l-genoma-cromatina",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Acessibilidade e marcas epigenéticas",
+      "titulo_it": "Accessibilità ed epigenetica",
+      "blocos": [
+        {
+          "texto": "A eucromatina (*eucromatina*) tende a ser acessível à transcrição. A heterocromatina (*eterocromatina*) constitutiva persiste compacta, como em muitas regiões pericentroméricas. A facultativa pode mudar entre contextos celulares, como no X inativo. HAT acetilam lisinas das histonas, neutralizam sua carga positiva local e favorecem acessibilidade e expressão. HDAC removem essas marcas. DNMT metilam citosinas em CpG, e a metilação de regiões promotoras costuma acompanhar repressão."
+        },
+        {
+          "complemento": "O DNA tem carga negativa. Neutralizar cargas positivas das caudas de histonas pode enfraquecer contatos que compactam a cromatina."
+        },
+        {
+          "complemento": "A mesma sequência de DNA pode sustentar padrões distintos de expressão em tecidos diferentes. Marcas cromatínicas ajudam a conservar essa identidade através das divisões."
+        },
+        {
+          "prova": "**Epigenetica** descreve estados de expressão mantidos sem alteração da sequência de DNA. Acetilação de histonas e metilação do DNA são mecanismos distintos."
+        },
+        {
+          "modelo": "l-genoma-cromatina",
+          "etapa": 5
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Homólogos podem carregar alelos diferentes.",
+    "Repetições numerosas aceleram a renaturação.",
+    "H1 é ligante e o núcleo do nucleossomo é um octâmero.",
+    "Marcas em histonas e no DNA modulam a expressão."
+  ],
+  "vocabulario": [
+    [
+      "gene",
+      "gene",
+      "Pode originar um RNA funcional ou um polipeptídeo."
+    ],
+    [
+      "allele",
+      "alelo",
+      "Variante de um mesmo locus."
+    ],
+    [
+      "locus",
+      "locus",
+      "Posição de uma sequência no cromossomo."
+    ],
+    [
+      "cromosoma omologo",
+      "cromossomo homólogo",
+      "Tem loci correspondentes aos do outro membro do par."
+    ],
+    [
+      "cromatidio fratello",
+      "cromátide irmã",
+      "Uma das duas cópias de um cromossomo após a fase S."
+    ],
+    [
+      "cariotipo",
+      "cariótipo",
+      "Descrição do conjunto cromossômico de uma célula."
+    ],
+    [
+      "telomero",
+      "telômero",
+      "Protege a extremidade de um cromossomo linear."
+    ],
+    [
+      "centromero",
+      "centrômero",
+      "Organiza o cinetócoro."
+    ],
+    [
+      "DNA satellite",
+      "DNA satélite",
+      "Contém muitas cópias de sequências em tandem."
+    ],
+    [
+      "retrotrasposone",
+      "retrotransposon",
+      "Move-se por um intermediário de RNA."
+    ],
+    [
+      "nucleosoma",
+      "nucleossomo",
+      "DNA envolto em um octâmero de histonas."
+    ],
+    [
+      "istone H1",
+      "histona H1",
+      "Histona ligante associada à entrada e à saída do DNA."
+    ],
+    [
+      "condensina",
+      "condensina",
+      "Organiza e compacta cromátides mitóticas."
+    ],
+    [
+      "coesina",
+      "coesina",
+      "Mantém juntas as cromátides irmãs."
+    ],
+    [
+      "epigenetica",
+      "epigenética",
+      "Envolve estados regulatórios mantidos sem mudança na sequência."
+    ],
+    [
+      "genoma",
+      "genoma"
+    ],
+    [
+      "cinetocore",
+      "cinetócoro"
+    ],
+    [
+      "ripetitivo",
+      "repetitivo"
+    ],
+    [
+      "rinaturazione",
+      "renaturação"
+    ],
+    [
+      "sequenza a copia singola",
+      "sequência de cópia única"
+    ],
+    [
+      "DNA linker",
+      "DNA ligante"
+    ],
+    [
+      "cromosoma metafasico",
+      "cromossomo metafásico"
+    ],
+    [
+      "eucromatina",
+      "eucromatina"
+    ],
+    [
+      "eterocromatina facoltativa",
+      "heterocromatina facultativa"
+    ],
+    [
+      "metilazione",
+      "metilação"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-genoma-cromatina-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Em uma metáfase humana normal, quantas cromátides há?",
+      "q_it": "Quanti cromatidi si contano in una metafase umana diploide normale?",
+      "nivel": "prova",
+      "opts": [
+        "92",
+        "46",
+        "23",
+        "184",
+        "69"
+      ],
+      "opts_it": [
+        "92",
+        "46",
+        "23",
+        "184",
+        "69"
+      ],
+      "ex": "Há 46 × 2, ou 92 cromátides.",
+      "exp": [
+        "O DNA já foi replicado.",
+        "Cada um dos 46 cromossomos ainda tem duas irmãs unidas.",
+        "Há 46 × 2, ou 92 cromátides."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual característica permite reconhecer dois autossomos como homólogos?",
+      "q_it": "Quale caratteristica identifica due autosomi come omologhi?",
+      "nivel": "base",
+      "opts": [
+        "Loci correspondentes",
+        "Alelos sempre iguais",
+        "Origem no mesmo gameta",
+        "Um centrômero compartilhado",
+        "Formação pela duplicação de uma só molécula"
+      ],
+      "opts_it": [
+        "Loci corrispondenti",
+        "Alleli sempre identici",
+        "Origine nello stesso gamete",
+        "Un centromero in comune",
+        "Formazione dalla duplicazione di una sola molecola"
+      ],
+      "ex": "Os loci correspondem mesmo quando os alelos diferem.",
+      "exp": [
+        "Homologia descreve os membros do par.",
+        "As duas cópias podem trazer variantes diferentes.",
+        "Os loci correspondem mesmo quando os alelos diferem."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Uma sequência expressa como tRNA corresponde a quê?",
+      "q_it": "A che cosa corrisponde una sequenza che dà origine a un tRNA?",
+      "nivel": "prova",
+      "opts": [
+        "Um gene para RNA funcional",
+        "Um gene para polipeptídeo",
+        "Uma origem de replicação",
+        "Um centrômero",
+        "Uma UTR de mRNA"
+      ],
+      "opts_it": [
+        "Un gene per un RNA funzionale",
+        "Un gene per un polipeptide",
+        "Un’origine di replicazione",
+        "Un centromero",
+        "Una UTR dell’mRNA"
+      ],
+      "ex": "Há genes cujo produto final é um RNA não traduzido.",
+      "exp": [
+        "O tRNA é o produto funcional.",
+        "O produto atua diretamente como RNA.",
+        "Há genes cujo produto final é um RNA não traduzido."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "As variantes que ocupam um mesmo locus são chamadas de ……",
+      "q_it": "Le varianti di uno stesso locus prendono il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "alelos",
+        "alelo"
+      ],
+      "acc_it": [
+        "alleli",
+        "allele"
+      ],
+      "ex": "**alleli** (alelos). Cada variante é um alelo.",
+      "exp": [
+        "O locus identifica a posição.",
+        "A sequência naquela posição pode variar.",
+        "Cada variante é um alelo."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "O cromossomo linear protege a extremidade com um ……",
+      "q_it": "A ciascuna estremità di un cromosoma lineare si trova un ……",
+      "nivel": "base",
+      "acc": [
+        "telômero",
+        "telômeros"
+      ],
+      "acc_it": [
+        "telomero",
+        "telomeri"
+      ],
+      "ex": "**telomero** (telômero). O telômero protege a extremidade cromossômica.",
+      "exp": [
+        "Observe a localização na ponta.",
+        "A ponta tem DNA repetido associado a proteínas protetoras.",
+        "O telômero protege a extremidade cromossômica."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-06",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A região cromossômica em que se monta o cinetócoro é o ……",
+      "q_it": "La regione cromosomica su cui si assembla il cinetocore è il ……",
+      "nivel": "base",
+      "acc": [
+        "centrômero"
+      ],
+      "acc_it": [
+        "centromero"
+      ],
+      "ex": "**centromero** (centrômero). O centrômero dá suporte à montagem do cinetócoro.",
+      "exp": [
+        "O cinetócoro é um complexo proteico.",
+        "Ele se organiza em uma região especializada do cromossomo.",
+        "O centrômero dá suporte à montagem do cinetócoro."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Mantidas as condições de reassociação, qual fração volta à dupla fita primeiro?",
+      "q_it": "A parità di condizioni di riassociazione, quale frazione torna per prima a doppio filamento?",
+      "nivel": "prova",
+      "opts": [
+        "Satélites com muitas repetições",
+        "Sequências de cópia única",
+        "Éxons de genes isolados",
+        "Promotores de ocorrência única",
+        "Íntrons de ocorrência única"
+      ],
+      "opts_it": [
+        "Satelliti ad alto numero di copie",
+        "Sequenze a copia singola",
+        "Esoni di geni isolati",
+        "Promotori presenti in copia unica",
+        "Introni presenti in copia unica"
+      ],
+      "ex": "A fração satélite reassocia mais cedo.",
+      "exp": [
+        "Para renaturar, uma fita deve encontrar sua complementar.",
+        "Muitas cópias aumentam a frequência desses encontros.",
+        "A fração satélite reassocia mais cedo."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Em qual grupo entra Alu?",
+      "q_it": "A quale gruppo appartiene Alu?",
+      "nivel": "base",
+      "opts": [
+        "SINE",
+        "LINE",
+        "DNA satélite",
+        "Retrovírus endógenos",
+        "DNA de cópia única"
+      ],
+      "opts_it": [
+        "SINE",
+        "LINE",
+        "DNA satellite",
+        "Retrovirus endogeni",
+        "DNA a copia singola"
+      ],
+      "ex": "Alu pertence à família dos SINE.",
+      "exp": [
+        "Alu é um elemento intercalado curto.",
+        "Suas cópias ficam dispersas pelo genoma.",
+        "Alu pertence à família dos SINE."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-09",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual observação diferencia repetições em tandem de elementos dispersos?",
+      "q_it": "Quale osservazione distingue le ripetizioni in tandem dagli elementi interspersi?",
+      "nivel": "prova",
+      "opts": [
+        "Cópias consecutivas no mesmo trecho",
+        "Cópias longe umas das outras",
+        "Presença de RNA intermediário",
+        "Tradução de uma transcriptase reversa",
+        "Expressão a partir de uma RNA polimerase"
+      ],
+      "opts_it": [
+        "Copie consecutive nello stesso tratto",
+        "Copie distanti tra loro",
+        "Presenza di RNA intermedio",
+        "Traduzione di una trascrittasi inversa",
+        "Espressione da parte di una RNA polimerasi"
+      ],
+      "ex": "Cópias imediatamente consecutivas indicam tandem.",
+      "exp": [
+        "Tandem descreve a posição das cópias.",
+        "O padrão pode ser reconhecido pela vizinhança na sequência.",
+        "Cópias imediatamente consecutivas indicam tandem."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "Nas curvas de reassociação (Cot), a fração do genoma eucariótico que volta a formar dupla fita primeiro, por ter milhares de cópias, é a fração altamente ……",
+      "q_it": "Nelle curve di riassociazione (Cot), la porzione del genoma eucariotico che torna per prima a doppio filamento, perché presente in migliaia di copie, è la frazione altamente ……",
+      "nivel": "base",
+      "acc": [
+        "repetitiva",
+        "repetitivo"
+      ],
+      "acc_it": [
+        "ripetitiva",
+        "ripetitivo"
+      ],
+      "ex": "**ripetitiva** (repetitiva). Muitas cópias iguais encontram o par complementar rápido e renaturam primeiro.",
+      "exp": [
+        "A comparação é entre abundâncias de sequência.",
+        "Concentração de fitas complementares acelera os encontros.",
+        "O DNA repetitivo renatura antes da fração de cópia única."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-11",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O elemento Alu integra a classe abreviada como ……",
+      "q_it": "L’elemento Alu appartiene alla classe abbreviata come ……",
+      "nivel": "base",
+      "acc": [
+        "SINE"
+      ],
+      "acc_it": [
+        "SINE"
+      ],
+      "ex": "**SINE** (SINE). A classe é SINE.",
+      "exp": [
+        "Alu é curto e intercalado.",
+        "A sigla corresponde aos elementos nucleares intercalados curtos.",
+        "A classe é SINE."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-12",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O intermediário copiado para DNA na retrotransposição é ……",
+      "q_it": "L’intermedio copiato in DNA durante la retrotrasposizione è ……",
+      "nivel": "prova",
+      "acc": [
+        "RNA",
+        "ARN"
+      ],
+      "acc_it": [
+        "RNA"
+      ],
+      "ex": "**RNA** (RNA). O intermediário é RNA.",
+      "exp": [
+        "A cópia nova é DNA.",
+        "A transcriptase reversa usa como molde outra classe de ácido nucleico.",
+        "O intermediário é RNA."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual histona se associa ao DNA ligante?",
+      "q_it": "Quale istone interagisce con il DNA linker?",
+      "nivel": "base",
+      "opts": [
+        "H1",
+        "H2A",
+        "H2B",
+        "H3",
+        "H4"
+      ],
+      "opts_it": [
+        "H1",
+        "H2A",
+        "H2B",
+        "H3",
+        "H4"
+      ],
+      "ex": "H1 interage com a região de DNA ligante.",
+      "exp": [
+        "Identifique o segmento entre nucleossomos.",
+        "As quatro histonas centrais aparecem em pares no octâmero.",
+        "H1 interage com a região de DNA ligante."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-14",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Se cromátides irmãs se separam precocemente, qual complexo perdeu a função mais diretamente?",
+      "q_it": "Se i cromatidi fratelli si separano troppo presto, quale complesso ha perso la sua funzione più diretta?",
+      "nivel": "prova",
+      "opts": [
+        "Coesina",
+        "Condensina",
+        "Cinetócoro",
+        "Nucleossomo",
+        "Telomerase"
+      ],
+      "opts_it": [
+        "Coesina",
+        "Condensina",
+        "Cinetocore",
+        "Nucleosoma",
+        "Telomerasi"
+      ],
+      "ex": "A coesina sustenta a união entre irmãs.",
+      "exp": [
+        "O defeito é na união das irmãs.",
+        "Compactar cada cromátide é uma tarefa distinta.",
+        "A coesina sustenta a união entre irmãs."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-15",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Quantas cópias de H3 há no octâmero canônico?",
+      "q_it": "Quante copie di H3 contiene l’ottamero canonico?",
+      "nivel": "base",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "4",
+        "8"
+      ],
+      "opts_it": [
+        "2",
+        "1",
+        "3",
+        "4",
+        "8"
+      ],
+      "ex": "São duas H3 entre as oito histonas.",
+      "exp": [
+        "Some os quatro tipos de histonas centrais.",
+        "Cada tipo contribui com o mesmo número de cópias.",
+        "São duas H3 entre as oito histonas."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-16",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A sigla da histona ligante é ……",
+      "q_it": "La sigla dell’istone linker è ……",
+      "nivel": "base",
+      "acc": [
+        "H1"
+      ],
+      "acc_it": [
+        "H1"
+      ],
+      "ex": "**H1** (H1). Trata-se de H1.",
+      "exp": [
+        "O DNA entra e sai do nucleossomo.",
+        "Uma histona ligante estabiliza essa região.",
+        "Trata-se de H1."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-17",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O núcleo proteico do nucleossomo é um ……",
+      "q_it": "Il nucleo proteico del nucleosoma è un ……",
+      "nivel": "base",
+      "acc": [
+        "octâmero"
+      ],
+      "acc_it": [
+        "ottamero"
+      ],
+      "ex": "**ottamero** (octâmero). O total de oito subunidades define um octâmero.",
+      "exp": [
+        "Há quatro tipos de histona central.",
+        "Cada tipo aparece em duas cópias.",
+        "O total de oito subunidades define um octâmero."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-18",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "A cromatina mitótica atinge máxima compactação na ……",
+      "q_it": "La cromatina mitotica raggiunge la massima condensazione in ……",
+      "nivel": "prova",
+      "acc": [
+        "metáfase"
+      ],
+      "acc_it": [
+        "metafase"
+      ],
+      "ex": "**metafase** (metáfase). O cromossomo metafásico é o estágio de referência para máxima compactação.",
+      "exp": [
+        "As cromátides já estão muito compactadas quando chegam à placa equatorial.",
+        "O DNA volta a se descompactar ao fim da mitose.",
+        "O cromossomo metafásico é o estágio de referência para máxima compactação."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual efeito pode ocorrer com inibição de HDAC?",
+      "q_it": "Quale effetto può seguire all’inibizione delle HDAC?",
+      "nivel": "prova",
+      "opts": [
+        "Maior acetilação das histonas",
+        "Conversão de CpG em RNA",
+        "Aumento direto da remoção de acetila",
+        "Quebra das ligações fosfodiéster",
+        "Perda imediata das lisinas"
+      ],
+      "opts_it": [
+        "Maggiore acetilazione degli istoni",
+        "Conversione dei CpG in RNA",
+        "Aumento diretto della deacetilazione",
+        "Rottura dei legami fosfodiestere",
+        "Perdita immediata delle lisine"
+      ],
+      "ex": "As histonas podem ficar mais acetiladas.",
+      "exp": [
+        "HDAC catalisam a remoção de acetila.",
+        "Sua inibição reduz a remoção da marca.",
+        "As histonas podem ficar mais acetiladas."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-20",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "O X inativo exemplifica qual estado?",
+      "q_it": "Quale stato esemplifica il cromosoma X inattivo?",
+      "nivel": "base",
+      "opts": [
+        "Heterocromatina facultativa",
+        "Heterocromatina constitutiva",
+        "Eucromatina em todos os loci",
+        "DNA livre de histonas",
+        "Cromatina exclusivamente centromérica"
+      ],
+      "opts_it": [
+        "Eterocromatina facoltativa",
+        "Eterocromatina costitutiva",
+        "Eucromatina in tutti i loci",
+        "DNA privo di istoni",
+        "Cromatina esclusivamente centromerica"
+      ],
+      "ex": "É heterocromatina facultativa.",
+      "exp": [
+        "O estado silenciado depende do contexto celular.",
+        "Essa propriedade distingue o X inativo de regiões tipicamente constitutivas.",
+        "É heterocromatina facultativa."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-21",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual é o alvo imediato de uma DNMT em um CpG?",
+      "q_it": "Qual è il bersaglio immediato di una DNMT in un CpG?",
+      "nivel": "base",
+      "opts": [
+        "Citosina do DNA",
+        "Guanina do RNA",
+        "Lisina de H3",
+        "Fosfato do DNA",
+        "Adenina do RNA"
+      ],
+      "opts_it": [
+        "Citosina del DNA",
+        "Guanina dell’RNA",
+        "Lisina di H3",
+        "Fosfato del DNA",
+        "Adenina dell’RNA"
+      ],
+      "ex": "O alvo é a citosina.",
+      "exp": [
+        "CpG representa uma citosina seguida de guanina no DNA.",
+        "A DNMT em questão modifica a primeira dessas bases.",
+        "O alvo é a citosina."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A área que estuda estados de expressão mantidos sem mudar a sequência de DNA é a ……",
+      "q_it": "Lo studio degli stati di espressione mantenuti senza modificare la sequenza del DNA è l’……",
+      "nivel": "prova",
+      "acc": [
+        "epigenética"
+      ],
+      "acc_it": [
+        "epigenetica"
+      ],
+      "ex": "**epigenetica** (epigenética). Trata-se de epigenética.",
+      "exp": [
+        "A sequência permanece preservada.",
+        "O estado de expressão pode persistir após divisões.",
+        "Trata-se de epigenética."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-23",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O grupo adicionado pela HAT neutraliza a carga positiva da cadeia lateral da ……",
+      "q_it": "Il gruppo aggiunto da una HAT neutralizza la carica positiva della catena laterale della ……",
+      "nivel": "prova",
+      "acc": [
+        "lisina",
+        "lisinas"
+      ],
+      "acc_it": [
+        "lisina",
+        "lisine"
+      ],
+      "ex": "**lisina** (lisina). Esse resíduo é uma lisina.",
+      "exp": [
+        "HAT age nas caudas das histonas.",
+        "O grupo amino da cadeia lateral perde a carga positiva ao ser acetilado.",
+        "Esse resíduo é uma lisina."
+      ]
+    },
+    {
+      "id": "q-genoma-cromatina-24",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A sigla da família de enzimas que metila citosinas em CpG é ……",
+      "q_it": "La sigla della famiglia che metila le citosine nei CpG è ……",
+      "nivel": "base",
+      "acc": [
+        "DNMT"
+      ],
+      "acc_it": [
+        "DNMT"
+      ],
+      "ex": "**DNMT** (DNMT). A família é DNMT.",
+      "exp": [
+        "O substrato é DNA.",
+        "A enzima transfere um grupo metil à base.",
+        "A família é DNMT."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Pode originar um RNA funcional ou um polipeptídeo.",
+      "verso": "Gene",
+      "it": "gene"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Variante de um mesmo locus.",
+      "verso": "Alelo",
+      "it": "allele"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Posição de uma sequência no cromossomo.",
+      "verso": "Locus",
+      "it": "locus"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Tem loci correspondentes aos do outro membro do par.",
+      "verso": "Cromossomo homólogo",
+      "it": "cromosoma omologo"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Uma das duas cópias de um cromossomo após a fase S.",
+      "verso": "Cromátide irmã",
+      "it": "cromatidio fratello"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Descrição do conjunto cromossômico de uma célula.",
+      "verso": "Cariótipo",
+      "it": "cariotipo"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Protege a extremidade de um cromossomo linear.",
+      "verso": "Telômero",
+      "it": "telomero"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Organiza o cinetócoro.",
+      "verso": "Centrômero",
+      "it": "centromero"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Contém muitas cópias de sequências em tandem.",
+      "verso": "DNA satélite",
+      "it": "DNA satellite"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Move-se por um intermediário de RNA.",
+      "verso": "Retrotransposon",
+      "it": "retrotrasposone"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? DNA envolto em um octâmero de histonas.",
+      "verso": "Nucleossomo",
+      "it": "nucleosoma"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Histona ligante associada à entrada e à saída do DNA.",
+      "verso": "Histona H1",
+      "it": "istone H1"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Organiza e compacta cromátides mitóticas.",
+      "verso": "Condensina",
+      "it": "condensina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Mantém juntas as cromátides irmãs.",
+      "verso": "Coesina",
+      "it": "coesina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Envolve estados regulatórios mantidos sem mudança na sequência.",
+      "verso": "Epigenética",
+      "it": "epigenetica"
+    }
+  ]
+}

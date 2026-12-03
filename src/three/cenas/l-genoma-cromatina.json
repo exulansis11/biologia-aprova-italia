@@ -1,0 +1,140 @@
+{
+  "id": "l-genoma-cromatina",
+  "titulo": "Do nucleossomo ao cromossomo",
+  "titulo_it": "Dal nucleosoma al cromosoma",
+  "secao": 2,
+  "estruturas": {
+    "dna": {
+      "id": "dna",
+      "nome": "DNA enrolado",
+      "nome_it": "DNA avvolto",
+      "secao": 2,
+      "pt": "Cerca de 147 pares de bases fazem pouco menos de duas voltas no octâmero."
+    },
+    "h2a": {
+      "id": "h2a",
+      "nome": "Histona H2A",
+      "nome_it": "Istone H2A",
+      "secao": 2,
+      "pt": "Duas cópias integram o núcleo do nucleossomo."
+    },
+    "h2b": {
+      "id": "h2b",
+      "nome": "Histona H2B",
+      "nome_it": "Istone H2B",
+      "secao": 2,
+      "pt": "Duas cópias se associam a H2A em dímeros."
+    },
+    "h3": {
+      "id": "h3",
+      "nome": "Histona H3",
+      "nome_it": "Istone H3",
+      "secao": 2,
+      "pt": "Duas cópias se associam a H4 no núcleo do nucleossomo."
+    },
+    "h4": {
+      "id": "h4",
+      "nome": "Histona H4",
+      "nome_it": "Istone H4",
+      "secao": 2,
+      "pt": "Duas cópias integram o tetrâmero central com H3."
+    },
+    "h1": {
+      "id": "h1",
+      "nome": "Histona H1",
+      "nome_it": "Istone H1",
+      "secao": 2,
+      "pt": "Histona ligante que estabiliza a região de entrada e saída do DNA."
+    },
+    "cadeia": {
+      "id": "cadeia",
+      "nome": "Cadeia de nucleossomos",
+      "nome_it": "Catena di nucleosomi",
+      "secao": 2,
+      "pt": "Arranjo aberto de aproximadamente 11 nm."
+    },
+    "fibra": {
+      "id": "fibra",
+      "nome": "Fibra de 30 nm",
+      "nome_it": "Fibra da 30 nm",
+      "secao": 2,
+      "pt": "Arranjo regular do modelo clássico, observado em certas condições."
+    },
+    "alcas": {
+      "id": "alcas",
+      "nome": "Alças de cromatina",
+      "nome_it": "Anse di cromatina",
+      "secao": 2,
+      "pt": "Domínios organizam níveis maiores de compactação no modelo clássico."
+    },
+    "cromossomo": {
+      "id": "cromossomo",
+      "nome": "Cromossomo metafásico",
+      "nome_it": "Cromosoma metafasico",
+      "secao": 2,
+      "pt": "Duas cromátides compactadas se ligam pela região centromérica."
+    },
+    "acetila": {
+      "id": "acetila",
+      "nome": "Acetilação",
+      "nome_it": "Acetilazione",
+      "secao": 3,
+      "pt": "Acetilar lisinas de histonas neutraliza cargas positivas locais e pode favorecer acessibilidade."
+    }
+  },
+  "percursos": {
+    "principal": {
+      "pt": "Do nucleossomo ao cromossomo",
+      "it": "Dal nucleosoma al cromosoma",
+      "etapas": [
+        {
+          "id": "nucleossomo",
+          "destaque": [
+            "dna",
+            "h2a",
+            "h2b",
+            "h3",
+            "h4",
+            "h1"
+          ],
+          "pt": "O DNA envolve oito histonas. H1 fica na região de entrada e saída.",
+          "it": "Il DNA avvolge otto istoni. H1 si trova vicino all’ingresso e all’uscita."
+        },
+        {
+          "id": "cadeia",
+          "destaque": [
+            "cadeia"
+          ],
+          "pt": "Nucleossomos unidos pelo DNA ligante formam a cadeia de aproximadamente 11 nm.",
+          "it": "Il DNA linker unisce i nucleosomi nella catena di circa 11 nm."
+        },
+        {
+          "id": "fibra",
+          "destaque": [
+            "fibra"
+          ],
+          "pt": "A fibra de 30 nm é um arranjo regular do modelo clássico. As alças representam uma escala maior.",
+          "it": "La fibra da 30 nm è una struttura regolare del modello classico. Le anse rappresentano una scala maggiore."
+        },
+        {
+          "id": "metafase",
+          "destaque": [
+            "cromossomo",
+            "alcas"
+          ],
+          "pt": "As alças ajudam a organizar e compactar as cromátides na metáfase.",
+          "it": "Le anse contribuiscono a organizzare e compattare i cromatidi in metafase."
+        },
+        {
+          "id": "acetilacao",
+          "destaque": [
+            "acetila",
+            "cadeia"
+          ],
+          "pt": "A acetilação pode enfraquecer contatos e favorecer uma configuração mais aberta.",
+          "it": "L’acetilazione può indebolire i contatti e favorire una configurazione più aperta."
+        }
+      ]
+    }
+  }
+}

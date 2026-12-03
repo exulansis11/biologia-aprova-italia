@@ -1,0 +1,1054 @@
+{
+  "id": "l-lisosomi-perossisomi",
+  "versao": 2,
+  "abertura": "Distinga digestão lisossômica de oxidação peroxissômica e descubra como materiais de dentro e de fora da célula chegam ao compartimento digestivo.",
+  "secoes": [
+    {
+      "titulo": "O lúmen ácido do lisossomo",
+      "titulo_it": "Lume acido del lisosoma",
+      "blocos": [
+        {
+          "texto": "Um lisossomo (*lisosoma*) é um compartimento delimitado por uma única membrana e rico em hidrolases ácidas (*idrolasi acide*). Essas enzimas digerem macromoléculas no lúmen (*lume*), onde o pH favorece sua atividade e a membrana as mantém separadas do citosol."
+        },
+        {
+          "texto": "Lisossomos participam da eliminação de estruturas desgastadas e da digestão de microrganismos por leucócitos (*leucociti*). A atividade de enzimas digestivas associadas a compartimentos especializados também pode atuar fora da célula, como na remodelação de tecidos durante o desenvolvimento."
+        },
+        {
+          "prova": "Na faixa típica apresentada no material, o lisossomo mede **0,1–0,5 µm**. A combinação decisiva é **membrana simples + interior ácido + hidrolases digestivas**."
+        },
+        {
+          "complemento": "Uma bomba de prótons ajuda a manter o lúmen ácido. Se ela falha, o pH pode subir e reduzir a atividade de várias hidrolases, mesmo quando as enzimas chegaram ao compartimento."
+        },
+        {
+          "complemento": "Na doença de **Tay-Sachs**, a atividade da β-hexosaminidase A é reduzida. Sem atividade suficiente dessa hidrolase, o gangliosídeo GM2 se acumula nos lisossomos, especialmente em neurônios. O tipo de material retido depende do substrato da enzima afetada."
+        },
+        {
+          "complemento": "Na **doença de célula I** (*malattia a cellule I*), ou mucolipidose II, falha uma etapa no Golgi que permite formar a marca manose-6-fosfato. Muitas hidrolases são secretadas e chegam em menor quantidade aos lisossomos. A falha atinge a entrega de várias enzimas, enquanto Tay-Sachs afeta uma etapa específica da degradação."
+        },
+        {
+          "figura": "l-lisosomi-perossisomi-commons"
+        },
+        {
+          "diagrama": "l-lisosomi-perossisomi-deposito-lisossomico"
+        }
+      ]
+    },
+    {
+      "titulo": "Quatro modos de entregar material",
+      "titulo_it": "Vie di consegna al lisosoma",
+      "blocos": [
+        {
+          "texto": "Na endocitose (*endocitosi*), a membrana plasmática envolve material externo. Cargas endocitadas podem ser separadas em endossomos (*endosomi*) e parte delas segue para digestão. A fagocitose (*fagocitosi*) e a macropinocitose (*macropinocitosi*) são formas específicas de captação."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Via",
+              "Carga inicial",
+              "Compartimento de passagem"
+            ],
+            "linhas": [
+              [
+                "Endocitose de macromoléculas",
+                "Material extracelular",
+                "Endossomo"
+              ],
+              [
+                "Fagocitose",
+                "Partícula grande ou bactéria",
+                "Fagossomo"
+              ],
+              [
+                "Macropinocitose",
+                "Fluido e material arrastado com ele",
+                "Macropinossomo"
+              ],
+              [
+                "Autofagia",
+                "Porção do citoplasma ou organela",
+                "Autofagossomo"
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "Na autofagia (*autofagia*) ilustrada nos slides, uma membrana em expansão envolve uma carga já presente no citoplasma e se fecha em um autofagossomo (*autofagosoma*) de dupla membrana. A fusão com o lisossomo dá acesso às hidrolases."
+        },
+        {
+          "prova": "Para diferenciar as vias, localize a carga inicial. Uma bactéria capturada indica **fagocitose**. Um volume de fluido aponta para **macropinocitose**. Uma organela da própria célula dentro de uma dupla membrana aponta para **autofagia**."
+        },
+        {
+          "complemento": "Uma bactéria pode ser internalizada sem ser imediatamente digerida. Primeiro é isolada no fagossomo. Depois, com a maturação e a interação com compartimentos lisossômicos, encontra o ambiente adequado à degradação."
+        },
+        {
+          "complemento": "Quando uma mitocôndria danificada é selecionada para remoção por **mitofagia** (*mitofagia*), ela é envolvida por um autofagossomo. A fusão com compartimentos lisossômicos permite a degradação da carga. As lições de mitocôndrias e de autofagia mostram os lados complementares desse processo de renovação."
+        },
+        {
+          "diagrama": "l-lisosomi-perossisomi-cargas"
+        },
+        {
+          "modelo": "l-lisosomi-perossisomi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Oxidação dentro do peroxissomo",
+      "titulo_it": "Ossidazione nel perossisoma",
+      "blocos": [
+        {
+          "texto": "Peroxissomos (*perossisomi*) são compartimentos eucarióticos de membrana simples. Importam suas proteínas do citosol, pois não têm DNA nem ribossomos próprios. Podem crescer e se dividir e participam tanto da oxidação de determinados substratos quanto de etapas da síntese de plasmalogênios (*plasmalogeni*)."
+        },
+        {
+          "texto": "Enzimas oxidativas podem gerar peróxido de hidrogênio (*perossido di idrogeno*, H₂O₂). A catalase (*catalasi*) decompõe o H₂O₂ ou o utiliza na oxidação de outro substrato. Esse tipo de reação é relevante em tecidos como fígado e rim."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Característica",
+              "Lisossomo",
+              "Peroxissomo"
+            ],
+            "linhas": [
+              [
+                "Reações típicas",
+                "Hidrólise em meio ácido",
+                "Oxidação e decomposição de H₂O₂"
+              ],
+              [
+                "Enzimas características",
+                "Hidrolases ácidas",
+                "Oxidases e catalase"
+              ],
+              [
+                "Como chegam muitas enzimas",
+                "Via RE, Golgi e endossomos",
+                "Importação de proteínas do citosol"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Os dois compartimentos isolam reações diferentes. Para reconhecer o peroxissomo em um problema, procure a relação entre enzimas oxidativas, peróxido e catalase. Hidrolases digestivas favorecidas por acidez sugerem o lisossomo."
+        },
+        {
+          "complemento": "Em células humanas, os peroxissomos encurtam ácidos graxos de cadeia muito longa por β-oxidação. Os produtos encurtados podem seguir para o metabolismo mitocondrial. Assim, as duas organelas cooperam no aproveitamento dos lipídios."
+        },
+        {
+          "diagrama": "l-lisosomi-perossisomi-comparacao"
+        },
+        {
+          "figura": "l-lisosomi-perossisomi-peroxissomo-openstax"
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Lisossomos isolam hidrolases que atuam melhor no lúmen ácido.",
+    "A digestão lisossômica recebe material externo por vias endocíticas e material interno pela autofagia.",
+    "Peroxissomos fazem reações oxidativas, lidam com H₂O₂ e importam proteínas produzidas no citosol."
+  ],
+  "vocabulario": [
+    [
+      "lisosoma",
+      "lisossomo"
+    ],
+    [
+      "idrolasi acida",
+      "hidrolase ácida"
+    ],
+    [
+      "lume acido",
+      "lúmen ácido"
+    ],
+    [
+      "membrana singola",
+      "membrana simples"
+    ],
+    [
+      "degradazione",
+      "degradação"
+    ],
+    [
+      "endocitosi",
+      "endocitose"
+    ],
+    [
+      "endosoma precoce",
+      "endossomo inicial"
+    ],
+    [
+      "endosoma tardivo",
+      "endossomo tardio"
+    ],
+    [
+      "fagocitosi",
+      "fagocitose"
+    ],
+    [
+      "fagosoma",
+      "fagossomo"
+    ],
+    [
+      "leucocita",
+      "leucócito"
+    ],
+    [
+      "macropinocitosi",
+      "macropinocitose"
+    ],
+    [
+      "liquido extracellulare",
+      "fluido extracelular"
+    ],
+    [
+      "autofagia",
+      "autofagia"
+    ],
+    [
+      "autofagosoma",
+      "autofagossomo"
+    ],
+    [
+      "fusione",
+      "fusão"
+    ],
+    [
+      "perossisoma",
+      "peroxissomo"
+    ],
+    [
+      "ossidazione",
+      "oxidação"
+    ],
+    [
+      "perossido di idrogeno",
+      "peróxido de hidrogênio",
+      "H₂O₂."
+    ],
+    [
+      "catalasi",
+      "catalase"
+    ],
+    [
+      "plasmalogeni",
+      "plasmalogênios",
+      "Classe de lipídios de membrana."
+    ],
+    [
+      "importazione proteica",
+      "importação de proteínas"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-lisosomi-perossisomi-commons",
+      "titulo": "File:Lysosomes (NIH BioArt 306).png",
+      "busca": "NIH BioArt 306 Lysosomes NIAID Ryan Kissinger",
+      "legenda": "Ilustração de um lisossomo do acervo NIH BioArt.",
+      "alt": "Representação de um lisossomo, com membrana delimitando seu conteúdo.",
+      "secao": 0
+    },
+    {
+      "id": "l-lisosomi-perossisomi-peroxissomo-openstax",
+      "titulo": "File:0316 Peroxisome.jpg",
+      "busca": "OpenStax 0316 peroxisome anatomy physiology",
+      "legenda": "Esquema de um peroxissomo. A membrana delimita o espaço em que atuam suas enzimas.",
+      "alt": "Ilustração em corte de um peroxissomo delimitado por membrana.",
+      "secao": 2
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o2-5",
+      "tipo": "mc",
+      "q": "Em qual destes compartimentos o pH do lúmen favorece a ação de enzimas digestivas?",
+      "q_it": "In quale dei seguenti compartimenti il pH del lume favorisce l’azione delle idrolasi digestive?",
+      "opts": [
+        "Núcleo",
+        "Mitocôndrias",
+        "Complexo de Golgi",
+        "Lisossomos"
+      ],
+      "opts_it": [
+        "Nucleo",
+        "Mitocondri",
+        "Apparato di Golgi",
+        "Lisosomi"
+      ],
+      "secao": 0,
+      "ex": "O gabarito é lisossomos: o pH ácido favorece as hidrolases. A formulação original sobre acidez era ampla demais.",
+      "exp": [
+        "O núcleo abriga cromatina e nucléolo, sem o papel digestivo descrito.",
+        "A mitocôndria está associada à respiração e à produção de ATP.",
+        "O Golgi também tem regiões ácidas; o lúmen voltado à digestão distingue o lisossomo neste item."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.5",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-6",
+      "tipo": "mc",
+      "q": "Em qual compartimento o material recolhido do citoplasma por autofagia é digerido para reciclagem?",
+      "q_it": "In quale compartimento viene digerito per il riciclo il materiale citoplasmatico raccolto per autofagia?",
+      "opts": [
+        "Núcleo",
+        "Lisossomo",
+        "Retículo endoplasmático",
+        "Ribossomos",
+        "Mitocôndria"
+      ],
+      "opts_it": [
+        "Nucleo",
+        "Lisosoma",
+        "Reticolo endoplasmatico",
+        "Ribosomi",
+        "Mitocondrio"
+      ],
+      "secao": 1,
+      "ex": "O lisossomo recebe a carga e digere componentes já usados.",
+      "exp": [
+        "O núcleo abriga cromatina, enquanto os ribossomos sintetizam proteínas.",
+        "O retículo participa de síntese e transporte, sem cumprir a etapa digestiva descrita.",
+        "A mitocôndria está ligada à respiração e não substitui o lisossomo na digestão da carga."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.6",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-7",
+      "tipo": "mc",
+      "q": "Qual tarefa NÃO faz parte das atividades lisossômicas?",
+      "q_it": "Quale compito NON rientra nelle attività lisosomiali?",
+      "opts": [
+        "Manter lúmen aquoso ácido adequado à digestão",
+        "Receber organelas por autofagia",
+        "Detoxificar etanol por oxidação",
+        "Degradar componentes celulares envelhecidos",
+        "Obter monômeros de RNA e DNA para reciclagem"
+      ],
+      "opts_it": [
+        "Mantenere un lume acquoso acido adatto alla digestione",
+        "Ricevere organelli tramite autofagia",
+        "Detossificare l’etanolo tramite ossidazione",
+        "Degradare componenti cellulari ormai usurati",
+        "Ricavare monomeri da RNA e DNA per il riciclo"
+      ],
+      "secao": 2,
+      "ex": "A oxidação de etanol é associada ao peroxissomo no material.",
+      "exp": [
+        "O ambiente ácido é característico da digestão lisossômica.",
+        "A autofagia entrega organelas para a degradação, incluindo componentes envelhecidos.",
+        "A hidrólise de macromoléculas como ácidos nucleicos se enquadra na reciclagem."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.7",
+      "correta": 2
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-01",
+      "tipo": "mc",
+      "q": "Uma vesícula na faixa de 0,1–0,5 µm tem membrana simples e lúmen rico em enzimas hidrolíticas. Qual compartimento combina com os três indícios?",
+      "q_it": "Una vescicola nell’intervallo 0,1–0,5 µm ha una sola membrana e un lume ricco di enzimi idrolitici. Quale compartimento è più compatibile con i tre indizi?",
+      "opts": [
+        "lisossomo",
+        "peroxissomo",
+        "mitocôndria",
+        "autofagossomo",
+        "fagocitose"
+      ],
+      "opts_it": [
+        "lisosoma",
+        "perossisoma",
+        "mitocondrio",
+        "autofagosoma",
+        "fagocitosi"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "O tamanho está na faixa lisossômica. As hidrolases luminais distinguem o lisossomo.",
+      "exp": [
+        "O tamanho está na faixa lisossômica. As hidrolases luminais distinguem o lisossomo.",
+        "Peroxissomo: Compartimento oxidativo sem DNA ou ribossomos próprios.",
+        "Mitocôndria: Organela com duas membranas, DNA próprio e funções ligadas à respiração.",
+        "Autofagossomo: Compartimento de dupla membrana que isola a carga da autofagia.",
+        "Fagocitose: Via de entrada para partículas grandes, incluindo bactérias."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-02",
+      "tipo": "mc",
+      "q": "Qual propriedade química do lúmen favorece diretamente a digestão lisossômica?",
+      "q_it": "Quale proprietà chimica del lume sostiene direttamente la digestione lisosomiale?",
+      "opts": [
+        "pH ácido",
+        "peróxido de hidrogênio",
+        "plasmalogênios",
+        "catalase",
+        "hidrolases ácidas"
+      ],
+      "opts_it": [
+        "pH acido",
+        "perossido di idrogeno",
+        "plasmalogeni",
+        "catalasi",
+        "idrolasi acide"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "É a acidez do meio, uma condição na qual as hidrolases atuam melhor.",
+      "exp": [
+        "É a acidez do meio, uma condição na qual as hidrolases atuam melhor.",
+        "Peróxido de hidrogênio: Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase.",
+        "Plasmalogênios: Lipídios de membrana cuja síntese envolve o peroxissomo.",
+        "Catalase: Enzima do peroxissomo que utiliza peróxido de hidrogênio.",
+        "Hidrolases ácidas: Enzimas digestivas que atuam no lúmen ácido do lisossomo."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-03",
+      "tipo": "mc",
+      "q": "Quais enzimas digerem macromoléculas no lúmen do lisossomo?",
+      "q_it": "Quali enzimi attaccano le macromolecole nel lume del lisosoma?",
+      "opts": [
+        "hidrolases ácidas",
+        "catalase",
+        "plasmalogênios",
+        "peróxido de hidrogênio",
+        "pH ácido"
+      ],
+      "opts_it": [
+        "idrolasi acide",
+        "catalasi",
+        "plasmalogeni",
+        "perossido di idrogeno",
+        "pH acido"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "As hidrolases ácidas atuam diretamente na degradação.",
+      "exp": [
+        "As hidrolases ácidas atuam diretamente na degradação.",
+        "Catalase: Enzima do peroxissomo que utiliza peróxido de hidrogênio.",
+        "Plasmalogênios: Lipídios de membrana cuja síntese envolve o peroxissomo.",
+        "Peróxido de hidrogênio: Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase.",
+        "pH ácido: Condição que favorece a ação das hidrolases lisossômicas."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-04",
+      "tipo": "cp",
+      "q": "Qual efeito é mais provável se o lúmen lisossômico perder acidez, enquanto conserva as enzimas digestivas?",
+      "q_it": "Quale effetto è più probabile se il lume lisosomiale perde acidità pur conservando gli enzimi digestivi?",
+      "acc": [
+        "hidrolases ácidas"
+      ],
+      "acc_it": [
+        "idrolasi acide",
+        "idrolasi"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A presença das hidrolases por si só é insuficiente para manter a digestão normal. Seu funcionamento depende do pH do lúmen.",
+      "exp": [
+        "As hidrolases ácidas atuam melhor em pH baixo.",
+        "A elevação do pH compromete a atividade sem transformar uma enzima em outra nem iniciar a tradução.",
+        "A perda de atividade pode ocorrer mesmo com a membrana ainda intacta."
+      ],
+      "opts": [
+        "Queda na atividade de várias hidrolases",
+        "Aumento da digestão pelas hidrolases ácidas",
+        "Conversão das hidrolases em catalase",
+        "Ativação da síntese de proteínas no lúmen",
+        "Perda imediata da membrana que delimita o lisossomo"
+      ],
+      "opts_it": [
+        "Diminuzione dell’attività di diverse idrolasi",
+        "Aumento della digestione da parte delle idrolasi acide",
+        "Conversione delle idrolasi in catalasi",
+        "Attivazione della sintesi proteica nel lume",
+        "Perdita immediata della membrana del lisosoma"
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-05",
+      "tipo": "mc",
+      "q": "Uma bactéria marcada é cercada pela membrana de um leucócito antes de chegar ao compartimento digestivo. Qual é a via específica?",
+      "q_it": "Un batterio marcato viene circondato dalla membrana di un leucocita prima di raggiungere la sede digestiva. Come si chiama la via specifica?",
+      "opts": [
+        "fagocitose",
+        "macropinocitose",
+        "autofagia",
+        "endocitose",
+        "autofagossomo"
+      ],
+      "opts_it": [
+        "fagocitosi",
+        "macropinocitosi",
+        "autofagia",
+        "endocitosi",
+        "autofagosoma"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "Fagocitose é o subtipo de endocitose para partículas grandes, como bactérias.",
+      "exp": [
+        "Fagocitose é o subtipo de endocitose para partículas grandes, como bactérias.",
+        "Macropinocitose: Captação pouco seletiva de fluido extracelular.",
+        "Autofagia: Via que encaminha à digestão material que já estava na célula.",
+        "Endocitose: Categoria de vias de entrada de material de fora da célula.",
+        "Autofagossomo: Compartimento de dupla membrana que isola a carga da autofagia."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-06",
+      "tipo": "mc",
+      "q": "Um marcador solúvel entra junto com uma captação pouco seletiva de fluido. Qual via está descrita?",
+      "q_it": "Un tracciante solubile entra insieme a un prelievo poco selettivo di fluido. Quale via è descritta?",
+      "opts": [
+        "macropinocitose",
+        "fagocitose",
+        "autofagia",
+        "autofagossomo",
+        "endocitose"
+      ],
+      "opts_it": [
+        "macropinocitosi",
+        "fagocitosi",
+        "autofagia",
+        "autofagosoma",
+        "endocitosi"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A macropinocitose é a via específica para a captação pouco seletiva de fluido.",
+      "exp": [
+        "A macropinocitose é a via específica para a captação pouco seletiva de fluido.",
+        "Fagocitose: Via de entrada para partículas grandes, incluindo bactérias.",
+        "Autofagia: Via que encaminha à digestão material que já estava na célula.",
+        "Autofagossomo: Compartimento de dupla membrana que isola a carga da autofagia.",
+        "Endocitose: Categoria de vias de entrada de material de fora da célula."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-07",
+      "tipo": "mc",
+      "q": "Uma estrutura envelhecida é isolada sem captar material do meio circundante. Qual via está envolvida?",
+      "q_it": "Una struttura invecchiata viene isolata senza prelevare materiale dal mezzo circostante. Quale via è coinvolta?",
+      "opts": [
+        "autofagia",
+        "macropinocitose",
+        "fagocitose",
+        "endocitose",
+        "peróxido de hidrogênio"
+      ],
+      "opts_it": [
+        "autofagia",
+        "macropinocitosi",
+        "fagocitosi",
+        "endocitosi",
+        "perossido di idrogeno"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A autofagia se distingue pela origem intracelular da carga.",
+      "exp": [
+        "A autofagia se distingue pela origem intracelular da carga.",
+        "Macropinocitose: Captação pouco seletiva de fluido extracelular.",
+        "Fagocitose: Via de entrada para partículas grandes, incluindo bactérias.",
+        "Endocitose: Categoria de vias de entrada de material de fora da célula.",
+        "Peróxido de hidrogênio: Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-08",
+      "tipo": "mc",
+      "q": "A membrana que envolve uma carga citoplasmática é dupla antes da chegada ao lisossomo. O que o pesquisador observou?",
+      "q_it": "La membrana che avvolge una carica citoplasmatica è doppia prima di arrivare al lisosoma. Che cosa ha osservato il ricercatore?",
+      "opts": [
+        "autofagossomo",
+        "lisossomo",
+        "peroxissomo",
+        "mitocôndria",
+        "endocitose"
+      ],
+      "opts_it": [
+        "autofagosoma",
+        "lisosoma",
+        "perossisoma",
+        "mitocondrio",
+        "endocitosi"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A dupla membrana envolvendo diretamente carga citoplasmática caracteriza o autofagossomo.",
+      "exp": [
+        "A dupla membrana envolvendo diretamente carga citoplasmática caracteriza o autofagossomo.",
+        "Lisossomo: Compartimento de membrana simples com hidrolases e lúmen ácido.",
+        "Peroxissomo: Compartimento oxidativo sem DNA ou ribossomos próprios.",
+        "Mitocôndria: Organela com duas membranas, DNA próprio e funções ligadas à respiração.",
+        "Endocitose: Categoria de vias de entrada de material de fora da célula."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-09",
+      "tipo": "cp",
+      "q": "Indique o termo geral que abrange fagocitose e macropinocitose.",
+      "q_it": "Indica il termine generale che comprende fagocitosi e macropinocitosi.",
+      "acc": [
+        "endocitose"
+      ],
+      "acc_it": [
+        "endocitosi"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Categoria de vias de entrada de material de fora da célula.",
+      "exp": [
+        "As duas vias trazem material extracelular.",
+        "A fagocitose recebe partículas grandes.",
+        "A macropinocitose capta fluido."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-10",
+      "tipo": "ordem",
+      "q": "Ordene os eventos que permitem degradar uma organela citoplasmática por autofagia.",
+      "q_it": "Ordina gli eventi che consentono di degradare un organello citoplasmatico per autofagia.",
+      "opts": [
+        "Carga no citoplasma",
+        "Envolvimento por dupla membrana",
+        "Fechamento do autofagossomo",
+        "Fusão com o lisossomo",
+        "Digestão da carga"
+      ],
+      "opts_it": [
+        "Carico nel citoplasma",
+        "Avvolgimento da doppia membrana",
+        "Chiusura dell’autofagosoma",
+        "Fusione con il lisosoma",
+        "Digestione del carico"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O autofagossomo isola a carga antes de entregá-la ao lisossomo.",
+      "exp": [
+        "A carga começa no citoplasma.",
+        "A dupla membrana se fecha ao redor da carga.",
+        "Após a fusão, as hidrolases degradam o material."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-11",
+      "tipo": "ordem",
+      "q": "Reconstrua o percurso de uma bactéria até sua digestão em um leucócito.",
+      "q_it": "Ricostruisci il percorso di un batterio fino alla sua digestione in un leucocita.",
+      "opts": [
+        "Bactéria no exterior",
+        "Envolvimento pela membrana celular",
+        "Bactéria em compartimento interno",
+        "Fusão com o lisossomo",
+        "Digestão por hidrolases"
+      ],
+      "opts_it": [
+        "Batterio all’esterno",
+        "Avvolgimento da parte della membrana cellulare",
+        "Batterio in un compartimento interno",
+        "Fusione con il lisosoma",
+        "Digestione tramite idrolasi"
+      ],
+      "secao": 1,
+      "nivel": "cri-cri",
+      "ex": "A captação por fagocitose precede a entrega ao compartimento digestivo.",
+      "exp": [
+        "A bactéria é uma carga externa.",
+        "A membrana delimita o compartimento interno após o englobamento.",
+        "A fusão dá acesso às hidrolases do lisossomo."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-12",
+      "tipo": "mc",
+      "q": "Uma organela importa suas proteínas, não tem DNA próprio e contém catalase. Qual organela é?",
+      "q_it": "Un organello importa le sue proteine, è privo di DNA proprio e contiene catalasi. Quale organello è?",
+      "opts": [
+        "peroxissomo",
+        "lisossomo",
+        "mitocôndria",
+        "autofagossomo",
+        "hidrolases ácidas"
+      ],
+      "opts_it": [
+        "perossisoma",
+        "lisosoma",
+        "mitocondrio",
+        "autofagosoma",
+        "idrolasi acide"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "O conjunto de características identifica o peroxissomo.",
+      "exp": [
+        "O conjunto de características identifica o peroxissomo.",
+        "Lisossomo: Compartimento de membrana simples com hidrolases e lúmen ácido.",
+        "Mitocôndria: Organela com duas membranas, DNA próprio e funções ligadas à respiração.",
+        "Autofagossomo: Compartimento de dupla membrana que isola a carga da autofagia.",
+        "Hidrolases ácidas: Enzimas digestivas que atuam no lúmen ácido do lisossomo."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-13",
+      "tipo": "mc",
+      "q": "Qual reagente passa de outras enzimas peroxissômicas para a reação catalisada pela catalase?",
+      "q_it": "Quale reagente passa da altri enzimi perossisomiali alla reazione catalizzata dalla catalasi?",
+      "opts": [
+        "peróxido de hidrogênio",
+        "plasmalogênios",
+        "pH ácido",
+        "hidrolases ácidas",
+        "autofagia"
+      ],
+      "opts_it": [
+        "perossido di idrogeno",
+        "plasmalogeni",
+        "pH acido",
+        "idrolasi acide",
+        "autofagia"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "Outras enzimas oxidativas geram H₂O₂, que pode ser utilizado pela catalase.",
+      "exp": [
+        "Outras enzimas oxidativas geram H₂O₂, que pode ser utilizado pela catalase.",
+        "Plasmalogênios: Lipídios de membrana cuja síntese envolve o peroxissomo.",
+        "pH ácido: Condição que favorece a ação das hidrolases lisossômicas.",
+        "Hidrolases ácidas: Enzimas digestivas que atuam no lúmen ácido do lisossomo.",
+        "Autofagia: Via que encaminha à digestão material que já estava na célula."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-14",
+      "tipo": "mc",
+      "q": "Um experimento distingue os lipídios cuja síntese envolve o peroxissomo. Qual classe é citada no material?",
+      "q_it": "Un esperimento distingue i lipidi alla cui sintesi partecipa il perossisoma. Quale classe è citata nel materiale?",
+      "opts": [
+        "plasmalogênios",
+        "peróxido de hidrogênio",
+        "catalase",
+        "pH ácido",
+        "hidrolases ácidas"
+      ],
+      "opts_it": [
+        "plasmalogeni",
+        "perossido di idrogeno",
+        "catalasi",
+        "pH acido",
+        "idrolasi acide"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "A síntese de plasmalogênios é uma função peroxissômica apresentada no material.",
+      "exp": [
+        "A síntese de plasmalogênios é uma função peroxissômica apresentada no material.",
+        "Peróxido de hidrogênio: Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase.",
+        "Catalase: Enzima do peroxissomo que utiliza peróxido de hidrogênio.",
+        "pH ácido: Condição que favorece a ação das hidrolases lisossômicas.",
+        "Hidrolases ácidas: Enzimas digestivas que atuam no lúmen ácido do lisossomo."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-15",
+      "tipo": "cp",
+      "q": "Complete com a enzima peroxissômica que usa H₂O₂ nas reações descritas.",
+      "q_it": "Completa con l’enzima perossisomiale che usa H₂O₂ nelle reazioni descritte.",
+      "acc": [
+        "catalase"
+      ],
+      "acc_it": [
+        "catalasi"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Enzima do peroxissomo que utiliza peróxido de hidrogênio.",
+      "exp": [
+        "Outras enzimas dão origem ao peróxido.",
+        "O peróxido pode ser consumido na oxidação de substratos.",
+        "A catalase atua nessa etapa."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-16",
+      "tipo": "cp",
+      "q": "Qual molécula a fórmula H₂O₂ indica?",
+      "q_it": "Qual è la molecola indicata dalla formula H₂O₂?",
+      "acc": [
+        "peróxido de hidrogênio"
+      ],
+      "acc_it": [
+        "perossido di idrogeno",
+        "H2O2"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase.",
+      "exp": [
+        "A sigla indica duas unidades de cada elemento.",
+        "Ela aparece como produto de oxidações peroxissômicas.",
+        "A catalase atua sobre esse composto."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-17",
+      "tipo": "mc",
+      "q": "Qual par distingue diretamente lisossomo e autofagossomo antes da fusão?",
+      "q_it": "Quale coppia distingue direttamente lisosoma e autofagosoma prima della fusione?",
+      "opts": [
+        "Membrana simples no lisossomo e dupla no autofagossomo",
+        "Duas membranas no lisossomo e uma no autofagossomo",
+        "Porinas no lisossomo e cristas no autofagossomo",
+        "Membrana simples em ambos",
+        "Membrana dupla em ambos"
+      ],
+      "opts_it": [
+        "Membrana singola nel lisosoma e doppia nell’autofagosoma",
+        "Due membrane nel lisosoma e una nell’autofagosoma",
+        "Porine nel lisosoma e creste nell’autofagosoma",
+        "Una membrana in entrambi",
+        "Due membrane in entrambi"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Os dois compartimentos têm números distintos de membranas antes da fusão.",
+      "exp": [
+        "A segunda opção inverte as contagens.",
+        "Porinas e cristas são estruturas destacadas na mitocôndria.",
+        "Marcar a mesma contagem para ambos ignora a membrana dupla específica do autofagossomo."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-nova-18",
+      "tipo": "mc",
+      "q": "Qual par identifica a faixa de diâmetro e a propriedade do lúmen do lisossomo?",
+      "q_it": "Quale coppia identifica l’intervallo di diametro e la proprietà del lume del lisosoma?",
+      "opts": [
+        "0,1–0,5 µm e pH ácido",
+        "0,1–0,5 µm e lúmen oxidativo com catalase",
+        "Cerca de 1 µm e cristas",
+        "5–6 nm e pH ácido",
+        "3–10 µm e tilacoides"
+      ],
+      "opts_it": [
+        "0,1–0,5 µm e pH acido",
+        "0,1–0,5 µm e lume ossidativo con catalasi",
+        "Circa 1 µm e creste",
+        "5–6 nm e pH acido",
+        "3–10 µm e tilacoidi"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Na referência dos slides, a faixa lisossômica se refere ao diâmetro de uma estrutura com lúmen ácido.",
+      "exp": [
+        "Catalase é destaque do peroxissomo.",
+        "Cristas caracterizam mitocôndrias. Tilacoides caracterizam cloroplastos.",
+        "5–6 nm é escala de espessura de membrana do RE."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Uma célula tem lisossomos ácidos e atividade normal de várias hidrolases, mas apresenta pouco funcionamento da β-hexosaminidase A. Qual acúmulo se espera?",
+      "q_it": "Una cellula ha lisosomi acidi e attività normale di varie idrolasi, ma una ridotta attività della β-esosaminidasi A. Quale accumulo ci si aspetta?",
+      "opts": [
+        "Gangliosídeo GM2 nos lisossomos",
+        "GM2 nos peroxissomos",
+        "Ácidos graxos de cadeia muito longa nos lisossomos",
+        "H₂O₂ no lúmen do Golgi",
+        "Várias hidrolases no meio extracelular"
+      ],
+      "opts_it": [
+        "Ganglioside GM2 nei lisosomi",
+        "GM2 nei perossisomi",
+        "Acidi grassi a catena molto lunga nei lisosomi",
+        "H₂O₂ nel lume del Golgi",
+        "Varie idrolasi nel mezzo extracellulare"
+      ],
+      "nivel": "prova",
+      "ex": "O gangliosídeo GM2 é substrato da via lisossômica que depende da β-hexosaminidase A.",
+      "exp": [
+        "O perfil de deficiência enzimática é compatível com Tay-Sachs.",
+        "A reação defeituosa ocorre no lisossomo. Ácidos graxos muito longos e H₂O₂ remetem ao metabolismo peroxissômico.",
+        "O desvio de várias hidrolases para fora da célula sugere uma falha de triagem, como na doença de célula I."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-complemento-02",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Em fibroblastos, várias hidrolases são encontradas no meio de cultura em excesso e em pouca quantidade nos lisossomos. Qual defeito explica os dois dados?",
+      "q_it": "In alcuni fibroblasti, diverse idrolasi sono in eccesso nel mezzo di coltura e scarseggiano nei lisosomi. Quale difetto spiega entrambi i dati?",
+      "opts": [
+        "Falha na formação da marca manose-6-fosfato no Golgi",
+        "Perda seletiva da atividade da β-hexosaminidase A",
+        "Aumento do pH lisossômico sem alteração da triagem",
+        "Redução da atividade da catalase",
+        "Perda da captação de partículas grandes por fagocitose"
+      ],
+      "opts_it": [
+        "Mancata formazione del marcatore mannosio-6-fosfato nel Golgi",
+        "Perdita selettiva dell’attività della β-esosaminidasi A",
+        "Aumento del pH lisosomiale senza alterazioni dello smistamento",
+        "Riduzione dell’attività della catalasi",
+        "Perdita della capacità di inglobare grandi particelle per fagocitosi"
+      ],
+      "nivel": "prova",
+      "ex": "Na doença de célula I, a falha de marcação desvia muitas hidrolases da rota lisossômica para a secreção.",
+      "exp": [
+        "A deficiência de uma única hidrolase responde por um defeito mais localizado.",
+        "O aumento de pH pode reduzir a atividade das hidrolases presentes, sem explicar a secreção de várias delas.",
+        "A catalase atua no peroxissomo. A fagocitose introduz partículas extracelulares."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-complemento-03",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Uma célula encaminha uma mitocôndria danificada para degradação. Que observação distingue a etapa inicial dessa rota da fagocitose?",
+      "q_it": "Una cellula avvia la degradazione di un mitocondrio danneggiato. Quale osservazione distingue la fase iniziale di questa via dalla fagocitosi?",
+      "opts": [
+        "Carga citoplasmática envolvida por um autofagossomo de membrana dupla",
+        "Carga extracelular capturada por um fagossomo",
+        "Cadeia de carboidratos marcada no Golgi",
+        "Chegada da carga a um compartimento com hidrolases",
+        "Digestão final em meio ácido"
+      ],
+      "opts_it": [
+        "Carico citoplasmatico racchiuso in un autofagosoma a doppia membrana",
+        "Carico extracellulare inglobato in un fagosoma",
+        "Catena glucidica marcata nel Golgi",
+        "Arrivo del carico in un compartimento con idrolasi",
+        "Digestione finale in ambiente acido"
+      ],
+      "nivel": "prova",
+      "ex": "A mitofagia é uma forma de autofagia que isola a mitocôndria no interior de um autofagossomo.",
+      "exp": [
+        "A mitocôndria já estava no citoplasma. A fagocitose recolhe partículas de fora.",
+        "A marca do Golgi direciona enzimas e não isola organelas danificadas.",
+        "Chegada a hidrolases e degradação ácida são etapas finais que as duas vias podem compartilhar."
+      ]
+    },
+    {
+      "id": "q-l-lisosomi-perossisomi-complemento-04",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Um defeito impede que certas enzimas oxidativas importadas do citosol entrem no compartimento onde começaria o encurtamento de ácidos graxos de cadeia muito longa. Qual organela foi afetada diretamente?",
+      "q_it": "Un difetto impedisce a certi enzimi ossidativi importati dal citosol di entrare nel compartimento in cui inizierebbe l’accorciamento degli acidi grassi a catena molto lunga. Quale organulo è direttamente colpito?",
+      "opts": [
+        "Peroxissomo",
+        "Mitocôndria",
+        "Lisossomo",
+        "Rede trans do Golgi",
+        "Retículo endoplasmático liso"
+      ],
+      "opts_it": [
+        "Perossisoma",
+        "Mitocondrio",
+        "Lisosoma",
+        "Rete trans del Golgi",
+        "Reticolo endoplasmatico liscio"
+      ],
+      "nivel": "prova",
+      "ex": "O peroxissomo importa enzimas que iniciam a β-oxidação desses ácidos graxos.",
+      "exp": [
+        "Produtos encurtados podem seguir para a mitocôndria, que também oxida ácidos graxos.",
+        "A pista é o início do processamento das cadeias muito longas, no peroxissomo.",
+        "A hidrólise lisossômica, a triagem no Golgi e o metabolismo de lipídios no REL são funções distintas."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Lisossomo",
+      "verso": "Compartimento de membrana simples com hidrolases e lúmen ácido.",
+      "it": "lisosoma"
+    },
+    {
+      "frente": "Peroxissomo",
+      "verso": "Compartimento oxidativo sem DNA ou ribossomos próprios.",
+      "it": "perossisoma"
+    },
+    {
+      "frente": "pH ácido",
+      "verso": "Condição que favorece a ação das hidrolases lisossômicas.",
+      "it": "ph acido"
+    },
+    {
+      "frente": "Hidrolases ácidas",
+      "verso": "Enzimas digestivas que atuam no lúmen ácido do lisossomo.",
+      "it": "idrolasi acide"
+    },
+    {
+      "frente": "Endocitose",
+      "verso": "Categoria de vias de entrada de material de fora da célula.",
+      "it": "endocitosi"
+    },
+    {
+      "frente": "Fagocitose",
+      "verso": "Via de entrada para partículas grandes, incluindo bactérias.",
+      "it": "fagocitosi"
+    },
+    {
+      "frente": "Macropinocitose",
+      "verso": "Captação pouco seletiva de fluido extracelular.",
+      "it": "macropinocitosi"
+    },
+    {
+      "frente": "Autofagia",
+      "verso": "Via que encaminha à digestão material que já estava na célula.",
+      "it": "autofagia"
+    },
+    {
+      "frente": "Autofagossomo",
+      "verso": "Compartimento de dupla membrana que isola a carga da autofagia.",
+      "it": "autofagosoma"
+    },
+    {
+      "frente": "Catalase",
+      "verso": "Enzima do peroxissomo que utiliza peróxido de hidrogênio.",
+      "it": "catalasi"
+    },
+    {
+      "frente": "Peróxido de hidrogênio",
+      "verso": "Produto de reações de oxidação peroxissômicas que pode ser usado pela catalase.",
+      "it": "perossido di idrogeno"
+    },
+    {
+      "frente": "Plasmalogênios",
+      "verso": "Lipídios de membrana cuja síntese envolve o peroxissomo.",
+      "it": "plasmalogeni"
+    },
+    {
+      "frente": "Qual é a diferença entre fagossomo e autofagossomo?",
+      "verso": "O fagossomo se forma na captação de uma partícula externa. O autofagossomo isola material do citoplasma em uma dupla membrana.",
+      "it": "fagosoma e autofagosoma"
+    },
+    {
+      "frente": "Por que o peroxissomo importa proteínas?",
+      "verso": "Carece de DNA e ribossomos próprios. Suas proteínas são sintetizadas fora da organela.",
+      "it": "importazione proteica"
+    },
+    {
+      "frente": "Por que manter o lúmen lisossômico ácido?",
+      "verso": "As hidrolases digestivas atuam melhor em pH ácido.",
+      "it": "lume acido"
+    }
+  ],
+  "relacionadas": [
+    {
+      "id": "l-perossisomi",
+      "pt": "Aprofundar a importação e as funções dos peroxissomos"
+    }
+  ]
+}

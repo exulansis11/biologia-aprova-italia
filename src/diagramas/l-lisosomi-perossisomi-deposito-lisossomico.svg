@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 197" role="img" aria-label="Em Tay-Sachs, a atividade da β-hexosaminidase A é reduzida e GM2 se acumula. Na doença de célula I, a formação da marca de endereçamento fica comprometida e faltam várias hidrolases no lisossomo.">
+  <title>Duas causas de depósito lisossômico</title>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">
+    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="7" width="149" height="182" rx="8"/>
+      <rect x="165" y="7" width="149" height="182" rx="8"/>
+      <path d="M81 107v22m-4-4 4 4 4-4m155-18v22m-4-4 4 4 4-4"/>
+    </g>
+    <text x="81" y="33" font-weight="600">Tay-Sachs</text>
+    <text x="81" y="68">Baixa atividade da</text>
+    <text x="81" y="89">β-hexosaminidase A</text>
+    <text x="81" y="155">Acúmulo de GM2</text>
+    <text x="81" y="175">no lisossomo</text>
+    <text x="240" y="33" font-weight="600">Doença de célula I</text>
+    <text x="240" y="68">Falha na marcação</text>
+    <text x="240" y="89">no Golgi</text>
+    <text x="240" y="155">Várias hidrolases</text>
+    <text x="240" y="175">faltam no lisossomo</text>
+  </g>
+</svg>

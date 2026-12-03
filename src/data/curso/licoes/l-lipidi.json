@@ -1,0 +1,1309 @@
+{
+  "id": "l-lipidi",
+  "versao": 2,
+  "abertura": "A membrana plasmática (*membrana plasmatica*) delimita a célula e regula suas trocas. Nesta lição, você vai relacionar a forma dos lipídios, a orientação das duas faces e o trabalho das proteínas e dos açúcares.",
+  "secoes": [
+    {
+      "titulo": "O que as membranas fazem",
+      "titulo_it": "Funzioni generali delle membrane",
+      "blocos": [
+        {
+          "texto": "A membrana controla quais substâncias chegam ao interior da célula ou saem dele. Gases, água e íons encontram condições de passagem diferentes. Proteínas de membrana recebem fatores de crescimento, ligam células vizinhas e, nas junções comunicantes (*giunzioni comunicanti*) do coração, permitem a passagem direta de íons entre células. A E-caderina é comum em epitélios, enquanto a N-caderina aparece, por exemplo, em tecidos nervosos e mesenquimais."
+        },
+        {
+          "texto": "Membranas internas delimitam compartimentos como o núcleo, o retículo endoplasmático (RE), o Golgi e as mitocôndrias. A face citosólica (*faccia citosolica*) toca o citosol. A face não citosólica toca o exterior na membrana plasmática e o lúmen nas membranas da via secretora. As proporções de lipídios, proteínas e glicanos em cada membrana refletem suas funções."
+        },
+        {
+          "complemento": "A membrana interna da mitocôndria também separa compartimentos. A cadeia respiratória transfere elétrons entre seus componentes e usa essa energia para criar um gradiente de prótons. A ATP sintase aproveita esse gradiente."
+        },
+        {
+          "complemento": "O₂ dissolve-se no interior apolar da bicamada e pode difundir-se por ela. Um íon como Na⁺ está cercado por moléculas de água e enfrenta uma barreira energética muito maior. Essa diferença ajuda a prever, na lição de difusão e osmose, quando a célula precisa de uma via proteica."
+        }
+      ]
+    },
+    {
+      "titulo": "Os lipídios da membrana plasmática",
+      "titulo_it": "Componenti della membrana plasmatica",
+      "blocos": [
+        {
+          "texto": "Um fosfolipídio (*fosfolipide*) é **anfipático**. Sua cabeça polar interage com a água e suas caudas ficam voltadas para o interior da bicamada (*doppio strato lipidico*). Nos glicerofosfolipídios diacílicos mais comuns, duas cadeias de ácidos graxos, muitas vezes de 14 a 24 carbonos, se ligam ao glicerol por ésteres. No terceiro carbono fica o fosfato, ao qual pode se ligar um grupo como colina, etanolamina ou serina. Uma dupla ligação cis dobra a cauda e dificulta o alinhamento com as vizinhas."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Classe",
+              "Como reconhecer"
+            ],
+            "linhas": [
+              [
+                "Glicerofosfolipídios",
+                "Glicerol, fosfato e, nos diacílicos, dois ácidos graxos."
+              ],
+              [
+                "Esfingolipídios (*sfingolipidi*)",
+                "A esfingosina fornece uma cauda. Um ácido graxo ligado por amida forma a ceramida. Com fosfocolina na cabeça, forma-se a esfingomielina."
+              ],
+              [
+                "Glicolipídios (*glicolipidi*)",
+                "Têm açúcar na cabeça polar. Galactocerebrosídeo e gangliosídeo GM1 são exemplos com ceramida na base. Os açúcares se projetam para fora da célula."
+              ],
+              [
+                "Esteróis (*steroli*)",
+                "O colesterol tem anéis rígidos, cauda curta e uma hidroxila voltada para as cabeças polares vizinhas."
+              ]
+            ]
+          }
+        },
+        {
+          "prova": "A esfingomielina pertence a duas classes, por sua base esfingoide e por conter fosfato. Fosfatidilcolina e fosfatidiletanolamina têm carga líquida nula nas formas estudadas. A fosfatidilserina tem carga líquida negativa."
+        },
+        {
+          "complemento": "O microscópio eletrônico mostra o perfil da membrana. O modelo molecular permite interpretar esse perfil propondo onde ficam as cabeças, as caudas, o colesterol e as proteínas."
+        },
+        {
+          "complemento": "Ao comparar caudas com o mesmo comprimento, imagine duas fileiras de peças retas e dobradas. As dobras cis dificultam o empacotamento regular. Por isso, uma membrana rica em cadeias cis insaturadas tende a conservar mais fluidez quando esfria."
+        },
+        {
+          "modelo": "l-lipidi",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Proteínas, glicanos e proporções em massa",
+      "titulo_it": "Proteine, zuccheri e lipidi: proporzioni",
+      "blocos": [
+        {
+          "texto": "As proteínas integrais se inserem na membrana e algumas atravessam toda a bicamada. As periféricas se associam à superfície ou a outras proteínas. Outras se prendem a uma âncora lipídica (*ancora lipidica*). Açúcares ligados a proteínas ou lipídios expõem glicanos reconhecíveis por receptores e anticorpos."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Membrana",
+              "Massa de proteína por 1 de lipídio"
+            ],
+            "linhas": [
+              [
+                "Mielina",
+                "0,23"
+              ],
+              [
+                "Hepatócito",
+                "0,85"
+              ],
+              [
+                "Hemácia",
+                "1,1"
+              ],
+              [
+                "Bastonete",
+                "1,0"
+              ],
+              [
+                "Mitocondrial externa",
+                "1,1"
+              ],
+              [
+                "Retículo sarcoplasmático",
+                "2,0"
+              ],
+              [
+                "Mitocondrial interna",
+                "3,2"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "A mielina é rica em lipídios e funciona como isolante. A membrana mitocondrial interna concentra complexos proteicos da respiração. Para interpretar a tabela, 2 mg de lipídios nessa membrana correspondem a cerca de 6,4 mg de proteínas."
+        },
+        {
+          "complemento": "Os discos dos segmentos externos dos bastonetes da retina concentram rodopsina, um receptor que responde à luz. Junto com a mielina e a membrana interna da mitocôndria, são exemplos de como cada membrana favorece as tarefas da célula ou do compartimento que a contém."
+        }
+      ]
+    },
+    {
+      "titulo": "Como a bicamada se forma e se move",
+      "titulo_it": "Organizzazione e proprietà del doppio strato",
+      "blocos": [
+        {
+          "texto": "Em água, reunir as caudas apolares reduz a área delas em contato com o solvente. Anfipáticos de formato mais cilíndrico, como muitos fosfolipídios de duas caudas, favorecem a bicamada. Uma cabeça relativamente larga e uma única cauda são compatíveis com a curvatura das micelas. A exposição das caudas nas bordas favorece o fechamento da bicamada e tende a levar ao reparo de pequenos defeitos."
+        },
+        {
+          "texto": "Na difusão lateral (*diffusione laterale*), um lipídio muda de vizinhança dentro do mesmo folheto. Em condições favoráveis, a aula cita cerca de 10⁷ trocas de vizinhos por segundo como ordem de grandeza ilustrativa. Na troca entre folhetos, chamada flip-flop, a cabeça polar atravessa a região apolar da membrana, o que torna o processo espontâneo raro para fosfolipídios. O colesterol muda de folheto mais facilmente."
+        },
+        {
+          "prova": "O RE pode redistribuir para o outro folheto lipídios que começam a ser sintetizados na face citosólica. Em outras membranas, transferências seletivas ajudam a manter a composição desigual."
+        },
+        {
+          "complemento": "Uma vesícula fechada tem duas superfícies em contato com água. A que está voltada para o interior da vesícula protege as caudas do contato com o conteúdo aquoso, do mesmo modo que a superfície externa."
+        },
+        {
+          "complemento": "Uma pequena fenda na bicamada deixa caudas expostas à água na borda. Se os lipídios puderem se rearranjar, o fechamento reduz essa exposição. Isso ajuda a explicar por que uma folha de bicamada pode se curvar até formar uma vesícula."
+        }
+      ]
+    },
+    {
+      "titulo": "Monocamada, micela e lipossomo",
+      "titulo_it": "Monostrati e liposomi",
+      "blocos": [
+        {
+          "texto": "Na interface entre água e ar, pode-se obter uma monocamada (*monostrato*) com as cabeças na água e as caudas voltadas para o ar. Em condições controladas, o filme pode ser transferido para uma superfície sólida. Dentro da água, as micelas (*micelle*) têm um centro apolar. Já os lipossomos (*liposomi*) são vesículas de uma ou mais bicamadas, com regiões aquosas em seu interior."
+        },
+        {
+          "complemento": "Hidratar fosfolipídios em condições adequadas produz vesículas cuja geometria depende da composição e do preparo. Um composto solúvel em água pode ficar no interior aquoso do lipossomo, enquanto uma molécula lipossolúvel pode ficar associada à bicamada."
+        },
+        {
+          "complemento": "A bile facilita a absorção de lipídios no intestino. Sais biliares ajudam a formar micelas mistas com produtos da digestão, como ácidos graxos e monoacilgliceróis. Essas micelas transportam os lipídios pelo meio aquoso até perto da superfície dos enterócitos."
+        },
+        {
+          "diagrama": "l-lipidi-agregados"
+        },
+        {
+          "figura": "agregados-em-agua"
+        },
+        {
+          "modelo": "l-lipidi",
+          "etapa": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Lipossomos como veículos de fármacos",
+      "titulo_it": "Applicazioni farmacologiche dei liposomi",
+      "blocos": [
+        {
+          "texto": "Encapsular um fármaco em um lipossomo muda como ele se distribui e é liberado. A doxorrubicina lipossomal peguilada exemplifica essa aplicação. O polietilenoglicol na superfície modifica o tempo de permanência da formulação em circulação. Algumas toxicidades podem ser reduzidas em relação à doxorrubicina convencional, e efeitos adversos continuam possíveis."
+        },
+        {
+          "complemento": "Ligantes de superfície podem aumentar a ligação a células que apresentem um receptor compatível. Essa ligação é uma propriedade a testar em cada formulação. A distribuição no organismo também depende de fatores como a circulação e a remoção das partículas."
+        },
+        {
+          "complemento": "A doxorrubicina lipossomal é um exemplo de fármaco encapsulado em lipossomos. Vacinas de mRNA usam nanopartículas lipídicas que protegem o RNA e favorecem sua entrega ao citosol. A composição e a organização interna dessas partículas diferem das de um lipossomo simples com lúmen aquoso."
+        },
+        {
+          "figura": "vesiculas-com-carga"
+        }
+      ]
+    },
+    {
+      "titulo": "Fluidez e assimetria dos folhetos",
+      "titulo_it": "Fluidità, composizione e asimmetria",
+      "blocos": [
+        {
+          "texto": "A fluidez (*fluidità*) costuma aumentar com a temperatura e com caudas mais curtas ou mais insaturadas. As dobras cis dificultam o empacotamento. O colesterol pode restringir o movimento das caudas em uma bicamada mais fluida e dificultar sua organização excessiva no frio. Diferentes cabeças, comprimentos e insaturações produzem muitas espécies lipídicas. Fosfoinositídeos, por exemplo, podem recrutar proteínas citosólicas envolvidas em sinalização e tráfego."
+        },
+        {
+          "texto": "A distribuição dos lipídios é assimétrica. Fosfatidilserina e fosfatidiletanolamina se concentram com frequência no folheto citosólico. Glicolipídios exibem açúcares na face externa. Proteínas transmembrana podem ter domínios funcionais de ambos os lados."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Translocador",
+              "Sentido predominante",
+              "ATP direto"
+            ],
+            "linhas": [
+              [
+                "Flippase P4-ATPase",
+                "Para a face citosólica",
+                "Sim"
+              ],
+              [
+                "Floppase, como certos transportadores ABC",
+                "Para a face não citosólica",
+                "Sim"
+              ],
+              [
+                "Scramblase (*scramblasi*)",
+                "Nos dois sentidos",
+                "Não"
+              ]
+            ]
+          }
+        },
+        {
+          "prova": "TMEM16F é uma scramblase ativada por Ca²⁺. Caspases podem ativar outra scramblase, XKR8, durante a apoptose. A exposição de fosfatidilserina pode ocorrer em mais de um contexto e, isoladamente, não demonstra apoptose."
+        },
+        {
+          "complemento": "Em um experimento, proteínas da superfície de células humanas e de camundongo receberam marcações diferentes. Depois da fusão das células, as marcas antes separadas se misturaram no plano da membrana, evidenciando a difusão lateral."
+        },
+        {
+          "complemento": "Em células em apoptose, a exposição de fosfatidilserina na face externa ajuda fagócitos a reconhecer a célula a ser removida. A lição de endocitose retoma como a célula que recebe esse sinal pode englobar a célula apoptótica."
+        }
+      ]
+    },
+    {
+      "titulo": "O que as proteínas de membrana fazem",
+      "titulo_it": "Proteine della membrana plasmatica",
+      "blocos": [
+        {
+          "tabela": {
+            "cab": [
+              "Função",
+              "Mecanismo"
+            ],
+            "linhas": [
+              [
+                "Receptor (*recettore*)",
+                "Reconhece um ligante e pode iniciar uma cascata de sinalização."
+              ],
+              [
+                "Enzima (*enzima*)",
+                "Acelera uma reação ao diminuir a energia de ativação."
+              ],
+              [
+                "Transportador (*trasportatore*)",
+                "Muda de conformação para mover um soluto entre as faces."
+              ],
+              [
+                "Canal iônico (*canale ionico*)",
+                "Quando aberto, permite fluxo de íons a favor do gradiente eletroquímico."
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "O domínio de um receptor de superfície que liga o sinal está exposto ao meio extracelular. Um receptor intracelular pode responder a um ligante capaz de atravessar a membrana. A sinalização pode modificar o receptor, outras proteínas, a membrana ou a forma da célula."
+        },
+        {
+          "complemento": "Para saber em que sentido um íon passa por um canal, considere a diferença de concentração e a diferença elétrica. Forças opostas podem se equilibrar apesar das concentrações desiguais."
+        },
+        {
+          "complemento": "Em uma sinapse química, a ligação de um neurotransmissor pode abrir um canal e permitir fluxo de íons. O mesmo complexo proteico reúne reconhecimento e transporte. A lição de potencial de ação e sinapses mostra como esse fluxo pode mudar a voltagem da célula receptora."
+        }
+      ]
+    },
+    {
+      "titulo": "Ancoragem e polaridade no epitélio",
+      "titulo_it": "Interazioni e confinamento delle proteine",
+      "blocos": [
+        {
+          "texto": "Proteínas ligadas ao citoesqueleto (*citoscheletro*), à matriz extracelular ou a outras proteínas podem ficar confinadas. No epitélio intestinal, as junções estreitas (*giunzioni strette*) separam o domínio apical, voltado para o lúmen, do basolateral, em contato com células vizinhas e com a região da lâmina basal. Isso ajuda a preservar conjuntos diferentes de proteínas em uma mesma membrana."
+        },
+        {
+          "complemento": "Há também comunicação entre regiões desse tecido. Metabólitos do triptofano podem favorecer a produção de IL-22 por células imunes. A citocina estimula células caliciformes a produzir mucina. A lâmina própria abriga células imunes, enquanto a lâmina basal é uma camada de matriz junto ao epitélio."
+        },
+        {
+          "complemento": "Um enterócito capta glicose do lúmen pelo cotransportador apical de Na⁺ e glicose. Na face basolateral, outra proteína facilita a saída da glicose. A distribuição dos transportadores entre as duas faces permite o transporte através do epitélio, como na lição de transportadores, bombas e canais."
+        }
+      ]
+    },
+    {
+      "titulo": "Açúcares na superfície celular",
+      "titulo_it": "Zuccheri della membrana plasmatica",
+      "blocos": [
+        {
+          "texto": "Os carboidratos representam uma fração variável da massa da membrana, na ordem de 2–10% nos exemplos da aula. Ligados a proteínas e lipídios, formam glicoproteínas (*glicoproteine*) e glicolipídios. Oligossacarídeos são cadeias relativamente curtas com comprimento variável. Os glicanos expostos na superfície compõem o glicocálix (*glicocalice*), que protege a célula e participa do reconhecimento e da adesão."
+        },
+        {
+          "complemento": "Um anticorpo em solução pode reconhecer um glicano em uma célula intacta porque o açúcar está exposto ao meio. Uma mudança no açúcar ou em seu receptor pode alterar o reconhecimento."
+        },
+        {
+          "complemento": "Na superfície celular, resíduos de ácido siálico costumam ficar nas pontas de glicanos e contribuem para a carga negativa do glicocálix. A lição de mosaico fluido relaciona essa exposição externa à passagem das glicoproteínas pelo RE e pelo Golgi."
+        }
+      ]
+    },
+    {
+      "titulo": "Glicanos no extravasamento e no sistema ABO",
+      "titulo_it": "Funzioni dei glicani: extravasazione e gruppi AB0",
+      "blocos": [
+        {
+          "texto": "No extravasamento leucocitário (*extravasazione leucocitaria*), selectinas reconhecem glicanos e promovem contatos transitórios, que desaceleram o leucócito. Quimiocinas favorecem a ativação de integrinas, permitindo adesão firme. A célula então pode atravessar o endotélio e seguir sinais no tecido."
+        },
+        {
+          "texto": "Nas hemácias, as transferases do sistema ABO modificam o precursor H. A transferase A acrescenta N-acetilgalactosamina, e a B acrescenta galactose. O grupo AB apresenta as duas modificações. No grupo O comum, o precursor H permanece sem essas adições. Os anticorpos ABO circulam no plasma e, em geral, reconhecem os antígenos A ou B ausentes das próprias hemácias."
+        },
+        {
+          "complemento": "Uma diferença pequena na extremidade de uma cadeia de açúcar pode mudar a região que o anticorpo reconhece. Os alelos ABO ilustram a ligação entre uma variante genética, a especificidade de uma enzima e uma característica da superfície celular."
+        },
+        {
+          "complemento": "Em uma transfusão de concentrado de hemácias, os anticorpos no plasma de quem recebe podem alcançar os glicanos nas hemácias do doador. Por exemplo, o anti-A de um receptor do grupo B reconhece hemácias com antígeno A, o que pode desencadear hemólise."
+        }
+      ]
+    },
+    {
+      "titulo": "A estrutura explica a seletividade",
+      "titulo_it": "Funzioni e struttura della membrana",
+      "blocos": [
+        {
+          "texto": "O interior hidrofóbico da bicamada dificulta a passagem de muitos solutos polares. Canais e transportadores fornecem vias seletivas de troca. Receptores e proteínas de adesão ligam a membrana à sinalização, ao citoesqueleto e à movimentação da célula. Membranas especializadas também sustentam sinais elétricos e a produção de ATP."
+        },
+        {
+          "complemento": "Uma glicoproteína de superfície pode servir de alvo para uma molécula desenvolvida para reconhecê-la. Essa possibilidade depende da estrutura da proteína e de onde e quanto ela é expressa."
+        },
+        {
+          "complemento": "A água é pequena e consegue atravessar a bicamada, mas em muitas células sua passagem é acelerada por aquaporinas. A quantidade desses canais pode alterar a velocidade da osmose, como se vê na lição de difusão e osmose."
+        }
+      ]
+    },
+    {
+      "titulo": "Brotamento, transporte e fusão de vesículas",
+      "titulo_it": "Traffico vescicolare",
+      "blocos": [
+        {
+          "texto": "Uma vesícula de transporte (*vescicola di trasporto*) se forma por brotamento em um compartimento doador. Ela leva moléculas da própria membrana e carga no lúmen. Na rota do RE ao Golgi, proteínas de reconhecimento e fusão ajudam a entregar a carga ao compartimento apropriado. A face citosólica permanece voltada para o citosol durante todo o percurso."
+        },
+        {
+          "complemento": "Imagine um glicano preso a uma proteína no lúmen da vesícula. Se a vesícula se fundir à membrana plasmática, seu lúmen se comunica com o meio extracelular. O glicano fica exposto para fora sem atravessar a bicamada."
+        },
+        {
+          "complemento": "Na exocitose, moléculas solúveis do lúmen podem sair para o meio externo, enquanto proteínas embutidas na bicamada da vesícula passam a integrar a membrana plasmática. A mesma fusão entrega, assim, tanto conteúdo solúvel quanto componentes de membrana."
+        },
+        {
+          "diagrama": "l-lipidi-topologia"
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A bicamada reúne caudas apolares no interior e expõe cabeças polares à água.",
+    "A geometria do lipídio ajuda a prever se ele favorece micelas, bicamadas ou vesículas.",
+    "Difusão lateral conserva o folheto. A troca entre folhetos costuma depender de proteínas.",
+    "A face citosólica mantém a orientação quando uma vesícula brota e se funde.",
+    "Glicanos expostos participam do reconhecimento entre células e distinguem os grupos ABO."
+  ],
+  "vocabulario": [
+    [
+      "membrana plasmatica",
+      "membrana plasmática"
+    ],
+    [
+      "doppio strato lipidico",
+      "bicamada lipídica"
+    ],
+    [
+      "foglietto",
+      "folheto",
+      "Uma das duas camadas da bicamada."
+    ],
+    [
+      "molecola anfipatica",
+      "molécula anfipática"
+    ],
+    [
+      "testa polare",
+      "cabeça polar"
+    ],
+    [
+      "coda idrofobica",
+      "cauda hidrofóbica"
+    ],
+    [
+      "fosfogliceride",
+      "fosfoglicerídeo"
+    ],
+    [
+      "sfingolipide",
+      "esfingolipídio"
+    ],
+    [
+      "ceramide",
+      "ceramida"
+    ],
+    [
+      "glicolipide",
+      "glicolipídio"
+    ],
+    [
+      "sterolo",
+      "esterol"
+    ],
+    [
+      "diffusione laterale",
+      "difusão lateral"
+    ],
+    [
+      "micella",
+      "micela"
+    ],
+    [
+      "monostrato",
+      "monocamada"
+    ],
+    [
+      "liposoma",
+      "lipossomo"
+    ],
+    [
+      "flippasi",
+      "flippase",
+      "Na classificação da aula, transfere lipídios para o lado citosólico."
+    ],
+    [
+      "floppasi",
+      "floppase"
+    ],
+    [
+      "scramblasi",
+      "scramblase",
+      "Permite trocas nos dois sentidos."
+    ],
+    [
+      "giunzione stretta",
+      "junção estreita"
+    ],
+    [
+      "glicocalice",
+      "glicocálix"
+    ],
+    [
+      "extravasazione leucocitaria",
+      "extravasamento leucocitário"
+    ],
+    [
+      "gemmazione",
+      "brotamento"
+    ],
+    [
+      "faccia esoplasmatica",
+      "face esoplasmática",
+      "Na membrana plasmática, volta-se para o meio extracelular."
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "agregados-em-agua",
+      "titulo": "File:Phospholipids aqueous solution structures pt.svg",
+      "busca": "amphiphile micelle lipid bilayer liposome diagram",
+      "legenda": "Cortes esquemáticos de uma micela, um lipossomo e uma bicamada. A forma do agregado depende da geometria dos lipídios.",
+      "alt": "Na micela, as caudas apontam para o centro. No lipossomo, uma bicamada circunda um interior aquoso.",
+      "secao": 4
+    },
+    {
+      "id": "vesiculas-com-carga",
+      "titulo": "File:Lipid vesicles.svg",
+      "busca": "MDougM lipid vesicles green cargo diagram",
+      "legenda": "Vesículas lipídicas com carga representada em verde. Em uma formulação lipossomal, a vesícula pode transportar um fármaco.",
+      "alt": "Vesículas delimitadas por uma bicamada contêm pontos verdes no espaço interno.",
+      "secao": 5
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-lipidi-01",
+      "tipo": "mc",
+      "q": "Na rota do retículo endoplasmático ao Golgi, qual face da membrana permanece em contato com o citosol?",
+      "q_it": "Durante il passaggio dal RE al Golgi, quale dominio della membrana rimane esposto al citosol?",
+      "opts": [
+        "O domínio voltado ao citosol no RE",
+        "O domínio voltado ao lúmen no RE",
+        "O domínio que delimita o lúmen da vesícula",
+        "O domínio com glicanos luminais no RE",
+        "O domínio não citosólico da membrana doadora"
+      ],
+      "opts_it": [
+        "Il dominio rivolto al citosol nel RE",
+        "Il dominio rivolto al lume nel RE",
+        "Il dominio che delimita il lume della vescicola",
+        "Il dominio con glicani luminali del RE",
+        "Il dominio non citosolico della membrana donatrice"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O brotamento e a fusão conservam a orientação da membrana.",
+      "exp": [
+        "O domínio voltado ao citosol no RE — mantém seu contato com o citosol durante o transporte.",
+        "O domínio voltado ao lúmen no RE — continua do lado luminal.",
+        "O domínio que delimita o lúmen da vesícula — acompanha o conteúdo da vesícula.",
+        "O domínio com glicanos luminais no RE — permanece na face não citosólica.",
+        "O domínio não citosólico da membrana doadora — conserva sua topologia."
+      ]
+    },
+    {
+      "id": "q-lipidi-02",
+      "tipo": "mc",
+      "q": "Que diferença estrutural distingue um fosfoglicerídeo diacílico de uma ceramida?",
+      "q_it": "Quale coppia distingue correttamente un fosfogliceride diacilico dalla ceramide?",
+      "opts": [
+        "Glicerol com ésteres / base esfingoide com amida",
+        "Glicerol com amida / base esfingoide com ésteres",
+        "Base esfingoide com amida / glicerol com ésteres",
+        "Glicerol com ésteres em ambos",
+        "Base esfingoide com amida em ambos"
+      ],
+      "opts_it": [
+        "Glicerolo con esteri / base sfingoide con ammide",
+        "Glicerolo con ammide / base sfingoide con esteri",
+        "Base sfingoide con ammide / glicerolo con esteri",
+        "Glicerolo con esteri in entrambi",
+        "Base sfingoide con ammide in entrambi"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "O esqueleto e a ligação dos ácidos graxos distinguem essas moléculas.",
+      "exp": [
+        "Glicerol com ésteres / base esfingoide com amida — identifica os dois arranjos.",
+        "Glicerol com amida / base esfingoide com ésteres — troca as ligações.",
+        "Base esfingoide com amida / glicerol com ésteres — inverte a posição das moléculas.",
+        "Glicerol com ésteres em ambos — descreve apenas o fosfoglicerídio.",
+        "Base esfingoide com amida em ambos — descreve apenas a ceramida."
+      ]
+    },
+    {
+      "id": "q-lipidi-03",
+      "tipo": "mc",
+      "q": "Uma amostra de membrana mitocondrial interna contém 2 mg de lipídios. Pelo valor da tabela, qual é a massa aproximada de proteínas?",
+      "q_it": "Una frazione di membrana interna mitocondriale contiene 2 mg di lipidi. Applicando il rapporto della lezione, quale massa proteica si stima?",
+      "opts": [
+        "6,4 mg",
+        "2,2 mg",
+        "4,0 mg",
+        "0,46 mg",
+        "3,2 mg"
+      ],
+      "opts_it": [
+        "6,4 mg",
+        "2,2 mg",
+        "4,0 mg",
+        "0,46 mg",
+        "3,2 mg"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O valor indicativo é 3,2 unidades de massa de proteína por unidade de massa de lipídio.",
+      "exp": [
+        "6,4 mg — corresponde a multiplicar 2 por 3,2.",
+        "2,2 mg — usaria a estimativa da membrana mitocondrial externa.",
+        "4,0 mg — usaria a estimativa do retículo sarcoplasmático.",
+        "0,46 mg — usaria a estimativa da mielina.",
+        "3,2 mg — seria o valor para apenas 1 mg de lipídios."
+      ]
+    },
+    {
+      "id": "q-lipidi-04",
+      "tipo": "mc",
+      "q": "Por que um fosfolipídio raramente troca de folheto de forma espontânea?",
+      "q_it": "Quale evento spiega la lentezza del flip-flop spontaneo di un fosfolipide?",
+      "opts": [
+        "A cabeça polar atravessa a zona apolar",
+        "As caudas se movem no mesmo folheto",
+        "A cabeça permanece em contato com água durante todo o percurso",
+        "O colesterol troca de folheto no lugar do fosfolipídio",
+        "As caudas passam pela água e a cabeça fica na superfície"
+      ],
+      "opts_it": [
+        "La testa polare attraversa la zona apolare",
+        "Le code si spostano nel medesimo foglietto",
+        "La testa rimane a contatto con l’acqua per tutto il percorso",
+        "Il colesterolo cambia foglietto al posto del fosfolipide",
+        "Le code passano in acqua mentre la testa resta sulla superficie"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "A cabeça hidratada enfrenta uma barreira ao cruzar o interior da bicamada.",
+      "exp": [
+        "A cabeça polar atravessa a zona apolar — é o passo energeticamente desfavorável.",
+        "As caudas se movem no mesmo folheto — é compatível com difusão lateral rápida.",
+        "A cabeça permanece em contato com água durante todo o percurso — descreve difusão no plano.",
+        "O colesterol troca de folheto no lugar do fosfolipídio — a mobilidade do colesterol não explica a barreira do fosfolipídio.",
+        "As caudas passam pela água e a cabeça fica na superfície — deixa a cabeça na face de origem."
+      ]
+    },
+    {
+      "id": "q-lipidi-05",
+      "tipo": "mc",
+      "q": "Ao comparar colesterol e fosfolipídios marcados, que padrão de movimento espontâneo entre folhetos se espera?",
+      "q_it": "Seguendo marcatori lipidici in una membrana, quale osservazione è coerente con il comportamento spontaneo descritto?",
+      "opts": [
+        "O colesterol troca de folheto mais facilmente que um fosfolipídio",
+        "Fosfolipídios trocam de folheto com a mesma facilidade com que difundem lateralmente",
+        "A difusão lateral exige atravessar a região apolar com a cabeça",
+        "O colesterol fica mais tempo no folheto de origem que o fosfolipídio",
+        "A difusão lateral transfere o marcador à face oposta"
+      ],
+      "opts_it": [
+        "Il colesterolo cambia foglietto più facilmente di un fosfolipide",
+        "I fosfolipidi cambiano foglietto con la stessa facilità con cui diffondono lateralmente",
+        "La diffusione laterale richiede di attraversare la regione apolare con la testa",
+        "Il colesterolo resta nel foglietto iniziale più a lungo del fosfolipide",
+        "La diffusione laterale trasferisce il marcatore sul lato opposto"
+      ],
+      "secao": 3,
+      "nivel": "cri-cri",
+      "ex": "A barreira à passagem de face é diferente para colesterol e fosfolipídios.",
+      "exp": [
+        "O colesterol troca de folheto mais facilmente que um fosfolipídio — é compatível com a diferença na barreira para troca de face.",
+        "Fosfolipídios trocam de folheto com a mesma facilidade com que difundem lateralmente — ignora a passagem da cabeça pelo núcleo apolar.",
+        "A difusão lateral exige atravessar a região apolar com a cabeça — confunde os dois movimentos.",
+        "O colesterol fica mais tempo no folheto de origem que o fosfolipídio — inverte a mobilidade relativa.",
+        "A difusão lateral transfere o marcador à face oposta — a face se conserva."
+      ]
+    },
+    {
+      "id": "q-lipidi-06",
+      "tipo": "mc",
+      "q": "Como os lipídios se organizam para delimitar um interior aquoso em um lipossomo?",
+      "q_it": "Quale configurazione permette di racchiudere un volume d’acqua in un liposoma?",
+      "opts": [
+        "Uma bicamada fechada com cabeças expostas à água dos dois lados",
+        "Uma micela com caudas reunidas no centro",
+        "Uma monocamada com caudas expostas ao ar",
+        "Uma bicamada plana sem fechamento",
+        "Uma vesícula com caudas expostas ao lúmen aquoso"
+      ],
+      "opts_it": [
+        "Un doppio strato chiuso con teste esposte all’acqua sui due lati",
+        "Una micella con code raccolte al centro",
+        "Un monostrato con le code esposte all’aria",
+        "Un doppio strato piatto senza chiusura",
+        "Una vescicola con le code esposte al lume acquoso"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "O lipossomo fecha uma ou mais bicamadas em torno de líquido.",
+      "exp": [
+        "Uma bicamada fechada com cabeças expostas à água dos dois lados — separa dois meios aquosos.",
+        "Uma micela com caudas reunidas no centro — possui centro apolar.",
+        "Uma monocamada com caudas expostas ao ar — ocupa uma interface aberta.",
+        "Uma bicamada plana sem fechamento — não delimita um volume.",
+        "Uma vesícula com caudas expostas ao lúmen aquoso — inverte a orientação esperada dos lipídios."
+      ]
+    },
+    {
+      "id": "q-lipidi-07",
+      "tipo": "mc",
+      "q": "Dois lipossomos carregam o mesmo fármaco. Apenas um tem ligantes na superfície. Que efeito esses ligantes podem ter?",
+      "q_it": "Due formulazioni incapsulano lo stesso farmaco, ma solo una espone ligandi di riconoscimento. Quale differenza è plausibile?",
+      "opts": [
+        "Os ligantes podem favorecer a ligação a alvos compatíveis",
+        "Os ligantes garantem seletividade absoluta",
+        "A adição de ligantes zera a toxicidade",
+        "O fármaco livre e o encapsulado têm necessariamente a mesma distribuição",
+        "O reconhecimento depende apenas do conteúdo luminal"
+      ],
+      "opts_it": [
+        "I ligandi possono favorire il legame a bersagli compatibili",
+        "I ligandi garantiscono selettività assoluta",
+        "L’aggiunta di ligandi azzera la tossicità",
+        "Il farmaco ha necessariamente la stessa distribuzione in forma libera e incapsulata",
+        "Il riconoscimento dipende solo dal contenuto del lume"
+      ],
+      "secao": 5,
+      "nivel": "prova",
+      "ex": "O ligante pode favorecer a ligação a certos alvos. O efeito depende da formulação.",
+      "exp": [
+        "Os ligantes podem favorecer a ligação a alvos compatíveis — é a finalidade da estratégia de reconhecimento.",
+        "Os ligantes garantem seletividade absoluta — a seletividade precisa ser confirmada.",
+        "A adição de ligantes zera a toxicidade — esse efeito não decorre da presença do ligante.",
+        "O fármaco livre e o encapsulado têm necessariamente a mesma distribuição — o encapsulamento pode alterá-la.",
+        "O reconhecimento depende apenas do conteúdo luminal — os ligantes em questão estão na superfície."
+      ]
+    },
+    {
+      "id": "q-lipidi-08",
+      "tipo": "mc",
+      "q": "Que proteína pode reduzir a assimetria ao transferir lipídios nos dois sentidos sem hidrolisar ATP diretamente?",
+      "q_it": "Quale attività è adatta a ridurre un’asimmetria lipidica, tramite scambio bidirezionale senza consumo diretto di ATP?",
+      "opts": [
+        "Scramblase",
+        "Flippase P4-ATPase",
+        "Floppase ABC",
+        "Difusão lateral",
+        "Confinamento citoesquelético"
+      ],
+      "opts_it": [
+        "Scramblasi",
+        "Flippasi P4-ATPasi",
+        "Floppasi ABC",
+        "Diffusione laterale",
+        "Confinamento citoscheletrico"
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "Scramblases facilitam a passagem de lipídios para os dois lados da bicamada.",
+      "exp": [
+        "Scramblase — responde aos dois critérios do enunciado.",
+        "Flippase P4-ATPase — transporta lipídios selecionados na direção citosólica.",
+        "Floppase ABC — pode direcionar lipídios para a face oposta à citosólica.",
+        "Difusão lateral — conserva o folheto.",
+        "Confinamento citoesquelético — restringe o movimento de proteínas no plano."
+      ]
+    },
+    {
+      "id": "q-lipidi-09",
+      "tipo": "mc",
+      "q": "Uma P4-ATPase que transporta fosfatidilserina perde a atividade. Que movimento da fosfatidilserina é afetado de imediato?",
+      "q_it": "Una P4-ATPasi coinvolta nel trasferimento della fosfatidilserina perde attività. Quale flusso è colpito direttamente?",
+      "opts": [
+        "Transferência seletiva para o lado citosólico",
+        "Transferência seletiva para o exterior mediada por ABC",
+        "Troca bidirecional mediada por XKR8",
+        "Difusão no plano da face citosólica",
+        "Difusão no plano da face externa"
+      ],
+      "opts_it": [
+        "Trasferimento selettivo verso il citosol",
+        "Trasferimento selettivo verso l’esterno mediato da ABC",
+        "Scambio bidirezionale mediato da XKR8",
+        "Diffusione nel piano del lato citosolico",
+        "Diffusione nel piano del lato esterno"
+      ],
+      "secao": 6,
+      "nivel": "cri-cri",
+      "ex": "Para essa classe de flippases, o destino é o folheto citosólico.",
+      "exp": [
+        "Transferência seletiva para o lado citosólico — é o fluxo que depende da P4-ATPase.",
+        "Transferência seletiva para o exterior mediada por ABC — caberia a uma floppase.",
+        "Troca bidirecional mediada por XKR8 — depende de uma scramblase.",
+        "Difusão no plano da face citosólica — não envolve mudança de folheto.",
+        "Difusão no plano da face externa — também não inclui transporte entre as faces."
+      ]
+    },
+    {
+      "id": "q-lipidi-10",
+      "tipo": "mc",
+      "q": "Uma proteína permite que íons atravessem a bicamada a favor do gradiente eletroquímico. Que função ela exerce?",
+      "q_it": "Una proteina permette agli ioni di attraversare la membrana lungo il loro gradiente elettrochimico. Come si classifica questa funzione?",
+      "opts": [
+        "Canal iônico",
+        "Receptor de superfície",
+        "Enzima de membrana",
+        "Proteína de adesão",
+        "Âncora lipídica"
+      ],
+      "opts_it": [
+        "Canale ionico",
+        "Recettore di superficie",
+        "Enzima di membrana",
+        "Proteina di adesione",
+        "Ancora lipidica"
+      ],
+      "secao": 7,
+      "nivel": "base",
+      "ex": "O canal oferece uma passagem passiva a esses íons.",
+      "exp": [
+        "Canal iônico — permite o fluxo passivo no sentido descrito.",
+        "Receptor de superfície — reconhece um sinal.",
+        "Enzima de membrana — reduz a barreira de ativação de uma reação.",
+        "Proteína de adesão — faz contatos celulares.",
+        "Âncora lipídica — descreve associação à membrana, sem definir a passagem de íons."
+      ]
+    },
+    {
+      "id": "q-lipidi-11",
+      "tipo": "mc",
+      "q": "Que estrutura ajuda a manter separados os domínios apical e basolateral das células epiteliais do intestino?",
+      "q_it": "Quale struttura contribuisce a mantenere distinti i domini apicale e basolaterale nell’epitelio intestinale?",
+      "opts": [
+        "Junções estreitas",
+        "Lâmina basal",
+        "Glicocálix apical",
+        "Receptor de IL-22",
+        "Mucinas das células caliciformes"
+      ],
+      "opts_it": [
+        "Giunzioni strette",
+        "Lamina basale",
+        "Glicocalice apicale",
+        "Recettore per IL-22",
+        "Mucine delle cellule caliciformi"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "As junções estreitas atuam como barreiras entre os domínios.",
+      "exp": [
+        "Junções estreitas — ocupam a fronteira entre os domínios.",
+        "Lâmina basal — fica adjacente ao lado basal.",
+        "Glicocálix apical — é um revestimento de superfície.",
+        "Receptor de IL-22 — participa da sinalização na barreira.",
+        "Mucinas das células caliciformes — contribuem para o muco."
+      ]
+    },
+    {
+      "id": "q-lipidi-12",
+      "tipo": "mc",
+      "q": "Em que face da membrana plasmática de uma célula intacta um anticorpo encontra os glicanos de superfície?",
+      "q_it": "Dove un anticorpo trova i glicani di superficie di una cellula intatta?",
+      "opts": [
+        "Nos domínios extracelulares de glicoproteínas e glicolipídios",
+        "Nas caudas lipídicas da região apolar",
+        "Nos domínios proteicos citosólicos",
+        "Nos fosfoinositídeos do folheto citosólico",
+        "Nas regiões transmembrana hidrofóbicas"
+      ],
+      "opts_it": [
+        "Sui domini extracellulari di glicoproteine e glicolipidi",
+        "Sulle code lipidiche nel centro apolare",
+        "Sui domini proteici citosolici",
+        "Sui fosfoinositidi del foglietto citosolico",
+        "Nelle regioni transmembrana idrofobiche"
+      ],
+      "secao": 9,
+      "nivel": "base",
+      "ex": "Os açúcares de superfície ficam acessíveis na face externa.",
+      "exp": [
+        "Nos domínios extracelulares de glicoproteínas e glicolipídios — são expostos ao meio.",
+        "Nas caudas lipídicas da região apolar — ficam enterradas na bicamada.",
+        "Nos domínios proteicos citosólicos — ficam do lado oposto.",
+        "Nos fosfoinositídeos do folheto citosólico — participam de interações internas.",
+        "Nas regiões transmembrana hidrofóbicas — não estão acessíveis na superfície."
+      ]
+    },
+    {
+      "id": "q-lipidi-13",
+      "tipo": "mc",
+      "q": "Um leucócito rola pelo endotélio, mas não consegue aderir com firmeza. Que etapa pode estar comprometida?",
+      "q_it": "Il rotolamento di un leucocita è conservato, ma l’adesione stabile non segue. Quale passaggio è coerente con il difetto?",
+      "opts": [
+        "Ativação das integrinas mediada por quimiocinas",
+        "Reconhecimento de glicanos pelas selectinas",
+        "Migração no tecido após atravessar o endotélio",
+        "Diapedese após adesão estável",
+        "Síntese do antígeno H eritrocitário"
+      ],
+      "opts_it": [
+        "Attivazione delle integrine mediata da chemochine",
+        "Riconoscimento dei glicani da parte delle selectine",
+        "Migrazione nel tessuto dopo il passaggio endoteliale",
+        "Diapedesi dopo adesione stabile",
+        "Sintesi dell’antigene eritrocitario H"
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "Selectinas sustentam o rolamento. A adesão firme depende da ativação de integrinas.",
+      "exp": [
+        "Ativação das integrinas mediada por quimiocinas — é a transição entre rolamento e adesão estável.",
+        "Reconhecimento de glicanos pelas selectinas — explica a etapa que ainda ocorre.",
+        "Migração no tecido após atravessar o endotélio — é uma fase posterior.",
+        "Diapedese após adesão estável — pressupõe a adesão que falta.",
+        "Síntese do antígeno H eritrocitário — pertence ao sistema AB0."
+      ]
+    },
+    {
+      "id": "q-lipidi-14",
+      "tipo": "mc",
+      "q": "Que modificação do antígeno H distingue a atividade da transferase B da atividade da transferase A?",
+      "q_it": "Quale modifica dell’antigene H distingue l’attività della transferasi B da quella della transferasi A?",
+      "opts": [
+        "Adição de galactose",
+        "Adição de N-acetilgalactosamina",
+        "Manutenção de H sem modificações",
+        "Surgimento de A e B por uma única atividade enzimática",
+        "Reconhecimento dos antígenos pelos anticorpos"
+      ],
+      "opts_it": [
+        "Aggiunta di galattosio",
+        "Aggiunta di N-acetilgalattosammina",
+        "Mantenimento di H senza modifiche",
+        "Comparsa di A e B per una sola attività enzimatica",
+        "Riconoscimento degli antigeni da parte degli anticorpi"
+      ],
+      "secao": 10,
+      "nivel": "base",
+      "ex": "A transferase B adiciona galactose. A transferase A usa N-acetilgalactosamina.",
+      "exp": [
+        "Adição de galactose — é a modificação do grupo B.",
+        "Adição de N-acetilgalactosamina — é a modificação do grupo A.",
+        "Manutenção de H sem modificações — é compatível com o grupo O comum.",
+        "Surgimento de A e B por uma única atividade enzimática — o grupo AB resulta das duas atividades.",
+        "Reconhecimento dos antígenos pelos anticorpos — é um evento distinto de sua síntese."
+      ]
+    },
+    {
+      "id": "q-lipidi-15",
+      "tipo": "mc",
+      "q": "Por que a membrana restringe a passagem de solutos polares e ainda permite que alguns a atravessem?",
+      "q_it": "Quale elemento spiega sia la barriera ai soluti polari sia il passaggio selettivo di alcuni di essi?",
+      "opts": [
+        "Região apolar da bicamada e proteínas de transporte",
+        "Glicocálix e proteínas de adesão",
+        "Caudas lipídicas e selectinas",
+        "Receptores e cadeias dos glicolipídios",
+        "Junções estreitas e lâmina basal"
+      ],
+      "opts_it": [
+        "Regione apolare del doppio strato e proteine di trasporto",
+        "Glicocalice e proteine di adesione",
+        "Code lipidiche e selectine",
+        "Recettori e catene dei glicolipidi",
+        "Giunzioni strette e lamina basale"
+      ],
+      "secao": 11,
+      "nivel": "base",
+      "ex": "O interior apolar limita a passagem, enquanto proteínas da membrana oferecem rotas seletivas.",
+      "exp": [
+        "Região apolar da bicamada e proteínas de transporte — correspondem à barreira e à via de passagem.",
+        "Glicocálix e proteínas de adesão — atuam principalmente na interface celular.",
+        "Caudas lipídicas e selectinas — as selectinas não fornecem passagem para solutos.",
+        "Receptores e cadeias dos glicolipídios — explicam reconhecimento, sem identificar a via de passagem.",
+        "Junções estreitas e lâmina basal — organizam o epitélio, sem explicar o cruzamento da bicamada."
+      ]
+    },
+    {
+      "id": "q-lipidi-16",
+      "tipo": "mc",
+      "q": "Uma vesícula do RE toca uma membrana de destino incompatível. Por que a carga não é entregue apenas com esse contato?",
+      "q_it": "Una vescicola dal RE raggiunge una membrana non compatibile. Quale proprietà spiega perché il contatto non basta alla consegna?",
+      "opts": [
+        "A fusão depende de sistemas de reconhecimento e ancoragem",
+        "O brotamento sozinho determina a fusão com qualquer membrana",
+        "A face citosólica deve primeiro tornar-se luminal",
+        "A difusão lateral transfere todo o conteúdo da vesícula",
+        "A barreira hidrofóbica desaparece logo que as superfícies se tocam"
+      ],
+      "opts_it": [
+        "La fusione dipende da sistemi di riconoscimento e ancoraggio",
+        "La gemmazione decide da sola la fusione con qualunque membrana",
+        "La faccia citosolica deve prima diventare luminale",
+        "La diffusione laterale trasferisce tutto il contenuto della vescicola",
+        "La barriera idrofobica svanisce appena le superfici si toccano"
+      ],
+      "secao": 12,
+      "nivel": "prova",
+      "ex": "Reconhecimento, ancoragem e fusão coordenam a entrega no compartimento de destino.",
+      "exp": [
+        "A fusão depende de sistemas de reconhecimento e ancoragem — esses sistemas contribuem para a seleção do alvo.",
+        "O brotamento sozinho determina a fusão com qualquer membrana — confunde a etapa de saída com a de chegada.",
+        "A face citosólica deve primeiro tornar-se luminal — a topologia é mantida.",
+        "A difusão lateral transfere todo o conteúdo da vesícula — move componentes na membrana, sem comunicar os lúmens.",
+        "A barreira hidrofóbica desaparece logo que as superfícies se tocam — o contato por si só não garante a fusão."
+      ]
+    },
+    {
+      "id": "q-lipidi-17",
+      "tipo": "mc",
+      "q": "Como o colesterol se orienta entre os fosfolipídios da bicamada?",
+      "q_it": "Quale orientamento è compatibile con la struttura anfipatica del colesterolo nella membrana?",
+      "opts": [
+        "OH junto às cabeças, anéis e cauda entre as cadeias",
+        "OH no centro e anéis expostos ao solvente",
+        "Molécula inteira em água",
+        "Molécula inteira no centro entre as caudas",
+        "Cauda em água e anéis entre as cabeças"
+      ],
+      "opts_it": [
+        "OH accanto alle teste, anelli e coda tra le catene",
+        "OH nel centro e anelli esposti al solvente",
+        "Tutta la molecola in acqua",
+        "Tutta la molecola al centro tra le code",
+        "Coda in acqua e anelli tra le teste"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A hidroxila fica perto da zona polar, enquanto anéis e cauda ocupam a região apolar.",
+      "exp": [
+        "OH junto às cabeças, anéis e cauda entre as cadeias — encaixa as partes polares e apolares nos ambientes correspondentes.",
+        "OH no centro e anéis expostos ao solvente — inverte as afinidades.",
+        "Molécula inteira em água — deixaria exposta a maior parte apolar.",
+        "Molécula inteira no centro entre as caudas — enterraria a hidroxila polar.",
+        "Cauda em água e anéis entre as cabeças — expõe grupos apolares ao meio aquoso."
+      ]
+    },
+    {
+      "id": "q-lipidi-18",
+      "tipo": "mc",
+      "q": "À mesma temperatura, que mudança nas caudas dos fosfolipídios tende a dificultar seu empacotamento?",
+      "q_it": "A parità di temperatura, quale variazione delle code tende a rendere meno compatto il doppio strato?",
+      "opts": [
+        "Aumento das duplas ligações cis",
+        "Troca de caudas cis por saturadas de mesmo comprimento",
+        "Alongamento das caudas saturadas",
+        "Redução das duplas ligações cis",
+        "Movimento lateral sem modificar as caudas"
+      ],
+      "opts_it": [
+        "Aumento dei doppi legami cis",
+        "Sostituzione di code cis con code sature della stessa lunghezza",
+        "Allungamento di code sature",
+        "Riduzione dei doppi legami cis",
+        "Spostamento laterale senza cambiare le code"
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "Uma dobra cis dificulta o alinhamento de cadeias vizinhas.",
+      "exp": [
+        "Aumento das duplas ligações cis — aumenta a frequência de dobras.",
+        "Troca de caudas cis por saturadas de mesmo comprimento — favorece o alinhamento.",
+        "Alongamento das caudas saturadas — favorece contatos entre cadeias.",
+        "Redução das duplas ligações cis — remove obstáculos ao alinhamento.",
+        "Movimento lateral sem modificar as caudas — não é uma mudança de composição."
+      ]
+    },
+    {
+      "id": "q-lipidi-19",
+      "tipo": "mc",
+      "q": "Uma proteína se desprende da membrana sem que nenhum trecho precise sair do interior apolar. Que tipo de associação explica esse resultado?",
+      "q_it": "Una proteina viene rimossa dalla superficie senza estrarre un segmento dalla regione apolare. Quale associazione è più coerente con il caso?",
+      "opts": [
+        "Ligação periférica a uma proteína de membrana",
+        "Inserção de uma região hidrofóbica nos dois folhetos",
+        "Inserção estável de um domínio no núcleo apolar",
+        "Cruzamento repetido da bicamada",
+        "Entrada de cadeias da proteína entre as caudas dos fosfolipídios"
+      ],
+      "opts_it": [
+        "Legame periferico a una proteina di membrana",
+        "Inserzione di una regione idrofobica in entrambi i foglietti",
+        "Inserzione stabile di un dominio nel nucleo apolare",
+        "Attraversamento ripetuto del doppio strato",
+        "Ingresso delle catene della proteina tra le code dei fosfolipidi"
+      ],
+      "secao": 7,
+      "nivel": "base",
+      "ex": "Uma proteína periférica pode se associar à superfície ou a outras proteínas.",
+      "exp": [
+        "Ligação periférica a uma proteína de membrana — dispensa um segmento inserido da proteína extraída.",
+        "Inserção de uma região hidrofóbica nos dois folhetos — é uma associação transmembrana.",
+        "Inserção estável de um domínio no núcleo apolar — é típica de uma integral.",
+        "Cruzamento repetido da bicamada — é uma topologia multipasso.",
+        "Entrada de cadeias da proteína entre as caudas dos fosfolipídios — implica inserção na região apolar."
+      ]
+    },
+    {
+      "id": "q-lipidi-20",
+      "tipo": "cp",
+      "q": "A vesícula artificial que delimita um interior aquoso com uma ou mais bicamadas é um _____.",
+      "q_it": "Un aggregato chiuso con lume acquoso delimitato da uno o più doppi strati è un _____.",
+      "acc": [
+        "lipossomo"
+      ],
+      "acc_it": [
+        "liposoma"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "A presença de um espaço aquoso interno distingue o lipossomo da micela.",
+      "exp": [
+        "Identifique a cavidade com água.",
+        "As cabeças polares se voltam aos meios aquosos externo e interno.",
+        "O fechamento da bicamada produz um lipossomo."
+      ]
+    },
+    {
+      "id": "q-lipidi-21",
+      "tipo": "cp",
+      "q": "A scramblase que a aula associa à ativação por Ca²⁺ é a _____.",
+      "q_it": "La scramblasi indicata nella lezione come sensibile a Ca²⁺ è _____.",
+      "acc": [
+        "TMEM16F"
+      ],
+      "acc_it": [
+        "TMEM16F"
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "TMEM16F e XKR8 exemplificam respostas a sinais diferentes.",
+      "exp": [
+        "A pergunta pede uma scramblase.",
+        "O estímulo descrito é cálcio.",
+        "TMEM16F corresponde a esse estímulo. XKR8 está associada às caspases."
+      ]
+    },
+    {
+      "id": "q-lipidi-22",
+      "tipo": "cp",
+      "q": "No extravasamento leucocitário, as _____ estabilizam a adesão após o sinal das quimiocinas.",
+      "q_it": "Nel reclutamento leucocitario, le _____ stabilizzano l’adesione dopo il segnale delle chemochine.",
+      "acc": [
+        "integrinas"
+      ],
+      "acc_it": [
+        "integrine",
+        "integrina"
+      ],
+      "secao": 10,
+      "nivel": "base",
+      "ex": "As integrinas atuam na adesão firme que sucede o rolamento.",
+      "exp": [
+        "O contato inicial permite o rolamento.",
+        "As quimiocinas ativam as integrinas.",
+        "As integrinas ativadas estabilizam a adesão."
+      ]
+    },
+    {
+      "id": "q-lipidi-23",
+      "tipo": "cp",
+      "q": "O domínio da célula epitelial intestinal voltado para o lúmen é o _____.",
+      "q_it": "Il dominio della cellula epiteliale intestinale rivolto al lume è quello _____.",
+      "acc": [
+        "apical"
+      ],
+      "acc_it": [
+        "apicale"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "A posição do lúmen identifica o domínio apical.",
+      "exp": [
+        "Localize o lúmen intestinal.",
+        "A face epitelial que o delimita é apical.",
+        "A face basal fica junto à lâmina basal."
+      ]
+    },
+    {
+      "id": "q-lipidi-24",
+      "tipo": "mc",
+      "q": "Após uma refeição, parte dos produtos da digestão de gorduras percorre o meio aquoso próximo aos enterócitos. Que estrutura favorece esse trajeto?",
+      "q_it": "Dopo un pasto, parte dei prodotti della digestione dei grassi attraversa l’ambiente acquoso vicino agli enterociti. Quale struttura favorisce questo passaggio?",
+      "opts": [
+        "Micelas mistas contendo sais biliares",
+        "Lipossomos de colesterol com lúmen aquoso",
+        "Agregados com as caudas apolares expostas à água",
+        "Monocamadas fechadas com as cabeças voltadas para dentro",
+        "Complexos de sais biliares com canais transmembrana"
+      ],
+      "opts_it": [
+        "Micelle miste contenenti sali biliari",
+        "Liposomi di colesterolo con lume acquoso",
+        "Aggregati con le code apolari esposte all’acqua",
+        "Monostrati chiusi con le teste rivolte verso l’interno",
+        "Complessi di sali biliari con canali transmembrana"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "Os sais biliares ajudam a manter produtos da digestão lipídica dispersos no meio aquoso.",
+      "exp": [
+        "Ácidos graxos e monoacilgliceróis são produtos da digestão de gorduras.",
+        "Eles podem se associar aos sais biliares em micelas mistas.",
+        "Esses agregados facilitam a chegada dos lipídios à vizinhança da membrana apical."
+      ]
+    },
+    {
+      "id": "q-lipidi-25",
+      "tipo": "mc",
+      "q": "Qual par descreve corretamente a doxorrubicina lipossomal e a função das nanopartículas de uma vacina de mRNA?",
+      "q_it": "Quale coppia descrive correttamente la doxorubicina liposomiale e la funzione delle nanoparticelle di un vaccino a mRNA?",
+      "opts": [
+        "Fármaco em lipossomos e RNA protegido para entrega ao citosol",
+        "Fármaco em lipossomos e RNA traduzido no núcleo",
+        "Fármaco em micelas biliares e RNA protegido para entrega ao citosol",
+        "Fármaco em lipossomos e RNA protegido para tradução no lúmen do RE",
+        "Fármaco preso a proteínas de membrana e RNA traduzido na partícula"
+      ],
+      "opts_it": [
+        "Farmaco in liposomi e RNA protetto per il rilascio nel citosol",
+        "Farmaco in liposomi e RNA tradotto nel nucleo",
+        "Farmaco in micelle biliari e RNA protetto per il rilascio nel citosol",
+        "Farmaco in liposomi e RNA protetto per la traduzione nel lume del RE",
+        "Farmaco legato a proteine di membrana e RNA tradotto nella particella"
+      ],
+      "secao": 5,
+      "nivel": "prova",
+      "ex": "Lipossomos veiculam o fármaco. As nanopartículas da vacina protegem o mRNA e favorecem sua chegada ao citosol.",
+      "exp": [
+        "A doxorrubicina lipossomal é uma formulação encapsulada.",
+        "O mRNA da vacina viaja protegido numa nanopartícula lipídica.",
+        "A tradução utiliza ribossomos no lado citosólico."
+      ]
+    },
+    {
+      "id": "q-lipidi-26",
+      "tipo": "mc",
+      "q": "Um marcador extracelular de fosfatidilserina passa a se ligar à membrana de uma célula em apoptose, que continua íntegra. Qual mudança explica a ligação e favorece sua remoção?",
+      "q_it": "Un marcatore extracellulare della fosfatidilserina inizia a legarsi alla membrana di una cellula apoptotica ancora integra. Quale cambiamento spiega il legame e favorisce la rimozione della cellula?",
+      "opts": [
+        "A fosfatidilserina fica exposta no folheto externo.",
+        "A fosfatidilserina passa a se concentrar no folheto citosólico.",
+        "A fosfatidilserina é substituída por colesterol no folheto externo.",
+        "A fosfatidilserina é confinada a membranas internas.",
+        "As proteínas de membrana deixam de se mover lateralmente."
+      ],
+      "opts_it": [
+        "La fosfatidilserina viene esposta nel foglietto esterno.",
+        "La fosfatidilserina si concentra nel foglietto citosolico.",
+        "Nel foglietto esterno la fosfatidilserina viene sostituita dal colesterolo.",
+        "La fosfatidilserina viene confinata nelle membrane interne.",
+        "Le proteine di membrana cessano di spostarsi lateralmente."
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "O marcador e os fagócitos conseguem reconhecer a fosfatidilserina quando ela fica voltada para o exterior.",
+      "exp": [
+        "O marcador foi aplicado do lado de fora.",
+        "A ligação indica que o lipídio está acessível nessa face.",
+        "O lipídio exposto ajuda a sinalizar que a célula deve ser removida."
+      ]
+    },
+    {
+      "id": "q-lipidi-27",
+      "tipo": "mc",
+      "q": "Um concentrado de hemácias do grupo A é exposto ao plasma de um receptor do grupo B. Qual interação explica a incompatibilidade ABO nesse caso?",
+      "q_it": "Un concentrato di emazie di gruppo A viene esposto al plasma di un ricevente di gruppo B. Quale interazione spiega l’incompatibilità ABO in questo caso?",
+      "opts": [
+        "O anti-A do receptor se liga aos glicanos A das hemácias do doador.",
+        "O anti-B do receptor se liga aos glicanos A das hemácias do doador.",
+        "O anti-A do receptor se liga aos glicanos B das hemácias do doador.",
+        "Os glicanos A do doador incorporam anticorpos no folheto citosólico.",
+        "Os glicanos B do receptor convertem os antígenos A do doador em B."
+      ],
+      "opts_it": [
+        "Gli anti-A del ricevente si legano ai glicani A delle emazie del donatore.",
+        "Gli anti-B del ricevente si legano ai glicani A delle emazie del donatore.",
+        "Gli anti-A del ricevente si legano ai glicani B delle emazie del donatore.",
+        "I glicani A del donatore incorporano anticorpi nel foglietto citosolico.",
+        "I glicani B del ricevente convertono gli antigeni A del donatore in antigeni B."
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "No grupo B, o plasma contém anti-A, que reconhece os antígenos A expostos nas hemácias transfundidas.",
+      "exp": [
+        "Identifique o glicano exposto na hemácia do doador, que é A.",
+        "Identifique o anticorpo no plasma do receptor B, que é anti-A.",
+        "O contato entre os dois pode desencadear uma reação hemolítica."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual o efeito de delimitar compartimentos?",
+      "verso": "Mantêm-se ambientes químicos diferentes."
+    },
+    {
+      "frente": "Para onde se volta a face não citosólica do Golgi?",
+      "verso": "Para o lúmen."
+    },
+    {
+      "frente": "Quais partes caracterizam os fosfolipídios anfipáticos?",
+      "verso": "Cabeça polar e caudas hidrofóbicas."
+    },
+    {
+      "frente": "Qual grupo do colesterol fica perto das cabeças polares?",
+      "verso": "O grupo –OH."
+    },
+    {
+      "frente": "O que significa razão proteína/lipídio de 0,23?",
+      "verso": "0,23 unidade de massa de proteína por unidade de massa de lipídio."
+    },
+    {
+      "frente": "O que um lipossomo contém em seu interior?",
+      "verso": "Um ou mais compartimentos aquosos delimitados por membranas."
+    },
+    {
+      "frente": "Qual movimento geralmente é mais rápido para um fosfolipídio?",
+      "verso": "A difusão lateral em relação ao flip-flop espontâneo."
+    },
+    {
+      "frente": "O que os híbridos entre células humanas e de camundongo demonstraram?",
+      "verso": "A mistura lateral de proteínas da membrana marcadas."
+    },
+    {
+      "frente": "Como as duplas ligações cis afetam as caudas?",
+      "verso": "Dificultam o empacotamento."
+    },
+    {
+      "frente": "Em que direção agem as flippases P4-ATPases?",
+      "verso": "Em direção ao folheto citosólico."
+    },
+    {
+      "frente": "O que as scramblases fazem com a assimetria?",
+      "verso": "Diminuem a assimetria com trocas em ambos os sentidos."
+    },
+    {
+      "frente": "O que pode separar os domínios apical e basolateral?",
+      "verso": "As junções estreitas."
+    },
+    {
+      "frente": "Quais proteínas promovem o rolamento dos leucócitos?",
+      "verso": "As selectinas por meio de ligantes glicídicos."
+    },
+    {
+      "frente": "O que permanece nas hemácias do grupo O comum?",
+      "verso": "O precursor H sem modificação pela enzima ABO."
+    },
+    {
+      "frente": "Qual o destino da vesícula do exemplo que brota do RE?",
+      "verso": "O aparelho de Golgi."
+    }
+  ]
+}

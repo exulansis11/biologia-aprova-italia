@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="330" viewBox="0 0 340 330" role="img" aria-label="Montagem do glicano N-ligado">
+  <title>Montagem do glicano N-ligado</title>
+  <desc>A montagem se inicia no dolicol na face citosólica, muda de lado com uma flipase, termina no lúmen e é transferida à asparagina.</desc>
+  <defs>
+    <marker id="l-folding-glicano-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="328" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Montagem do glicano N-ligado</text>
+    <g>
+    <rect x="74" y="48" width="192" height="52" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="70" font-weight="650">Dolicol fosfato</text>
+    <text x="170" y="88" fill="var(--muted, #b3c4c7)" font-size="12">montagem inicial no citosol</text>
+  </g>
+    <path d="M170 101V153" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-folding-glicano-g)"/>
+    <path d="M22 118H150 M191 118H318 M22 127H150 M191 127H318" stroke="var(--hema, #d0c1ff)" stroke-width="2"/>
+    <text x="231" y="145" font-size="12" fill="var(--ok, #9bd9bf)">flipase</text>
+    <g>
+    <rect x="74" y="156" width="192" height="52" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="178" font-weight="650">Precursor no lúmen</text>
+    <text x="170" y="196" fill="var(--muted, #b3c4c7)" font-size="12">adição dos açúcares finais</text>
+  </g>
+    <path d="M170 209V252" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-folding-glicano-g)"/>
+    <text x="243" y="234" font-size="12" fill="var(--ok, #9bd9bf)">transferência em bloco</text>
+    <g>
+    <rect x="74" y="254" width="192" height="52" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="170" y="276" font-weight="650">Asparagina da cadeia</text>
+    <text x="170" y="294" fill="var(--muted, #b3c4c7)" font-size="12">motivo N–X–S/T</text>
+  </g>
+  </g>
+</svg>

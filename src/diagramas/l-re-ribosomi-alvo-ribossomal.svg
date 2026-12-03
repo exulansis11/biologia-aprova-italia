@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 187" role="img" aria-label="A tetraciclina se liga à subunidade 30S do ribossomo bacteriano e dificulta a entrada do RNA transportador carregado no sítio A.">
+  <title>Alvo da tetraciclina no ribossomo bacteriano</title>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="currentColor">
+    <text x="18" y="30">Ribossomo bacteriano 70S</text>
+    <g stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M42 90q-15-38 38-38h27q51 0 37 38Z"/>
+      <path d="M42 100h102q13 38-38 38H79q-51 0-37-38Z"/>
+      <path d="M24 95h133"/>
+      <path d="M192 59v23l-7 7m7-7 7 7"/>
+      <circle cx="192" cy="54" r="5"/>
+      <path d="M181 91l-10 9m1-7-1 7 7-1"/>
+      <path d="M154 103l12 12m-12 0 12-12" stroke-width="2.5"/>
+      <path d="M168 145l-22-15"/>
+    </g>
+    <text x="93" y="77" text-anchor="middle">50S</text>
+    <text x="93" y="124" text-anchor="middle">30S</text>
+    <text x="203" y="56">RNA transportador</text>
+    <text x="203" y="76">carregado</text>
+    <text x="175" y="150">Alvo da tetraciclina</text>
+    <text x="16" y="174">Entrada no sítio A dificultada</text>
+  </g>
+</svg>

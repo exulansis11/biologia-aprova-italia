@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 234" role="img" aria-label="A hidrolase recebe a marca manose-6-fosfato no Golgi. Um receptor na rede trans reconhece a marca e encaminha a hidrolase ao endossomo, de onde ela segue ao lisossomo.">
+  <title>Triagem de uma hidrolase com manose-6-fosfato</title>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">
+    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="12" y="8" width="296" height="44" rx="8"/>
+      <rect x="12" y="73" width="296" height="44" rx="8"/>
+      <rect x="12" y="138" width="296" height="34" rx="8"/>
+      <rect x="12" y="193" width="296" height="32" rx="8"/>
+      <path d="M160 57v11m-4-4 4 4 4-4m-4 58v11m-4-4 4 4 4-4m-4 48v11m-4-4 4 4 4-4"/>
+    </g>
+    <text x="160" y="27" font-weight="600">Golgi</text>
+    <text x="160" y="44">Hidrolase recebe manose-6-fosfato</text>
+    <text x="160" y="92" font-weight="600">Rede trans</text>
+    <text x="160" y="109">Receptor reconhece a marca</text>
+    <text x="160" y="160">Endossomo recebe a hidrolase</text>
+    <text x="160" y="214">Hidrolase atua no lisossomo</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" role="img" aria-label="Bomba de sódio e potássio">
+  <title>Bomba de sódio e potássio</title>
+  <desc>Em cada ciclo, a bomba consome um ATP, expulsa três íons sódio e importa dois íons potássio, com saldo de uma carga positiva para fora.</desc>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="currentColor">
+
+    <text x="170" y="27" text-anchor="middle" font-size="19" font-weight="700">Bomba de sódio e potássio</text>
+    <text x="15" y="60" font-size="13">Exterior</text>
+    <text x="15" y="167" font-size="13">Citosol</text>
+    <rect x="10" y="97" width="320" height="38" rx="8" fill="currentColor" opacity=".12"/>
+    <rect x="94" y="86" width="152" height="60" rx="19" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-opacity=".55"/>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M118 161V68m-7 8 7-8 7 8 M222 68v93m-7-8 7 8 7-8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="170" y="121" font-weight="700">ATPase</text>
+      <text x="118" y="191">3 Na⁺ saem</text><text x="230" y="191">2 K⁺ entram</text>
+      <text x="170" y="220">1 ATP → ADP + Pi</text>
+      <text x="170" y="244" font-size="13">Saldo: uma carga positiva para fora</text>
+    </g>
+  </g>
+</svg>

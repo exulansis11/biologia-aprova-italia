@@ -1,0 +1,1096 @@
+{
+  "id": "l-diffusione",
+  "versao": 2,
+  "abertura": "Use as propriedades do soluto e da membrana para prever o que atravessa a bicamada. Depois, aplique o mesmo raciocínio ao volume das células em meios diferentes.",
+  "secoes": [
+    {
+      "titulo": "Permeabilidade da membrana",
+      "titulo_it": "Permeabilità della membrana",
+      "blocos": [
+        {
+          "texto": "O interior oleoso da **bicamada lipídica** (*doppio strato lipidico*) favorece pequenas moléculas apolares, como O₂ e CO₂. Água, ureia e etanol atravessam com permeabilidades menores. Glicerol passa lentamente, e a passagem de glicose ou de íons hidratados é desprezível em uma bicamada sem proteínas na escala fisiológica."
+        },
+        {
+          "texto": "Um **transportador** (*trasportatore*) liga o soluto e alterna o lado que tem acesso ao sítio de ligação. Um **canal** (*canale*) abre um poro aquoso seletivo, em geral com passagem muito mais rápida. As **aquaporinas** (*acquaporine*) aceleram a passagem de água. O coeficiente de permeabilidade pode ser expresso em cm/s, e uma escala logarítmica representa razões entre valores."
+        },
+        {
+          "complemento": "Na cistinúria, a reabsorção tubular de cistina fica prejudicada. A cistina pouco solúvel pode precipitar na urina e formar cálculos. Isso ilustra como a falha de um transportador específico muda a composição do fluido."
+        },
+        {
+          "complemento": "Imagine duas vesículas com a mesma composição lipídica. Só uma tem aquaporinas. Sob a mesma diferença osmótica inicial, o volume dela muda mais depressa. As aquaporinas aumentam a permeabilidade à água, enquanto a diferença entre os meios determina para onde vai o fluxo líquido."
+        },
+        {
+          "diagrama": "l-diffusione-vias"
+        }
+      ]
+    },
+    {
+      "titulo": "Transporte passivo e ativo",
+      "titulo_it": "Trasporto passivo e attivo",
+      "blocos": [
+        {
+          "texto": "No **transporte passivo** (*trasporto passivo*), a distribuição inicial fornece a força motriz. Para um soluto neutro em soluções comparáveis, a diferença de concentração determina o fluxo líquido. Para um íon, a concentração e a diferença de potencial compõem o **gradiente eletroquímico** (*gradiente elettrochimico*). Um interior negativo atrai cátions e repele ânions. A contribuição química pode reforçar, compensar ou superar a elétrica."
+        },
+        {
+          "texto": "O **transporte ativo** (*trasporto attivo*) acopla a passagem desfavorável a uma fonte de energia, como ATP ou outro gradiente. Canais conduzem passivamente. Transportadores podem facilitar a difusão ou realizar transporte ativo. Endocitose, exocitose e transcitose usam vesículas para deslocar a carga."
+        },
+        {
+          "prova": "Preveja o fluxo de um íon usando os dois componentes do gradiente. A carga do íon por si só é insuficiente."
+        },
+        {
+          "complemento": "Pense no K⁺ de uma célula com muito potássio interno. A concentração favorece a saída e a tensão elétrica interna negativa favorece a entrada. É possível equilibrar essas duas tendências."
+        },
+        {
+          "complemento": "No intestino, a glicose pode entrar no enterócito mesmo quando já está mais concentrada no citosol do que no lúmen. A entrada simultânea de Na⁺ fornece a energia para isso. O transportador da outra face pode então deixar a glicose sair por difusão facilitada. A próxima lição acompanha esse percurso pelas duas faces do epitélio."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Via",
+              "Força motriz",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Difusão simples",
+                "Gradiente do soluto. Passagem pela bicamada.",
+                "O₂ entra na célula quando sua concentração está menor dentro."
+              ],
+              [
+                "Difusão facilitada",
+                "Gradiente de concentração ou eletroquímico. Passagem por canal ou transportador.",
+                "GLUT facilita a passagem de glicose."
+              ],
+              [
+                "Transporte ativo",
+                "Energia acoplada permite levar um soluto contra seu gradiente.",
+                "A Na⁺/K⁺-ATPase usa ATP. O SGLT usa o gradiente de Na⁺."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Difusão e equilíbrio",
+      "titulo_it": "Diffusione ed equilibrio",
+      "blocos": [
+        {
+          "texto": "Na **difusão** (*diffusione*), o movimento térmico espalha as partículas. O **movimento browniano** (*moto browniano*) é a trajetória irregular de uma partícula suspensa que sofre colisões com moléculas do fluido. Há travessias nos dois sentidos. A região mais concentrada produz mais travessias e, no caso neutro simples, o equilíbrio iguala as concentrações e os fluxos opostos."
+        },
+        {
+          "formula": "t ∝ L²",
+          "legenda": "Com o coeficiente de difusão fixo, o tempo característico t cresce com o quadrado da distância L."
+        },
+        {
+          "complemento": "Dobrar a distância de difusão quadruplica o tempo típico. Essa relação ajuda a entender por que vasos finos e próximos das células favorecem as trocas. Temperatura e viscosidade do meio, tamanho e forma do soluto também influenciam a rapidez."
+        },
+        {
+          "complemento": "Uma gota de corante se espalha em um gel em repouso, onde a mistura por correntes de líquido é pequena. Compare duas marcas à mesma distância da gota. Em um gel homogêneo, sem barreiras ou escoamento, nenhuma direção é privilegiada, apesar de cada molécula seguir um trajeto irregular."
+        }
+      ]
+    },
+    {
+      "titulo": "Difusão simples pela bicamada",
+      "titulo_it": "Diffusione semplice",
+      "blocos": [
+        {
+          "texto": "Na **difusão simples** (*diffusione semplice*), o soluto sai da fase aquosa, reorganiza suas interações com a água, dissolve-se na região lipídica e cruza a bicamada. Um coeficiente de partição óleo/água maior favorece a entrada no lipídio. Água e outros pequenos solutos polares fazem a travessia direta mais lentamente que os gases apolares."
+        },
+        {
+          "formula": "J = P × (C₁ − C₂) e P ≈ KD/e",
+          "legenda": "J é o fluxo líquido por área no modelo estacionário simples. K é a partição lipídio/água, D é a difusividade no lipídio e e é a espessura. O fluxo total é J vezes a área."
+        },
+        {
+          "modelo": "l-diffusione",
+          "etapa": 1
+        },
+        {
+          "complemento": "No enfisema, a destruição de septos alveolares reduz a área disponível para a troca gasosa. Mesmo que a permeabilidade por unidade de área seja mantida, a troca total cai."
+        },
+        {
+          "complemento": "Um espessamento da barreira entre o ar do alvéolo e o sangue aumenta a distância que o O₂ precisa percorrer. Com a mesma área disponível e a mesma diferença de pressão parcial de O₂, a taxa de difusão cai. No enfisema, a perda de área é outro modo de reduzir a troca."
+        },
+        {
+          "figura": "l-diffusione-trocas-gasosas"
+        }
+      ]
+    },
+    {
+      "titulo": "Osmose, osmolaridade e tonicidade",
+      "titulo_it": "Osmosi, osmolarità e tonicità",
+      "blocos": [
+        {
+          "texto": "A **osmose** (*osmosi*) é o fluxo líquido de água motivado por uma diferença no seu potencial químico. Sob a mesma pressão e com solutos retidos, a água flui para o lado com maior concentração efetiva de partículas. A pressão hidrostática pode contrabalançar essa tendência sem igualar as concentrações. A água atravessa o lipídio e também as aquaporinas."
+        },
+        {
+          "texto": "A **osmolaridade** (*osmolarità*) é expressa em osmoles por litro e inclui partículas de solutos permeantes e retidos. A **tonicidade** (*tonicità*) prevê a mudança de volume sustentada da célula e depende dos solutos que a membrana retém na escala de tempo considerada."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Meio externo",
+              "Hemácia",
+              "Célula vegetal"
+            ],
+            "linhas": [
+              [
+                "Hipotônico",
+                "Ganha água e pode sofrer hemólise",
+                "Fica túrgida quando a parede limita a expansão"
+              ],
+              [
+                "Isotônico",
+                "Mantém o volume médio",
+                "Turgor baixo, conforme as condições"
+              ],
+              [
+                "Hipertônico",
+                "Perde água e sofre crenação",
+                "Perde água e pode sofrer plasmólise"
+              ]
+            ]
+          }
+        },
+        {
+          "prova": "Uma solução pode ter osmolaridade igual à do citosol e ainda induzir mudança de volume se o soluto atravessar a membrana."
+        },
+        {
+          "texto": "**Crenação** (*crenazione*) é o enrugamento da hemácia que perde água. Na **plasmólise** (*plasmolisi*), o protoplasto encolhe e pode se afastar da parede vegetal. Em meio hipotônico, a parede íntegra ajuda a célula vegetal a resistir à lise, enquanto uma hemácia pode sofrer **hemólise** (*emolisi*)."
+        },
+        {
+          "diagrama": "l-diffusione-tonicidade"
+        },
+        {
+          "modelo": "l-diffusione",
+          "etapa": 2
+        },
+        {
+          "complemento": "Uma solução externa de ureia pode começar iso-osmótica em relação à hemácia. Com a entrada da ureia, a água acompanha e o volume aumenta. É a permeabilidade ao soluto que muda a previsão sobre o volume."
+        },
+        {
+          "complemento": "Em uma comparação de bancada, hemácias em solução de NaCl a 0,9% mantêm aproximadamente o volume. Em água destilada, o meio externo tem pouquíssimos solutos e a água entra por osmose. A hemoglobina no líquido após a ruptura indica hemólise."
+        },
+        {
+          "figura": "l-diffusione-commons"
+        }
+      ]
+    },
+    {
+      "titulo": "Difusão facilitada",
+      "titulo_it": "Diffusione facilitata",
+      "blocos": [
+        {
+          "texto": "A **difusão facilitada** (*diffusione facilitata*) usa uma proteína para oferecer uma passagem energeticamente favorável. Canais formam poros, e transportadores passivos, como os GLUT, ligam o soluto e alternam a exposição do sítio de ligação. Um canal pode ter uma comporta cuja abertura depende de um estímulo. A travessia pelo poro aberto segue o gradiente."
+        },
+        {
+          "texto": "Com número fixo de transportadores, aumentar a concentração disponível eleva o fluxo até perto de um platô, pois a proteína precisa concluir cada ciclo. Já a passagem direta ideal é proporcional à diferença de concentração se a permeabilidade permanecer constante."
+        },
+        {
+          "prova": "A presença de uma proteína e a saturação do fluxo podem ocorrer no transporte passivo."
+        },
+        {
+          "complemento": "Se o gradiente de glicose se inverter, o mesmo GLUT pode favorecer fluxo no outro sentido. A lei de direção é a do gradiente da glicose."
+        },
+        {
+          "complemento": "No músculo esquelético, a insulina aumenta a quantidade de GLUT4 na superfície da célula e, com isso, a capacidade de captar glicose. No citosol, a fosforilação de parte da glicose a converte em glicose-6-fosfato e ajuda a manter o gradiente de glicose livre. A passagem pelo GLUT4 continua passiva."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "O núcleo lipídico tem baixa permeabilidade para íons e para solutos polares grandes.",
+    "O fluxo líquido de um íon depende da concentração e da diferença elétrica.",
+    "A difusão simples e a facilitada são passivas. A facilitada usa uma proteína.",
+    "A tonicidade prevê o volume celular a partir das partículas efetivamente retidas."
+  ],
+  "vocabulario": [
+    [
+      "doppio strato lipidico",
+      "bicamada lipídica"
+    ],
+    [
+      "permeabilità",
+      "permeabilidade"
+    ],
+    [
+      "soluto",
+      "soluto"
+    ],
+    [
+      "idrofobicità",
+      "hidrofobicidade"
+    ],
+    [
+      "trasportatore",
+      "transportador"
+    ],
+    [
+      "canale",
+      "canal"
+    ],
+    [
+      "acquaporina",
+      "aquaporina"
+    ],
+    [
+      "gradiente di concentrazione",
+      "gradiente de concentração"
+    ],
+    [
+      "gradiente elettrochimico",
+      "gradiente eletroquímico"
+    ],
+    [
+      "trasporto attivo",
+      "transporte ativo"
+    ],
+    [
+      "trasporto passivo",
+      "transporte passivo"
+    ],
+    [
+      "diffusione semplice",
+      "difusão simples"
+    ],
+    [
+      "moto browniano",
+      "movimento browniano"
+    ],
+    [
+      "coefficiente di ripartizione",
+      "coeficiente de partição"
+    ],
+    [
+      "flusso netto",
+      "fluxo líquido"
+    ],
+    [
+      "osmosi",
+      "osmose"
+    ],
+    [
+      "osmolarità",
+      "osmolaridade"
+    ],
+    [
+      "tonicità",
+      "tonicidade"
+    ],
+    [
+      "soluzione ipertonica",
+      "solução hipertônica"
+    ],
+    [
+      "soluzione ipotonica",
+      "solução hipotônica"
+    ],
+    [
+      "soluzione isotonica",
+      "solução isotônica"
+    ],
+    [
+      "emolisi",
+      "hemólise"
+    ],
+    [
+      "plasmolisi",
+      "plasmólise"
+    ],
+    [
+      "diffusione facilitata",
+      "difusão facilitada"
+    ],
+    [
+      "saturazione",
+      "saturação"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-diffusione-commons",
+      "titulo": "File:Osmotic pressure on blood cells diagram.svg",
+      "busca": "red blood cell tonicity osmotic pressure LadyofHats",
+      "legenda": "Hemácias em meios hipertônico, isotônico e hipotônico. No meio hipertônico elas perdem volume. No meio suficientemente hipotônico, podem inchar até sofrer hemólise.",
+      "alt": "Hemácias enrugadas em meio hipertônico, preservadas no isotônico e inchadas ou rompidas no hipotônico.",
+      "secao": 4
+    },
+    {
+      "id": "l-diffusione-trocas-gasosas",
+      "titulo": "File:Gas exchange.jpg",
+      "busca": "Gas exchange Cruithne9 alveolar pulmonary capillary gas tensions",
+      "legenda": "Esquema das trocas pulmonares. O O₂ difunde-se do alvéolo para o sangue, e o CO₂, no sentido inverso. Os valores do desenho são pressões parciais em kPa.",
+      "alt": "Esquema que compara as pressões parciais dos gases no alvéolo e no sangue que chega e sai do capilar pulmonar.",
+      "secao": 3
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-diffusione-q01",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "base",
+      "q": "Qual soluto atravessa mais facilmente a bicamada pura?",
+      "q_it": "Quale soluto attraversa più facilmente un doppio strato lipidico privo di proteine?",
+      "ex": "O oxigênio é pequeno e apolar.",
+      "exp": [
+        "O núcleo lipídico favorece a partição do O₂.",
+        "Os três íons têm carga e uma camada de hidratação.",
+        "A glicose tem vários grupos polares e pouca permeabilidade direta."
+      ],
+      "opts": [
+        "O₂",
+        "Na⁺",
+        "Cl⁻",
+        "Glicose",
+        "K⁺"
+      ],
+      "opts_it": [
+        "O₂",
+        "Na⁺",
+        "Cl⁻",
+        "Glucosio",
+        "K⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q02",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual descrição caracteriza um transportador de acesso alternante?",
+      "q_it": "Quale descrizione caratterizza un trasportatore ad accesso alternato?",
+      "ex": "O sítio acessível muda com a conformação.",
+      "exp": [
+        "O soluto se liga primeiro a um sítio.",
+        "A conformação seguinte expõe o sítio na face oposta.",
+        "Poros caracterizam canais, vesículas deslocam carga em outro processo e há carriers passivos."
+      ],
+      "opts": [
+        "O sítio se abre sucessivamente para cada lado",
+        "Um poro permanece aberto aos dois lados",
+        "A bicamada dissolve todos os solutos",
+        "O soluto viaja em vesícula",
+        "A proteína consome ATP em todo caso"
+      ],
+      "opts_it": [
+        "Il sito è esposto prima a un lato e poi all’altro",
+        "Un poro rimane aperto su entrambi i lati",
+        "Il doppio strato dissolve tutti i soluti",
+        "Il soluto viaggia in una vescicola",
+        "La proteina consuma sempre ATP"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q03",
+      "secao": 0,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Qual canal acelera a passagem de água?",
+      "q_it": "Quale canale accelera il passaggio dell’acqua?",
+      "ex": "A aquaporina aumenta a permeabilidade à água.",
+      "exp": [
+        "A bicamada oferece uma via direta de menor permeabilidade.",
+        "A proteína fornece uma via adicional para a água.",
+        "O fluxo líquido segue o gradiente da água."
+      ],
+      "acc": [
+        "aquaporina",
+        "aquaporinas"
+      ],
+      "acc_it": [
+        "acquaporina",
+        "acquaporine"
+      ]
+    },
+    {
+      "id": "l-diffusione-q04",
+      "secao": 1,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em uma célula negativa por dentro, o Na⁺ também está mais concentrado fora. Qual é a tendência de Na⁺ através de um canal aberto?",
+      "q_it": "In una cellula negativa al suo interno, il Na⁺ è anche più concentrato all’esterno. Qual è il verso del flusso attraverso un canale aperto?",
+      "ex": "O gradiente eletroquímico favorece a entrada.",
+      "exp": [
+        "O componente químico favorece o deslocamento para o interior menos concentrado.",
+        "A carga positiva do sódio é atraída para dentro.",
+        "Como as duas forças coincidem, o fluxo líquido entra."
+      ],
+      "opts": [
+        "Entrada, favorecida pelos dois componentes",
+        "Saída, favorecida pelos dois componentes",
+        "Entrada contra ambas as forças",
+        "Saída por atração elétrica",
+        "Fluxo líquido nulo"
+      ],
+      "opts_it": [
+        "Ingresso favorito da entrambe le componenti",
+        "Uscita favorita da entrambe le componenti",
+        "Ingresso contro entrambe le forze",
+        "Uscita per attrazione elettrica",
+        "Flusso netto nullo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q05",
+      "secao": 1,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual situação demonstra transporte ativo?",
+      "q_it": "Quale situazione è un esempio di trasporto attivo?",
+      "ex": "O ATP sustenta o acúmulo desfavorável.",
+      "exp": [
+        "Primeiro determine se o fluxo líquido sobe o gradiente.",
+        "Procure a fonte de energia que sustenta esse fluxo.",
+        "As outras situações são passivas ou representam equilíbrio."
+      ],
+      "opts": [
+        "Acúmulo de soluto contra seu gradiente à custa de ATP",
+        "CO₂ cruzando os lipídios a favor do gradiente",
+        "Água passando por aquaporina em meio hipotônico",
+        "K⁺ no próprio equilíbrio eletroquímico",
+        "Glicose passando por GLUT a favor do gradiente"
+      ],
+      "opts_it": [
+        "Accumulo di soluto contro gradiente a spese di ATP",
+        "CO₂ attraverso i lipidi secondo gradiente",
+        "Acqua attraverso un’acquaporina in mezzo ipotonico",
+        "K⁺ al proprio equilibrio elettrochimico",
+        "Glucosio attraverso GLUT secondo gradiente"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q06",
+      "secao": 1,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "A abertura de um canal fornece, por si só, energia para transportar o íon contra o gradiente eletroquímico.",
+      "q_it": "La sola apertura di un canale fornisce energia per spostare lo ione contro il gradiente elettrochimico.",
+      "ex": "O canal aberto fornece uma via passiva.",
+      "exp": [
+        "A abertura muda a permeabilidade.",
+        "O gradiente determina o sentido do fluxo líquido.",
+        "Mover íons contra esse gradiente exige acoplamento energético."
+      ],
+      "correta": false
+    },
+    {
+      "id": "l-diffusione-q07",
+      "secao": 1,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Como se chama o gradiente que combina concentração e diferença de potencial elétrico para um íon?",
+      "q_it": "Come si chiama il gradiente che combina concentrazione e differenza di potenziale per uno ione?",
+      "ex": "O termo engloba dois componentes.",
+      "exp": [
+        "A concentração favorece o movimento para o lado mais diluído.",
+        "A diferença elétrica orienta forças conforme a carga.",
+        "O resultado combinado é o gradiente eletroquímico."
+      ],
+      "acc": [
+        "gradiente eletroquímico",
+        "eletroquímico"
+      ],
+      "acc_it": [
+        "gradiente elettrochimico",
+        "elettrochimico"
+      ]
+    },
+    {
+      "id": "l-diffusione-q08",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Dois compartimentos atingem o equilíbrio para um soluto neutro permeante. O que ocorre com as travessias?",
+      "q_it": "Due compartimenti raggiungono l’equilibrio per un soluto neutro permeante. Che cosa accade agli attraversamenti?",
+      "ex": "O movimento térmico persiste no equilíbrio.",
+      "exp": [
+        "Em equilíbrio, os dois fluxos se compensam.",
+        "A agitação molecular continua nos dois lados.",
+        "Difusão e equilíbrio dispensam bombeamento."
+      ],
+      "opts": [
+        "Prosseguem nos dois sentidos com taxas iguais",
+        "Param completamente",
+        "Continuam só para a direita",
+        "São mantidas por ATP",
+        "Tornam-se mais frequentes em um sentido fixo"
+      ],
+      "opts_it": [
+        "Proseguono nei due versi alla stessa velocità",
+        "Si arrestano completamente",
+        "Proseguono soltanto verso destra",
+        "Sono sostenuti dall’ATP",
+        "Diventano più frequenti in un verso fisso"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q09",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Com D fixo, triplicar uma distância de difusão muda o tempo típico por qual fator?",
+      "q_it": "A D costante, quale fattore modifica il tempo tipico di diffusione quando la distanza triplica?",
+      "ex": "O tempo típico fica nove vezes maior.",
+      "exp": [
+        "O tempo escala com o quadrado da distância.",
+        "A razão entre distâncias é três.",
+        "Eleve 3 ao quadrado, em vez de usar uma regra linear."
+      ],
+      "opts": [
+        "9",
+        "3",
+        "6",
+        "1/3",
+        "1"
+      ],
+      "opts_it": [
+        "9",
+        "3",
+        "6",
+        "1/3",
+        "1"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q10",
+      "secao": 2,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Complete com o nome do movimento irregular de uma partícula suspensa, causado por colisões moleculares.",
+      "q_it": "Completa con il nome del moto irregolare di una particella sospesa, dovuto agli urti molecolari.",
+      "ex": "O fenômeno é o movimento browniano.",
+      "exp": [
+        "Moléculas do líquido bombardeiam a partícula suspensa.",
+        "Essas colisões mudam repetidamente sua trajetória.",
+        "A trajetória irregular é observável mesmo sem fluxo macroscópico."
+      ],
+      "acc": [
+        "movimento browniano",
+        "moto browniano"
+      ],
+      "acc_it": [
+        "moto browniano",
+        "movimento browniano"
+      ]
+    },
+    {
+      "id": "l-diffusione-q11",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "A área dobra e a espessura permanece igual. Como muda a troca total, mantidos permeabilidade e gradiente?",
+      "q_it": "L’area raddoppia e lo spessore resta invariato. Come cambia il trasporto totale se permeabilità e gradiente restano costanti?",
+      "ex": "A troca total é proporcional à área nessas condições.",
+      "exp": [
+        "O fluxo por unidade de área permanece igual.",
+        "Cada porção extra da membrana contribui para a troca.",
+        "O fator de área é dois, que se aplica uma única vez."
+      ],
+      "opts": [
+        "Dobra",
+        "Quadruplica",
+        "Cai à metade",
+        "Mantém-se",
+        "Cai a zero"
+      ],
+      "opts_it": [
+        "Raddoppia",
+        "Quadruplica",
+        "Si dimezza",
+        "Resta invariato",
+        "Diventa nullo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q12",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual alteração favorece a difusão simples quando as demais variáveis ficam fixas?",
+      "q_it": "Quale cambiamento favorisce la diffusione semplice a parità delle altre variabili?",
+      "ex": "A travessia fica mais fácil com um trajeto mais curto.",
+      "exp": [
+        "A resistência cresce com a espessura.",
+        "Área, partição, gradiente e difusividade favorecem o fluxo quando aumentam.",
+        "A única alteração da lista com efeito de aumentar o fluxo é reduzir a espessura."
+      ],
+      "opts": [
+        "Reduzir a espessura",
+        "Reduzir a área",
+        "Diminuir a partição no lipídio",
+        "Diminuir a diferença de concentração",
+        "Reduzir a difusividade no lipídio"
+      ],
+      "opts_it": [
+        "Diminuire lo spessore",
+        "Diminuire l’area",
+        "Ridurre la ripartizione nel lipide",
+        "Diminuire la differenza di concentrazione",
+        "Ridurre la diffusività nel lipide"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q13",
+      "secao": 3,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene a trajetória de uma molécula de O₂ em uma travessia direta pela membrana.",
+      "q_it": "Ordina il percorso di una molecola di O₂ durante il passaggio diretto attraverso la membrana.",
+      "ex": "A interface de entrada precede a difusão no lipídio.",
+      "exp": [
+        "A molécula começa em uma fase aquosa.",
+        "Depois que entra, o trajeto central ocorre no lipídio.",
+        "Ao sair da membrana, o O₂ volta ao meio aquoso."
+      ],
+      "opts": [
+        "Chegar à interface da primeira face",
+        "Dissolver-se na região lipídica",
+        "Cruzar a região central da bicamada",
+        "Passar para a solução da face oposta"
+      ],
+      "opts_it": [
+        "Raggiungere l’interfaccia sul primo lato",
+        "Dissolversi nella regione lipidica",
+        "Attraversare la zona centrale del doppio strato",
+        "Passare in soluzione sul lato opposto"
+      ]
+    },
+    {
+      "id": "l-diffusione-q14",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Uma hemácia é colocada em um meio com mais partículas não permeantes do que seu interior, sob a mesma pressão inicial. Qual mudança é esperada?",
+      "q_it": "Un eritrocita viene immerso in un mezzo con più particelle impermeanti rispetto al suo interno, alla stessa pressione iniziale. Che cosa accade?",
+      "ex": "O meio é hipertônico em relação à hemácia.",
+      "exp": [
+        "A concentração efetiva de partículas é maior fora.",
+        "O fluxo líquido de água sai.",
+        "A perda de água reduz o volume de uma célula animal."
+      ],
+      "opts": [
+        "Perde água e encolhe",
+        "Absorve água e sofre lise",
+        "Mantém o volume por isotonia",
+        "Perde água e cresce",
+        "Ganha uma parede"
+      ],
+      "opts_it": [
+        "Perde acqua e si restringe",
+        "Assorbe acqua e va incontro a lisi",
+        "Mantiene il volume per isotonia",
+        "Perde acqua e si gonfia",
+        "Acquisisce una parete"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q15",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Uma solução iso-osmótica de ureia incha hemácias. Qual propriedade explica o resultado?",
+      "q_it": "Una soluzione iso-osmotica di urea fa gonfiare gli eritrociti. Quale proprietà spiega il risultato?",
+      "ex": "A ureia contribui para a osmolaridade, porém não sustenta a tonicidade.",
+      "exp": [
+        "A medida inicial conta também solutos permeantes.",
+        "A ureia entra na célula.",
+        "A entrada de água acompanha a redistribuição do soluto."
+      ],
+      "opts": [
+        "A ureia permeia a membrana",
+        "A ureia permanece toda no exterior",
+        "A água fica retida fora",
+        "A aquaporina bombeia ureia",
+        "A osmolaridade ignora a ureia"
+      ],
+      "opts_it": [
+        "L’urea attraversa la membrana",
+        "L’urea resta tutta all’esterno",
+        "L’acqua rimane all’esterno",
+        "L’acquaporina pompa urea",
+        "L’osmolarità esclude l’urea"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q16",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Que estrutura explica o turgor de uma célula vegetal em meio hipotônico?",
+      "q_it": "Quale struttura spiega il turgore di una cellula vegetale in ambiente ipotonico?",
+      "ex": "A parede resiste à expansão do protoplasto.",
+      "exp": [
+        "A água entra por osmose.",
+        "O protoplasto pressiona a parede.",
+        "A parede limita a expansão e permite que cresça a pressão interna."
+      ],
+      "opts": [
+        "Parede celular",
+        "Carioteca",
+        "Vacúolo isoladamente",
+        "Membrana externa mitocondrial",
+        "Nucléolo"
+      ],
+      "opts_it": [
+        "Parete cellulare",
+        "Involucro nucleare",
+        "Vacuolo da solo",
+        "Membrana mitocondriale esterna",
+        "Nucleolo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q17",
+      "secao": 4,
+      "tipo": "cp",
+      "nivel": "prova",
+      "q": "Qual termo prevê a alteração sustentada do volume de uma célula devido aos solutos efetivamente retidos?",
+      "q_it": "Quale termine descrive l’effetto duraturo dei soluti effettivamente trattenuti sul volume cellulare?",
+      "ex": "O conceito é tonicidade.",
+      "exp": [
+        "A osmolaridade conta todas as partículas.",
+        "Para a alteração persistente importam os solutos retidos.",
+        "O efeito resultante sobre o volume pode ser hipotônico, isotônico ou hipertônico."
+      ],
+      "acc": [
+        "tonicidade"
+      ],
+      "acc_it": [
+        "tonicità"
+      ]
+    },
+    {
+      "id": "l-diffusione-q18",
+      "secao": 4,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene os eventos após colocar uma hemácia em meio suficientemente hipotônico para causar hemólise.",
+      "q_it": "Ordina gli eventi dopo l’immersione di un eritrocita in un mezzo abbastanza ipotonico da provocare emolisi.",
+      "ex": "O gradiente favorece a entrada antes do rompimento.",
+      "exp": [
+        "Estabelece-se a diferença entre os meios.",
+        "O fluxo de água aumenta o volume celular.",
+        "Se o limite de expansão for ultrapassado, ocorre hemólise."
+      ],
+      "opts": [
+        "Expor a célula a menor concentração externa de solutos retidos",
+        "Iniciar a entrada líquida de água",
+        "Aumentar o volume e a tensão da membrana",
+        "Romper a membrana"
+      ],
+      "opts_it": [
+        "Esporre la cellula a una minore concentrazione esterna di soluti trattenuti",
+        "Avviare l’ingresso netto di acqua",
+        "Aumentare volume e tensione della membrana",
+        "Rompere la membrana"
+      ]
+    },
+    {
+      "id": "l-diffusione-q19",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual padrão distingue a difusão via GLUT de uma passagem ideal sem proteína?",
+      "q_it": "Quale andamento distingue la diffusione tramite GLUT dal passaggio ideale senza proteina?",
+      "ex": "O GLUT tem capacidade finita de ciclagem.",
+      "exp": [
+        "Aumentar o substrato aumenta a ocupação dos transportadores.",
+        "Com sítios muito ocupados, o fluxo se aproxima da capacidade máxima.",
+        "A direção continua dependendo do gradiente, sem consumo de ATP pelo GLUT."
+      ],
+      "opts": [
+        "Platô de velocidade em alta concentração",
+        "Obrigação de hidrolisar ATP",
+        "Fluxo permanente no mesmo sentido",
+        "Independência do número de proteínas",
+        "Queda obrigatória ao elevar o substrato"
+      ],
+      "opts_it": [
+        "Plateau della velocità ad alta concentrazione",
+        "Obbligo di idrolizzare ATP",
+        "Flusso sempre nello stesso verso",
+        "Indipendenza dal numero di proteine",
+        "Calo obbligatorio aumentando il substrato"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q20",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Ao inverter o gradiente de glicose, mantendo um GLUT funcional, o que se espera?",
+      "q_it": "Invertendo il gradiente del glucosio, con GLUT funzionante, che cosa ci si aspetta?",
+      "ex": "A glicose flui pela proteína segundo seu gradiente.",
+      "exp": [
+        "O ciclo do transportador é reversível.",
+        "O lado mais concentrado favorece a ligação e a passagem líquida para o outro lado.",
+        "Nenhum dos mecanismos de bombeamento ou bloqueio é necessário."
+      ],
+      "opts": [
+        "Inversão do fluxo líquido",
+        "Ativação da hidrólise de ATP pelo GLUT",
+        "Manutenção obrigatória do sentido inicial",
+        "Conversão do GLUT em canal de K⁺",
+        "Bloqueio de todas as travessias"
+      ],
+      "opts_it": [
+        "Inversione del flusso netto",
+        "Attivazione dell’idrolisi di ATP da parte di GLUT",
+        "Mantenimento obbligatorio del verso iniziale",
+        "Conversione di GLUT in canale per K⁺",
+        "Blocco di tutti gli attraversamenti"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q21",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Se o fluxo passivo via carrier já está perto do platô, o que pode aumentar sua capacidade máxima?",
+      "q_it": "Se il flusso passivo tramite carrier è quasi al plateau, che cosa può aumentarne la capacità massima?",
+      "ex": "Mais carriers aumentam o número de ciclos simultâneos.",
+      "exp": [
+        "No platô, a ocupação já é alta.",
+        "A capacidade depende de quantas proteínas ciclam e da taxa de cada uma.",
+        "Adicionar substrato acima da saturação pouco altera o fluxo."
+      ],
+      "opts": [
+        "Mais carriers funcionais na membrana",
+        "Mais gradiente mantendo todos os sítios já saturados",
+        "Reduzir a área com o mesmo número de carriers",
+        "Trocar o substrato por um soluto que não se liga",
+        "Remover transportadores"
+      ],
+      "opts_it": [
+        "Più carrier funzionanti nella membrana",
+        "Un gradiente più grande con tutti i siti già saturi",
+        "Ridurre l’area a parità di numero di carrier",
+        "Sostituire il substrato con un soluto che non si lega",
+        "Rimuovere trasportatori"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q22",
+      "secao": 5,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "A difusão facilitada depende de proteína e pode ocorrer sem hidrólise de ATP.",
+      "q_it": "La diffusione facilitata richiede una proteina e può avvenire senza idrolisi di ATP.",
+      "ex": "A via mediada continua sendo passiva.",
+      "exp": [
+        "Canais ou carriers oferecem a rota.",
+        "O gradiente fornece a força motriz.",
+        "O fato de a via ser proteica não torna o fluxo ativo."
+      ],
+      "correta": true
+    },
+    {
+      "id": "l-diffusione-q23",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Duas vesículas iguais contêm um soluto retido pela membrana. Apenas uma tem aquaporinas. Ambas são transferidas para um meio hipotônico. O que se espera logo após a transferência?",
+      "q_it": "Due vescicole identiche contengono un soluto non permeante. Solo una possiede acquaporine. Entrambe vengono trasferite in un mezzo ipotonico. Che cosa si osserva subito dopo il trasferimento?",
+      "ex": "A mesma diferença osmótica produz um fluxo inicial maior na membrana mais permeável à água.",
+      "exp": [
+        "O soluto retido deixa o interior das duas vesículas hipertônico em relação ao banho.",
+        "O fluxo líquido de água entra em ambas. A bicamada também tem alguma permeabilidade à água.",
+        "As aquaporinas facilitam a passagem de água e aumentam a taxa inicial de inchaço."
+      ],
+      "opts": [
+        "A vesícula com aquaporinas incha mais depressa",
+        "A vesícula com aquaporinas perde água",
+        "A vesícula sem aquaporinas incha mais depressa",
+        "O soluto sai preferencialmente pelas aquaporinas",
+        "As duas vesículas ganham água à mesma taxa inicial"
+      ],
+      "opts_it": [
+        "La vescicola con acquaporine si gonfia più rapidamente",
+        "La vescicola con acquaporine perde acqua",
+        "La vescicola senza acquaporine si gonfia più rapidamente",
+        "Il soluto esce preferenzialmente attraverso le acquaporine",
+        "Le due vescicole acquistano acqua alla stessa velocità iniziale"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q24",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Dois modelos da barreira alvéolo-capilar têm a mesma área, a mesma difusividade e a mesma partição para O₂. Com a mesma diferença de pressão parcial de O₂, a espessura de um modelo dobra. Como muda o fluxo estacionário de O₂ por unidade de área nesse modelo?",
+      "q_it": "Due modelli della barriera alveolo-capillare hanno la stessa area, lo stesso coefficiente di diffusione e lo stesso coefficiente di ripartizione per l’O₂. A parità di differenza di pressione parziale di O₂, lo spessore di un modello raddoppia. Come varia il flusso stazionario di O₂ per unità di superficie in quel modello?",
+      "ex": "No modelo de barreira, o fluxo estacionário é inversamente proporcional à espessura.",
+      "exp": [
+        "A diferença de pressão parcial é mantida e o caminho de difusão fica duas vezes mais longo.",
+        "Com a mesma difusividade e a mesma partição, a permeabilidade cai à metade.",
+        "A dependência quadrática com a distância descreve o tempo característico da difusão. Aqui a variável é o fluxo estacionário."
+      ],
+      "opts": [
+        "Cai à metade",
+        "Cai a um quarto",
+        "Permanece igual",
+        "Dobra",
+        "Quadruplica"
+      ],
+      "opts_it": [
+        "Si dimezza",
+        "Si riduce a un quarto",
+        "Rimane invariato",
+        "Raddoppia",
+        "Quadruplica"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q25",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Hemácias de uma mesma amostra são lavadas e suspensas em volumes iguais de água destilada ou NaCl a 0,9%. Após alguns minutos, as células intactas são removidas por centrifugação. Em qual líquido se espera mais hemoglobina livre, e por quê?",
+      "q_it": "Eritrociti dello stesso campione vengono lavati e sospesi in volumi uguali di acqua distillata o di soluzione di NaCl allo 0,9%. Dopo alcuni minuti si rimuovono le cellule integre per centrifugazione. In quale liquido ci si aspetta più emoglobina libera e per quale motivo?",
+      "ex": "A água destilada é fortemente hipotônica para as hemácias e favorece a hemólise.",
+      "exp": [
+        "A água destilada tem muito menos partículas osmoticamente efetivas do que o citosol.",
+        "As hemácias ganham água, incham e podem liberar hemoglobina ao se romper.",
+        "O NaCl a 0,9% é aproximadamente isotônico. A crenação é a perda de volume típica de um meio hipertônico."
+      ],
+      "opts": [
+        "Na água destilada, porque a entrada de água rompe hemácias",
+        "Na água destilada, porque a saída de água causa crenação",
+        "No NaCl a 0,9%, porque a saída de água provoca hemólise",
+        "No NaCl a 0,9%, porque o influxo de água é maior nesse meio",
+        "Nos dois líquidos, em quantidade igual porque ambos contêm água"
+      ],
+      "opts_it": [
+        "Nell’acqua distillata, perché l’ingresso di acqua rompe gli eritrociti",
+        "Nell’acqua distillata, perché l’uscita di acqua causa crenazione",
+        "Nella soluzione di NaCl allo 0,9%, perché l’uscita di acqua provoca emolisi",
+        "Nella soluzione di NaCl allo 0,9%, perché l’ingresso di acqua è maggiore in questo mezzo",
+        "In entrambi i liquidi, in uguale quantità perché entrambi contengono acqua"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-diffusione-q26",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em duas amostras de músculo, o gradiente inicial de glicose livre para dentro é o mesmo. A insulina aumenta a quantidade de GLUT4 na membrana de apenas uma amostra. Qual é a consequência direta?",
+      "q_it": "In due campioni di muscolo il gradiente iniziale del glucosio libero verso l’interno è uguale. L’insulina aumenta il numero di GLUT4 in membrana in un solo campione. Qual è la conseguenza diretta?",
+      "ex": "Mais GLUT4 de superfície aumenta a capacidade de captação pelo mesmo mecanismo passivo.",
+      "exp": [
+        "O gradiente de glicose livre continua favorecendo a entrada nas duas amostras.",
+        "Mais transportadores de superfície permitem mais ciclos em paralelo.",
+        "O GLUT4 continua sendo passivo. A hidrólise direta de ATP e o simporte com Na⁺ são mecanismos de outras proteínas."
+      ],
+      "opts": [
+        "A captação inicial por difusão facilitada aumenta nessa amostra",
+        "O GLUT4 passa a transportar glicose contra o gradiente",
+        "A captação inicial passa a depender da hidrólise de ATP pelo GLUT4",
+        "A glicose passa a entrar acoplada a Na⁺ pelo GLUT4",
+        "A captação por GLUT4 diminui porque cada molécula encontra mais sítios de ligação"
+      ],
+      "opts_it": [
+        "In quel campione aumenta la captazione iniziale per diffusione facilitata",
+        "GLUT4 inizia a trasportare il glucosio contro gradiente",
+        "La captazione iniziale diventa dipendente dall’idrolisi di ATP da parte di GLUT4",
+        "L’ingresso del glucosio tramite GLUT4 viene accoppiato all’ingresso di Na⁺",
+        "La captazione tramite GLUT4 diminuisce perché ogni molecola incontra più siti di legame"
+      ],
+      "correta": 0
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Por que O₂ é permeável à bicamada?",
+      "verso": "É pequeno e apolar, com facilidade para se distribuir no núcleo lipídico.",
+      "it": "permeabilità"
+    },
+    {
+      "frente": "Por que um íon hidratado cruza mal os lipídios?",
+      "verso": "A perda de interações com a água e a exposição da carga ao núcleo hidrofóbico custam energia.",
+      "it": "ione idratato"
+    },
+    {
+      "frente": "O que muda de lado em um carrier?",
+      "verso": "O acesso ao sítio de ligação muda com a conformação da proteína.",
+      "it": "trasportatore"
+    },
+    {
+      "frente": "Como um canal aberto conduz?",
+      "verso": "Seu poro aquoso fornece uma via contínua e seletiva.",
+      "it": "canale"
+    },
+    {
+      "frente": "Que componentes atuam sobre um íon?",
+      "verso": "O gradiente de concentração e a diferença de potencial elétrico.",
+      "it": "gradiente elettrochimico"
+    },
+    {
+      "frente": "Quando há transporte ativo?",
+      "verso": "Quando um fluxo desfavorável é sustentado por energia acoplada.",
+      "it": "trasporto attivo"
+    },
+    {
+      "frente": "O que cessa no equilíbrio difusivo?",
+      "verso": "O fluxo líquido. As travessias aleatórias persistem.",
+      "it": "flusso netto"
+    },
+    {
+      "frente": "Como a distância altera o tempo difusivo?",
+      "verso": "Dobrar a distância quadruplica o tempo típico com D fixo.",
+      "it": "diffusione"
+    },
+    {
+      "frente": "Como a espessura afeta a passagem direta?",
+      "verso": "Aumentar a espessura reduz a permeabilidade quando os demais fatores estão fixos.",
+      "it": "spessore"
+    },
+    {
+      "frente": "Como a área afeta a troca total?",
+      "verso": "Aumentá-la eleva a troca total para o mesmo fluxo por área.",
+      "it": "superficie"
+    },
+    {
+      "frente": "O que uma aquaporina faz?",
+      "verso": "Eleva a permeabilidade à água.",
+      "it": "acquaporina"
+    },
+    {
+      "frente": "O que conta a osmolaridade?",
+      "verso": "Partículas dissolvidas por litro, inclusive solutos permeantes.",
+      "it": "osmolarità"
+    },
+    {
+      "frente": "O que define a tonicidade?",
+      "verso": "O efeito sustentado sobre o volume celular devido aos solutos efetivamente retidos.",
+      "it": "tonicità"
+    },
+    {
+      "frente": "O que ocorre com hemácia em meio hipertônico?",
+      "verso": "Ela perde água e encolhe.",
+      "it": "soluzione ipertonica"
+    },
+    {
+      "frente": "Por que a via GLUT pode saturar?",
+      "verso": "A quantidade e a taxa de ciclagem dos transportadores limitam o fluxo.",
+      "it": "saturazione"
+    }
+  ]
+}

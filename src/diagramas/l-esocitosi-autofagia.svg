@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="278" viewBox="0 0 340 278" role="img" aria-label="O destino da carga autofágica">
+  <title>O destino da carga autofágica</title>
+  <desc>Um fagóforo envolve a carga. O autofagossomo fechado tem dupla membrana e funde com o lisossomo para digestão.</desc>
+  <defs>
+    <marker id="l-esocitosi-autofagia-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+    <marker id="l-esocitosi-autofagia-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="276" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">O destino da carga autofágica</text>
+    <g>
+    <rect x="19" y="57" width="132" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="85" y="78.5" font-weight="650">Fagóforo</text>
+    <text x="85" y="96.5" fill="var(--muted, #b3c4c7)" font-size="12">envolve a carga</text>
+  </g>
+    <path d="M152 83H170" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-esocitosi-autofagia-g)"/>
+    <g>
+    <rect x="172" y="57" width="151" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="247.5" y="78.5" font-weight="650">Autofagossomo</text>
+    <text x="247.5" y="96.5" fill="var(--muted, #b3c4c7)" font-size="12">dupla membrana</text>
+  </g>
+    <g>
+    <rect x="19" y="150" width="132" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="85" y="170.5" font-weight="650">Lisossomo</text>
+    <text x="85" y="188.5" fill="var(--muted, #b3c4c7)" font-size="12">hidrolases ácidas</text>
+  </g>
+    <path d="M153 175H171" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-esocitosi-autofagia-r)"/>
+    <path d="M248 109V147" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-esocitosi-autofagia-g)"/>
+    <g>
+    <rect x="173" y="150" width="150" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="248" y="170.5" font-weight="650">Autolisossomo</text>
+    <text x="248" y="188.5" fill="var(--muted, #b3c4c7)" font-size="12">após fusão</text>
+  </g>
+    <path d="M248 200V222" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-esocitosi-autofagia-r)"/>
+    <text x="184" y="245" font-size="12" fill="var(--muted, #b3c4c7)">Digestão da carga e da membrana interna</text>
+  </g>
+</svg>

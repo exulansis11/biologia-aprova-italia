@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="306" viewBox="0 0 340 306" role="img" aria-label="Sinais para quatro destinos">
+  <title>Sinais para quatro destinos</title>
+  <desc>Um ribossomo citosólico produz uma cadeia que pode apresentar sinais distintos para o núcleo, o RE, a mitocôndria ou o peroxissomo.</desc>
+  <defs>
+    <marker id="l-compartimenti-sinais-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-compartimenti-sinais-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="304" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Sinais para quatro destinos</text>
+    <g>
+    <rect x="87" y="46" width="166" height="49" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="170" y="66.5" font-weight="650">Cadeia nascente</text>
+    <text x="170" y="84.5" fill="var(--muted, #b3c4c7)" font-size="12">ribossomo no citosol</text>
+  </g>
+    <path d="M135 96L84 146" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-compartimenti-sinais-v)"/>
+    <path d="M205 96L256 146" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-compartimenti-sinais-v)"/>
+    <path d="M164 96V214H84V228" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-compartimenti-sinais-r)"/>
+    <path d="M176 96V214H256V228" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-compartimenti-sinais-r)"/>
+    <g>
+    <rect x="16" y="148" width="136" height="55" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="84" y="171.5" font-weight="650">Núcleo</text>
+    <text x="84" y="189.5" fill="var(--muted, #b3c4c7)" font-size="12">sinal interno possível</text>
+  </g>
+    <g>
+    <rect x="188" y="148" width="136" height="55" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="256" y="171.5" font-weight="650">RE</text>
+    <text x="256" y="189.5" fill="var(--muted, #b3c4c7)" font-size="12">trecho N hidrofóbico</text>
+  </g>
+    <g>
+    <rect x="16" y="230" width="136" height="55" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="84" y="253.5" font-weight="650">Mitocôndria</text>
+    <text x="84" y="271.5" fill="var(--muted, #b3c4c7)" font-size="12">básicos e hidrofóbicos</text>
+  </g>
+    <g>
+    <rect x="188" y="230" width="136" height="55" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="256" y="253.5" font-weight="650">Peroxissomo</text>
+    <text x="256" y="271.5" fill="var(--muted, #b3c4c7)" font-size="12">tripeptídeo na ponta C</text>
+  </g>
+  </g>
+</svg>

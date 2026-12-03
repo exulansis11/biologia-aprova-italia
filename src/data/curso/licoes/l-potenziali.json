@@ -1,0 +1,1248 @@
+{
+  "id": "l-potenziali",
+  "versao": 2,
+  "abertura": "Aprenda a prever quando um íon entra ou sai, como correntes locais regeneram um impulso no axônio e como uma sinapse altera a probabilidade de o próximo neurônio disparar.",
+  "secoes": [
+    {
+      "titulo": "Repouso, distribuição de íons e forças passivas",
+      "titulo_it": "Riposo, distribuzione ionica e flussi passivi",
+      "blocos": [
+        {
+          "texto": "O **potencial de membrana** (*potenziale di membrana*) é a diferença entre o potencial interno e o externo, tomado como referência. Canais seletivos da bicamada podem ser regulados por voltagem ou ligantes. Um microeletrodo mede Vm em relação a um eletrodo externo. Um valor negativo reflete uma pequena separação de cargas nas faces da membrana, enquanto os grandes volumes de fluido permanecem quase eletroneutros."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Íon",
+              "Exterior (mM)",
+              "Interior (mM)"
+            ],
+            "linhas": [
+              [
+                "Na⁺",
+                "145",
+                "12"
+              ],
+              [
+                "K⁺",
+                "4",
+                "155"
+              ],
+              [
+                "Cl⁻",
+                "120",
+                "4"
+              ]
+            ]
+          }
+        },
+        {
+          "texto": "Esses valores aproximados descrevem uma célula muscular do exemplo. Ânions orgânicos impermeantes predominam no citosol. O movimento passivo de um íon permeante combina difusão e ação do campo elétrico. No modelo, o fluxo difusivo cresce com o gradiente de concentração e o elétrico depende da carga, da mobilidade e do campo."
+        },
+        {
+          "complemento": "A membrana separa cargas como um capacitor. Um pequeno deslocamento de íons perto da superfície muda Vm, mesmo que a alteração das concentrações em todo o citosol seja pequena."
+        },
+        {
+          "complemento": "Ao introduzir um microeletrodo, uma lesão na membrana pode abrir uma via de vazamento entre o citosol e o banho. A leitura pode se aproximar de zero porque parte da diferença de potencial se dissipa. A integridade da membrana importa tanto para a célula quanto para a qualidade do registro."
+        }
+      ]
+    },
+    {
+      "titulo": "Equilíbrio de cada íon e manutenção dos gradientes",
+      "titulo_it": "Equilibrio dei singoli ioni e mantenimento dei gradienti",
+      "blocos": [
+        {
+          "texto": "O **potencial de equilíbrio** (*potenziale di equilibrio*) de um íon é o Vm que zera o fluxo passivo líquido dessa espécie. Na fibra muscular do exemplo, ECl fica próximo de Vm, EK é um pouco mais negativo, e ENa é positivo: o Na⁺ teria forte tendência à entrada. Nas hemácias, a distribuição de Cl⁻ e HCO₃⁻ ajuda a explicar o potencial de repouso, que tem menor magnitude que o de muitas fibras excitáveis."
+        },
+        {
+          "texto": "Sem equilíbrio, um modelo de campo constante descreve o fluxo passivo em função de concentrações, voltagem e permeabilidade. Para um único íon com fluxo passivo zero, recupera-se Nernst. Em uma célula viva estacionária, fluxos de Na⁺ e K⁺ por canais são compensados por transporte ativo e, conforme o tecido, por outras vias. A **bomba Na⁺/K⁺** (*pompa sodio-potassio*) expulsa 3 Na⁺ e traz 2 K⁺ por ATP. A saída ativa de Na⁺ diminui com a limitação metabólica e com a redução de K⁺ externo."
+        },
+        {
+          "prova": "Em estado estacionário, concentrações constantes são compatíveis com fluxos passivos e ativos simultâneos."
+        },
+        {
+          "complemento": "Ao desligar a bomba, o sistema pode conservar boa parte do gradiente a curto prazo. A diferença tende a se dissipar à medida que as vias passivas redistribuem os íons."
+        },
+        {
+          "complemento": "Imagine marcar parte do Na⁺ externo com um traçador. É possível detectar a entrada de sódio marcado mesmo que a concentração total de Na⁺ dentro da célula fique estável. Em estado estacionário, a saída de Na⁺ compensa a entrada, como num reservatório com entrada e saída de água à mesma taxa."
+        }
+      ]
+    },
+    {
+      "titulo": "Potencial de ação e sinais bioelétricos",
+      "titulo_it": "Potenziale d’azione e fenomeni bioelettrici",
+      "blocos": [
+        {
+          "texto": "Um **potencial de ação** (*potenziale d’azione*) é uma alteração breve e regenerativa de Vm em uma membrana excitável. A **despolarização** (*depolarizzazione*) torna Vm menos negativo. Após o limiar, o aumento de permeabilidade ao Na⁺ e a despolarização se amplificam mutuamente em um axônio típico. A inativação dos canais de Na⁺ e o aumento atrasado da permeabilidade ao K⁺ levam à **repolarização** (*ripolarizzazione*). Pode ocorrer hiperpolarização transitória."
+        },
+        {
+          "texto": "Abaixo do limiar, uma resposta local tende a se atenuar. Acima dele, o impulso se regenera ao longo da fibra. Na escala de um disparo, a fração de íons deslocada é pequena. ECG, EEG e EMG registram diferenças elétricas resultantes da atividade de conjuntos de células."
+        },
+        {
+          "prova": "A repolarização rápida decorre sobretudo das mudanças nas correntes de Na⁺ e K⁺. A bomba sustenta os gradientes em prazo mais longo."
+        },
+        {
+          "diagrama": "l-potenziali-pulso"
+        },
+        {
+          "modelo": "l-potenziali",
+          "etapa": 3
+        },
+        {
+          "complemento": "Um estímulo sub-limiar pode mudar Vm e ainda assim terminar sem disparo. O limiar corresponde ao ponto em que as correntes regenerativas superam as que se opõem à despolarização."
+        },
+        {
+          "complemento": "Na anestesia local, a lidocaína bloqueia canais de Na⁺ dependentes de voltagem. A corrente de entrada de Na⁺ fica menor e pode deixar de sustentar a fase ascendente do potencial de ação. Sem regeneração ao longo da fibra, o sinal sensitivo pode parar no trecho anestesiado."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Fase no axônio típico",
+              "Canais em destaque",
+              "Fluxo iônico dominante ou relevante"
+            ],
+            "linhas": [
+              [
+                "Repouso",
+                "Canais de vazamento de K⁺. Canais de Na⁺ de voltagem fechados e disponíveis.",
+                "O K⁺ tende a sair pelas vias de vazamento."
+              ],
+              [
+                "Despolarização rápida",
+                "Abrem canais de Na⁺ dependentes de voltagem.",
+                "Entra Na⁺."
+              ],
+              [
+                "Repolarização",
+                "Canais de Na⁺ inativam. Canais de K⁺ dependentes de voltagem aumentam sua abertura.",
+                "Cai a corrente de entrada de Na⁺ e predomina a saída de K⁺."
+              ],
+              [
+                "Hiperpolarização transitória",
+                "A condutância de K⁺ segue elevada até os canais de voltagem fecharem.",
+                "A saída de K⁺ ajuda a manter Vm temporariamente mais perto de Eₖ."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Origem do potencial de repouso",
+      "titulo_it": "Origine del potenziale di riposo",
+      "blocos": [
+        {
+          "texto": "Em muitas células animais, os **canais de vazamento** (*canali di perdita*) de K⁺ têm grande peso no repouso. A bomba mantém elevado o K⁺ interno, que compensa parte das cargas de ânions grandes retidos no citosol. Comparativamente, o bombeamento de H⁺ pela cadeia respiratória cria boa parte da diferença de potencial mitocondrial. Bombas de H⁺ eletrogênicas também são importantes na membrana plasmática de plantas e fungos."
+        },
+        {
+          "texto": "Para medir Vm, mantenha um eletrodo de referência no meio externo. Com ambos no exterior, a diferença é próxima de zero. Ao colocar o microeletrodo no citosol, obtém-se o valor com sinal. Valores de repouso variam com o tipo celular."
+        },
+        {
+          "complemento": "Ao inverter os eletrodos em um diagrama, o sinal da leitura se inverte. Confira qual compartimento é a referência antes de interpretar o número."
+        },
+        {
+          "complemento": "Em um neurônio cujo repouso é dominado pelo K⁺, aumentar moderadamente o K⁺ externo, mantendo o K⁺ interno inicialmente fixo, torna Eₖ menos negativo. O potencial de repouso tende a acompanhar essa mudança e fica menos negativo também. A menor diferença de concentração reduz a tendência de saída de K⁺ para o mesmo Vm."
+        }
+      ]
+    },
+    {
+      "titulo": "Formação do equilíbrio eletroquímico",
+      "titulo_it": "Formazione dell’equilibrio elettrochimico",
+      "blocos": [
+        {
+          "texto": "Imagine uma membrana permeável apenas a K⁺. Com concentrações iguais e Vm inicial de zero, as travessias se compensam. Com mais K⁺ dentro, o fluxo líquido inicial sai, separando cargas. A face interna fica negativa e atrai K⁺ de volta. No **equilíbrio eletroquímico** (*equilibrio elettrochimico*), os componentes elétrico e químico se compensam, e as travessias continuam com o mesmo fluxo em cada sentido."
+        },
+        {
+          "complemento": "Uma célula pode ter concentrações muito diferentes de K⁺ dos dois lados e ainda assim estar em equilíbrio passivo para K⁺. O gráfico das concentrações sozinho é insuficiente."
+        },
+        {
+          "complemento": "Suponha que Eₖ seja −90 mV. Com Vm = −70 mV, K⁺ tende a sair por um canal aberto, levando o potencial em direção a Eₖ. Se Vm cair para −100 mV com as mesmas concentrações, o fluxo líquido pelo canal se inverte. Essa comparação aplica, a um mesmo íon, as duas forças discutidas na lição de difusão."
+        }
+      ]
+    },
+    {
+      "titulo": "Nernst e Goldman–Hodgkin–Katz",
+      "titulo_it": "Equazioni di Nernst e di Goldman–Hodgkin–Katz",
+      "blocos": [
+        {
+          "formula": "Eₓ = (RT/zF) ln([X]fora/[X]dentro)",
+          "legenda": "Forma de Nernst para um íon e Vm = Vdentro − Vfora. T está em kelvin, z é a valência, R é a constante dos gases e F, a constante de Faraday. Para z = +1 a 37 °C, o fator com log₁₀ é cerca de 61,5 mV."
+        },
+        {
+          "texto": "Mais cátions fora dão Eₓ positivo. Para ânions, a valência negativa inverte o sinal em relação a um cátion com a mesma razão de concentrações. Em um neurônio, o repouso costuma ficar perto de EK, levemente deslocado pela contribuição de outros íons, principalmente Na⁺ em muitos exemplos."
+        },
+        {
+          "formula": "Vm ≈ (RT/F) ln((Pₖ[K⁺]fora + Pₙₐ[Na⁺]fora + P꜀ₗ[Cl⁻]dentro) / (Pₖ[K⁺]dentro + Pₙₐ[Na⁺]dentro + P꜀ₗ[Cl⁻]fora))",
+          "legenda": "Forma usual da GHK para K⁺, Na⁺ e Cl⁻, sob hipótese de campo constante e corrente iônica passiva líquida nula no modelo. P representa a permeabilidade."
+        },
+        {
+          "prova": "Nernst se aplica a uma espécie. GHK combina espécies com suas permeabilidades e inverte as posições do Cl⁻ na razão em comparação com os cátions."
+        },
+        {
+          "complemento": "Se o modelo tornar PK muito maior que as demais permeabilidades, os termos do K⁺ dominam numerador e denominador. A expressão tende então ao Eₖ de Nernst."
+        },
+        {
+          "complemento": "Para praticar a equação de Nernst, compare Na⁺ e Cl⁻ em um modelo no qual a concentração externa é dez vezes a interna para ambos. A 37 °C, os potenciais de equilíbrio ficam perto de +61,5 mV para Na⁺ e −61,5 mV para Cl⁻. O sinal da valência produz essa diferença."
+        }
+      ]
+    },
+    {
+      "titulo": "Bomba eletrogênica e seletividade de canais",
+      "titulo_it": "Pompa elettrogenica e selettività dei canali",
+      "blocos": [
+        {
+          "texto": "A bomba mantém a diferença de concentrações de Na⁺ e K⁺ e transfere uma carga positiva líquida para fora a cada ATP. No filtro de certos canais de K⁺, os oxigênios do poro coordenam K⁺ desidratado de modo a compensar o custo de retirar moléculas de água. Na⁺, embora menor, é coordenado de outra maneira e tem passagem muito desfavorecida. Há ainda canais cujo estado de abertura responde à tensão mecânica."
+        },
+        {
+          "complemento": "O diâmetro isolado daria a previsão errada para o filtro de K⁺. Compare a energia das interações que o íon perde ao se desidratar com a que ganha no filtro."
+        },
+        {
+          "complemento": "Pressionar a pele deforma terminações sensoriais envolvidas no tato. Nelas, canais mecanossensíveis como PIEZO2 podem abrir e permitir a entrada líquida de cátions, despolarizando a membrana. A deformação controla a abertura, e os gradientes eletroquímicos determinam o fluxo pelo canal aberto."
+        }
+      ]
+    },
+    {
+      "titulo": "Canais de voltagem, propagação e mielina",
+      "titulo_it": "Canali a voltaggio, propagazione e mielina",
+      "blocos": [
+        {
+          "texto": "Um canal neuronal de Na⁺ dependente de voltagem passa por estados **fechado disponível**, aberto e **inativado** (*inattivato*). Na subunidade principal, a hélice S4, carregada positivamente, participa do sensor de voltagem em cada um dos quatro domínios. O canal volta ao estado disponível após repolarização suficiente."
+        },
+        {
+          "texto": "A corrente local despolariza a região vizinha, abrindo seus canais de Na⁺. Atrás da frente, a inativação de Na⁺ e a condutância de K⁺ reduzem a excitabilidade. A **mielina** (*mielina*), produzida por células de Schwann no sistema periférico e oligodendrócitos no central, isola trechos do axônio. Na **condução saltatória** (*conduzione saltatoria*), a corrente se espalha sob a bainha e o impulso se regenera nos nodos de Ranvier."
+        },
+        {
+          "texto": "Em registros de **patch-clamp**, canais individuais aparecem como degraus de corrente; a corrente total depende de quantos estão abertos e da força motriz. Canais de Na⁺, Ca²⁺ e K⁺ dependentes de voltagem compartilham traços estruturais. Diferentes genes e variantes de RNA contribuem para diferentes padrões de disparo."
+        },
+        {
+          "complemento": "A refratariedade explica a direção de uma frente já em curso. Se um axônio em repouso for estimulado no meio, há regiões excitáveis dos dois lados do estímulo."
+        },
+        {
+          "complemento": "Na esclerose múltipla, a perda de mielina no sistema nervoso central pode retardar ou interromper a condução. Com menos isolamento, parte maior da corrente se perde através da membrana entre os nodos. Se a corrente que chega ao nodo seguinte for insuficiente para atingir o limiar, o impulso deixa de se regenerar ali."
+        },
+        {
+          "figura": "l-potenziali-mielina"
+        }
+      ]
+    },
+    {
+      "titulo": "Transmissão na sinapse química",
+      "titulo_it": "Trasmissione nella sinapsi chimica",
+      "blocos": [
+        {
+          "texto": "No terminal pré-sináptico, a despolarização abre canais de Ca²⁺ dependentes de voltagem. O Ca²⁺ que entra desencadeia a fusão de **vesículas sinápticas** (*vescicole sinaptiche*). O neurotransmissor cruza a **fenda sináptica** (*fessura sinaptica*) e se liga a receptores. Os **ionotrópicos** (*ionotropici*) são canais controlados por ligante. Os **metabotrópicos** (*metabotropici*) acionam vias intracelulares que podem modular canais."
+        },
+        {
+          "texto": "A resposta pode ser excitatória ou inibitória conforme o receptor, os gradientes e o limiar. A abertura de vias para Cl⁻ pode estabilizar Vm perto do repouso e reduzir o efeito de uma corrente excitatória. A estricnina bloqueia receptores de glicina e reduz a inibição em circuitos que usam esse neurotransmissor."
+        },
+        {
+          "prova": "O Ca²⁺ pré-sináptico desencadeia a exocitose. A resposta na célula seguinte depende do receptor ativado."
+        },
+        {
+          "diagrama": "l-potenziali-sinapse"
+        },
+        {
+          "modelo": "l-potenziali",
+          "etapa": 6
+        },
+        {
+          "complemento": "Quando a condutância ao Cl⁻ aumenta com ECl perto de Vm, uma corrente excitatória pode sofrer desvio pelo canal aberto sem grande hiperpolarização prévia. É a inibição por derivação."
+        },
+        {
+          "complemento": "Em uma preparação de sinapse química, o potencial de ação pode chegar ao terminal mesmo quando os canais de Ca²⁺ pré-sinápticos estão bloqueados. A menor entrada de Ca²⁺ reduz a fusão de vesículas e a quantidade de neurotransmissor liberada. A chegada do impulso e a liberação são etapas distintas que podem ser observadas separadamente."
+        },
+        {
+          "figura": "l-potenziali-commons"
+        }
+      ]
+    },
+    {
+      "titulo": "Potenciais pós-sinápticos e somação",
+      "titulo_it": "Potenziali postsinaptici e sommazione",
+      "blocos": [
+        {
+          "texto": "Um **potencial pós-sináptico** (*potenziale postsinaptico*) é local e graduado. Um potencial excitatório, ou **PPSE**, pode se propagar passivamente de dendritos ou soma até a região de disparo, perdendo amplitude. O segmento inicial do axônio reúne muitos canais de Na⁺ dependentes de voltagem. A **somação espacial** (*sommazione spaziale*) combina sinais de sinapses distintas. A **somação temporal** (*sommazione temporale*) combina respostas que se sobrepõem no tempo."
+        },
+        {
+          "texto": "Respostas excitatórias e inibitórias interagem. Se Vm atingir o limiar no segmento inicial, surge um potencial de ação. Para um mesmo neurônio, estímulos sustentados mais fortes podem aumentar a frequência de disparo dentro de uma faixa."
+        },
+        {
+          "complemento": "Uma mesma sinapse pode produzir dois PPSE seguidos. Quanto menor o intervalo, maior a chance de o segundo começar antes de o primeiro desaparecer."
+        },
+        {
+          "complemento": "Imagine duas sinapses que geram PPSEs locais de mesma amplitude em dendritos passivos. A resposta produzida mais longe do segmento inicial costuma chegar mais atenuada, se a geometria e as outras propriedades forem comparáveis. A posição da entrada pode mudar o efeito de uma sinapse sobre o disparo."
+        }
+      ]
+    },
+    {
+      "titulo": "Frequência de disparo e adaptação",
+      "titulo_it": "Frequenza di scarica e adattamento",
+      "blocos": [
+        {
+          "texto": "Canais retardados de K⁺ favorecem a repolarização. Correntes de K⁺ que inativam rapidamente podem retardar disparos e ajustar a relação entre estímulo e frequência. Durante atividade prolongada, a entrada de Ca²⁺ pode ativar canais de K⁺ sensíveis a Ca²⁺. A saída adicional de K⁺ pode reduzir progressivamente a frequência, um tipo de **adaptação** (*adattamento*). Variantes e distribuição regional dos canais permitem padrões distintos de resposta."
+        },
+        {
+          "complemento": "A adaptação ajuda a destacar mudanças em uma entrada sustentada. No início, a célula pode disparar mais frequentemente; a mesma entrada passa a ter menor efeito com o tempo."
+        },
+        {
+          "complemento": "Em um registro de um neurônio com adaptação, compare dois pulsos de corrente de mesma intensidade. Se o segundo começar antes que a condutância adicional de K⁺ volte ao nível basal, os disparos podem começar mais tarde ou ser menos frequentes. Com uma pausa maior, a resposta pode se aproximar da registrada no primeiro pulso."
+        }
+      ]
+    },
+    {
+      "titulo": "Plasticidade sináptica, LTP e LTD",
+      "titulo_it": "Plasticità sinaptica, LTP e LTD",
+      "blocos": [
+        {
+          "texto": "Na **potenciação de longo prazo** (*potenziamento a lungo termine*, LTP), certos padrões de atividade aumentam de forma duradoura a resposta de uma sinapse. Em um modelo do hipocampo, o glutamato ativa AMPA e favorece a despolarização. Glutamato ligado e despolarização coincidem para que o NMDA conduza após o alívio do bloqueio por Mg²⁺. O influxo pós-sináptico de Ca²⁺ inicia sinais que podem ampliar a presença de AMPA na membrana."
+        },
+        {
+          "texto": "Em um exemplo de **depressão de longo prazo** (*depressione a lungo termine*, LTD), um sinal de Ca²⁺ mais moderado recruta fosfatases e favorece a retirada de receptores AMPA. O padrão de atividade e o tipo de sinapse definem o desfecho. Esses mecanismos integram a plasticidade envolvida em aprendizagem e memória."
+        },
+        {
+          "prova": "O glutamato e a despolarização têm papéis distintos no NMDA. A despolarização alivia o bloqueio do poro por Mg²⁺."
+        },
+        {
+          "complemento": "Se uma sinapse passa a expor mais AMPA, a mesma liberação futura de glutamato pode produzir uma resposta maior. Isso permite distinguir a mudança de eficácia de um simples aumento no número de disparos."
+        },
+        {
+          "complemento": "Em um experimento com duas entradas glutamatérgicas, uma entrada forte pode ajudar uma entrada fraca ativa ao mesmo tempo. A primeira contribui para a despolarização, enquanto a segunda fornece glutamato às suas próprias sinapses. Essa coincidência pode favorecer a ativação de NMDA e a indução de LTP nas sinapses da entrada fraca."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Vm é o potencial interno em relação ao externo. Nernst calcula o equilíbrio passivo de um íon, enquanto GHK incorpora permeabilidades de várias espécies.",
+    "O potencial de ação se regenera por abertura de canais vizinhos. Na⁺ entra durante a subida, e a saída de K⁺ ajuda a repolarizar.",
+    "O Ca²⁺ pré-sináptico dispara a exocitose. Receptores, gradientes e somação determinam o efeito pós-sináptico.",
+    "Em modelos de plasticidade, o sinal de Ca²⁺ pós-sináptico pode modificar a presença de AMPA e a eficácia futura."
+  ],
+  "vocabulario": [
+    [
+      "potenziale di membrana",
+      "potencial de membrana"
+    ],
+    [
+      "potenziale di riposo",
+      "potencial de repouso"
+    ],
+    [
+      "microelettrodo",
+      "microeletrodo"
+    ],
+    [
+      "gradiente elettrochimico",
+      "gradiente eletroquímico"
+    ],
+    [
+      "potenziale di equilibrio",
+      "potencial de equilíbrio"
+    ],
+    [
+      "equazione di Nernst",
+      "equação de Nernst"
+    ],
+    [
+      "equazione di Goldman–Hodgkin–Katz",
+      "equação de Goldman–Hodgkin–Katz"
+    ],
+    [
+      "canale di perdita",
+      "canal de vazamento"
+    ],
+    [
+      "pompa sodio-potassio",
+      "bomba de sódio e potássio"
+    ],
+    [
+      "soglia",
+      "limiar",
+      "O termo aparece em potenziale di soglia."
+    ],
+    [
+      "depolarizzazione",
+      "despolarização"
+    ],
+    [
+      "ripolarizzazione",
+      "repolarização"
+    ],
+    [
+      "iperpolarizzazione",
+      "hiperpolarização"
+    ],
+    [
+      "potenziale d’azione",
+      "potencial de ação"
+    ],
+    [
+      "inattivazione",
+      "inativação"
+    ],
+    [
+      "periodo refrattario",
+      "período refratário"
+    ],
+    [
+      "assone",
+      "axônio"
+    ],
+    [
+      "conduzione saltatoria",
+      "condução saltatória"
+    ],
+    [
+      "fessura sinaptica",
+      "fenda sináptica"
+    ],
+    [
+      "vescicola sinaptica",
+      "vesícula sináptica"
+    ],
+    [
+      "recettore ionotropico",
+      "receptor ionotrópico"
+    ],
+    [
+      "potenziale postsinaptico eccitatorio",
+      "potencial pós-sináptico excitatório",
+      "EPSP em italiano ou em inglês. PPSE em português."
+    ],
+    [
+      "sommazione temporale",
+      "somação temporal"
+    ],
+    [
+      "potenziamento a lungo termine",
+      "potenciação de longo prazo"
+    ],
+    [
+      "depressione a lungo termine",
+      "depressão de longo prazo"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-potenziali-commons",
+      "titulo": "File:Electron micrograph of neuromuscular junction (cross-section).jpg",
+      "busca": "NIMH electron micrograph neuromuscular junction axon terminal junctional folds",
+      "legenda": "Micrografia eletrônica de uma junção neuromuscular. T indica o terminal do axônio e M, a fibra muscular. A seta marca as dobras da membrana pós-sináptica.",
+      "alt": "Corte da junção entre o terminal do axônio e a fibra muscular, com dobras na membrana da fibra e barra de escala de 0,3 µm.",
+      "secao": 8
+    },
+    {
+      "id": "l-potenziali-mielina",
+      "titulo": "File:Neuron with oligodendrocyte and myelin sheath.svg",
+      "busca": "neuron with oligodendrocyte and myelin sheath LadyofHats Andrew c",
+      "legenda": "Um oligodendrócito mieliniza trechos do axônio no sistema nervoso central. Os intervalos entre as bainhas correspondem aos nodos de Ranvier.",
+      "alt": "Desenho de um axônio com segmentos separados de mielina e prolongamentos do oligodendrócito conectados às bainhas.",
+      "secao": 7
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-potenziali-q01",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "O microeletrodo está no citosol e a referência no exterior. Com Vm = −70 mV, qual interpretação é correta?",
+      "q_it": "Il microelettrodo si trova nel citosol e il riferimento all’esterno. Con Vm = −70 mV, quale interpretazione è corretta?",
+      "ex": "O sinal decorre da referência externa.",
+      "exp": [
+        "Vm é calculado subtraindo o potencial de fora do potencial de dentro.",
+        "Uma leitura negativa coloca o citosol em potencial elétrico menor.",
+        "Uma diferença de potencial, expressa em mV, não indica por si só as concentrações iônicas."
+      ],
+      "opts": [
+        "O interior está 70 mV abaixo do exterior",
+        "O interior está 70 mV acima do exterior",
+        "A tensão é nula",
+        "A carga de cada íon é −70 mV",
+        "O valor implica igual concentração de K⁺"
+      ],
+      "opts_it": [
+        "L’interno è a 70 mV sotto il potenziale esterno",
+        "L’interno è a 70 mV sopra il potenziale esterno",
+        "La tensione è nulla",
+        "Ogni ione ha una carica di −70 mV",
+        "Il valore implica concentrazioni uguali di K⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q02",
+      "secao": 1,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em uma fibra estacionária, Na⁺ entra passivamente, mas a concentração interna permanece estável. O que explica isso?",
+      "q_it": "In una fibra in stato stazionario il Na⁺ entra passivamente, ma la concentrazione interna resta stabile. Che cosa lo spiega?",
+      "ex": "O balanço inclui a expulsão ativa de sódio.",
+      "exp": [
+        "A permeabilidade de repouso ao Na⁺ é pequena, mas finita.",
+        "O gradiente favorece a entrada pela via passiva.",
+        "O transporte ativo pode compensar essa entrada em estado estacionário."
+      ],
+      "opts": [
+        "A saída ativa compensa a entrada",
+        "O Na⁺ está exatamente no seu equilíbrio passivo",
+        "A bomba importa Na⁺ para compensar",
+        "Os canais consomem ATP na entrada",
+        "A água transforma Na⁺ em K⁺"
+      ],
+      "opts_it": [
+        "L’uscita attiva compensa l’ingresso",
+        "Il Na⁺ è esattamente al proprio equilibrio passivo",
+        "La pompa importa Na⁺ per compensare",
+        "I canali consumano ATP per l’ingresso",
+        "L’acqua trasforma Na⁺ in K⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q03",
+      "secao": 1,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Qual proteína mantém os gradientes de Na⁺ e K⁺ com hidrólise direta de ATP?",
+      "q_it": "Quale proteina mantiene i gradienti di Na⁺ e K⁺ idrolizzando direttamente ATP?",
+      "ex": "A Na⁺/K⁺-ATPase é o mecanismo ativo.",
+      "exp": [
+        "Ela libera Na⁺ no meio extracelular.",
+        "Ela libera K⁺ no citosol.",
+        "Os gradientes assim mantidos permitem correntes por canais."
+      ],
+      "acc": [
+        "bomba de sódio e potássio",
+        "bomba sódio-potássio",
+        "Na⁺/K⁺-ATPase",
+        "Na+/K+-ATPase"
+      ],
+      "acc_it": [
+        "pompa sodio-potassio",
+        "Na⁺/K⁺-ATPasi",
+        "Na+/K+-ATPasi"
+      ]
+    },
+    {
+      "id": "l-potenziali-q04",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual mudança explica a fase de queda do potencial de ação axonal?",
+      "q_it": "Quale variazione spiega la fase discendente del potenziale d’azione assonale?",
+      "ex": "A corrente resultante torna Vm mais negativo.",
+      "exp": [
+        "A inativação reduz a entrada de Na⁺.",
+        "A abertura tardia de canais favorece a saída de K⁺.",
+        "O papel sustentado da bomba é manter os gradientes usados pelos canais."
+      ],
+      "opts": [
+        "Corrente de Na⁺ diminui e corrente de K⁺ para fora cresce",
+        "Na⁺ entra mais depressa",
+        "O fluxo de K⁺ para fora cessa de imediato",
+        "A bomba responde por toda a queda em milissegundos",
+        "Canais de Na⁺ e K⁺ ficam todos permanentemente fechados"
+      ],
+      "opts_it": [
+        "La corrente di Na⁺ diminuisce e quella uscente di K⁺ aumenta",
+        "Il Na⁺ entra più rapidamente",
+        "Il flusso uscente di K⁺ cessa subito",
+        "La pompa provoca tutta la discesa in pochi millisecondi",
+        "Tutti i canali per Na⁺ e K⁺ restano chiusi stabilmente"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q05",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Por que uma despolarização sub-limiar pode se atenuar sem disparo?",
+      "q_it": "Perché una depolarizzazione sottosoglia può attenuarsi senza generare un impulso?",
+      "ex": "A despolarização ainda é insuficiente para se autoamplificar.",
+      "exp": [
+        "Uma corrente local pode alterar Vm sem disparo.",
+        "O limiar depende do balanço entre correntes.",
+        "Sem regeneração suficiente, a resposta se atenua."
+      ],
+      "opts": [
+        "A corrente regenerativa de entrada não supera as correntes que se opõem à despolarização",
+        "Todo o Na⁺ externo acaba",
+        "Atingir o limiar torna impossível abrir canais de Na⁺",
+        "A bomba fecha a fenda sináptica",
+        "A mielina bloqueia toda corrente local"
+      ],
+      "opts_it": [
+        "La corrente rigenerativa entrante non supera le correnti che si oppongono alla depolarizzazione",
+        "Tutto il Na⁺ esterno si esaurisce",
+        "Raggiungere la soglia impedisce l’apertura dei canali per Na⁺",
+        "La pompa chiude la fessura sinaptica",
+        "La mielina blocca ogni corrente locale"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q06",
+      "secao": 2,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene os eventos de um potencial de ação axonal típico.",
+      "q_it": "Ordina gli eventi di un tipico potenziale d’azione assonale.",
+      "ex": "A subida é seguida pelo predomínio da corrente de saída.",
+      "exp": [
+        "Após o limiar, a entrada de Na⁺ se autoamplifica.",
+        "A corrente de K⁺ aumenta com atraso e favorece a recuperação de Vm.",
+        "Sua condutância cai após o retorno e a eventual hiperpolarização."
+      ],
+      "opts": [
+        "Atingir o limiar",
+        "Abrir rapidamente canais de Na⁺ e ampliar a despolarização",
+        "Inativar canais de Na⁺ e aumentar a saída de K⁺",
+        "Reduzir a condutância de K⁺ após a fase de retorno"
+      ],
+      "opts_it": [
+        "Raggiungere la soglia",
+        "Aprire rapidamente i canali per Na⁺ amplificando la depolarizzazione",
+        "Inattivare i canali per Na⁺ e aumentare l’uscita di K⁺",
+        "Ridurre la conduttanza al K⁺ dopo la fase di ritorno"
+      ]
+    },
+    {
+      "id": "l-potenziali-q07",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em muitos neurônios, qual via tem o maior peso no potencial de repouso?",
+      "q_it": "In molti neuroni, quale via ha il peso maggiore sul potenziale di riposo?",
+      "ex": "A permeabilidade de repouso ao K⁺ tende a dominar.",
+      "exp": [
+        "O K⁺ está mais concentrado no citosol.",
+        "Os canais de vazamento fornecem uma via de repouso.",
+        "O potencial aproxima-se de Eₖ, com contribuições de outros íons."
+      ],
+      "opts": [
+        "Vazamento de K⁺",
+        "Canais de Na⁺ do pico do disparo",
+        "Receptores NMDA mantidos abertos",
+        "Bombas de H⁺ da mitocôndria",
+        "Exocitose de vesículas"
+      ],
+      "opts_it": [
+        "Canali di perdita per K⁺",
+        "Canali per Na⁺ attivi al picco dell’impulso",
+        "Recettori NMDA mantenuti aperti",
+        "Pompe protoniche mitocondriali",
+        "Esocitosi di vescicole"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q08",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Um modelo só permite passagem de K⁺. De início, há mais K⁺ dentro e Vm = 0. O que ocorre primeiro?",
+      "q_it": "Un modello consente il passaggio del solo K⁺. All’inizio il K⁺ è più concentrato all’interno e Vm = 0. Che cosa avviene per primo?",
+      "ex": "No início, só a diferença de concentração orienta o fluxo de K⁺.",
+      "exp": [
+        "O K⁺ sai pelo caminho permeante.",
+        "A perda de carga positiva torna Vm negativo.",
+        "A atração elétrica para dentro então passa a se opor à saída."
+      ],
+      "opts": [
+        "K⁺ sai e deixa o interior relativamente negativo",
+        "K⁺ entra e deixa o interior mais negativo",
+        "K⁺ sai e torna o interior positivo",
+        "Cl⁻ sai até igualar as concentrações",
+        "Na⁺ entra pela bicamada até o equilíbrio"
+      ],
+      "opts_it": [
+        "Il K⁺ esce e rende l’interno relativamente negativo",
+        "Il K⁺ entra e rende l’interno più negativo",
+        "Il K⁺ esce e rende l’interno positivo",
+        "Il Cl⁻ esce finché le concentrazioni si eguagliano",
+        "Il Na⁺ entra attraverso i lipidi fino all’equilibrio"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q09",
+      "secao": 4,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "No equilíbrio eletroquímico do K⁺, podem ocorrer travessias de K⁺ nos dois sentidos.",
+      "q_it": "All’equilibrio elettrochimico del K⁺, gli ioni K⁺ possono attraversare la membrana in entrambi i versi.",
+      "ex": "O fluxo líquido é zero e o movimento microscópico continua.",
+      "exp": [
+        "A tendência química pode apontar para fora.",
+        "A tendência elétrica pode apontar para dentro.",
+        "No equilíbrio, as taxas de passagem opostas se compensam."
+      ],
+      "correta": true
+    },
+    {
+      "id": "l-potenziali-q10",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "A 37 °C, com K⁺ dez vezes mais concentrado dentro, qual é o Eₖ aproximado?",
+      "q_it": "A 37 °C, con K⁺ dieci volte più concentrato all’interno, qual è il valore approssimativo di Eₖ?",
+      "ex": "A razão externa/interna é 0,1 e o K⁺ é monovalente.",
+      "exp": [
+        "Use o fator de aproximadamente 61,5 mV a 37 °C.",
+        "O logaritmo decimal de 0,1 é −1.",
+        "O produto dá −61,5 mV."
+      ],
+      "opts": [
+        "−61,5 mV",
+        "+61,5 mV",
+        "0 mV",
+        "−123 mV",
+        "+30,8 mV"
+      ],
+      "opts_it": [
+        "−61,5 mV",
+        "+61,5 mV",
+        "0 mV",
+        "−123 mV",
+        "+30,8 mV"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q11",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em uma célula permeável a Na⁺, K⁺ e Cl⁻, que informação adicional a GHK usa em relação a Nernst para um só íon?",
+      "q_it": "In una cellula permeabile a Na⁺, K⁺ e Cl⁻, quale informazione aggiuntiva usa GHK rispetto a Nernst per un solo ione?",
+      "ex": "As permeabilidades pesam o efeito das diferentes espécies.",
+      "exp": [
+        "Nernst determina o equilíbrio de uma espécie a partir da distribuição e da valência.",
+        "GHK usa as concentrações ponderadas pelas permeabilidades.",
+        "O resultado tende a se aproximar do potencial de equilíbrio do íon dominante."
+      ],
+      "opts": [
+        "Permeabilidades relativas de várias espécies",
+        "Diâmetro total do axônio como único fator",
+        "Apenas a temperatura",
+        "Apenas o número de ATPases",
+        "A concentração de ATP no numerador"
+      ],
+      "opts_it": [
+        "Permeabilità relative di più specie",
+        "Diametro totale dell’assone come unico fattore",
+        "Soltanto la temperatura",
+        "Soltanto il numero di ATPasi",
+        "Concentrazione di ATP al numeratore"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q12",
+      "secao": 6,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Por que certos canais de K⁺ conduzem mal o Na⁺, embora ele seja menor?",
+      "q_it": "Perché alcuni canali per K⁺ conducono poco Na⁺, anche se quest’ultimo è più piccolo?",
+      "ex": "A seletividade depende da energia das interações no poro.",
+      "exp": [
+        "O íon perde água de hidratação ao passar pelo filtro.",
+        "Os oxigênios do filtro interagem favoravelmente com K⁺.",
+        "O menor tamanho de Na⁺, por si só, não favorece sua passagem."
+      ],
+      "opts": [
+        "A geometria do filtro compensa melhor a desidratação de K⁺",
+        "O Na⁺ tem carga negativa",
+        "K⁺ atravessa sempre com toda a camada de água",
+        "A bomba fecha o canal toda vez que Na⁺ se aproxima",
+        "O Na⁺ tem maior raio iônico nu que K⁺"
+      ],
+      "opts_it": [
+        "La geometria del filtro compensa meglio la disidratazione del K⁺",
+        "Il Na⁺ ha carica negativa",
+        "Il K⁺ attraversa sempre con tutto il suo guscio d’acqua",
+        "La pompa chiude il canale ogni volta che si avvicina Na⁺",
+        "Il Na⁺ ha raggio ionico nudo maggiore di K⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q13",
+      "secao": 7,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em um axônio mielinizado, onde ocorre a regeneração do potencial de ação?",
+      "q_it": "In un assone mielinizzato, dove si rigenera il potenziale d’azione?",
+      "ex": "Os nodos concentram os canais necessários à regeneração.",
+      "exp": [
+        "A mielina isola os internodos.",
+        "Correntes locais espalham despolarização ao próximo nodo.",
+        "Lá, canais dependentes de voltagem regeneram o impulso."
+      ],
+      "opts": [
+        "Nos nodos de Ranvier",
+        "No interior de cada camada de mielina",
+        "Nos ribossomos do axônio",
+        "Na fenda sináptica",
+        "Em toda a bainha por igual"
+      ],
+      "opts_it": [
+        "Nei nodi di Ranvier",
+        "All’interno di ogni strato di mielina",
+        "Nei ribosomi dell’assone",
+        "Nella fessura sinaptica",
+        "Uniformemente in tutta la guaina"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q14",
+      "secao": 7,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Como se chama o estado do canal de Na⁺ que se segue à abertura e impede reabertura imediata, apesar da despolarização?",
+      "q_it": "Come si chiama lo stato del canale del Na⁺ che segue l’apertura e impedisce una riapertura immediata nonostante la depolarizzazione?",
+      "ex": "O canal entra no estado inativado.",
+      "exp": [
+        "A abertura inicial produz corrente de entrada.",
+        "A inativação interrompe essa corrente mesmo com Vm ainda despolarizado.",
+        "A repolarização permite recuperar a disponibilidade."
+      ],
+      "acc": [
+        "inativado",
+        "estado inativado",
+        "inativação"
+      ],
+      "acc_it": [
+        "inattivato",
+        "stato inattivato",
+        "inattivazione"
+      ]
+    },
+    {
+      "id": "l-potenziali-q15",
+      "secao": 8,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual fluxo desencadeia diretamente a liberação vesicular em uma sinapse química típica?",
+      "q_it": "Quale flusso innesca direttamente il rilascio vescicolare in una tipica sinapsi chimica?",
+      "ex": "A elevação local de Ca²⁺ pré-sináptico desencadeia a fusão.",
+      "exp": [
+        "O potencial de ação despolariza o terminal.",
+        "Canais de Ca²⁺ dependentes de voltagem se abrem.",
+        "O Ca²⁺ que entra ativa a maquinaria de liberação."
+      ],
+      "opts": [
+        "Entrada de Ca²⁺ no terminal pré-sináptico",
+        "Saída de Ca²⁺ do receptor pós-sináptico",
+        "Entrada de Cl⁻ no dendrito",
+        "Saída de Na⁺ pela bomba pré-sináptica",
+        "Vazamento de K⁺ na célula pós-sináptica"
+      ],
+      "opts_it": [
+        "Ingresso di Ca²⁺ nel terminale presinaptico",
+        "Uscita di Ca²⁺ dal recettore postsinaptico",
+        "Ingresso di Cl⁻ nel dendrite",
+        "Uscita di Na⁺ tramite la pompa presinaptica",
+        "Perdita di K⁺ nella cellula postsinaptica"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q16",
+      "secao": 8,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene a transmissão química do terminal pré-sináptico até o receptor pós-sináptico.",
+      "q_it": "Ordina la trasmissione chimica dal terminale presinaptico al recettore postsinaptico.",
+      "ex": "O Ca²⁺ conecta a despolarização à exocitose.",
+      "exp": [
+        "A mudança de voltagem abre a via de entrada de Ca²⁺.",
+        "A fusão depende do aumento pré-sináptico de Ca²⁺.",
+        "O transmissor liberado difunde até o receptor."
+      ],
+      "opts": [
+        "Despolarizar o terminal",
+        "Abrir canais de Ca²⁺ e elevar Ca²⁺ local",
+        "Fundir vesículas e liberar neurotransmissor",
+        "Ativar receptores na célula seguinte"
+      ],
+      "opts_it": [
+        "Depolarizzare il terminale",
+        "Aprire i canali del Ca²⁺ e aumentare il Ca²⁺ locale",
+        "Fondere le vescicole e rilasciare il neurotrasmettitore",
+        "Attivare i recettori nella cellula successiva"
+      ]
+    },
+    {
+      "id": "l-potenziali-q17",
+      "secao": 9,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Duas sinapses diferentes produzem PPSEs ao mesmo tempo. Que mecanismo permite combinar seus efeitos?",
+      "q_it": "Due sinapsi diverse producono EPSP contemporaneamente. Quale meccanismo permette di combinare i loro effetti?",
+      "ex": "As entradas vêm de locais distintos.",
+      "exp": [
+        "Cada PPSE se propaga passivamente.",
+        "As respostas sobrepostas podem alterar Vm conjuntamente.",
+        "A origem em sinapses diferentes caracteriza somação espacial."
+      ],
+      "opts": [
+        "Somação espacial",
+        "Somação exclusivamente temporal",
+        "Condução saltatória",
+        "Recaptação pré-sináptica",
+        "Inativação do receptor NMDA"
+      ],
+      "opts_it": [
+        "Sommazione spaziale",
+        "Sommazione esclusivamente temporale",
+        "Conduzione saltatoria",
+        "Ricaptazione presinaptica",
+        "Inattivazione del recettore NMDA"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q18",
+      "secao": 9,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Como se chama a combinação de PPSEs da mesma sinapse quando chegam com intervalo curto?",
+      "q_it": "Come si chiama la combinazione di EPSP della stessa sinapsi quando arrivano a breve distanza di tempo?",
+      "ex": "É somação temporal.",
+      "exp": [
+        "O primeiro PPSE ainda produz uma alteração de Vm.",
+        "O segundo chega antes de a resposta anterior desaparecer.",
+        "A superposição no tempo aumenta a despolarização combinada."
+      ],
+      "acc": [
+        "somação temporal",
+        "soma temporal"
+      ],
+      "acc_it": [
+        "sommazione temporale"
+      ]
+    },
+    {
+      "id": "l-potenziali-q19",
+      "secao": 10,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Por que certos neurônios reduzem a frequência durante estímulo sustentado?",
+      "q_it": "Perché alcuni neuroni riducono la frequenza durante uno stimolo prolungato?",
+      "ex": "A ativação de canais de K⁺ por Ca²⁺ pode produzir adaptação.",
+      "exp": [
+        "A atividade sustentada eleva Ca²⁺ em certas células.",
+        "Esse aumento ativa vias de saída de K⁺.",
+        "A corrente contraria a despolarização e pode espaçar os disparos."
+      ],
+      "opts": [
+        "A entrada de Ca²⁺ recruta uma corrente de K⁺ para fora",
+        "Cada disparo esgota todo o Na⁺ externo",
+        "A mielina desaparece após o primeiro impulso",
+        "O Ca²⁺ impede qualquer fluxo de K⁺",
+        "A bomba perde definitivamente a capacidade de ligar ATP"
+      ],
+      "opts_it": [
+        "L’ingresso di Ca²⁺ recluta una corrente uscente di K⁺",
+        "Ogni impulso esaurisce tutto il Na⁺ esterno",
+        "La mielina scompare dopo il primo impulso",
+        "Il Ca²⁺ impedisce ogni flusso di K⁺",
+        "La pompa perde definitivamente la capacità di legare ATP"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q20",
+      "secao": 10,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "Num mesmo neurônio, a intensidade do estímulo deve ser codificada por aumentos proporcionais da amplitude de cada potencial de ação.",
+      "q_it": "Nello stesso neurone, l’intensità dello stimolo deve essere codificata da aumenti proporzionali dell’ampiezza di ogni potenziale d’azione.",
+      "ex": "A frequência pode variar substancialmente com o estímulo.",
+      "exp": [
+        "Uma vez atingido o limiar, o disparo se desenvolve regenerativamente.",
+        "O padrão de disparo depende das correntes presentes.",
+        "A maior intensidade pode aumentar o número de impulsos por unidade de tempo."
+      ],
+      "correta": false
+    },
+    {
+      "id": "l-potenziali-q21",
+      "secao": 11,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "O glutamato está ligado. O que favorece a condução por NMDA ao aliviar seu bloqueio por Mg²⁺?",
+      "q_it": "Il glutammato è legato. Che cosa favorisce la conduzione attraverso NMDA rimuovendo il blocco da Mg²⁺?",
+      "ex": "A despolarização reduz o bloqueio por magnésio.",
+      "exp": [
+        "O glutamato liga-se ao receptor.",
+        "Uma membrana despolarizada favorece a saída do Mg²⁺ do poro.",
+        "O canal pode então conduzir Ca²⁺ para o interior."
+      ],
+      "opts": [
+        "Despolarização pós-sináptica",
+        "Hiperpolarização intensa",
+        "Fechamento de todos os canais AMPA como requisito",
+        "Consumo de ATP pelo poro",
+        "Saída de neurotransmissor da célula pós-sináptica"
+      ],
+      "opts_it": [
+        "Depolarizzazione postsinaptica",
+        "Iperpolarizzazione intensa",
+        "Chiusura di tutti i canali AMPA come requisito",
+        "Consumo di ATP da parte del poro",
+        "Uscita del neurotrasmettitore dalla cellula postsinaptica"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q22",
+      "secao": 11,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual alteração sustenta uma resposta maior a uma mesma liberação de glutamato em um exemplo de LTP?",
+      "q_it": "Quale cambiamento sostiene una risposta maggiore alla stessa quantità di glutammato rilasciato in un esempio di LTP?",
+      "ex": "Mais AMPA disponíveis podem gerar maior corrente pós-sináptica.",
+      "exp": [
+        "A estimulação inicial favorece a entrada de Ca²⁺ por NMDA.",
+        "A sinalização pode recrutar receptores AMPA para a membrana.",
+        "Sua retirada é compatível com redução da resposta em modelos de LTD."
+      ],
+      "opts": [
+        "Aumento de receptores AMPA pós-sinápticos",
+        "Remoção persistente de receptores AMPA",
+        "Bloqueio permanente de todos os receptores AMPA",
+        "Eliminação da diferença de potencial em repouso",
+        "Destruição sistemática dos botões sinápticos"
+      ],
+      "opts_it": [
+        "Aumento dei recettori AMPA postsinaptici",
+        "Rimozione persistente dei recettori AMPA",
+        "Blocco permanente di tutti i recettori AMPA",
+        "Eliminazione della differenza di potenziale a riposo",
+        "Distruzione sistematica dei bottoni sinaptici"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q23",
+      "secao": 11,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Em modelos de LTD, qual receptor ionotrópico de glutamato pode ser retirado da membrana pós-sináptica?",
+      "q_it": "Nei modelli di LTD, quale recettore ionotropico del glutammato può essere rimosso dalla membrana postsinaptica?",
+      "ex": "A retirada de AMPA pode reduzir a resposta à mesma quantidade de glutamato.",
+      "exp": [
+        "Certos padrões de atividade produzem um sinal pós-sináptico moderado de Ca²⁺.",
+        "Fosfatases participam da sinalização que favorece a retirada de AMPA.",
+        "A menor presença de AMPA na superfície pode enfraquecer a transmissão."
+      ],
+      "acc": [
+        "ampa",
+        "receptor ampa",
+        "receptores ampa"
+      ],
+      "acc_it": [
+        "ampa",
+        "recettore ampa",
+        "recettori ampa"
+      ]
+    },
+    {
+      "id": "l-potenziali-q24",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em um nervo sensitivo, a lidocaína reduz a corrente pelos canais de Na⁺ dependentes de voltagem, com os gradientes iônicos inicialmente preservados. Que efeito explica o bloqueio da condução?",
+      "q_it": "In un nervo sensitivo, la lidocaina riduce la corrente attraverso i canali del Na⁺ voltaggio-dipendenti, mentre i gradienti ionici sono inizialmente conservati. Quale effetto spiega il blocco della conduzione?",
+      "ex": "A lidocaína reduz a corrente de Na⁺ que sustenta a propagação do potencial de ação.",
+      "exp": [
+        "A abertura de canais de Na⁺ normalmente amplifica a despolarização em cada trecho excitável.",
+        "Com menos corrente de entrada, a fibra pode deixar de regenerar o impulso no trecho exposto.",
+        "O efeito descrito ocorre com os gradientes preservados. A repolarização por K⁺ e a liberação dependente de Ca²⁺ são etapas distintas."
+      ],
+      "opts": [
+        "A corrente de entrada de Na⁺ pode ficar insuficiente para regenerar a despolarização",
+        "A saída de K⁺ deixa de repolarizar a membrana porque a lidocaína bloqueia diretamente os canais de K⁺",
+        "O gradiente de Na⁺ desaparece imediatamente porque a bomba deixa de expulsar Na⁺",
+        "A entrada de Na⁺ se intensifica e antecipa a fase ascendente",
+        "A frequência de disparo cai porque falta entrada de Ca²⁺ no terminal, embora o impulso continue a se propagar pelo trecho anestesiado"
+      ],
+      "opts_it": [
+        "La corrente entrante di Na⁺ può diventare insufficiente a rigenerare la depolarizzazione",
+        "L’uscita di K⁺ cessa di ripolarizzare la membrana perché la lidocaina blocca direttamente i canali del K⁺",
+        "Il gradiente di Na⁺ scompare subito perché la pompa smette di espellere Na⁺",
+        "L’ingresso di Na⁺ aumenta e anticipa la fase ascendente",
+        "La frequenza di scarica diminuisce perché manca l’ingresso di Ca²⁺ nel terminale, anche se l’impulso continua a propagarsi nel tratto anestetizzato"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q25",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em um neurônio com repouso dominado pela permeabilidade ao K⁺, a concentração externa de K⁺ aumenta moderadamente. As concentrações internas e as permeabilidades permanecem inicialmente fixas. Qual mudança se espera após o ajuste elétrico inicial?",
+      "q_it": "In un neurone il cui potenziale di riposo è dominato dalla permeabilità al K⁺, la concentrazione esterna di K⁺ aumenta moderatamente. Le concentrazioni interne e le permeabilità rimangono inizialmente costanti. Quale cambiamento ci si aspetta dopo l’aggiustamento elettrico iniziale?",
+      "ex": "Aumentar K⁺ fora eleva Eₖ e favorece a despolarização inicial.",
+      "exp": [
+        "A razão entre K⁺ externo e interno aumenta. Como o K⁺ é um cátion, o valor de Nernst sobe.",
+        "A concentração mudou, então o potencial de equilíbrio muda mesmo com a permeabilidade fixa.",
+        "Como a permeabilidade ao K⁺ predomina, o potencial de repouso se desloca na mesma direção de Eₖ."
+      ],
+      "opts": [
+        "Eₖ fica menos negativo e o potencial de repouso tende a ficar menos negativo",
+        "Eₖ fica mais negativo e o potencial de repouso tende a ficar mais negativo",
+        "Eₖ fica menos negativo e o potencial de repouso tende a ficar mais negativo",
+        "Eₖ fica inalterado e o potencial de repouso tende a ficar menos negativo",
+        "Eₖ e o potencial de repouso ficam inalterados enquanto a permeabilidade ao K⁺ for constante"
+      ],
+      "opts_it": [
+        "Eₖ diventa meno negativo e il potenziale di riposo tende a diventare meno negativo",
+        "Eₖ diventa più negativo e il potenziale di riposo tende a diventare più negativo",
+        "Eₖ diventa meno negativo e il potenziale di riposo tende a diventare più negativo",
+        "Eₖ rimane invariato e il potenziale di riposo tende a diventare meno negativo",
+        "Eₖ e il potenziale di riposo rimangono invariati finché la permeabilità al K⁺ è costante"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q26",
+      "secao": 7,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Um axônio do sistema nervoso central perde mielina em um trecho entre nodos, como pode ocorrer na esclerose múltipla. O nodo seguinte ainda tem canais de Na⁺ funcionais. Por que o impulso pode falhar nesse ponto?",
+      "q_it": "Un assone del sistema nervoso centrale perde mielina in un tratto internodale, come può accadere nella sclerosi multipla. Il nodo successivo ha ancora canali del Na⁺ funzionanti. Perché l’impulso può arrestarsi in quel punto?",
+      "ex": "Sem o isolamento da mielina, a despolarização que chega ao nodo pode ficar abaixo do limiar.",
+      "exp": [
+        "A mielina limita a perda de corrente através da membrana entre os nodos.",
+        "Quando a corrente local se atenua mais, o nodo seguinte pode receber despolarização insuficiente, mesmo com canais de Na⁺ funcionais.",
+        "A propagação entre nodos depende de corrente local. Neurotransmissores agem em sinapses químicas, e a bomba mantém gradientes."
+      ],
+      "opts": [
+        "A perda de corrente no trecho desmielinizado pode impedir que o nodo seguinte alcance o limiar",
+        "A desmielinização impede a difusão de neurotransmissores entre os nodos",
+        "A corrente local passa a alcançar o nodo seguinte com menor atenuação",
+        "A desmielinização inverte obrigatoriamente o gradiente de Na⁺ no nodo seguinte",
+        "A corrente entre nodos é substituída por transporte ativo de Na⁺ pela bomba e o impulso para"
+      ],
+      "opts_it": [
+        "La dispersione di corrente nel tratto demielinizzato può impedire al nodo successivo di raggiungere la soglia",
+        "La demielinizzazione impedisce la diffusione dei neurotrasmettitori tra i nodi",
+        "La corrente locale inizia a raggiungere il nodo successivo con minore attenuazione",
+        "La demielinizzazione inverte necessariamente il gradiente del Na⁺ nel nodo successivo",
+        "La corrente tra i nodi è sostituita dal trasporto attivo di Na⁺ tramite la pompa e l’impulso si arresta"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-potenziali-q27",
+      "secao": 8,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em uma sinapse química excitatória, o potencial de ação chega normalmente ao terminal, mas os canais de Ca²⁺ pré-sinápticos foram bloqueados. Os receptores pós-sinápticos continuam funcionais. Qual resultado é esperado?",
+      "q_it": "In una sinapsi chimica eccitatoria il potenziale d’azione raggiunge normalmente il terminale, ma i canali presinaptici del Ca²⁺ sono stati bloccati. I recettori postsinaptici rimangono funzionanti. Quale risultato ci si aspetta?",
+      "ex": "A entrada pré-sináptica de Ca²⁺ acopla a despolarização à liberação de neurotransmissor.",
+      "exp": [
+        "O impulso chega ao terminal, mas o bloqueio diminui a elevação local de Ca²⁺.",
+        "Com um sinal de Ca²⁺ menor, menos vesículas se fundem. A corrente de Na⁺ que sustenta o impulso não substitui esse sinal.",
+        "Menos neurotransmissor ativa menos receptores disponíveis, o que reduz a resposta evocada."
+      ],
+      "opts": [
+        "Menor fusão de vesículas e menor resposta pós-sináptica evocada",
+        "Menor fusão de vesículas e maior resposta pós-sináptica evocada",
+        "Maior fusão de vesículas com a chegada do mesmo potencial de ação",
+        "Liberação vesicular preservada, pois o influxo de Na⁺ substitui o sinal de Ca²⁺",
+        "Liberação vesicular preservada, mas bloqueio direto dos receptores pós-sinápticos"
+      ],
+      "opts_it": [
+        "Minore fusione delle vescicole e minore risposta postsinaptica evocata",
+        "Minore fusione delle vescicole e maggiore risposta postsinaptica evocata",
+        "Maggiore fusione delle vescicole all’arrivo dello stesso potenziale d’azione",
+        "Rilascio vescicolare invariato perché l’ingresso di Na⁺ sostituisce il segnale del Ca²⁺",
+        "Rilascio vescicolare invariato ma blocco diretto dei recettori postsinaptici"
+      ],
+      "correta": 0
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Como definir Vm?",
+      "verso": "Potencial interno menos o potencial externo de referência.",
+      "it": "potenziale di membrana"
+    },
+    {
+      "frente": "Em repouso, todo o citosol fica eletricamente carregado?",
+      "verso": "A pequena separação de cargas concentra-se junto à membrana. O volume de solução é quase eletroneutro.",
+      "it": "potenziale di riposo"
+    },
+    {
+      "frente": "O que zera em Eₖ?",
+      "verso": "O fluxo passivo líquido de K⁺ naquela membrana.",
+      "it": "potenziale di equilibrio"
+    },
+    {
+      "frente": "Qual equação calcula Eₓ para um íon?",
+      "verso": "Nernst, com a razão entre concentrações, a valência e a temperatura.",
+      "it": "equazione di Nernst"
+    },
+    {
+      "frente": "Em que Goldman difere de Nernst?",
+      "verso": "Inclui a contribuição de diferentes íons com suas permeabilidades.",
+      "it": "equazione di Goldman–Hodgkin–Katz"
+    },
+    {
+      "frente": "Qual é o papel duradouro da Na⁺/K⁺-ATPase?",
+      "verso": "Preservar os gradientes de Na⁺ e K⁺ usados pelas correntes passivas.",
+      "it": "pompa sodio-potassio"
+    },
+    {
+      "frente": "O que sustenta a subida do potencial de ação axonal?",
+      "verso": "Despolarização abre canais de Na⁺, e a entrada de Na⁺ amplia a despolarização.",
+      "it": "depolarizzazione"
+    },
+    {
+      "frente": "O que favorece a repolarização rápida?",
+      "verso": "Inativação da corrente de Na⁺ e abertura retardada de canais de K⁺.",
+      "it": "ripolarizzazione"
+    },
+    {
+      "frente": "Onde o impulso é regenerado em axônio mielinizado?",
+      "verso": "Nos nodos de Ranvier.",
+      "it": "conduzione saltatoria"
+    },
+    {
+      "frente": "O que o Ca²⁺ pré-sináptico desencadeia?",
+      "verso": "Fusão de vesículas e exocitose de neurotransmissor.",
+      "it": "vescicola sinaptica"
+    },
+    {
+      "frente": "Como um receptor ionotrópico responde ao neurotransmissor?",
+      "verso": "O próprio receptor é um canal que muda de condutância ao ligar o transmissor.",
+      "it": "recettore ionotropico"
+    },
+    {
+      "frente": "Qual a diferença entre somação temporal e espacial?",
+      "verso": "A temporal combina respostas próximas no tempo; a espacial, entradas de locais distintos.",
+      "it": "sommazione"
+    },
+    {
+      "frente": "Onde costuma começar o disparo após integração de PPSEs?",
+      "verso": "No segmento inicial do axônio, rico em canais de Na⁺ dependentes de voltagem.",
+      "it": "segmento iniziale"
+    },
+    {
+      "frente": "Como a despolarização favorece NMDA?",
+      "verso": "Alivia o bloqueio do poro por Mg²⁺. O receptor também precisa de ligante.",
+      "it": "recettore NMDA"
+    },
+    {
+      "frente": "Como o aumento de AMPA pode fortalecer uma sinapse?",
+      "verso": "A mesma quantidade de glutamato pode gerar uma resposta pós-sináptica maior.",
+      "it": "potenziamento a lungo termine"
+    }
+  ]
+}

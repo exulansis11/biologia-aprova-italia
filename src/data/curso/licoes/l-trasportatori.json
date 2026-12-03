@@ -1,0 +1,1137 @@
+{
+  "id": "l-trasportatori",
+  "versao": 2,
+  "abertura": "Identifique a fonte de energia de cada transporte e acompanhe a passagem dos solutos pela proteína. Compare os ciclos dos transportadores com a abertura dos canais.",
+  "secoes": [
+    {
+      "titulo": "Transportadores e cinética",
+      "titulo_it": "Trasportatori e cinetica",
+      "blocos": [
+        {
+          "texto": "Em um **transportador** (*trasportatore*), o substrato se liga a uma cavidade que alterna o acesso entre as duas faces, com possíveis estados ocluídos. A seletividade e a saturação lembram a cinética enzimática. No modelo saturável simples, **Vmax** é a velocidade limite com o número de proteínas fixo, e **Km** é a concentração que produz metade dessa velocidade nas condições do ensaio."
+        },
+        {
+          "texto": "Em um **uniporte** (*uniporto*) passa uma espécie. No **simporte** (*simporto*), os substratos acoplados seguem no mesmo sentido. No **antiporte** (*antiporto*), seguem em sentidos opostos. Entre mecanismos ativos, há transportadores movidos por ATP, por outro gradiente ou por luz. A bacteriorrodopsina de certas arqueias é uma bomba de prótons movida por luz. Sequências e estruturas semelhantes ajudam a propor parentesco evolutivo entre transportadores."
+        },
+        {
+          "complemento": "Compare duas curvas. Aumentar a quantidade de proteína pode elevar a Vmax sem mudar o Km, se as demais propriedades continuarem iguais. Uma mudança de Km entre ensaios pede atenção às condições antes de interpretar a afinidade."
+        },
+        {
+          "complemento": "Imagine dois solutos que disputam o mesmo sítio de ligação. Se a concentração de um deles aumentar enquanto a do outro fica fixa, o primeiro pode ocupar uma fração maior dos transportadores. Por isso, o fluxo de um substrato pode cair mesmo quando sua concentração e o número de proteínas permanecem constantes."
+        },
+        {
+          "diagrama": "l-trasportatori-sentidos"
+        },
+        {
+          "modelo": "l-trasportatori",
+          "etapa": 1
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Modalidade",
+              "Sentido dos substratos",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Uniporte",
+                "Uma espécie por ciclo",
+                "GLUT4 facilita a passagem de glicose."
+              ],
+              [
+                "Simporte",
+                "Espécies diferentes no mesmo sentido",
+                "SGLT1 leva Na⁺ e glicose do lúmen para o enterócito."
+              ],
+              [
+                "Antiporte",
+                "Espécies diferentes em sentidos opostos",
+                "O trocador Na⁺/H⁺ pode trazer Na⁺ e expulsar H⁺."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Transporte ativo primário e secundário",
+      "titulo_it": "Trasporto attivo primario e secondario",
+      "blocos": [
+        {
+          "texto": "No **transporte ativo primário** (*trasporto attivo primario*), a fonte de energia alimenta diretamente o transportador, por exemplo pela hidrólise de ATP. No **transporte ativo secundário** (*trasporto attivo secondario*), um soluto que desce seu gradiente paga o custo energético do outro, que sobe o próprio gradiente. A Na⁺/K⁺-ATPase mantém baixo o Na⁺ citosólico e fornece indiretamente energia a diversos cotransportes."
+        },
+        {
+          "texto": "Em um modelo do **simporte Na⁺/glicose**, a ligação dos substratos ao transportador aberto para fora é cooperativa. O carrier oclui os dois substratos, abre para o citosol e libera a carga. O Na⁺ citosólico baixo favorece sua dissociação. O transportador vazio pode voltar à conformação inicial. A recaptação de vários neurotransmissores também aproveita gradientes iônicos e pode ser modulada por fármacos."
+        },
+        {
+          "prova": "Classifique a direção dos fluxos e a fonte de energia separadamente. Simporte indica sentidos iguais. A classificação como secundário depende da energia de um gradiente acoplado."
+        },
+        {
+          "complemento": "Imagine duas etapas ligadas em série. Se a bomba parar e o gradiente de Na⁺ persistir por algum tempo, o simporte ainda pode funcionar nesse intervalo. Conforme o gradiente se dissipa, a força motriz cai."
+        },
+        {
+          "complemento": "O gradiente de Na⁺ funciona como a diferença de altura de um reservatório, mas também tem uma parte elétrica. Mantidas as concentrações, tornar o citosol mais negativo favorece a entrada de Na⁺ e aumenta a força motriz para o cotransporte de glicose com Na⁺. Essa contribuição da voltagem reaparece na lição de potenciais de membrana."
+        },
+        {
+          "figura": "l-trasportatori-cotransporte"
+        }
+      ]
+    },
+    {
+      "titulo": "Regulação do pH citosólico",
+      "titulo_it": "Regolazione del pH citosolico",
+      "blocos": [
+        {
+          "texto": "O **pH citosólico** (*pH citosolico*) costuma ficar perto de 7,2, e o lúmen do lisossomo, perto de 5. A membrana plasmática pode limitar a acidificação trocando Na⁺ que entra por H⁺ que sai, ou trazendo bicarbonato por sistemas apropriados. Bombas de prótons dependentes de ATP ajudam a manter compartimentos internos ácidos."
+        },
+        {
+          "formula": "HCO₃⁻ + H⁺ ⇌ CO₂ + H₂O",
+          "legenda": "O bicarbonato participa do tamponamento. A concentração de CO₂ e sua remoção influenciam o equilíbrio."
+        },
+        {
+          "complemento": "Uma enzima lisossômica encontra um ambiente químico diferente do citosol. Acidificar internamente o compartimento permite manter condições para a digestão sem acidificar toda a célula."
+        },
+        {
+          "complemento": "No músculo em atividade, uma carga ácida tende a baixar o pH citosólico. O trocador Na⁺/H⁺ pode ajudar na recuperação ao usar a entrada de Na⁺ a favor de seu gradiente para expulsar H⁺. A relação com a bomba é indireta, pois é a Na⁺/K⁺-ATPase que ajuda a manter o gradiente de Na⁺."
+        }
+      ]
+    },
+    {
+      "titulo": "Polaridade epitelial e passagem de glicose",
+      "titulo_it": "Polarità epiteliale e trasporto del glucosio",
+      "blocos": [
+        {
+          "texto": "No enterócito, a face **apical** (*apicale*) recebe glicose do lúmen por simporte com Na⁺. A face **basolateral** (*basolaterale*) permite saída facilitada de glicose por GLUT e abriga a bomba que sustenta o gradiente de Na⁺. Microvilosidades ampliam a área apical. **Junções estreitas** (*giunzioni strette*) contribuem para manter os dois domínios distintos e regulam o caminho entre as células."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Proteína",
+              "Distribuição ou substrato em destaque"
+            ],
+            "linhas": [
+              [
+                "GLUT1",
+                "Hemácias, barreira hematoencefálica e muitos tecidos, incluindo células beta humanas"
+              ],
+              [
+                "GLUT2",
+                "Fígado e face basolateral dos epitélios intestinal e renal. Tem papel importante nas células beta de muitos roedores"
+              ],
+              [
+                "GLUT3",
+                "Neurônios"
+              ],
+              [
+                "GLUT4",
+                "Músculo e tecido adiposo. A insulina aumenta seu recrutamento"
+              ],
+              [
+                "GLUT5",
+                "Frutose, com destaque no intestino"
+              ],
+              [
+                "GLUT7",
+                "Glicose e frutose em ensaio de expressão heteróloga. Estimativas de Km dependem do sistema"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Se apical e basolateral tivessem as mesmas proteínas nas mesmas proporções, captar glicose numa face e entregá-la pela outra ficaria menos eficiente. A polaridade transforma dois fluxos locais em absorção direcionada."
+        },
+        {
+          "complemento": "Na reidratação oral durante a diarreia, o SGLT1 apical pode continuar funcionando. A absorção conjunta de Na⁺ e glicose no intestino delgado favorece a reabsorção de água por osmose. A glicose da solução tem, assim, um papel direto no transporte intestinal de sódio."
+        }
+      ]
+    },
+    {
+      "titulo": "ATPases e bomba de cálcio",
+      "titulo_it": "ATPasi e pompa del calcio",
+      "blocos": [
+        {
+          "texto": "As **ATPases de tipo P** (*ATPasi di tipo P*) formam um intermediário fosforilado em aspartato. As de **tipo V** acidificam o lúmen de compartimentos como lisossomos e vesículas sinápticas por hidrólise de ATP. As de **tipo F**, em mitocôndrias, cloroplastos e várias bactérias, normalmente aproveitam a força próton-motriz para sintetizar ATP. A família ABC tem domínios próprios de ligação ao ATP e ampla variedade de substratos."
+        },
+        {
+          "texto": "No músculo esquelético, o retículo sarcoplasmático libera Ca²⁺ no citosol para iniciar a contração. A **SERCA** liga Ca²⁺ citosólico e ATP, passa por fosforilação, expõe os sítios ao lúmen e devolve o Ca²⁺ ao reservatório durante o relaxamento. Os domínios citosólicos N, P e A participam da ligação de nucleotídeo, fosforilação e rearranjo do ciclo. A troca de prótons e a direção líquida dependem das condições."
+        },
+        {
+          "complemento": "O retorno rápido do Ca²⁺ ao reservatório encurta o sinal que mantém a contração. Na membrana plasmática, outros sistemas também ajudam a baixar o Ca²⁺ citosólico, como o trocador Na⁺/Ca²⁺ em células que o expressam."
+        },
+        {
+          "complemento": "Ao terminar uma contração, imagine que a recaptação de Ca²⁺ pela SERCA fique mais lenta. O Ca²⁺ permanece elevado no citosol por mais tempo e o relaxamento é retardado. Essa etapa usa ATP para transportar Ca²⁺ para o retículo sarcoplasmático."
+        }
+      ]
+    },
+    {
+      "titulo": "Bomba de sódio e potássio",
+      "titulo_it": "Pompa sodio-potassio",
+      "blocos": [
+        {
+          "texto": "A **Na⁺/K⁺-ATPase** (*pompa sodio-potassio*) liga três Na⁺ no interior. A fosforilação favorece a abertura para fora e a liberação de Na⁺. Dois K⁺ externos se ligam, a proteína se desfosforila e volta à conformação voltada ao citosol para liberar K⁺. O ciclo sustenta gradientes usados na excitabilidade, no controle de volume e no transporte secundário."
+        },
+        {
+          "prova": "Para cada ATP, saem 3 Na⁺ e entram 2 K⁺. A bomba é eletrogênica porque transfere uma carga positiva líquida para fora por ciclo."
+        },
+        {
+          "diagrama": "l-trasportatori-bomba"
+        },
+        {
+          "modelo": "l-trasportatori",
+          "etapa": 4
+        },
+        {
+          "complemento": "O efeito direto da bomba é o saldo de carga por ciclo. Sua ação prolongada mantém a distribuição iônica usada pelos canais de vazamento, que tem grande peso no potencial de repouso."
+        },
+        {
+          "complemento": "A digoxina é um digitálico que inibe a Na⁺/K⁺-ATPase. No cardiomiócito, o Na⁺ intracelular aumenta e diminui a força motriz que favorece a extrusão de Ca²⁺ pelo trocador Na⁺/Ca²⁺. A maior disponibilidade de Ca²⁺ para a contração ajuda a explicar o aumento da força contrátil."
+        },
+        {
+          "figura": "l-trasportatori-commons"
+        }
+      ]
+    },
+    {
+      "titulo": "Transportadores ABC",
+      "titulo_it": "Trasportatori ABC",
+      "blocos": [
+        {
+          "texto": "Em muitos **transportadores ABC** (*trasportatori ABC*), os domínios transmembrana reconhecem o substrato e os domínios citosólicos ligam ATP. A ligação de ATP favorece sua aproximação e muda o acesso ao sítio, e a hidrólise seguida da liberação dos produtos ajuda a reiniciar o ciclo. Há exportadores de lipídios e fármacos, e há importadores em bactérias. Em bactérias com duas membranas, um nutriente pode entrar pela porina externa e chegar ao transportador ABC da membrana interna por meio de uma proteína de ligação do periplasma. O transportador TAP entrega peptídeos ao retículo para apresentação por MHC I."
+        },
+        {
+          "texto": "Ao exportar certos fármacos, a glicoproteína P pode diminuir sua disponibilidade no citosol e contribuir para resistência. O **CFTR** pertence à família ABC e funciona como canal de ânions regulado por ATP, com fluxo passivo. Variantes no CFTR causam fibrose cística."
+        },
+        {
+          "prova": "No CFTR aberto, Cl⁻ cruza conforme seu gradiente eletroquímico. O ATP participa da regulação da abertura."
+        },
+        {
+          "complemento": "Para classificar o CFTR, faça duas perguntas. O que abre a via? O que fornece a força que move o íon? As respostas podem ser distintas mesmo na mesma proteína."
+        },
+        {
+          "complemento": "Nos ductos das glândulas sudoríparas, o CFTR participa da reabsorção de Cl⁻ do suor. Na fibrose cística, a redução dessa reabsorção eleva a concentração de Cl⁻ no suor. Nas vias aéreas, a alteração do transporte de ânions pelo CFTR prejudica a hidratação da superfície e dificulta a remoção do muco."
+        }
+      ]
+    },
+    {
+      "titulo": "Canais iônicos e aquaporinas",
+      "titulo_it": "Canali ionici e acquaporine",
+      "blocos": [
+        {
+          "texto": "Um **canal iônico** (*canale ionico*) aberto conduz pelo poro, cujo filtro diferencia espécies por fatores como hidratação e geometria. As **aquaporinas** (*acquaporine*) aceleram a passagem de água. Algumas isoformas da família, chamadas aquagliceroporinas, também conduzem glicerol. A via estreita das aquaporinas seletivas para água quebra a continuidade de uma cadeia de ligações de hidrogênio e dificulta o trânsito de prótons."
+        },
+        {
+          "texto": "A abertura de diferentes canais responde à voltagem, à ligação de um ligante ou à força mecânica. Mesmo com estímulo constante, os canais individuais podem alternar entre estados, com probabilidades de abertura dependentes das condições. A condutância e a distribuição dos canais ajudam a definir excitabilidade, secreção e resposta sensorial."
+        },
+        {
+          "modelo": "l-trasportatori",
+          "etapa": 8
+        },
+        {
+          "complemento": "Uma gravação de canal único mostra degraus de corrente. Em uma população de canais, o aumento da fração que está aberta pode gerar uma variação macroscópica gradual."
+        },
+        {
+          "complemento": "No ducto coletor do rim, a vasopressina aumenta a quantidade de aquaporina-2 na membrana voltada para o lúmen. Com o interstício medular mais concentrado, o aumento da permeabilidade facilita a reabsorção de água e favorece a formação de urina mais concentrada."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "O substrato de um carrier se liga a um sítio que alterna entre as duas faces.",
+    "Uniporte, simporte e antiporte descrevem espécies e direções. Primário e secundário descrevem a fonte de energia.",
+    "A Na⁺/K⁺-ATPase transfere uma carga positiva líquida para fora por ciclo.",
+    "Canais abertos conduzem passivamente, inclusive CFTR e canais dependentes de estímulo."
+  ],
+  "vocabulario": [
+    [
+      "trasportatore",
+      "transportador"
+    ],
+    [
+      "sito di legame",
+      "sítio de ligação"
+    ],
+    [
+      "accesso alternato",
+      "acesso alternante"
+    ],
+    [
+      "saturazione",
+      "saturação"
+    ],
+    [
+      "velocità massima",
+      "velocidade máxima"
+    ],
+    [
+      "uniporto",
+      "uniporte"
+    ],
+    [
+      "simporto",
+      "simporte"
+    ],
+    [
+      "antiporto",
+      "antiporte"
+    ],
+    [
+      "trasporto attivo primario",
+      "transporte ativo primário"
+    ],
+    [
+      "trasporto attivo secondario",
+      "transporte ativo secundário"
+    ],
+    [
+      "bicarbonato",
+      "bicarbonato"
+    ],
+    [
+      "orletto a spazzola",
+      "borda em escova"
+    ],
+    [
+      "giunzione stretta",
+      "junção estreita"
+    ],
+    [
+      "membrana basolaterale",
+      "membrana basolateral"
+    ],
+    [
+      "pompa sodio-potassio",
+      "bomba de sódio e potássio"
+    ],
+    [
+      "reticolo sarcoplasmatico",
+      "retículo sarcoplasmático"
+    ],
+    [
+      "fosforilazione",
+      "fosforilação"
+    ],
+    [
+      "pompa elettrogenica",
+      "bomba eletrogênica"
+    ],
+    [
+      "idrolisi dell’ATP",
+      "hidrólise do ATP"
+    ],
+    [
+      "trasportatore ABC",
+      "transportador ABC"
+    ],
+    [
+      "filtro di selettività",
+      "filtro de seletividade"
+    ],
+    [
+      "acquaporina",
+      "aquaporina"
+    ],
+    [
+      "canale a controllo di voltaggio",
+      "canal dependente de voltagem"
+    ],
+    [
+      "canale meccanosensibile",
+      "canal mecanossensível"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-trasportatori-commons",
+      "titulo": "File:Scheme sodium-potassium pump-pt-2.svg",
+      "busca": "sodium potassium ATPase pump Portuguese diagram",
+      "legenda": "Esquema com o Na⁺ saindo, o K⁺ entrando e a hidrólise de ATP.",
+      "alt": "Bomba na membrana com setas opostas para três íons sódio e dois íons potássio.",
+      "secao": 5
+    },
+    {
+      "id": "l-trasportatori-cotransporte",
+      "titulo": "File:Secondary active transport.png",
+      "busca": "secondary active transport sodium glucose David Nascari Alan Sved",
+      "legenda": "A Na⁺/K⁺-ATPase mantém o gradiente de Na⁺. No simporte, a entrada de Na⁺ pode impulsionar a entrada de glicose contra o gradiente dela.",
+      "alt": "Esquema de membrana com uma bomba que exporta Na⁺ e um segundo transportador com setas de entrada para Na⁺ e glicose.",
+      "secao": 1
+    }
+  ],
+  "quiz": [
+    {
+      "id": "l-trasportatori-q01",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "O que significa Km em uma curva saturável simples?",
+      "q_it": "Che cosa indica Km in una semplice curva di saturazione?",
+      "ex": "Km é um parâmetro de concentração medido no ensaio.",
+      "exp": [
+        "Identifique o platô como Vmax.",
+        "Divida essa velocidade por dois.",
+        "A concentração correspondente a essa velocidade é Km."
+      ],
+      "opts": [
+        "Concentração na qual v = Vmax/2",
+        "Velocidade máxima",
+        "Número de proteínas transportadoras",
+        "Concentração na qual v = 0",
+        "Energia liberada por ATP"
+      ],
+      "opts_it": [
+        "Concentrazione alla quale v = Vmax/2",
+        "Velocità massima",
+        "Numero di trasportatori",
+        "Concentrazione alla quale v = 0",
+        "Energia liberata dall’ATP"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q02",
+      "secao": 0,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual transportador usa luz como fonte direta de energia?",
+      "q_it": "Quale trasportatore usa la luce come fonte diretta di energia?",
+      "ex": "A bacteriorrodopsina é uma bomba de prótons acionada por luz.",
+      "exp": [
+        "O cromóforo absorve luz e induz rearranjos na proteína.",
+        "Esses rearranjos permitem o bombeamento de H⁺.",
+        "SERCA e Na⁺/K⁺-ATPase usam ATP, GLUT4 é passivo e CFTR é um canal regulado por ATP."
+      ],
+      "opts": [
+        "Bacteriorrodopsina",
+        "GLUT4",
+        "SERCA",
+        "Na⁺/K⁺-ATPase",
+        "CFTR"
+      ],
+      "opts_it": [
+        "Batteriorodopsina",
+        "GLUT4",
+        "SERCA",
+        "Na⁺/K⁺-ATPasi",
+        "CFTR"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q03",
+      "secao": 0,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Uma proteína transfere uma única espécie de soluto por ciclo. Como se chama essa modalidade?",
+      "q_it": "Una proteina trasferisce una sola specie di soluto per ciclo. Come si chiama questa modalità?",
+      "ex": "É um uniporte.",
+      "exp": [
+        "Conte as espécies envolvidas.",
+        "Uma única espécie caracteriza uniporte.",
+        "Simporte e antiporte envolvem fluxos acoplados de espécies distintas."
+      ],
+      "acc": [
+        "uniporte",
+        "uniporto"
+      ],
+      "acc_it": [
+        "uniporto"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q04",
+      "secao": 1,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual é a fonte imediata de energia que permite ao simportador intestinal captar glicose contra seu gradiente?",
+      "q_it": "Qual è la fonte immediata di energia che permette al simportatore intestinale di assumere glucosio contro gradiente?",
+      "ex": "A entrada de Na⁺ fornece a energia imediata.",
+      "exp": [
+        "O Na⁺ entra a favor do seu gradiente.",
+        "A passagem é acoplada à entrada de glicose.",
+        "A ATPase consome ATP em outra proteína para sustentar o gradiente."
+      ],
+      "opts": [
+        "Gradiente eletroquímico de Na⁺",
+        "Hidrólise de ATP pelo simportador",
+        "Gradiente de K⁺ através de GLUT",
+        "Luz captada pela glicose",
+        "Saída de Ca²⁺ pelo simportador"
+      ],
+      "opts_it": [
+        "Gradiente elettrochimico del Na⁺",
+        "Idrolisi di ATP da parte del simportatore",
+        "Gradiente di K⁺ attraverso GLUT",
+        "Luce assorbita dal glucosio",
+        "Uscita di Ca²⁺ dal simportatore"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q05",
+      "secao": 1,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Na⁺ e glicose entram juntos pelo mesmo carrier no enterócito. Como classificar o fluxo?",
+      "q_it": "Na⁺ e glucosio entrano insieme attraverso lo stesso carrier nell’enterocita. Come si classifica il flusso?",
+      "ex": "É um simporte que aproveita outro gradiente.",
+      "exp": [
+        "Há duas espécies com entrada no mesmo sentido.",
+        "O gradiente de Na⁺ sustenta a entrada desfavorável de glicose.",
+        "A descrição combina direção e fonte de energia."
+      ],
+      "opts": [
+        "Simporte ativo secundário",
+        "Antiporte ativo primário",
+        "Uniporte passivo",
+        "Simporte movido diretamente por ATP",
+        "Difusão simples dos dois solutos"
+      ],
+      "opts_it": [
+        "Simporto attivo secondario",
+        "Antiporto attivo primario",
+        "Uniporto passivo",
+        "Simporto alimentato direttamente da ATP",
+        "Diffusione semplice dei due soluti"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q06",
+      "secao": 1,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene o ciclo didático do simporte de Na⁺ e glicose, começando com o sítio voltado para o lúmen.",
+      "q_it": "Ordina il ciclo del simporto di Na⁺ e glucosio partendo dal sito esposto al lume.",
+      "ex": "Os substratos são captados antes do estado ocluído.",
+      "exp": [
+        "O lado de acesso inicial é apical.",
+        "A oclusão precede a abertura voltada ao citosol.",
+        "A proteína descarregada retorna à configuração inicial."
+      ],
+      "opts": [
+        "Ligar Na⁺ e glicose do lúmen",
+        "Ocluir os dois substratos",
+        "Expor o sítio ao citosol e liberar a carga",
+        "Retornar vazio para a conformação apical"
+      ],
+      "opts_it": [
+        "Legare Na⁺ e glucosio dal lume",
+        "Occludere i due substrati",
+        "Esporre il sito al citosol e rilasciare il carico",
+        "Tornare vuoto alla conformazione apicale"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q07",
+      "secao": 2,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual fluxo do trocador Na⁺/H⁺ ajuda a recuperar o pH citosólico após acidificação?",
+      "q_it": "Quale flusso dello scambiatore Na⁺/H⁺ aiuta a recuperare il pH citosolico dopo un’acidificazione?",
+      "ex": "Extrusar H⁺ ajuda a subir o pH.",
+      "exp": [
+        "O gradiente de Na⁺ favorece sua entrada.",
+        "O antiporte acopla a entrada à saída de H⁺.",
+        "Carregar H⁺ para dentro agravaria a acidificação."
+      ],
+      "opts": [
+        "Na⁺ entra e H⁺ sai",
+        "Na⁺ e H⁺ entram juntos",
+        "K⁺ entra e H⁺ entra",
+        "H⁺ entra enquanto bicarbonato sai",
+        "Glicose e H⁺ entram"
+      ],
+      "opts_it": [
+        "Na⁺ entra e H⁺ esce",
+        "Na⁺ e H⁺ entrano insieme",
+        "K⁺ entra e H⁺ entra",
+        "H⁺ entra mentre il bicarbonato esce",
+        "Glucosio e H⁺ entrano"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q08",
+      "secao": 2,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Qual ânion do sistema CO₂/água pode tamponar H⁺ no citosol?",
+      "q_it": "Quale anione del sistema CO₂/acqua può tamponare H⁺ nel citosol?",
+      "ex": "O bicarbonato participa do tamponamento.",
+      "exp": [
+        "O ânion é HCO₃⁻.",
+        "Ele participa de um equilíbrio que converte H⁺ e bicarbonato em CO₂ e água.",
+        "A disponibilidade de CO₂ também influencia o balanço."
+      ],
+      "acc": [
+        "bicarbonato",
+        "hidrogenocarbonato",
+        "hco3",
+        "hco3-"
+      ],
+      "acc_it": [
+        "bicarbonato",
+        "idrogenocarbonato",
+        "hco3-"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q09",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em qual face do enterócito a glicose normalmente sai por GLUT em direção ao interstício?",
+      "q_it": "Da quale lato dell’enterocita il glucosio esce normalmente tramite GLUT verso l’interstizio?",
+      "ex": "O GLUT basolateral faz a etapa de saída.",
+      "exp": [
+        "O simporte apical eleva a glicose citosólica.",
+        "O GLUT oferece passagem passiva para o interstício.",
+        "A polaridade organiza as duas etapas em série."
+      ],
+      "opts": [
+        "Basolateral",
+        "Apical",
+        "Face luminal do lisossomo",
+        "Membrana mitocondrial",
+        "Carioteca interna"
+      ],
+      "opts_it": [
+        "Basolaterale",
+        "Apicale",
+        "Lato luminale del lisosoma",
+        "Membrana mitocondriale",
+        "Involucro nucleare interno"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q10",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual GLUT aumenta na superfície de miócitos em resposta à insulina?",
+      "q_it": "Quale GLUT aumenta sulla superficie delle cellule muscolari in risposta all’insulina?",
+      "ex": "A insulina induz o recrutamento de GLUT4.",
+      "exp": [
+        "O músculo e o tecido adiposo são os exemplos clássicos.",
+        "O GLUT4 adicional amplia a capacidade de difusão facilitada.",
+        "GLUT1, GLUT2, GLUT3 e GLUT5 têm perfis de distribuição ou substrato diferentes."
+      ],
+      "opts": [
+        "GLUT4",
+        "GLUT1",
+        "GLUT2",
+        "GLUT3",
+        "GLUT5"
+      ],
+      "opts_it": [
+        "GLUT4",
+        "GLUT1",
+        "GLUT2",
+        "GLUT3",
+        "GLUT5"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q11",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual mecanismo acidifica o lúmen de um lisossomo consumindo ATP?",
+      "q_it": "Quale meccanismo acidifica il lume di un lisosoma consumando ATP?",
+      "ex": "A ATPase V concentra prótons no lúmen.",
+      "exp": [
+        "A hidrólise de ATP alimenta a transferência.",
+        "O acúmulo de H⁺ reduz o pH luminal.",
+        "ATP sintase, SERCA e TAP desempenham funções diferentes."
+      ],
+      "opts": [
+        "Bombeamento de H⁺ por ATPase tipo V",
+        "Síntese de ATP por ATP sintase mitocondrial",
+        "Entrada de K⁺ por GLUT",
+        "Bombeamento de Ca²⁺ para o retículo por SERCA",
+        "Transporte de peptídeos por TAP"
+      ],
+      "opts_it": [
+        "Pompaggio di H⁺ da parte di un’ATPasi di tipo V",
+        "Sintesi di ATP da parte dell’ATP sintasi mitocondriale",
+        "Ingresso di K⁺ tramite GLUT",
+        "Pompaggio di Ca²⁺ nel reticolo tramite SERCA",
+        "Trasporto di peptidi tramite TAP"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q12",
+      "secao": 4,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual mudança favorece o relaxamento da fibra muscular após o estímulo?",
+      "q_it": "Quale cambiamento favorisce il rilassamento della fibra muscolare dopo lo stimolo?",
+      "ex": "A SERCA reduz a concentração de Ca²⁺ livre citosólico.",
+      "exp": [
+        "O aumento de Ca²⁺ livre transmite o sinal de contração.",
+        "A SERCA bombeia Ca²⁺ para o lúmen do retículo.",
+        "As outras opções sustentam a disponibilidade de Ca²⁺ para a contração."
+      ],
+      "opts": [
+        "Retirada de Ca²⁺ citosólico pela SERCA",
+        "Liberação sustentada de Ca²⁺ do retículo",
+        "Abertura persistente dos canais de liberação de Ca²⁺",
+        "Aumento do Ca²⁺ ligado à troponina",
+        "Inibição da captação de Ca²⁺ pelo retículo"
+      ],
+      "opts_it": [
+        "Rimozione del Ca²⁺ citosolico tramite SERCA",
+        "Rilascio prolungato di Ca²⁺ dal reticolo",
+        "Apertura persistente dei canali di rilascio di Ca²⁺",
+        "Aumento del Ca²⁺ legato alla troponina",
+        "Inibizione dell’accumulo di Ca²⁺ nel reticolo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q13",
+      "secao": 4,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Qual família de ATPases normalmente sintetiza ATP aproveitando a força próton-motriz?",
+      "q_it": "Quale famiglia di ATPasi normalmente sintetizza ATP sfruttando la forza proton-motrice?",
+      "ex": "São as ATPases do tipo F, ou ATP sintases.",
+      "exp": [
+        "O gradiente de prótons armazena energia.",
+        "O fluxo de prótons alimenta a rotação da enzima.",
+        "A energia mecânica do ciclo favorece a formação de ATP a partir de ADP e fosfato."
+      ],
+      "acc": [
+        "tipo F",
+        "F",
+        "ATPases tipo F",
+        "ATP sintase"
+      ],
+      "acc_it": [
+        "tipo F",
+        "F",
+        "ATP sintasi"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q14",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual é a estequiometria da Na⁺/K⁺-ATPase por ATP hidrolisado?",
+      "q_it": "Qual è la stechiometria della Na⁺/K⁺-ATPasi per ATP idrolizzato?",
+      "ex": "Cada ciclo troca três sódios internos por dois potássios externos.",
+      "exp": [
+        "A proteína voltada para dentro liga três Na⁺.",
+        "A conformação exposta para fora libera Na⁺ e liga dois K⁺.",
+        "O retorno para a conformação interna libera os dois K⁺."
+      ],
+      "opts": [
+        "3 Na⁺ saem e 2 K⁺ entram",
+        "2 Na⁺ saem e 3 K⁺ entram",
+        "3 Na⁺ e 2 K⁺ entram",
+        "2 Na⁺ entram e 3 K⁺ saem",
+        "3 Na⁺ saem e 3 K⁺ entram"
+      ],
+      "opts_it": [
+        "Escono 3 Na⁺ ed entrano 2 K⁺",
+        "Escono 2 Na⁺ ed entrano 3 K⁺",
+        "Entrano 3 Na⁺ e 2 K⁺",
+        "Entrano 2 Na⁺ ed escono 3 K⁺",
+        "Escono 3 Na⁺ ed entrano 3 K⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q15",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual efeito elétrico resulta de um ciclo da Na⁺/K⁺-ATPase?",
+      "q_it": "Quale effetto elettrico deriva da un ciclo della Na⁺/K⁺-ATPasi?",
+      "ex": "O saldo é uma carga positiva para fora.",
+      "exp": [
+        "São três cátions monovalentes na saída.",
+        "Entram dois cátions monovalentes.",
+        "A diferença de um define a contribuição eletrogênica direta."
+      ],
+      "opts": [
+        "Uma carga positiva líquida sai",
+        "Uma carga positiva líquida entra",
+        "Duas cargas positivas líquidas entram",
+        "Três cargas positivas líquidas saem",
+        "O saldo elétrico é nulo"
+      ],
+      "opts_it": [
+        "Esce una carica positiva netta",
+        "Entra una carica positiva netta",
+        "Entrano due cariche positive nette",
+        "Escono tre cariche positive nette",
+        "Il bilancio elettrico è nullo"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q16",
+      "secao": 5,
+      "tipo": "ordem",
+      "nivel": "prova",
+      "q": "Ordene eventos da bomba a partir da conformação acessível ao citosol.",
+      "q_it": "Ordina gli eventi della pompa partendo dalla conformazione accessibile dal citosol.",
+      "ex": "O sódio é captado no lado interno antes de o potássio ligar.",
+      "exp": [
+        "A fosforilação favorece a via de saída de Na⁺.",
+        "Os sítios externos recebem K⁺ após a liberação de Na⁺.",
+        "A desfosforilação permite o retorno e a entrega de K⁺."
+      ],
+      "opts": [
+        "Ligar três Na⁺ citosólicos",
+        "Fosforilar e liberar Na⁺ para fora",
+        "Ligar dois K⁺ externos e desfosforilar",
+        "Voltar à conformação inicial e liberar K⁺ no citosol"
+      ],
+      "opts_it": [
+        "Legare tre Na⁺ citosolici",
+        "Fosforilarsi e rilasciare Na⁺ all’esterno",
+        "Legare due K⁺ esterni e defosforilarsi",
+        "Tornare alla conformazione iniziale e rilasciare K⁺ nel citosol"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q17",
+      "secao": 6,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "O que o ATP faz no funcionamento do CFTR?",
+      "q_it": "Che ruolo svolge l’ATP nel funzionamento di CFTR?",
+      "ex": "O CFTR usa ATP na regulação do canal.",
+      "exp": [
+        "A família ABC inclui essa exceção funcional.",
+        "Com o canal aberto, os ânions seguem seu gradiente eletroquímico.",
+        "O papel do ATP na abertura não implica bombeamento dos íons."
+      ],
+      "opts": [
+        "Regula a abertura de uma via de fluxo passivo",
+        "Bombeia três Cl⁻ por ciclo contra o gradiente",
+        "Converte CFTR em síntese de ATP",
+        "Troca diretamente Na⁺ por glicose",
+        "Elimina a seletividade do poro"
+      ],
+      "opts_it": [
+        "Regola l’apertura di una via di flusso passivo",
+        "Pompa tre Cl⁻ per ciclo contro gradiente",
+        "Converte CFTR in un enzima che sintetizza ATP",
+        "Scambia direttamente Na⁺ con glucosio",
+        "Elimina la selettività del poro"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q18",
+      "secao": 6,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "Se o gradiente de Cl⁻ se inverter e o CFTR continuar aberto, o fluxo líquido pode mudar de sentido.",
+      "q_it": "Se il gradiente elettrochimico del Cl⁻ si inverte e CFTR rimane aperto, il flusso netto può cambiare verso.",
+      "ex": "O fluxo de Cl⁻ em CFTR aberto é passivo.",
+      "exp": [
+        "O ATP regula o acesso ao poro.",
+        "O sentido do fluxo depende da força eletroquímica.",
+        "Invertendo essa força, pode-se inverter o fluxo."
+      ],
+      "correta": true
+    },
+    {
+      "id": "l-trasportatori-q19",
+      "secao": 7,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual função pertence ao filtro de seletividade de um canal?",
+      "q_it": "Quale funzione appartiene al filtro di selettività di un canale?",
+      "ex": "O filtro distingue os solutos que cruzam o poro.",
+      "exp": [
+        "São relevantes a geometria e a interação com o íon.",
+        "A seletividade é uma característica da passagem.",
+        "A comporta e o gradiente governam disponibilidade e força motriz, respectivamente."
+      ],
+      "opts": [
+        "Favorecer a passagem de certa espécie iônica",
+        "Fornecer ATP ao citosol",
+        "Inverter o gradiente iônico",
+        "Ditar sozinho quando a comporta abre",
+        "Formar vesículas de endocitose"
+      ],
+      "opts_it": [
+        "Favorire il passaggio di una determinata specie ionica",
+        "Fornire ATP al citosol",
+        "Invertire il gradiente ionico",
+        "Determinare da solo quando si apre il canale",
+        "Formare vescicole di endocitosi"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q20",
+      "secao": 7,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Qual fenômeno pode abrir um canal mecanossensível?",
+      "q_it": "Quale fenomeno può aprire un canale meccanosensibile?",
+      "ex": "A deformação mecânica pode modificar a conformação da proteína.",
+      "exp": [
+        "A membrana transmite uma força ao canal.",
+        "Essa força altera a probabilidade de abertura.",
+        "O soluto, se passar, segue seu próprio gradiente."
+      ],
+      "opts": [
+        "Estiramento da membrana",
+        "Elevação obrigatória de ATP citosólico",
+        "Redução da luz ambiente",
+        "Síntese de glicose",
+        "Mudança do volume nuclear isoladamente"
+      ],
+      "opts_it": [
+        "Tensione della membrana",
+        "Aumento obbligatorio dell’ATP citosolico",
+        "Riduzione della luce ambientale",
+        "Sintesi del glucosio",
+        "Variazione isolata del volume nucleare"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q21",
+      "secao": 7,
+      "tipo": "vf",
+      "nivel": "prova",
+      "q": "Todas as proteínas da família das aquaporinas conduzem exclusivamente água.",
+      "q_it": "Tutte le proteine della famiglia delle acquaporine conducono soltanto acqua.",
+      "ex": "Aquagliceroporinas também podem conduzir glicerol.",
+      "exp": [
+        "Entre as isoformas, há canais altamente seletivos para água.",
+        "Outras isoformas acomodam pequenos solutos neutros.",
+        "A propriedade de uma isoforma não vale automaticamente para toda a família."
+      ],
+      "correta": false
+    },
+    {
+      "id": "l-trasportatori-q22",
+      "secao": 7,
+      "tipo": "cp",
+      "nivel": "base",
+      "q": "Como se chama a região do poro que favorece a passagem de um tipo de íon?",
+      "q_it": "Come si chiama la regione del poro che favorisce il passaggio di un certo tipo di ione?",
+      "ex": "É o filtro de seletividade.",
+      "exp": [
+        "A comporta regula o acesso à via.",
+        "O filtro discrimina espécies por sua geometria e interações químicas.",
+        "O fluxo líquido da espécie selecionada ainda depende de seu gradiente."
+      ],
+      "acc": [
+        "filtro de seletividade",
+        "filtro seletivo"
+      ],
+      "acc_it": [
+        "filtro di selettività",
+        "filtro selettivo"
+      ]
+    },
+    {
+      "id": "l-trasportatori-q23",
+      "secao": 3,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Dois segmentos de intestino delgado têm a mesma atividade de Na⁺/K⁺-ATPase. Em um deles, o SGLT1 apical está inibido. Após adicionar Na⁺ e glicose ao lúmen, qual efeito é esperado no segmento com SGLT1 inibido?",
+      "q_it": "Due segmenti di intestino tenue hanno la stessa attività della Na⁺/K⁺-ATPasi. In uno dei due, SGLT1 apicale è inibito. Dopo aver aggiunto Na⁺ e glucosio nel lume, quale effetto ci si aspetta nel segmento con SGLT1 inibito?",
+      "ex": "O gradiente de Na⁺ só sustenta esse cotransporte quando a via apical funciona.",
+      "exp": [
+        "O SGLT1 acopla a captação de Na⁺ à de glicose no intestino delgado.",
+        "A bomba mantém o gradiente. O GLUT transporta glicose por difusão facilitada e não substitui o simporte.",
+        "A perda dessa via reduz a parcela da absorção de água associada à captação conjunta dos solutos."
+      ],
+      "opts": [
+        "Diminui a absorção de Na⁺ dependente de glicose e o ganho de absorção de água associado",
+        "Aumenta a absorção de Na⁺ dependente de glicose porque o gradiente de Na⁺ ainda existe",
+        "O GLUT basolateral passa a captar Na⁺ junto com glicose",
+        "A bomba basolateral passa a captar glicose diretamente do lúmen",
+        "A entrada apical acoplada de Na⁺ e glicose permanece igual, pois os dois solutos estão presentes"
+      ],
+      "opts_it": [
+        "Diminuisce l’assorbimento di Na⁺ dipendente dal glucosio e il relativo aumento dell’assorbimento di acqua",
+        "Aumenta l’assorbimento di Na⁺ dipendente dal glucosio perché il gradiente di Na⁺ è ancora presente",
+        "Il GLUT basolaterale inizia a captare Na⁺ insieme al glucosio",
+        "La pompa basolaterale inizia a captare glucosio direttamente dal lume",
+        "L’ingresso apicale accoppiato di Na⁺ e glucosio rimane invariato perché entrambi i soluti sono presenti"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q24",
+      "secao": 5,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Em um cardiomiócito exposto à digoxina, a concentração citosólica de Na⁺ sobe. Qual sequência explica a maior disponibilidade de Ca²⁺ para a contração?",
+      "q_it": "In un cardiomiocita esposto alla digossina aumenta la concentrazione citosolica di Na⁺. Quale sequenza spiega la maggiore disponibilità di Ca²⁺ per la contrazione?",
+      "ex": "A digoxina altera indiretamente o transporte de Ca²⁺ ao reduzir o gradiente de Na⁺.",
+      "exp": [
+        "A digoxina inibe a bomba que normalmente exporta Na⁺.",
+        "O Na⁺ citosólico sobe e favorece menos o modo do trocador que usa a entrada de Na⁺ para expulsar Ca²⁺. O trocador usa um gradiente, sem hidrolisar ATP diretamente.",
+        "Menor extrusão deixa mais Ca²⁺ disponível. A SERCA recaptura Ca²⁺ para o retículo e seu bloqueio reduziria essa recaptação."
+      ],
+      "opts": [
+        "Inibição da Na⁺/K⁺-ATPase, menor força para a entrada de Na⁺ pelo trocador Na⁺/Ca²⁺ e menor extrusão de Ca²⁺",
+        "Inibição da Na⁺/K⁺-ATPase, maior força para a entrada de Na⁺ pelo trocador e maior extrusão de Ca²⁺",
+        "Ativação da Na⁺/K⁺-ATPase, acúmulo citosólico de Na⁺ e menor extrusão de Ca²⁺",
+        "Bloqueio da SERCA, aumento da recaptação de Ca²⁺ pelo retículo e maior armazenamento de Ca²⁺",
+        "Ativação do trocador Na⁺/Ca²⁺ por hidrólise de ATP e maior extrusão de Ca²⁺"
+      ],
+      "opts_it": [
+        "Inibizione della Na⁺/K⁺-ATPasi, minore forza motrice per l’ingresso di Na⁺ tramite lo scambiatore Na⁺/Ca²⁺ e minore estrusione di Ca²⁺",
+        "Inibizione della Na⁺/K⁺-ATPasi, maggiore forza motrice per l’ingresso di Na⁺ tramite lo scambiatore e maggiore estrusione di Ca²⁺",
+        "Attivazione della Na⁺/K⁺-ATPasi, accumulo citosolico di Na⁺ e minore estrusione di Ca²⁺",
+        "Blocco della SERCA, aumento della ricaptazione di Ca²⁺ nel reticolo e maggiore accumulo di Ca²⁺ nel reticolo",
+        "Attivazione dello scambiatore Na⁺/Ca²⁺ per idrolisi di ATP e maggiore estrusione di Ca²⁺"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q25",
+      "secao": 6,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Na fibrose cística, a concentração de Cl⁻ no suor pode estar aumentada. Qual alteração local no ducto sudoríparo explica esse achado?",
+      "q_it": "Nella fibrosi cistica la concentrazione di Cl⁻ nel sudore può essere elevata. Quale alterazione nel dotto sudoriparo spiega questo dato?",
+      "ex": "Menos Cl⁻ é retirado do suor durante a passagem pelo ducto.",
+      "exp": [
+        "No ducto sudoríparo, o CFTR normalmente contribui para retirar Cl⁻ do líquido luminal.",
+        "Com essa via reduzida, mais Cl⁻ permanece no suor. Aumentar a reabsorção teria o efeito oposto.",
+        "O CFTR é um canal regulado por ATP. O cotransporte de Na⁺ e glicose é função do SGLT."
+      ],
+      "opts": [
+        "Redução da reabsorção de Cl⁻ do lúmen através do CFTR",
+        "Aumento da reabsorção de Cl⁻ do lúmen através do CFTR",
+        "Redução da secreção de Cl⁻ para o lúmen através do CFTR",
+        "Ativação de uma bomba de Cl⁻ no CFTR pela hidrólise de ATP",
+        "Redução do cotransporte de Na⁺ e glicose através do CFTR"
+      ],
+      "opts_it": [
+        "Riduzione del riassorbimento di Cl⁻ dal lume tramite CFTR",
+        "Aumento del riassorbimento di Cl⁻ dal lume tramite CFTR",
+        "Riduzione della secrezione di Cl⁻ nel lume tramite CFTR",
+        "Attivazione di una pompa di Cl⁻ in CFTR mediante idrolisi di ATP",
+        "Riduzione del cotrasporto di Na⁺ e glucosio tramite CFTR"
+      ],
+      "correta": 0
+    },
+    {
+      "id": "l-trasportatori-q26",
+      "secao": 7,
+      "tipo": "mc",
+      "nivel": "prova",
+      "q": "Num modelo de ducto coletor, a osmolaridade do interstício medular permanece maior que a do fluido luminal. O que é esperado após a vasopressina aumentar a quantidade de AQP2 na face apical?",
+      "q_it": "In un modello di dotto collettore, l’osmolarità dell’interstizio midollare rimane superiore a quella del fluido luminale. Che cosa ci si aspetta quando la vasopressina aumenta il numero di AQP2 sulla membrana apicale?",
+      "ex": "A AQP2 aumenta a permeabilidade apical à água e o gradiente osmótico favorece a reabsorção.",
+      "exp": [
+        "A vasopressina aumenta a disponibilidade de AQP2 na membrana voltada para o lúmen.",
+        "A diferença osmótica favorece a saída líquida de água do lúmen em direção ao interstício.",
+        "A AQP2 conduz água passivamente. Ela não transporta Na⁺ nem hidrolisa ATP para mover água."
+      ],
+      "opts": [
+        "Maior permeabilidade apical à água e maior reabsorção de água",
+        "Maior permeabilidade apical à água e maior fluxo para o lúmen",
+        "Menor permeabilidade apical à água e maior reabsorção de água",
+        "Maior reabsorção de Na⁺ diretamente pela AQP2",
+        "Bombeamento de água para o interstício por hidrólise direta de ATP pela AQP2"
+      ],
+      "opts_it": [
+        "Maggiore permeabilità apicale all’acqua e maggiore riassorbimento di acqua",
+        "Maggiore permeabilità apicale all’acqua e maggiore flusso verso il lume",
+        "Minore permeabilità apicale all’acqua e maggiore riassorbimento di acqua",
+        "Maggiore riassorbimento di Na⁺ direttamente tramite AQP2",
+        "Trasporto attivo di acqua verso l’interstizio mediante idrolisi diretta di ATP da parte di AQP2"
+      ],
+      "correta": 0
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "O que fica ocluído em um carrier?",
+      "verso": "O substrato fica ligado em um sítio temporariamente inacessível pelas duas faces.",
+      "it": "stato occluso"
+    },
+    {
+      "frente": "O que é Vmax?",
+      "verso": "O limite de velocidade do modelo saturável nas condições medidas.",
+      "it": "velocità massima"
+    },
+    {
+      "frente": "O que é Km no modelo simples?",
+      "verso": "Concentração de substrato na qual a velocidade é metade da Vmax.",
+      "it": "costante di Michaelis"
+    },
+    {
+      "frente": "O que descreve um uniporte?",
+      "verso": "A passagem de uma só espécie de soluto.",
+      "it": "uniporto"
+    },
+    {
+      "frente": "O que distingue simporte de antiporte?",
+      "verso": "No primeiro, ambas as espécies seguem no mesmo sentido. No segundo, os sentidos são opostos.",
+      "it": "simporto e antiporto"
+    },
+    {
+      "frente": "O que alimenta diretamente o transporte secundário?",
+      "verso": "O fluxo favorável de um soluto, acoplado ao fluxo desfavorável do outro.",
+      "it": "trasporto attivo secondario"
+    },
+    {
+      "frente": "Como o trocador Na⁺/H⁺ combate a acidificação?",
+      "verso": "Utiliza a entrada de Na⁺ para extrusar H⁺.",
+      "it": "scambiatore sodio-protone"
+    },
+    {
+      "frente": "Onde o enterócito usa simporte com Na⁺?",
+      "verso": "Na face apical, captando glicose do lúmen.",
+      "it": "membrana apicale"
+    },
+    {
+      "frente": "Como a glicose sai em direção ao interstício intestinal?",
+      "verso": "Por difusão facilitada via GLUT da face basolateral.",
+      "it": "membrana basolaterale"
+    },
+    {
+      "frente": "Qual GLUT é recrutado pela insulina?",
+      "verso": "GLUT4, sobretudo em músculo e tecido adiposo.",
+      "it": "GLUT4"
+    },
+    {
+      "frente": "O que a SERCA faz durante o relaxamento?",
+      "verso": "Devolve Ca²⁺ citosólico ao retículo sarcoplasmático usando ATP.",
+      "it": "pompa del calcio"
+    },
+    {
+      "frente": "Qual a estequiometria da Na⁺/K⁺-ATPase?",
+      "verso": "Por ATP hidrolisado, a bomba expulsa 3 Na⁺ e importa 2 K⁺.",
+      "it": "pompa sodio-potassio"
+    },
+    {
+      "frente": "Qual é a função de TAP?",
+      "verso": "Fornecer ao retículo peptídeos para apresentação por MHC I.",
+      "it": "trasportatore TAP"
+    },
+    {
+      "frente": "Por que CFTR é uma exceção entre os ABC?",
+      "verso": "É um canal passivo de ânions com abertura regulada por ATP.",
+      "it": "CFTR"
+    },
+    {
+      "frente": "O que regula a abertura de canais?",
+      "verso": "O estímulo depende do canal e pode incluir voltagem, ligante ou deformação mecânica.",
+      "it": "apertura del canale"
+    }
+  ]
+}

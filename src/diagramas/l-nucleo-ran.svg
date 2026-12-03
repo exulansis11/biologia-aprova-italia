@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" role="img" aria-label="Ran e os dois sentidos" focusable="false">
+  <title>Ran e os dois sentidos</title>
+  <desc>No núcleo, Ran-GEF troca GDP por GTP. Ran-GTP solta a carga da importina e estabiliza o complexo de exportação. Ran-GAP favorece a hidrólise no citosol.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif">
+    <g stroke="none"><text x="160" y="23" font-size="18" font-weight="650" text-anchor="middle" fill="currentColor">Ran e os dois sentidos</text></g>
+    <rect x="10" y="39" width="300" height="37" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="10" y="39" width="300" height="37" rx="8"/><text stroke="none" x="160.0" y="62.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Núcleo · Ran-GEF · GDP → GTP</text>
+    <rect x="10" y="204" width="300" height="37" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="10" y="204" width="300" height="37" rx="8"/><text stroke="none" x="160.0" y="227.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Citosol · Ran-GAP · GTP → GDP</text>
+    <path d="M10 163h300" opacity=".45" stroke-dasharray="3 5"/>
+    <path d="M81 193 L81 145 M77 152 L81 145 L85 152"/>
+    <path d="M237 145 L237 193 M241 186 L237 193 L233 186"/>
+    <rect x="10" y="84" width="144" height="56" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="10" y="84" width="144" height="56" rx="8"/><text stroke="none" x="82.0" y="107.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Importação</text><text stroke="none" x="82.0" y="126.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Carga é liberada</text>
+    <rect x="166" y="84" width="144" height="56" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="166" y="84" width="144" height="56" rx="8"/><text stroke="none" x="238.0" y="107.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Exportação</text><text stroke="none" x="238.0" y="126.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Complexo se forma</text>
+    <text stroke="none" x="160" y="259" font-size="14" font-weight="400" text-anchor="middle" fill="currentColor">Ran-GTP atua no lado nuclear.</text>
+  </g>
+</svg>

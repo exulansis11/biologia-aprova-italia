@@ -1,0 +1,1635 @@
+{
+  "id": "l-citoscheletro",
+  "versao": 2,
+  "abertura": "Compare as três famílias de filamentos pelo diâmetro, pela forma e pelo trabalho que fazem. Depois, diferencie o microtúbulo, o centríolo e o centrossomo.",
+  "secoes": [
+    {
+      "titulo": "Uma rede que muda de forma",
+      "titulo_it": "Una rete dinamica",
+      "blocos": [
+        {
+          "texto": "O citoesqueleto (*citoscheletro*) é uma rede de filamentos proteicos que ajuda a sustentar a célula, organizar seu interior e realizar movimentos. Um arranjo pode persistir mesmo quando seus componentes individuais se renovam. Outros arranjos se desmontam e se reorganizam à medida que a célula se move ou se divide."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Família",
+              "Diâmetro aproximado",
+              "Subunidades",
+              "Funções características"
+            ],
+            "linhas": [
+              [
+                "Microfilamentos",
+                "5–8 nm",
+                "Actina",
+                "Córtex, microvilos, contração e citocinese"
+              ],
+              [
+                "Microtúbulos",
+                "25 nm",
+                "Dímeros de α/β-tubulina",
+                "Transporte, fuso e axonema"
+              ],
+              [
+                "Filamentos intermediários",
+                "10 nm",
+                "Proteínas da família, como queratinas e laminas",
+                "Resistência à tensão e sustentação nuclear"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Pense num feixe mantido pela troca constante de peças. O feixe continua visível, embora algumas subunidades entrem e outras saiam. Observar a forma estável da rede em uma imagem não revela a velocidade dessas trocas."
+        },
+        {
+          "complemento": "Ao final da divisão de uma célula animal, duas estruturas se ocupam de tarefas distintas. Os microtúbulos do fuso separam os cromossomos. Na região equatorial, actina e miosina formam um anel que estreita a célula até separar os citoplasmas."
+        },
+        {
+          "diagrama": "l-citoscheletro-familias"
+        },
+        {
+          "figura": "l-citoscheletro-commons"
+        }
+      ]
+    },
+    {
+      "titulo": "Actina no córtex e nas projeções",
+      "titulo_it": "Actina nella corteccia cellulare",
+      "blocos": [
+        {
+          "texto": "Microfilamentos (*microfilamenti*) são polímeros helicoidais flexíveis de actina (*actina*). Concentram-se no córtex celular (*corteccia cellulare*), logo abaixo da membrana plasmática, onde podem formar feixes e redes que sustentam a forma da célula."
+        },
+        {
+          "texto": "Feixes de actina sustentam microvilos (*microvilli*) de células do intestino e filopódios (*filopodi*). Redes de actina sustentam lamelipódios (*lamellipodi*) na locomoção. A actina também integra fibras de tensão ligadas a adesões focais, participa da contração muscular e atua na citocinese (*citodieresi*) das células animais."
+        },
+        {
+          "prova": "Para microfilamentos, a tabela do material indica **5–7 nm** e a figura, **cerca de 8 nm**. Se a questão falar do eixo de um microvilo, procure **actina**. Para o eixo de um cílio típico, procure **microtúbulos**."
+        },
+        {
+          "complemento": "Um microvilo aumenta a área de contato da superfície intestinal. A estrutura que o sustenta é diferente da de um cílio móvel, cujo batimento pode deslocar fluido sobre o epitélio respiratório."
+        },
+        {
+          "complemento": "Uma célula em migração pode usar uma rede de actina para empurrar o lamelipódio e feixes contráteis para transmitir força aos pontos de adesão. É a organização dos filamentos, somada à ligação com outras proteínas, que permite à actina empurrar numa região e tracionar em outra."
+        },
+        {
+          "modelo": "l-citoscheletro",
+          "etapa": 1
+        },
+        {
+          "figura": "l-citoscheletro-epitelio-mes"
+        }
+      ]
+    },
+    {
+      "titulo": "Microtúbulos como trilhos e eixos",
+      "titulo_it": "Microtubuli e trasporto",
+      "blocos": [
+        {
+          "texto": "Microtúbulos (*microtubuli*) são cilindros ocos de cerca de 25 nm. Dímeros de tubulina (*tubulina*) se associam reversivelmente à parede do tubo. Em corte transversal, a parede típica tem 13 protofilamentos (*protofilamenti*) ao redor de um centro oco."
+        },
+        {
+          "texto": "Microtúbulos ajudam a posicionar organelas, servem de trilhos para o transporte de cargas e compõem o fuso mitótico (*fuso mitotico*). Cílios e flagelos eucarióticos móveis típicos têm um eixo com nove pares periféricos e dois microtúbulos centrais. O corpo basal (*corpo basale*) organiza a base da projeção."
+        },
+        {
+          "complemento": "Assim como um trilho orienta um veículo, um microtúbulo orienta o movimento de cargas. Proteínas motoras se deslocam sobre o trilho e levam, por exemplo, vesículas pelo citoplasma."
+        },
+        {
+          "complemento": "Em algumas formas de **discinesia ciliar primária** (*discinesia ciliare primaria*), defeitos na dineína do axonema prejudicam o batimento dos cílios. O muco fica mais difícil de remover das vias respiratórias. A combinação clássica de bronquiectasias, sinusite crônica e *situs inversus* é chamada de síndrome de Kartagener."
+        }
+      ]
+    },
+    {
+      "titulo": "Filamentos intermediários sob tensão",
+      "titulo_it": "Filamenti intermedi e resistenza",
+      "blocos": [
+        {
+          "texto": "Filamentos intermediários (*filamenti intermedi*) têm aspecto de cabos de cerca de 10 nm. A família de proteínas que pode formá-los é variada. No núcleo, as laminas formam a lâmina nuclear (*lamina nucleare*) junto à face interna do envoltório. No citoplasma, outros tipos ajudam as células a resistir à tensão."
+        },
+        {
+          "texto": "Em epitélios, redes de filamentos se apoiam em junções celulares (*giunzioni cellulari*). Ao conectar pontos de ancoragem, contribuem para a resistência mecânica do tecido inteiro. Os slides também ilustram filamentos intermediários em neurônios."
+        },
+        {
+          "complemento": "Quando um epitélio é esticado, a força pode passar de uma célula à seguinte por essas junções. A rede espalha a carga mecânica por uma área maior."
+        },
+        {
+          "complemento": "Algumas formas de **epidermólise bolhosa simples** envolvem alterações nas queratinas 5 ou 14, que formam filamentos intermediários nas células basais da epiderme. O atrito pode romper essas células e produzir bolhas. Na lição do envoltório nuclear, outro tipo de filamento intermediário tem função de sustentação, a lâmina nuclear."
+        }
+      ]
+    },
+    {
+      "titulo": "Centrossomo e centríolos",
+      "titulo_it": "Centrosoma e centrioli",
+      "blocos": [
+        {
+          "texto": "Na célula animal típica, o centrossomo (*centrosoma*) fica perto do núcleo e funciona como um centro organizador de microtúbulos. Inclui dois centríolos (*centrioli*), cercados por material pericentriolar, ao qual se associa a organização de microtúbulos que irradiam pelo citoplasma. A maioria das células vegetais organiza microtúbulos sem esse arranjo centriolar típico."
+        },
+        {
+          "texto": "Os dois centríolos têm eixos aproximadamente perpendiculares. Cada cilindro mostra nove trincas periféricas; em cada trinca há um microtúbulo completo e dois parciais. Na figura de referência, um centríolo mede aproximadamente 500 nm de comprimento e 200 nm de largura."
+        },
+        {
+          "prova": "Em um centrossomo animal típico, conte **dois centríolos em ângulo reto**. Em um centríolo, conte **nove trincas**. Em um cílio móvel típico, conte **nove pares periféricos** no eixo."
+        },
+        {
+          "complemento": "O fuso atua diretamente no movimento cromossômico. Centrossomos ajudam a organizar seus microtúbulos. Essa relação explica por que o papel dos centríolos na movimentação dos cromossomos é indireto."
+        },
+        {
+          "complemento": "O fuso precisa ajustar o comprimento de seus microtúbulos para posicionar e separar cromossomos. A **colchicina** prejudica a montagem dos microtúbulos, enquanto o **paclitaxel** (Taxol) os estabiliza e reduz sua dinâmica. Os efeitos sobre a estabilidade são diferentes, mas ambos podem comprometer a mitose."
+        },
+        {
+          "diagrama": "l-citoscheletro-centriolos"
+        },
+        {
+          "diagrama": "l-citoscheletro-dinamica-do-fuso"
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Actina sustenta projeções e atua em movimentos. Microtúbulos orientam o transporte e formam o fuso e o eixo dos cílios. Filamentos intermediários resistem à tensão.",
+    "O córtex celular é rico em actina, enquanto a lâmina nuclear é uma rede de filamentos intermediários.",
+    "O centrossomo animal típico reúne dois centríolos, cada um com nove trincas de microtúbulos."
+  ],
+  "vocabulario": [
+    [
+      "citoscheletro",
+      "citoesqueleto"
+    ],
+    [
+      "microfilamento",
+      "microfilamento"
+    ],
+    [
+      "actina",
+      "actina"
+    ],
+    [
+      "corteccia cellulare",
+      "córtex celular"
+    ],
+    [
+      "microvillo",
+      "microvilo",
+      "Diferente de ciglio, que significa cílio."
+    ],
+    [
+      "filopodio",
+      "filopódio"
+    ],
+    [
+      "lamellipodio",
+      "lamelipódio"
+    ],
+    [
+      "adesione focale",
+      "adesão focal"
+    ],
+    [
+      "citodieresi",
+      "citocinese",
+      "Separação do citoplasma."
+    ],
+    [
+      "microtubulo",
+      "microtúbulo"
+    ],
+    [
+      "tubulina",
+      "tubulina"
+    ],
+    [
+      "dimero",
+      "dímero"
+    ],
+    [
+      "protofilamento",
+      "protofilamento"
+    ],
+    [
+      "fuso mitotico",
+      "fuso mitótico"
+    ],
+    [
+      "ciglio",
+      "cílio"
+    ],
+    [
+      "flagello",
+      "flagelo"
+    ],
+    [
+      "corpo basale",
+      "corpo basal"
+    ],
+    [
+      "assonema",
+      "axonema",
+      "Estrutura interna de cílios e flagelos eucarióticos."
+    ],
+    [
+      "filamento intermedio",
+      "filamento intermediário"
+    ],
+    [
+      "lamina nucleare",
+      "lâmina nuclear"
+    ],
+    [
+      "giunzione cellulare",
+      "junção celular"
+    ],
+    [
+      "centrosoma",
+      "centrossomo"
+    ],
+    [
+      "centriolo",
+      "centríolo"
+    ],
+    [
+      "tripletta",
+      "trinca",
+      "Grupo de três microtúbulos no centríolo."
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-citoscheletro-commons",
+      "titulo": "File:Cytoskeleton.jpg",
+      "busca": "HeLa cytoskeleton fluorescent actin red microtubules green Wikimedia Cytoskeleton.jpg",
+      "legenda": "Imunofluorescência em células HeLa. Os filamentos de actina aparecem em vermelho e os microtúbulos, em verde.",
+      "alt": "Células marcadas por feixes vermelhos de actina e uma rede verde de microtúbulos.",
+      "secao": 0
+    },
+    {
+      "id": "l-citoscheletro-epitelio-mes",
+      "titulo": "File:Bronchiolar epithelium 3 - SEM.jpg",
+      "busca": "Charles Daghlian bronchiolar epithelium 3 SEM cilia microvilli",
+      "legenda": "Microscopia eletrônica de varredura do epitélio das vias aéreas. Compare os cílios alongados com os microvilos mais curtos.",
+      "alt": "Superfície de epitélio respiratório com tufos de cílios compridos e células vizinhas com pequenas projeções.",
+      "secao": 1
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o2-3",
+      "tipo": "mc",
+      "q": "Qual conjunto de afirmações sobre centríolos é considerado válido pelo material?",
+      "q_it": "Quale insieme di affermazioni sui centrioli considera valido il materiale?",
+      "opts": [
+        "Duplicam-se antes da divisão",
+        "Controlam o movimento dos cromossomos",
+        "Organizam o citoesqueleto",
+        "Todas as anteriores"
+      ],
+      "opts_it": [
+        "Si duplicano prima della divisione",
+        "Controllano il movimento dei cromosomi",
+        "Organizzano il citoscheletro",
+        "Tutte le precedenti"
+      ],
+      "secao": 4,
+      "ex": "O gabarito é “todas as anteriores”, mas as afirmações misturam eventos e atribuições indiretas.",
+      "exp": [
+        "Duplicar-se antes da divisão descreve um evento, não uma função.",
+        "O movimento cromossômico é mediado pelo fuso; o papel dos centríolos é indireto.",
+        "A organização dos microtúbulos se relaciona ao centrossomo. Cada opção individual é incompleta para o conjunto esperado."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.3",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-8",
+      "tipo": "mc",
+      "q": "Qual par de fibras está associado, na ordem, à citocinese e à propulsão do flagelo?",
+      "q_it": "Quale coppia di fibre è associata, nell’ordine, alla citodieresi e alla propulsione del flagello?",
+      "opts": [
+        "Microfilamentos e microtúbulos",
+        "Microtúbulos e filamentos intermediários",
+        "Filamentos intermediários e microtúbulos",
+        "Microfilamentos e filamentos intermediários"
+      ],
+      "opts_it": [
+        "Microfilamenti e microtubuli",
+        "Microtubuli e filamenti intermedi",
+        "Filamenti intermedi e microtubuli",
+        "Microfilamenti e filamenti intermedi"
+      ],
+      "secao": 1,
+      "ex": "A actina participa da citocinese; o flagelo tem microtúbulos.",
+      "exp": [
+        "Microtúbulos na primeira posição confundem o fuso com a divisão do citoplasma.",
+        "Filamentos intermediários na primeira posição confundem resistência com contração.",
+        "Filamentos intermediários na segunda posição não explicam a estrutura flagelar."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.8",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-9",
+      "tipo": "mc",
+      "q": "Um agente aneugênico afeta a formação do fuso e a etapa em que o citoplasma é dividido durante a formação de gametas. Qual alternativa indica, respectivamente, o filamento que compõe o fuso e o nome dessa última etapa?",
+      "q_it": "Un agente aneugenico altera il fuso e la separazione del citoplasma durante la formazione dei gameti. Quale alternativa indica, rispettivamente, il filamento del fuso e il nome di quest’ultima fase?",
+      "opts": [
+        "Macrofilamentos e telófase",
+        "Filamentos intermediários e mitose",
+        "Microtúbulos e citocinese",
+        "Microfilamentos e espermatogênese"
+      ],
+      "opts_it": [
+        "Macrofilamenti e telofase",
+        "Filamenti intermedi e mitosi",
+        "Microtubuli e citodieresi",
+        "Microfilamenti e spermatogenesi"
+      ],
+      "secao": 2,
+      "ex": "O fuso tem microtúbulos. A citocinese é a separação do citoplasma, da qual participa a actina.",
+      "exp": [
+        "Macrofilamentos não são as fibras do fuso, e telófase se refere à etapa nuclear.",
+        "Filamentos intermediários não formam o fuso, e mitose é ampla demais para o processo pedido.",
+        "Microfilamentos atuam na citocinese, mas não são o componente pedido do fuso. Espermatogênese é todo o processo de formação."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.9",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-10",
+      "tipo": "mc",
+      "q": "Na superfície da traqueia, qual par identifica as projeções que movem o muco e seu arcabouço?",
+      "q_it": "Sulla superficie della trachea, quale coppia identifica le proiezioni che spostano il muco e il loro scheletro interno?",
+      "opts": [
+        "Vilosidades, filamentos intermediários",
+        "Microvilos, microtúbulos",
+        "Cílios, microtúbulos",
+        "Flagelos, microfilamentos"
+      ],
+      "opts_it": [
+        "Villi, filamenti intermedi",
+        "Microvilli, microtubuli",
+        "Ciglia, microtubuli",
+        "Flagelli, microfilamenti"
+      ],
+      "secao": 2,
+      "ex": "As projeções móveis são cílios com microtúbulos.",
+      "exp": [
+        "Vilosidades não descrevem os apêndices móveis desse epitélio.",
+        "Microvilos têm feixes de actina.",
+        "Flagelos também têm microtúbulos, mas não correspondem aos cílios traqueais do caso."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.10",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-11",
+      "tipo": "mc",
+      "q": "O epitélio ciliado da tuba uterina ajuda a deslocar o ovócito. Que filamento forma o eixo dos cílios?",
+      "q_it": "L’epitelio ciliato della tuba uterina contribuisce al trasporto dell’ovocita. Quale filamento forma l’asse delle ciglia?",
+      "opts": [
+        "Microfilamentos",
+        "Microtúbulos",
+        "Flagelos",
+        "Filamentos intermediários"
+      ],
+      "opts_it": [
+        "Microfilamenti",
+        "Microtubuli",
+        "Flagelli",
+        "Filamenti intermedi"
+      ],
+      "secao": 2,
+      "ex": "A armação dos cílios é microtubular.",
+      "exp": [
+        "Microfilamentos reforçam outras projeções, como microvilos.",
+        "Flagelo é um apêndice, não uma fibra do cílio.",
+        "Filamentos intermediários reforçam tecidos."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.11",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-12",
+      "tipo": "mc",
+      "q": "Durante o deslocamento de um macrófago, qual componente sustenta suas projeções de superfície?",
+      "q_it": "Durante lo spostamento di un macrofago, quale componente sostiene le protrusioni della sua superficie?",
+      "opts": [
+        "Microfilamentos",
+        "Microtúbulos",
+        "Glicocálix",
+        "Cílios e flagelos"
+      ],
+      "opts_it": [
+        "Microfilamenti",
+        "Microtubuli",
+        "Glicocalice",
+        "Ciglia e flagelli"
+      ],
+      "secao": 1,
+      "ex": "Os microfilamentos de actina reorganizam o córtex nas projeções móveis.",
+      "exp": [
+        "Microtúbulos participam de outros tipos de movimento e do transporte celular.",
+        "O glicocálix reveste a superfície e não é uma fibra interna.",
+        "Cílios e flagelos produzem outro tipo de motilidade."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.12",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-13",
+      "tipo": "mc",
+      "q": "Qual componente filamentoso está diretamente envolvido na contração muscular?",
+      "q_it": "Quale componente filamentoso è direttamente coinvolto nella contrazione del muscolo?",
+      "opts": [
+        "Microfilamentos",
+        "Filamentos intermediários",
+        "Microtúbulos",
+        "Centríolos"
+      ],
+      "opts_it": [
+        "Microfilamenti",
+        "Filamenti intermedi",
+        "Microtubuli",
+        "Centrioli"
+      ],
+      "secao": 1,
+      "ex": "A actina dos microfilamentos participa diretamente da contração.",
+      "exp": [
+        "Filamentos intermediários reforçam a estrutura mecânica.",
+        "Microtúbulos formam estruturas como o fuso e os cílios.",
+        "Centríolos fazem parte do centrossomo e não do aparelho contrátil."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.13",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-14",
+      "tipo": "mc",
+      "q": "Entre as alternativas, qual função está mais diretamente ligada aos filamentos intermediários?",
+      "q_it": "Quale delle seguenti funzioni è più direttamente associata ai filamenti intermedi?",
+      "opts": [
+        "Resistência à compressão",
+        "Formação do fuso",
+        "Capacidade de se dividir",
+        "Transporte de substâncias"
+      ],
+      "opts_it": [
+        "Resistenza alla compressione",
+        "Formazione del fuso",
+        "Capacità di dividersi",
+        "Trasporto di sostanze"
+      ],
+      "secao": 3,
+      "ex": "O gabarito escolhe a resistência mecânica. A formulação “compressão” é imprecisa: os filamentos intermediários se destacam pela resistência à tensão.",
+      "exp": [
+        "O fuso é formado por microtúbulos.",
+        "A separação do citoplasma envolve microfilamentos.",
+        "O transporte de cargas pode recorrer a microtúbulos."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.14",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-15",
+      "tipo": "mc",
+      "q": "Um defeito na estrutura da cauda impede a propulsão do espermatozoide. Qual componente forma o eixo desse flagelo?",
+      "q_it": "Un difetto strutturale della coda impedisce allo spermatozoo di avanzare. Quale componente forma l’asse del flagello?",
+      "opts": [
+        "Retículo endoplasmático",
+        "Vacúolos",
+        "Complexo de Golgi",
+        "Microtúbulos"
+      ],
+      "opts_it": [
+        "Reticolo endoplasmatico",
+        "Vacuoli",
+        "Apparato di Golgi",
+        "Microtubuli"
+      ],
+      "secao": 2,
+      "ex": "Os microtúbulos integram o flagelo que gera propulsão.",
+      "exp": [
+        "O retículo produz e encaminha cargas celulares.",
+        "Vacúolos são compartimentos e não fibras propulsoras.",
+        "O Golgi contribui para o acrossomo, não para o arcabouço flagelar."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.15",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-16",
+      "tipo": "mc",
+      "q": "Os microfilamentos de um leucócito foram afetados e a célula tem dificuldade para mudar de forma. Qual consequência é mais direta?",
+      "q_it": "I microfilamenti di un leucocita sono alterati e la cellula fatica a cambiare forma. Quale conseguenza è più diretta?",
+      "opts": [
+        "Diminuição da fagocitose de outras células",
+        "Melhora do suporte celular",
+        "Diminuição da atividade dos centríolos",
+        "Comprometimento do fuso mitótico"
+      ],
+      "opts_it": [
+        "Diminuzione della fagocitosi di altre cellule",
+        "Miglioramento del sostegno cellulare",
+        "Diminuzione dell’attività dei centrioli",
+        "Compromissione del fuso mitotico"
+      ],
+      "secao": 1,
+      "ex": "A actina auxilia o englobamento, de modo que a fagocitose pode cair.",
+      "exp": [
+        "Uma lesão da rede não prevê melhora do suporte.",
+        "Centríolos e fuso pertencem à organização microtubular.",
+        "O defeito especificado está no córtex de actina."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.16",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-17",
+      "tipo": "mc",
+      "q": "Um leucócito cerca um patógeno com projeções de membrana e o internaliza. Qual par descreve o evento e a fibra envolvida?",
+      "q_it": "Un leucocita circonda un patogeno con protrusioni di membrana e lo internalizza. Quale coppia descrive l’evento e la fibra coinvolta?",
+      "opts": [
+        "Fagocitose e microfilamentos",
+        "Pinocitose e microtúbulos",
+        "Fagocitose e microtúbulos",
+        "Exocitose e microfilamentos"
+      ],
+      "opts_it": [
+        "Fagocitosi e microfilamenti",
+        "Pinocitosi e microtubuli",
+        "Fagocitosi e microtubuli",
+        "Esocitosi e microfilamenti"
+      ],
+      "secao": 1,
+      "ex": "A captação da partícula é fagocitose e mobiliza actina.",
+      "exp": [
+        "Pinocitose está associada à captação de fluido.",
+        "Microtúbulos não são a principal fibra das protrusões que englobam o patógeno.",
+        "Na exocitose, o fluxo de material é para fora."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.17",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-18",
+      "tipo": "mc",
+      "q": "Como se chama a rede de fibras que percorre o citoplasma?",
+      "q_it": "Come si chiama l’insieme delle fibre che attraversano il citoplasma?",
+      "opts": [
+        "Centríolos",
+        "Citoesqueleto",
+        "Ácidos nucleicos",
+        "Flagelos"
+      ],
+      "opts_it": [
+        "Centrioli",
+        "Citoscheletro",
+        "Acidi nucleici",
+        "Flagelli"
+      ],
+      "secao": 0,
+      "ex": "Citoesqueleto é o nome do conjunto de fibras.",
+      "exp": [
+        "Os centríolos são estruturas especializadas da organização microtubular.",
+        "Ácidos nucleicos são moléculas, não o conjunto de fibras proteicas.",
+        "Flagelos são apêndices montados a partir de uma parte desse sistema."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.18",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-19",
+      "tipo": "mc",
+      "q": "Qual sistema sustenta a forma da célula por meio de uma rede de fibras?",
+      "q_it": "Quale sistema sostiene la forma della cellula grazie a una rete di fibre?",
+      "opts": [
+        "Citoplasma",
+        "Mitocôndrias",
+        "Citoesqueleto",
+        "Ribossomos"
+      ],
+      "opts_it": [
+        "Citoplasma",
+        "Mitocondri",
+        "Citoscheletro",
+        "Ribosomi"
+      ],
+      "secao": 0,
+      "ex": "A arquitetura de fibras do citoesqueleto oferece suporte mecânico.",
+      "exp": [
+        "O citoplasma é a região que inclui essa rede.",
+        "Mitocôndrias participam da produção de ATP.",
+        "Ribossomos sintetizam proteínas; não são a rede de sustentação."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.19",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-20",
+      "tipo": "mc",
+      "q": "Em qual tipo celular falta uma parede externa à membrana plasmática?",
+      "q_it": "In quale tipo cellulare manca una parete esterna alla membrana plasmatica?",
+      "opts": [
+        "Vegetal",
+        "Animal",
+        "Animal e vegetal",
+        "Nenhum dos dois"
+      ],
+      "opts_it": [
+        "Vegetale",
+        "Animale",
+        "Animale e vegetale",
+        "Nessuno dei due"
+      ],
+      "secao": 0,
+      "ex": "A célula animal típica tem membrana e citoesqueleto, mas não parede celular.",
+      "exp": [
+        "Na célula vegetal típica, a parede está presente.",
+        "“Ambas” implicaria ausência também na vegetal.",
+        "“Nenhuma” implicaria presença também na animal."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.20",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-21",
+      "tipo": "mc",
+      "q": "Quais atividades a rede de fibras citoplasmáticas pode desempenhar segundo o material?",
+      "q_it": "Quali attività può svolgere l’impalcatura citoplasmatica secondo il materiale?",
+      "opts": [
+        "Manter organelas em posição",
+        "Mudar a forma celular",
+        "Ancorar enzimas citoplasmáticas",
+        "Todas as anteriores"
+      ],
+      "opts_it": [
+        "Mantenere in posizione gli organelli",
+        "Modificare la forma cellulare",
+        "Ancorare enzimi citoplasmatici",
+        "Tutte le precedenti"
+      ],
+      "secao": 0,
+      "ex": "O exercício reúne as três funções na resposta.",
+      "exp": [
+        "A rede pode sustentar posições de organelas.",
+        "A reorganização da rede permite mudar a forma celular.",
+        "O material também inclui ancoragem de enzimas. Cada alternativa isolada deixa de fora as outras atribuições."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.21",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-22",
+      "tipo": "mc",
+      "q": "Qual sistema celular está mais diretamente ligado à motilidade?",
+      "q_it": "Quale sistema cellulare è più direttamente legato alla motilità?",
+      "opts": [
+        "Citoesqueleto",
+        "Centríolos",
+        "Retículo endoplasmático",
+        "Complexo de Golgi"
+      ],
+      "opts_it": [
+        "Citoscheletro",
+        "Centrioli",
+        "Reticolo endoplasmatico",
+        "Apparato di Golgi"
+      ],
+      "secao": 0,
+      "ex": "As fibras do citoesqueleto sustentam movimentos de vários tipos.",
+      "exp": [
+        "Centríolos participam de uma parte da organização dos microtúbulos.",
+        "O retículo se relaciona a síntese e transporte de cargas.",
+        "O Golgi modifica e distribui cargas, não gera diretamente esses movimentos."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.22",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-23",
+      "tipo": "vf",
+      "q": "Os filamentos podem ser desmontados numa região da célula e remontados em outra.",
+      "q_it": "I filamenti possono essere smontati in una regione della cellula e riassemblati altrove.",
+      "secao": 0,
+      "ex": "A afirmação é verdadeira para a rede dinâmica apresentada nos slides.",
+      "exp": [
+        "Os filamentos podem trocar componentes.",
+        "A reorganização pode ocorrer localmente, permitindo alterar a distribuição da rede.",
+        "Marcar falso trataria a rede como permanentemente fixa."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.23",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-24",
+      "tipo": "mc",
+      "q": "Quantas trincas de microtúbulos aparecem em um corte transversal de um centríolo?",
+      "q_it": "Quante triplette di microtubuli si contano in una sezione trasversale di un centriolo?",
+      "opts": [
+        "Três trincas",
+        "Seis trincas",
+        "Nove trincas",
+        "Doze trincas"
+      ],
+      "opts_it": [
+        "Tre triplette",
+        "Sei triplette",
+        "Nove triplette",
+        "Dodici triplette"
+      ],
+      "secao": 4,
+      "ex": "O cilindro tem nove trincas em torno do centro.",
+      "exp": [
+        "Três é o número de componentes em cada trinca, não o número de grupos.",
+        "Seis subestima a contagem no anel.",
+        "Doze acrescentaria três grupos à configuração mostrada."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.24",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-25",
+      "tipo": "mc",
+      "q": "Em qual organismo unicelular o citoesqueleto permite estender pseudópodes?",
+      "q_it": "In quale organismo unicellulare il citoscheletro permette di estendere pseudopodi?",
+      "opts": [
+        "Anêmona-do-mar",
+        "Ameba",
+        "Água-viva",
+        "Esponja"
+      ],
+      "opts_it": [
+        "Anemone di mare",
+        "Ameba",
+        "Medusa",
+        "Spugna"
+      ],
+      "secao": 1,
+      "ex": "A ameba é o exemplo de organismo unicelular que estende pseudópodes.",
+      "exp": [
+        "Anêmonas e águas-vivas são animais multicelulares.",
+        "A esponja também é multicelular.",
+        "A pergunta se refere a um organismo inteiro, não a possíveis protrusões de células isoladas."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.25",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-26",
+      "tipo": "mc",
+      "q": "Quantas famílias principais de fibras aparecem no esquema do citoesqueleto?",
+      "q_it": "Quante famiglie principali di fibre sono rappresentate nello schema del citoscheletro?",
+      "opts": [
+        "Duas",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "opts_it": [
+        "Due",
+        "Tre",
+        "Quattro",
+        "Cinque"
+      ],
+      "secao": 0,
+      "ex": "São três famílias: microfilamentos, microtúbulos e filamentos intermediários.",
+      "exp": [
+        "Duas deixaria uma família sem representação.",
+        "Quatro exigiria uma classe adicional no esquema.",
+        "Cinco também conta elementos além das três famílias apresentadas."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.26",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-27",
+      "tipo": "mc",
+      "q": "Qual das fibras do citoesqueleto tem o maior diâmetro?",
+      "q_it": "Quale delle fibre del citoscheletro ha il diametro maggiore?",
+      "opts": [
+        "Microfilamentos",
+        "Filamentos intermediários",
+        "Microtúbulos",
+        "Nenhuma"
+      ],
+      "opts_it": [
+        "Microfilamenti",
+        "Filamenti intermedi",
+        "Microtubuli",
+        "Nessuna"
+      ],
+      "secao": 2,
+      "ex": "Microtúbulos têm cerca de 25 nm no esquema.",
+      "exp": [
+        "Microfilamentos têm cerca de 8 nm na figura.",
+        "Filamentos intermediários têm cerca de 10 nm.",
+        "Há uma diferença clara de diâmetro, o que elimina “nenhuma”."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.27",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-28",
+      "tipo": "vf",
+      "q": "O citoplasma, por si só, é a estrutura que desloca ativamente as vesículas.",
+      "q_it": "Il citoplasma, da solo, è la struttura che sposta attivamente le vescicole.",
+      "secao": 2,
+      "ex": "Falso. A correção do material é **citoesqueleto**.",
+      "exp": [
+        "O citoplasma é o meio onde se dá o transporte.",
+        "Os microtúbulos fornecem pistas para o deslocamento de cargas.",
+        "Responder verdadeiro confundiria o local do movimento com o sistema de transporte."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.28",
+      "correta": false
+    },
+    {
+      "id": "q-biology-m-o2-29",
+      "tipo": "mc",
+      "q": "Em qual processo específico as fibras ajudam a membrana a envolver uma partícula sólida, formando um vacúolo alimentar?",
+      "q_it": "In quale processo specifico le fibre aiutano la membrana ad avvolgere una particella solida formando un vacuolo alimentare?",
+      "opts": [
+        "Pinocitose",
+        "Endocitose",
+        "Autofagia",
+        "Fagocitose"
+      ],
+      "opts_it": [
+        "Pinocitosi",
+        "Endocitosi",
+        "Autofagia",
+        "Fagocitosi"
+      ],
+      "secao": 1,
+      "ex": "Fagocitose é o nome específico para esse englobamento. Endocitose, em sentido amplo, também inclui o processo.",
+      "exp": [
+        "Pinocitose se relaciona sobretudo com fluido.",
+        "Endocitose é uma categoria mais geral, motivo da ambiguidade da versão original.",
+        "Autofagia isola cargas que já estavam na célula."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.29",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-30",
+      "tipo": "mc",
+      "q": "Qual família é formada pelos filamentos de actina?",
+      "q_it": "Quale famiglia è costituita dai filamenti di actina?",
+      "opts": [
+        "Microtúbulos",
+        "Filamentos intermediários",
+        "Microfilamentos",
+        "Todas as anteriores"
+      ],
+      "opts_it": [
+        "Microtubuli",
+        "Filamenti intermedi",
+        "Microfilamenti",
+        "Tutte le precedenti"
+      ],
+      "secao": 1,
+      "ex": "Microfilamentos são polímeros de actina.",
+      "exp": [
+        "Microtúbulos são formados por tubulina.",
+        "Filamentos intermediários têm proteínas de outra família.",
+        "A última alternativa falha porque apenas os microfilamentos desse conjunto são de actina."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.30",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-31",
+      "tipo": "vf",
+      "q": "A estrutura de um microtúbulo é a de um cilindro alongado e oco.",
+      "q_it": "La struttura di un microtubulo è quella di un cilindro allungato e cavo.",
+      "secao": 2,
+      "ex": "Verdadeiro. A parede de tubulina circunda um interior oco.",
+      "exp": [
+        "A forma comprida permite identificar a fibra no esquema.",
+        "O lúmen do cilindro distingue essa fibra do filamento de actina.",
+        "Falso contrariaria a seção transversal mostrada."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.31",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-32",
+      "tipo": "vf",
+      "q": "Na base de cílios e flagelos fica o corpo basal, do qual se estende o apêndice.",
+      "q_it": "Alla base delle ciglia e dei flagelli si trova il corpo basale, da cui si estende l’appendice.",
+      "secao": 4,
+      "ex": "Verdadeiro. O corpo basal fica junto à base desses apêndices.",
+      "exp": [
+        "A micrografia da base mostra trincas de microtúbulos.",
+        "O corpo basal serve de referência para distinguir a raiz do eixo alongado.",
+        "Falso negaria a associação basal indicada no material."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.32",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-33",
+      "tipo": "mc",
+      "q": "Como se chama a proteína globular que forma a parede de um microtúbulo?",
+      "q_it": "Come si chiama la proteina globulare che forma la parete di un microtubulo?",
+      "opts": [
+        "Tubulina",
+        "Fibrosa",
+        "Globular",
+        "Membrana"
+      ],
+      "opts_it": [
+        "Tubulina",
+        "Fibrosa",
+        "Globulare",
+        "Membrana"
+      ],
+      "secao": 2,
+      "ex": "Tubulina é o nome da proteína, grafada incorretamente na opção original.",
+      "exp": [
+        "“Fibrosa” descreve uma forma e não identifica a tubulina.",
+        "“Globular” classifica a proteína, mas não dá seu nome.",
+        "“Membrana” confundiria o cilindro proteico com uma estrutura membranosa."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.33",
+      "correta": 0
+    },
+    {
+      "id": "q-biology-m-o2-34",
+      "tipo": "vf",
+      "q": "Em muitas células o centrossomo é o ponto de onde irradiam os microtúbulos.",
+      "q_it": "In molte cellule il centrosoma è il punto da cui si irradiano i microtubuli.",
+      "secao": 4,
+      "ex": "Verdadeiro. Essa distribuição é mostrada nos esquemas do centrossomo.",
+      "exp": [
+        "Uma extremidade de muitos microtúbulos fica associada ao centro organizador.",
+        "A afirmação trata de muitas células, sem universalizar o arranjo.",
+        "Falso excluiria o padrão radial representado."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.34",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-35",
+      "tipo": "mc",
+      "q": "Na célula animal típica, de qual grande compartimento o centro organizador de microtúbulos fica próximo?",
+      "q_it": "Nella tipica cellula animale, a quale grande compartimento è vicino il centro organizzatore di microtubuli?",
+      "opts": [
+        "Membrana plasmática",
+        "Núcleo",
+        "Centríolos",
+        "Vacúolo"
+      ],
+      "opts_it": [
+        "Membrana plasmatica",
+        "Nucleo",
+        "Centrioli",
+        "Vacuolo"
+      ],
+      "secao": 4,
+      "ex": "O centrossomo mostrado fica perto do núcleo.",
+      "exp": [
+        "Membrana plasmática fica no contorno celular, distante no modelo.",
+        "Centríolos fazem parte do centrossomo, em vez de serem o compartimento vizinho pedido.",
+        "O vacúolo não é a referência espacial da figura."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.35",
+      "correta": 1
+    },
+    {
+      "id": "q-biology-m-o2-36",
+      "tipo": "vf",
+      "q": "Os filamentos intermediários vêm de uma família heterogênea de proteínas.",
+      "q_it": "I filamenti intermedi derivano da una famiglia eterogenea di proteine.",
+      "secao": 3,
+      "ex": "Verdadeiro. Diferentes proteínas formam redes intermediárias.",
+      "exp": [
+        "Alguns tipos integram a lâmina do núcleo.",
+        "Outros reforçam o citoplasma e tecidos.",
+        "Falso trataria toda a família como se tivesse uma única composição."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.36",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-37",
+      "tipo": "mc",
+      "q": "Quais papéis são atribuídos aos filamentos intermediários no material?",
+      "q_it": "Quali ruoli sono attribuiti ai filamenti intermedi nel materiale?",
+      "opts": [
+        "Sustentar a forma da célula",
+        "Manter o núcleo em posição",
+        "Sustentar células nervosas",
+        "Todas as anteriores"
+      ],
+      "opts_it": [
+        "Sostenere la forma della cellula",
+        "Mantenere il nucleo in posizione",
+        "Sostenere le cellule nervose",
+        "Tutte le precedenti"
+      ],
+      "secao": 3,
+      "ex": "A chave reúne as três atribuições.",
+      "exp": [
+        "A rede citoplasmática dá suporte mecânico à forma da célula.",
+        "A sustentação e a organização nuclear se relacionam aos filamentos intermediários.",
+        "O esquema inclui filamentos intermediários em células nervosas. Cada opção isolada omite outras atribuições."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.37",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-38",
+      "tipo": "vf",
+      "q": "Os microfilamentos de actina têm uma estrutura maciça.",
+      "q_it": "I microfilamenti di actina hanno una struttura piena.",
+      "secao": 1,
+      "ex": "Verdadeiro no contraste estrutural proposto pelo banco local.",
+      "exp": [
+        "As subunidades de actina formam um filamento helicoidal.",
+        "A fibra não apresenta o lúmen característico dos microtúbulos.",
+        "Falso confundiria a estrutura dos dois tipos de fibra."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.38",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-39",
+      "tipo": "mc",
+      "q": "Quais exemplos de movimento envolvem microfilamentos no material?",
+      "q_it": "Quali esempi di movimento coinvolgono i microfilamenti nel materiale?",
+      "opts": [
+        "Contração muscular",
+        "Formação de pseudópodes",
+        "Movimento de fluxo do citoplasma",
+        "Todas as anteriores"
+      ],
+      "opts_it": [
+        "Contrazione muscolare",
+        "Formazione di pseudopodi",
+        "Movimento di flusso del citoplasma",
+        "Tutte le precedenti"
+      ],
+      "secao": 1,
+      "ex": "A chave inclui os três movimentos.",
+      "exp": [
+        "Na contração, participa a actina dos microfilamentos.",
+        "Na formação dos pseudópodes, a actina reorganiza o córtex.",
+        "O banco também associa a actina ao fluxo citoplasmático. Cada resposta parcial omite os outros exemplos."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.39",
+      "correta": 3
+    },
+    {
+      "id": "q-biology-m-o2-40",
+      "tipo": "vf",
+      "q": "A actina é a proteína que constitui os filamentos intermediários.",
+      "q_it": "L’actina è la proteina costitutiva dei filamenti intermedi.",
+      "secao": 3,
+      "ex": "Falso. A correção do material é **microfilamentos**.",
+      "exp": [
+        "A actina polimeriza formando microfilamentos.",
+        "Filamentos intermediários são constituídos por uma família diferente e heterogênea de proteínas.",
+        "Verdadeiro trocaria a composição de duas categorias."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.40",
+      "correta": false
+    },
+    {
+      "id": "q-biology-m-o2-41",
+      "tipo": "vf",
+      "q": "Cílios e flagelos são extensões alongadas da superfície celular.",
+      "q_it": "Ciglia e flagelli sono appendici allungate della superficie cellulare.",
+      "secao": 2,
+      "ex": "Verdadeiro. São apêndices da superfície com arcabouço microtubular.",
+      "exp": [
+        "O eixo se estende para além do corpo basal.",
+        "Cílios e flagelos têm formas e dimensões que podem variar.",
+        "Falso negaria a morfologia alongada das duas projeções."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.41",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-42",
+      "tipo": "mc",
+      "q": "Qual atividade celular pode resultar da presença de cílios e flagelos?",
+      "q_it": "Quale attività cellulare può risultare dalla presenza di ciglia e flagelli?",
+      "opts": [
+        "Formação",
+        "Destruição",
+        "Movimento",
+        "Manutenção"
+      ],
+      "opts_it": [
+        "Formazione",
+        "Distruzione",
+        "Movimento",
+        "Mantenimento"
+      ],
+      "secao": 2,
+      "ex": "Os apêndices estão associados a movimentos, como a propulsão.",
+      "exp": [
+        "Formação da célula não é a função descrita.",
+        "Destruição de material está associada a outros compartimentos, como o lisossomo.",
+        "Manutenção é genérico e não identifica o efeito do batimento."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.42",
+      "correta": 2
+    },
+    {
+      "id": "q-biology-m-o2-43",
+      "tipo": "vf",
+      "q": "Na comparação proposta pelo exercício, os flagelos são de 5 a 20 vezes mais longos que os cílios.",
+      "q_it": "Nel confronto proposto dall’esercizio, i flagelli sono da 5 a 20 volte più lunghi delle ciglia.",
+      "secao": 2,
+      "ex": "O gabarito do material é verdadeiro. A faixa é a comparação apresentada no exercício.",
+      "exp": [
+        "O contraste esperado é entre flagelos mais longos e cílios mais curtos.",
+        "As dimensões variam; essa proporção não é uma regra geral.",
+        "A correção preserva a chave sem aplicar a faixa a todos os casos."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o2 n.43",
+      "correta": true
+    },
+    {
+      "id": "q-biology-m-o2-44",
+      "tipo": "mc",
+      "q": "Quantos pares periféricos de microtúbulos há no eixo típico representado para cílios e flagelos?",
+      "q_it": "Quante coppie periferiche di microtubuli si contano nell’asse tipico rappresentato per ciglia e flagelli?",
+      "opts": [
+        "Três pares",
+        "Seis pares",
+        "Nove pares",
+        "Doze pares"
+      ],
+      "opts_it": [
+        "Tre coppie",
+        "Sei coppie",
+        "Nove coppie",
+        "Dodici coppie"
+      ],
+      "secao": 2,
+      "ex": "O gabarito conta os nove pares periféricos.",
+      "exp": [
+        "Três ou seis subestimam a contagem da coroa.",
+        "Doze ultrapassa a contagem periférica.",
+        "O par central não entra na contagem de pares periféricos, distinção ausente no original."
+      ],
+      "nivel": "prova",
+      "origem": "IMAT · Biology-M o2 n.44",
+      "correta": 2
+    },
+    {
+      "id": "q-l-citoscheletro-nova-01",
+      "tipo": "mc",
+      "q": "No desenho, uma fibra flexível de cerca de 8 nm forma feixes nas projeções corticais. Qual fibra é?",
+      "q_it": "Nel disegno una fibra flessibile di circa 8 nm forma fasci nelle proiezioni corticali. Quale fibra è?",
+      "opts": [
+        "microfilamentos",
+        "filamentos intermediários",
+        "microtúbulos",
+        "lâmina nuclear",
+        "centríolo"
+      ],
+      "opts_it": [
+        "microfilamenti",
+        "filamenti intermedi",
+        "microtubuli",
+        "lamina nucleare",
+        "centriolo"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A combinação de diâmetro e feixes corticais aponta para microfilamentos.",
+      "exp": [
+        "A combinação de diâmetro e feixes corticais aponta para microfilamentos.",
+        "Filamentos intermediários: Fibras de cerca de 10 nm que reforçam células e tecidos.",
+        "Microtúbulos: Cilindros ocos de tubulina, com cerca de 25 nm de diâmetro.",
+        "Lâmina nuclear: Rede de filamentos intermediários sob a membrana nuclear interna.",
+        "Centríolo: Cilindro formado por nove trincas de microtúbulos."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-02",
+      "tipo": "mc",
+      "q": "Um corte mostra filamentos ocos de 25 nm dirigidos a um centro organizador. Quais fibras são?",
+      "q_it": "Un taglio mostra filamenti cavi di 25 nm diretti verso un centro organizzatore. Quali fibre sono?",
+      "opts": [
+        "microtúbulos",
+        "microfilamentos",
+        "filamentos intermediários",
+        "lâmina nuclear",
+        "microvilos"
+      ],
+      "opts_it": [
+        "microtubuli",
+        "microfilamenti",
+        "filamenti intermedi",
+        "lamina nucleare",
+        "microvilli"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "Diâmetro de 25 nm e geometria oca caracterizam os microtúbulos.",
+      "exp": [
+        "Diâmetro de 25 nm e geometria oca caracterizam os microtúbulos.",
+        "Microfilamentos: Fibras de actina, de cerca de 8 nm na figura, concentradas sob a membrana.",
+        "Filamentos intermediários: Fibras de cerca de 10 nm que reforçam células e tecidos.",
+        "Lâmina nuclear: Rede de filamentos intermediários sob a membrana nuclear interna.",
+        "Microvilos: Projeções celulares sustentadas por feixes de actina."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-03",
+      "tipo": "mc",
+      "q": "Uma rede de cerca de 10 nm estabiliza a face interna do envoltório nuclear. Qual classe forma a rede?",
+      "q_it": "Una rete di circa 10 nm stabilizza la faccia interna dell’involucro nucleare. Quale classe forma questa rete?",
+      "opts": [
+        "filamentos intermediários",
+        "microfilamentos",
+        "microtúbulos",
+        "centríolo",
+        "cílios"
+      ],
+      "opts_it": [
+        "filamenti intermedi",
+        "microfilamenti",
+        "microtubuli",
+        "centriolo",
+        "ciglia"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "A lâmina nuclear é uma rede de filamentos intermediários.",
+      "exp": [
+        "A lâmina nuclear é uma rede de filamentos intermediários.",
+        "Microfilamentos: Fibras de actina, de cerca de 8 nm na figura, concentradas sob a membrana.",
+        "Microtúbulos: Cilindros ocos de tubulina, com cerca de 25 nm de diâmetro.",
+        "Centríolo: Cilindro formado por nove trincas de microtúbulos.",
+        "Cílios: Apêndices com microtúbulos; cílios móveis podem deslocar fluidos."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-04",
+      "tipo": "mc",
+      "q": "Qual descrição conserva o número e a orientação dos centríolos no centrossomo típico ilustrado?",
+      "q_it": "Quale descrizione conserva sia il numero sia l’orientamento dei centrioli nel centrosoma tipico illustrato?",
+      "opts": [
+        "Dois em ângulo reto",
+        "Dois paralelos",
+        "Somente um perto do núcleo",
+        "Nove em ângulo reto",
+        "Nove paralelos"
+      ],
+      "opts_it": [
+        "Due ad angolo retto",
+        "Due paralleli",
+        "Uno solo vicino al nucleo",
+        "Nove ad angolo retto",
+        "Nove paralleli"
+      ],
+      "secao": 4,
+      "nivel": "prova",
+      "ex": "O centrossomo típico do desenho tem dois centríolos com eixos perpendiculares.",
+      "exp": [
+        "Dois paralelos acertaria a contagem, mas não a orientação.",
+        "Um só resulta da leitura de um esquema ou imagem sem resolução suficiente.",
+        "Nove conta as trincas de cada centríolo, não o número de centríolos."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-05",
+      "tipo": "cp",
+      "q": "Qual proteína forma os feixes de microfilamentos nos microvilos?",
+      "q_it": "Quale proteina forma i fasci di microfilamenti alla base dei microvilli?",
+      "acc": [
+        "actina"
+      ],
+      "acc_it": [
+        "actina"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Proteína dos microfilamentos corticais.",
+      "exp": [
+        "Os microvilos têm feixes no córtex.",
+        "Os feixes pertencem à família de menor diâmetro do esquema.",
+        "A proteína dessa família é a actina."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-06",
+      "tipo": "cp",
+      "q": "Como se chama a proteína que polimeriza na parede do microtúbulo?",
+      "q_it": "Come si chiama la proteina che polimerizza nella parete del microtubulo?",
+      "acc": [
+        "tubulina"
+      ],
+      "acc_it": [
+        "tubulina"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Proteína globular da parede dos microtúbulos.",
+      "exp": [
+        "A estrutura é cilíndrica e oca.",
+        "A parede é proteica.",
+        "A proteína tem nome distinto da actina."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-07",
+      "tipo": "cp",
+      "q": "Complete com o nome da rede de filamentos intermediários situada sob a membrana nuclear interna.",
+      "q_it": "Completa con il nome della rete di filamenti intermedi situata sotto la membrana nucleare interna.",
+      "acc": [
+        "lâmina nuclear"
+      ],
+      "acc_it": [
+        "lamina nucleare"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "Rede de filamentos intermediários sob a membrana nuclear interna.",
+      "exp": [
+        "A rede fica no lado do nucleoplasma.",
+        "Ela reforça o envoltório.",
+        "Seu nome faz referência ao núcleo."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-08",
+      "tipo": "cp",
+      "q": "Como se chama o centro do qual frequentemente irradiam os microtúbulos nas células animais?",
+      "q_it": "Come si chiama il centro da cui spesso si irradiano i microtubuli nelle cellule animali?",
+      "acc": [
+        "centrossomo"
+      ],
+      "acc_it": [
+        "centrosoma"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "Centro de onde muitas vezes irradiam os microtúbulos, com um par de centríolos na célula animal típica.",
+      "exp": [
+        "Trata-se de uma região organizadora perto do núcleo.",
+        "Muitos microtúbulos partem dessa região.",
+        "O par de centríolos faz parte do centro indicado."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-nova-09",
+      "tipo": "mc",
+      "q": "No corte do centrossomo o observador conta dois cilindros e, em cada um, nove grupos de microtúbulos. Qual interpretação é coerente com a figura?",
+      "q_it": "Nel taglio del centrosoma l’osservatore conta due cilindri e, in ciascuno, nove gruppi di microtubuli. Quale lettura è coerente con la figura?",
+      "opts": [
+        "São dois centríolos perpendiculares; cada grupo é uma trinca",
+        "São dois centríolos paralelos; cada grupo é uma trinca",
+        "São nove centríolos perpendiculares; os dois cilindros são pares de microtúbulos",
+        "São dois centríolos perpendiculares; cada grupo é um par",
+        "Os dois cilindros são subunidades de um único centríolo"
+      ],
+      "opts_it": [
+        "Sono due centrioli perpendicolari; ogni gruppo è una tripletta",
+        "Sono due centrioli paralleli; ogni gruppo è una tripletta",
+        "Sono nove centrioli perpendicolari; i due cilindri sono coppie di microtubuli",
+        "Sono due centrioli perpendicolari; ogni gruppo è un doppietto",
+        "I due cilindri sono le subunità di un singolo centriolo"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "O desenho combina dois centríolos a 90° com nove trincas por centríolo.",
+      "exp": [
+        "Paralelismo contradiz a orientação do par.",
+        "Nove conta os grupos por cilindro, não os cilindros.",
+        "Um grupo completo tem três componentes. Cada cilindro é um centríolo."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Uma célula animal em divisão separa os cromossomos, mas o sulco de clivagem não se fecha. Qual estrutura teve sua função comprometida diretamente?",
+      "q_it": "Una cellula animale in divisione separa i cromosomi, ma il solco di divisione non si chiude. Quale struttura ha perso direttamente la propria funzione?",
+      "opts": [
+        "Anel contrátil de actina e miosina",
+        "Microtúbulos do fuso",
+        "Rede de queratina em desmossomos",
+        "Lâmina de filamentos intermediários no núcleo",
+        "Corpo basal de um cílio"
+      ],
+      "opts_it": [
+        "Anello contrattile di actina e miosina",
+        "Microtubuli del fuso",
+        "Rete di cheratina nei desmosomi",
+        "Lamina nucleare di filamenti intermedi",
+        "Corpo basale di un ciglio"
+      ],
+      "nivel": "prova",
+      "ex": "A contração do anel de actina e miosina aprofunda o sulco durante a citocinese.",
+      "exp": [
+        "A separação cromossômica descrita indica que o fuso cumpriu essa função.",
+        "O sulco depende da contração na periferia celular.",
+        "Queratinas e lâmina nuclear sustentam estruturas. O corpo basal organiza um cílio."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-complemento-02",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Uma alteração inativa a dineína dos cílios respiratórios, mantendo os microtúbulos do axonema presentes. Que efeito direto é esperado?",
+      "q_it": "Un’alterazione inattiva la dineina delle ciglia respiratorie senza rimuovere i microtubuli dell’assonema. Quale effetto diretto ci si aspetta?",
+      "opts": [
+        "Batimento ciliar deficiente e pior transporte de muco",
+        "Perda seletiva de microvilos por despolimerização de actina",
+        "Separação cromossômica acelerada",
+        "Aumento da resistência da epiderme ao atrito",
+        "Falha na montagem de queratinas basais"
+      ],
+      "opts_it": [
+        "Battito ciliare compromesso e ridotto trasporto del muco",
+        "Perdita selettiva dei microvilli per depolimerizzazione dell’actina",
+        "Separazione accelerata dei cromosomi",
+        "Maggiore resistenza dell’epidermide all’attrito",
+        "Mancato assemblaggio delle cheratine basali"
+      ],
+      "nivel": "prova",
+      "ex": "A dineína do axonema gera movimento entre os microtúbulos necessário ao batimento.",
+      "exp": [
+        "Um axonema pode estar presente sem produzir o movimento esperado.",
+        "Microvilos são sustentados por actina e a divisão usa o fuso.",
+        "A resistência da epiderme e a montagem de queratinas dependem de filamentos intermediários."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-complemento-03",
+      "tipo": "mc",
+      "secao": 3,
+      "q": "Após atrito leve, células basais da epiderme com queratina 14 alterada se rompem. Qual propriedade da rede citoplasmática foi prejudicada?",
+      "q_it": "Dopo un lieve attrito, cellule basali dell’epidermide con cheratina 14 alterata si rompono. Quale proprietà della rete citoplasmatica è compromessa?",
+      "opts": [
+        "Resistência à tensão por filamentos intermediários",
+        "Produção de força pelo anel de actomiosina",
+        "Deslocamento de vesículas sobre microtúbulos",
+        "Batimento do axonema",
+        "Organização de actina em microvilos"
+      ],
+      "opts_it": [
+        "Resistenza alla tensione conferita dai filamenti intermedi",
+        "Produzione di forza da parte dell’anello di actomiosina",
+        "Movimento di vescicole sui microtubuli",
+        "Battito dell’assonema",
+        "Organizzazione dell’actina nei microvilli"
+      ],
+      "nivel": "prova",
+      "ex": "Queratinas são componentes de filamentos intermediários que sustentam células epiteliais sob tensão.",
+      "exp": [
+        "O rompimento após atrito evidencia menor resistência mecânica da epiderme.",
+        "Actomiosina e actina em microvilos pertencem a outra família de filamentos.",
+        "Trilhos de vesículas e axonema dependem de microtúbulos."
+      ]
+    },
+    {
+      "id": "q-l-citoscheletro-complemento-04",
+      "tipo": "mc",
+      "secao": 4,
+      "q": "Após exposição ao paclitaxel, uma célula ainda tem microtúbulos, mas não consegue completar a divisão cromossômica. Qual explicação é compatível com esse efeito?",
+      "q_it": "Dopo l’esposizione al paclitaxel, una cellula possiede ancora microtubuli, ma non riesce a completare la segregazione dei cromosomi. Quale spiegazione è compatibile con questo effetto?",
+      "opts": [
+        "O fuso precisa de microtúbulos que ajustem seu comprimento",
+        "A presença de microtúbulos basta para separar os cromossomos",
+        "O paclitaxel atua removendo os filamentos de actina do fuso",
+        "O fuso depende de queratinas para alongar seus trilhos",
+        "O paclitaxel provoca diretamente a desmontagem completa dos microtúbulos"
+      ],
+      "opts_it": [
+        "Il fuso richiede microtubuli che possano variare la propria lunghezza",
+        "La presenza dei microtubuli basta per separare i cromosomi",
+        "Il paclitaxel agisce rimuovendo i filamenti di actina del fuso",
+        "Il fuso dipende dalle cheratine per allungare i suoi binari",
+        "Il paclitaxel causa direttamente lo smontaggio completo dei microtubuli"
+      ],
+      "nivel": "prova",
+      "ex": "A estabilização dos microtúbulos pelo paclitaxel pode comprometer a dinâmica do fuso.",
+      "exp": [
+        "A presença dos microtúbulos não garante que consigam crescer ou encurtar quando necessário.",
+        "O paclitaxel reduz a dinâmica, em vez de desmontar completamente a rede.",
+        "Actina e queratinas têm outras funções e não substituem a tubulina no fuso."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Actina",
+      "verso": "Proteína dos microfilamentos corticais.",
+      "it": "actina"
+    },
+    {
+      "frente": "Microfilamentos",
+      "verso": "Fibras de actina, de cerca de 8 nm na figura, concentradas sob a membrana.",
+      "it": "microfilamenti"
+    },
+    {
+      "frente": "Microtúbulos",
+      "verso": "Cilindros ocos de tubulina, com cerca de 25 nm de diâmetro.",
+      "it": "microtubuli"
+    },
+    {
+      "frente": "Filamentos intermediários",
+      "verso": "Fibras de cerca de 10 nm que reforçam células e tecidos.",
+      "it": "filamenti intermedi"
+    },
+    {
+      "frente": "Centrossomo",
+      "verso": "Centro de onde muitas vezes irradiam os microtúbulos, com um par de centríolos na célula animal típica.",
+      "it": "centrosoma"
+    },
+    {
+      "frente": "Centríolo",
+      "verso": "Cilindro formado por nove trincas de microtúbulos.",
+      "it": "centriolo"
+    },
+    {
+      "frente": "Lâmina nuclear",
+      "verso": "Rede de filamentos intermediários sob a membrana nuclear interna.",
+      "it": "lamina nucleare"
+    },
+    {
+      "frente": "Microvilos",
+      "verso": "Projeções celulares sustentadas por feixes de actina.",
+      "it": "microvilli"
+    },
+    {
+      "frente": "Lamelipódios",
+      "verso": "Projeções amplas da superfície associadas ao rearranjo de actina.",
+      "it": "lamellipodi"
+    },
+    {
+      "frente": "Filopódios",
+      "verso": "Projeções superficiais finas associadas à actina.",
+      "it": "filopodi"
+    },
+    {
+      "frente": "Fuso mitótico",
+      "verso": "Estrutura da divisão celular composta de microtúbulos.",
+      "it": "fuso mitotico"
+    },
+    {
+      "frente": "Cílios",
+      "verso": "Apêndices com microtúbulos; cílios móveis podem deslocar fluidos.",
+      "it": "ciglia"
+    },
+    {
+      "frente": "Como se organiza a parede de um microtúbulo?",
+      "verso": "Dímeros de tubulina formam 13 protofilamentos ao redor de um centro oco.",
+      "it": "protofilamento"
+    },
+    {
+      "frente": "Quantas trincas aparecem em um corte de centríolo?",
+      "verso": "Nove. Cada trinca contém um microtúbulo completo e dois parciais.",
+      "it": "tripletta"
+    },
+    {
+      "frente": "Como distinguir o eixo de um cílio típico do interior de um microvilo?",
+      "verso": "O eixo do cílio é microtubular. O microvilo contém um feixe de actina.",
+      "it": "ciglio e microvillo"
+    }
+  ]
+}

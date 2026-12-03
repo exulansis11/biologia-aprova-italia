@@ -1,0 +1,1920 @@
+[
+  {
+    "id": "q-mur-2025-1-1",
+    "fonte": "MUR 2025 · 1º appello · Q1",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Onde as hidrolases destinadas ao compartimento lisossômico são especificamente reconhecidas e modificadas?",
+    "q_it": "Dove vengono specificamente riconosciute e modificate le idrolasi destinate al compartimento lisosomiale?",
+    "opts": [
+      "Retículo endoplasmático rugoso",
+      "Compartimento intermediário",
+      "Grânulos de secreção",
+      "Cis-Golgi",
+      "Corpos multivesiculares"
+    ],
+    "opts_it": [
+      "reticolo endoplasmico rugoso",
+      "compartimento intermedio",
+      "granuli di secrezione",
+      "cis-Golgi",
+      "corpi multivescicolari"
+    ],
+    "correta": 3,
+    "tema": "t-organelli",
+    "licao": "l-golgi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "cis-Golgi",
+    "resolucao": [
+      "Localize a primeira modificação da enzima na via secretora.",
+      "Uma fosfotransferase reconhece a hidrolase e inicia a formação da marca manose-6-fosfato no cis-Golgi (D).",
+      "O retículo rugoso sintetiza a cadeia (A), e o compartimento intermediário faz a ponte com o Golgi (B).",
+      "Grânulos carregam produtos secretados (C), e corpos multivesiculares atuam na via endossômica (E)."
+    ],
+    "pegadinha": "Identifique onde se coloca a etiqueta, antes de procurar onde ela é lida.",
+    "ex": "A marcação das hidrolases para o lisossomo começa no cis-Golgi."
+  },
+  {
+    "id": "q-mur-2025-1-2",
+    "fonte": "MUR 2025 · 1º appello · Q2",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "O sistema de grupos sanguíneos AB0 é um exemplo clássico de:",
+    "q_it": "Il sistema dei gruppi sanguigni AB0 è un classico esempio di:",
+    "opts": [
+      "Herança ligada ao X",
+      "Herança poligênica",
+      "Dominância incompleta",
+      "Codominância",
+      "Penetrância incompleta"
+    ],
+    "opts_it": [
+      "Eredità legata all’X",
+      "Eredità poligenica",
+      "Dominanza incompleta",
+      "Codominanza",
+      "Penetranza incompleta"
+    ],
+    "correta": 3,
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "codominanza",
+    "resolucao": [
+      "Imagine a hemácia de alguém com os alelos A e B.",
+      "Como os dois antígenos são detectáveis, a relação entre esses alelos é de codominância (D).",
+      "O locus é autossômico (A), e o exemplo compara alelos do mesmo gene (B).",
+      "Uma mistura intermediária caracterizaria dominância incompleta (C). Penetrância (E) mede com que frequência um fenótipo aparece entre portadores."
+    ],
+    "pegadinha": "Um fenótipo com dois produtos detectáveis é diferente de um fenótipo intermediário.",
+    "ex": "O indivíduo AB exibe os antígenos A e B nas hemácias."
+  },
+  {
+    "id": "q-mur-2025-1-3",
+    "fonte": "MUR 2025 · 1º appello · Q3",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Três classes de proteínas E (E1, E2, E3) na via de ubiquitinação têm papel fundamental na degradação de proteínas. Em particular, as proteínas E3:",
+    "q_it": "Tre classi di proteine E (E1, E2, E3), nella via dell’ubiquitinazione, giocano un ruolo fondamentale nel processo di degradazione proteica. In particolare, le proteine E3:",
+    "opts": [
+      "Transportam as proteínas ubiquitinadas até os lisossomos para degradação",
+      "Reconhecem as proteínas a degradar e as ligam à ubiquitina, marcando-as para degradação no proteassomo",
+      "Atuam como enzimas ativadoras da ubiquitina",
+      "Degradam diretamente proteínas marcadas com ubiquitina",
+      "Transportam a ubiquitina até o proteassomo"
+    ],
+    "opts_it": [
+      "Trasportano le proteine ubiquitinate a livello dei lisosomi per la degradazione",
+      "Riconoscono le proteine da degradare e le legano all’ubiquitina, marcandole così per la degradazione nel proteasoma",
+      "Agiscono da enzimi attivatori dell’ubiquitina",
+      "Degradano direttamente le proteine marcate con ubiquitina",
+      "Trasportano l’ubiquitina al proteasoma"
+    ],
+    "correta": 1,
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ubiquitina-ligasi",
+    "resolucao": [
+      "Separe ativação da etiqueta, seleção do alvo e destruição da proteína.",
+      "A E3 aproxima o alvo da maquinaria que transfere ubiquitina, o que torna B a opção adequada.",
+      "A ativação é função de E1 (C), e a proteólise é realizada pelo proteassomo (D).",
+      "O enunciado trata da marcação para proteassomo, por isso o transporte ao lisossomo (A) e o suposto transporte de ubiquitina livre (E) falham."
+    ],
+    "pegadinha": "Entre E1, E2 e E3, a escolha do alvo é a pista para E3.",
+    "ex": "A E3 seleciona o substrato e favorece a transferência da ubiquitina."
+  },
+  {
+    "id": "q-mur-2025-1-4",
+    "fonte": "MUR 2025 · 1º appello · Q4",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "O estágio da mitose em que os cromossomos se alinham na placa equatorial entre os dois polos do fuso chama-se …….., enquanto aquele em que começam a se separar chama-se ...",
+    "q_it": "Lo stadio della mitosi in cui i cromosomi si allineano sulla piastra equatoriale tra i due poli del fuso è chiamato…….., mentre quello in cui i cromosomi iniziano a separarsi è chiamato...",
+    "opts": [
+      "Prófase, telófase",
+      "Prófase, anáfase",
+      "Metáfase, telófase",
+      "Metáfase, anáfase",
+      "Metáfase, prófase"
+    ],
+    "opts_it": [
+      "profase, telofase",
+      "profase, anafase",
+      "metafase, telofase",
+      "metafase, anafase",
+      "metafase, profase"
+    ],
+    "correta": 3,
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "anafase",
+    "resolucao": [
+      "Leia as duas lacunas como eventos em ordem temporal.",
+      "A placa equatorial caracteriza a metáfase, e o afastamento das cromátides começa na anáfase (D).",
+      "A e B erram a primeira fase porque na prófase os cromossomos ainda estão se condensando.",
+      "C e E erram a segunda fase. Telófase reorganiza os núcleos, e prófase antecede a metáfase."
+    ],
+    "pegadinha": "A telófase encerra a divisão nuclear depois da separação.",
+    "ex": "Na metáfase ocorre o alinhamento. Na anáfase começa a separação."
+  },
+  {
+    "id": "q-mur-2025-1-5",
+    "fonte": "MUR 2025 · 1º appello · Q5",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Na grande maioria das células somáticas de um organismo: 1) a membrana plasmática é menos extensa que a do retículo endoplasmático, 2) a membrana nuclear externa faz parte do retículo endoplasmático, 3) a membrana mitocondrial interna é quantitativamente mais extensa que a externa.",
+    "q_it": "Nella grande maggioranza delle cellule somatiche di un organismo: 1) la membrana plasmatica è meno estesa della membrana del reticolo endoplasmico, 2) la membrana nucleare esterna è parte del reticolo endoplasmico, 3) la membrana mitocondriale interna è quantitativamente più estesa della membrana mitocondriale esterna.",
+    "opts": [
+      "Apenas a 2 está correta",
+      "Apenas 1 e 3 estão corretas",
+      "Apenas a 1 está correta",
+      "Todas as afirmações estão corretas",
+      "Apenas 1 e 2 estão corretas"
+    ],
+    "opts_it": [
+      "Solo la 2 è esatta",
+      "Solo la 1 e la 3 sono esatte",
+      "Solo la 1 è esatta",
+      "Tutte le affermazioni sono esatte",
+      "Solo la 1 e la 2 sono esatte"
+    ],
+    "correta": 3,
+    "tema": "t-organelli",
+    "licao": "l-compartimenti",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "creste mitocondriali",
+    "resolucao": [
+      "Julgue as três afirmações separadamente antes de olhar as combinações.",
+      "No modelo de referência, a extensa rede do RE sustenta 1, a continuidade com o envoltório nuclear sustenta 2 e as cristas sustentam 3. D reúne as três.",
+      "A deixa de fora 1 e 3. B omite a continuidade nuclear.",
+      "C omite 2 e 3. E omite a área acrescida pelas cristas. A relação de áreas do item 1 é uma generalização."
+    ],
+    "pegadinha": "Área de membrana conta dobras e ramificações, e varia conforme a célula.",
+    "ex": "A rede do RE, sua continuidade nuclear e as cristas sustentam o gabarito D."
+  },
+  {
+    "id": "q-mur-2025-1-6",
+    "fonte": "MUR 2025 · 1º appello · Q6",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Os mecanismos de maturação do pré-mRNA em eucariotos incluem:",
+    "q_it": "I meccanismi di maturazione del pre-mRNA negli eucarioti comprendono:",
+    "opts": [
+      "Splicing",
+      "Todas as outras opções estão corretas",
+      "Adição de um capuz de 7-metilguanosina à extremidade 5′ do mRNA",
+      "Adição de uma cauda poli(A) à extremidade 3′ do mRNA",
+      "Splicing alternativo"
+    ],
+    "opts_it": [
+      "Splicing",
+      "Tutte le altre opzioni sono corrette",
+      "Aggiunta di un cappuccio di 7-metilguanosina all’estremità 5’ dell’mRNA",
+      "Aggiunta di una coda di poli(A) all’estremità 3’ dell’mRNA",
+      "Splicing alternativo"
+    ],
+    "correta": 1,
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "maturazione",
+    "resolucao": [
+      "Procure quais processos pertencem à maturação de precursores do mRNA.",
+      "A e E descrevem remoção de íntrons e diferentes combinações de éxons.",
+      "C modifica a extremidade 5′, enquanto D acrescenta adeninas no lado 3′.",
+      "A, C, D e E citam mecanismos válidos separadamente. B reúne todos, como pede o gabarito."
+    ],
+    "pegadinha": "O splicing alternativo também é maturação, embora nem todo transcrito passe por ele.",
+    "ex": "Cap 5′, poliadenilação e splicing são modalidades de processamento. B engloba as demais."
+  },
+  {
+    "id": "q-mur-2025-1-7",
+    "fonte": "MUR 2025 · 1º appello · Q7",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "As aminoacil-tRNA sintetases:",
+    "q_it": "Le amminoacil-tRNA sintetasi:",
+    "opts": [
+      "Catalisam a ligação do grupo COOH de um aminoácido específico à extremidade 3′-OH da sequência CCA terminal do tRNA",
+      "Hidrolisam GTP para catalisar a ligação entre o aminoácido e seu tRNA",
+      "Catalisam a ligação do grupo de um aminoácido específico à extremidade 3′-OH da sequência CCA terminal do tRNA",
+      "São enzimas processivas",
+      "Seu número é igual ao dos diferentes tRNAs sintetizados na célula"
+    ],
+    "opts_it": [
+      "Catalizzano il legame del gruppo COOH di uno specifico amminoacido con l’estremità 3’-OH della sequenza CCA terminale del tRNA",
+      "Idrolizzano GTP per catalizzare il legame tra l’amminoacido e il suo tRNA",
+      "Catalizzano il legame del gruppo di uno specifico amminoacido con l’estremità 3’-OH della sequenza CCA terminale del tRNA",
+      "Sono enzimi processivi",
+      "Sono in numero pari ai diversi tRNA sintetizzati nella cellula"
+    ],
+    "correta": 0,
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "amminoacil-tRNA sintetasi",
+    "resolucao": [
+      "Identifique quem acopla o aminoácido ao tRNA e por qual grupo químico.",
+      "A opção A identifica a carboxila e a adenosina terminal do tRNA. O intermediário aminoacil-AMP é formado com ATP.",
+      "B troca ATP por GTP. C vem truncada na fonte e omite qual grupo reage.",
+      "O carregamento é uma reação por substrato, o que afasta D. Uma sintetase pode atender vários tRNAs do mesmo aminoácido, refutando E."
+    ],
+    "pegadinha": "O GTP aparece em etapas da tradução, mas a preparação do aminoacil-tRNA usa ATP.",
+    "ex": "O aminoácido é esterificado ao tRNA pela carboxila, com consumo de ATP."
+  },
+  {
+    "id": "q-mur-2025-1-8",
+    "fonte": "MUR 2025 · 1º appello · Q8",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "A estrutura em “colar de pérolas” apresenta:",
+    "q_it": "La struttura “a collana di perle” vede",
+    "opts": [
+      "DNA nu (espessura de 30 nm)",
+      "DNA enrolado em torno dos nucleossomos (espessura de 30 nm)",
+      "DNA enrolado em torno dos nucleossomos (espessura de 11 nm)",
+      "DNA enrolado em torno da histona H1 (espessura de 5 nm)",
+      "DNA nu (espessura de 20 nm)"
+    ],
+    "opts_it": [
+      "Il DNA nudo (spessore 30 nm)",
+      "Il DNA avvolto intorno ai nucleosomi (spessore 30 nm)",
+      "Il DNA avvolto intorno ai nucleosomi (spessore 11 nm)",
+      "Il DNA avvolto intorno all’istone H1 (spessore 5 nm)",
+      "Il DNA nudo (spessore 20 nm)"
+    ],
+    "correta": 2,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "collana di perle",
+    "resolucao": [
+      "Identifique as contas e o fio no modelo de cromatina.",
+      "O DNA enrola-se no octâmero de histonas em cada conta. A fibra aberta mede cerca de 11 nm (C).",
+      "A e E propõem DNA nu com medidas incorretas. B leva o arranjo para o nível clássico de 30 nm.",
+      "H1 liga o DNA de ligação na entrada e na saída do nucleossomo. Ela fica fora do octâmero, ao contrário do sugerido em D."
+    ],
+    "pegadinha": "A espessura do DNA nu é de cerca de 2 nm.",
+    "ex": "Os nucleossomos formam as contas da fibra de cerca de 11 nm."
+  },
+  {
+    "id": "q-mur-2025-1-9",
+    "fonte": "MUR 2025 · 1º appello · Q9",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Define-se como parácrina:",
+    "q_it": "Si definisce paracrina:",
+    "opts": [
+      "A comunicação entre vírus e bactérias",
+      "A troca de sinais elétricos entre neurônios por sinapses",
+      "A comunicação intercelular baseada em moléculas sinalizadoras que atuam em células vizinhas à que as libera",
+      "A comunicação intercelular baseada em moléculas sinalizadoras que atuam em células muito distantes da que as libera",
+      "A comunicação baseada em moléculas sinalizadoras que atuam na própria célula que as libera"
+    ],
+    "opts_it": [
+      "La comunicazione tra virus e batteri",
+      "Lo scambio di segnali elettrici tra neuroni tramite sinapsi",
+      "La comunicazione intercellulare basata su molecole segnale che agiscono su cellule vicine alla cellula che le rilascia",
+      "La comunicazione intercellulare basata su molecole segnale che agiscono su cellule molto lontane rispetto alla cellula che le rilascia",
+      "La comunicazione basata su molecole segnale che agiscono sulla stessa cellula che le rilascia"
+    ],
+    "correta": 2,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "paracrina",
+    "resolucao": [
+      "Classifique a comunicação pela distância que o sinal químico percorre.",
+      "Uma molécula difundida localmente para a vizinhança caracteriza a via parácrina (C).",
+      "O alvo distante em D sugere via endócrina. A própria emissora em E caracteriza via autócrina.",
+      "A descreve a interação entre entidades biológicas de outro tipo. B descreve uma conexão elétrica especializada."
+    ],
+    "pegadinha": "Compare a posição do alvo com a posição da célula emissora.",
+    "ex": "O sinal parácrino atua nas células vizinhas à fonte."
+  },
+  {
+    "id": "q-mur-2025-1-10",
+    "fonte": "MUR 2025 · 1º appello · Q10",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Uma mutação que transforma o códon UCA em UGA é denominada:",
+    "q_it": "Una mutazione che modifica il codone UCA in UGA è denominata:",
+    "opts": [
+      "Transição",
+      "Translocação",
+      "Transversão",
+      "Mutação silenciosa",
+      "Mutação de sentido trocado"
+    ],
+    "opts_it": [
+      "Transizione",
+      "Traslocazione",
+      "Transversione",
+      "Mutazione silente",
+      "Mutazione missenso"
+    ],
+    "correta": 2,
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "transversione",
+    "resolucao": [
+      "Compare as letras dos códons. A segunda base passa de C para G.",
+      "C é pirimidina e G é purina. Uma troca entre classes dá transversão (C).",
+      "Transição mantém a classe da base (A). Translocação desloca um segmento cromossômico (B).",
+      "UGA é parada no código padrão. A troca tem efeito sem sentido, em vez de silencioso (D) ou de especificar outro aminoácido (E)."
+    ],
+    "pegadinha": "A mesma mutação pode ser classificada pela troca de bases e por seu efeito no códon.",
+    "ex": "A substituição C→G é uma transversão e produz um códon de parada."
+  },
+  {
+    "id": "q-mur-2025-1-11",
+    "fonte": "MUR 2025 · 1º appello · Q11",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "A matriz extracelular é composta por:",
+    "q_it": "La matrice extracellulare è composta da:",
+    "opts": [
+      "Proteínas histônicas",
+      "Filamentos de actina",
+      "Moléculas de tubulina",
+      "Proteoglicanos, glicosaminoglicanos, proteínas estruturais e proteínas de adesão",
+      "Fosfolipídios e colesterol"
+    ],
+    "opts_it": [
+      "Proteine istoniche",
+      "Filamenti di actina",
+      "Molecole di tubulina",
+      "Proteoglicani, glicosamminoglicani, proteine strutturali e proteine di adesione",
+      "Fosfolipidi e colesterolo"
+    ],
+    "correta": 3,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "matrice extracellulare",
+    "resolucao": [
+      "Separe os materiais de sustentação extracelular dos componentes internos ou de membrana.",
+      "Proteoglicanos e glicosaminoglicanos retêm água, enquanto proteínas estruturais e adesivas organizam a rede (D).",
+      "Histonas atuam na cromatina (A). Actina e tubulina sustentam o citoesqueleto (B e C).",
+      "A dupla de lipídios em E caracteriza a bicamada."
+    ],
+    "pegadinha": "O citoesqueleto fica do lado celular e conecta-se à matriz por receptores.",
+    "ex": "A matriz combina componentes hidratados, fibras e proteínas adesivas."
+  },
+  {
+    "id": "q-mur-2025-1-12",
+    "fonte": "MUR 2025 · 1º appello · Q12",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Considerando as principais diferenças estruturais entre as paredes celulares de bactérias Gram-positivas e Gram-negativas, qual das afirmações está correta?",
+    "q_it": "Considerando le principali differenze strutturali tra le pareti cellulari dei batteri Gram-positivi e Gram-negativi, quale delle seguenti affermazioni è corretta?",
+    "opts": [
+      "A disposição de flagelos e pili",
+      "A presença de lipopolissacarídeos nas Gram-positivas e de ácido teicoico nas Gram-negativas",
+      "Nenhuma das afirmações é correta",
+      "A ausência de pili e flagelos nas Gram-negativas e sua presença nas Gram-positivas",
+      "A diferença na espessura do peptidoglicano e a ausência de membrana externa nas Gram-positivas e sua presença nas Gram-negativas"
+    ],
+    "opts_it": [
+      "La disposizione di flagelli e pili",
+      "La presenza di lipopolisaccaridi nei Gram positivi e di acido teicoico nei Gram negativi",
+      "Nessuna delle affermazioni enunciate è corretta",
+      "L’assenza di pili e flagelli nei Gram-negativi e la presenza nei Gram positivi",
+      "Il diverso spessore dello strato di peptidoglicano e l’assenza della membrana esterna nei Gram-positivi e la sua presenza nei Gram-negativi"
+    ],
+    "correta": 4,
+    "tema": "t-procarioti-virus",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "peptidoglicano",
+    "resolucao": [
+      "Compare os envoltórios celulares típicos dos dois grupos.",
+      "A parede Gram-positiva costuma ter peptidoglicano espesso. O envoltório Gram-negativo tem uma camada fina e membrana externa, como diz E.",
+      "A e D recorrem a apêndices, que variam. B inverte os grupos associados a LPS e ácidos teicoicos.",
+      "C cai porque E enuncia a diferença estrutural clássica."
+    ],
+    "pegadinha": "Apêndices variam entre espécies e não definem a classificação de Gram.",
+    "ex": "No modelo clássico, Gram-negativas têm membrana externa e camada fina de peptidoglicano."
+  },
+  {
+    "id": "q-mur-2025-1-13",
+    "fonte": "MUR 2025 · 1º appello · Q13",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Todos os vírus...",
+    "q_it": "Tutti i virus....",
+    "opts": [
+      "Infectam células",
+      "Têm DNA como ácido nucleico",
+      "Infectam apenas células animais",
+      "Têm RNA como ácido nucleico",
+      "Infectam apenas células eucarióticas"
+    ],
+    "opts_it": [
+      "Infettano cellule",
+      "Hanno come acido nucleico il DNA",
+      "Infettano solo cellule animali",
+      "Hanno come acido nucleico l’RNA",
+      "Infettano solo cellule eucariotiche"
+    ],
+    "correta": 0,
+    "tema": "t-procarioti-virus",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "infettano cellule",
+    "resolucao": [
+      "Teste cada alternativa procurando contraexemplos.",
+      "Vírus dependem de células hospedeiras para produzir novos vírions, o que sustenta A.",
+      "Há vírus com genoma de DNA e vírus com genoma de RNA. B e D generalizam apenas uma dessas classes.",
+      "Vírus também infectam plantas, derrubando C, e bacteriófagos infectam bactérias, derrubando E."
+    ],
+    "pegadinha": "Característica universal e composição do genoma são perguntas distintas.",
+    "ex": "A replicação de vírus depende da infecção de células hospedeiras."
+  },
+  {
+    "id": "q-mur-2025-1-14",
+    "fonte": "MUR 2025 · 1º appello · Q14",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Os sinais que determinam a importação e a exportação de proteínas para dentro e para fora do núcleo:",
+    "q_it": "I segnali che determinano l’import e l’export delle proteine nel e dal nucleo",
+    "opts": [
+      "Envolvem, respectivamente, RAN-GAP e RAN-GEF",
+      "Formam hélices alfa anfipáticas com cargas negativas",
+      "São reconhecidos pelas proteínas da lâmina nuclear",
+      "Não são removidos ao fim do processo",
+      "Ligam sequências GF das proteínas do poro nuclear"
+    ],
+    "opts_it": [
+      "Coinvolgono, rispettivamente, RAN-GAP e RAN-GEF",
+      "Formano alfa-eliche anfipatiche con cariche negative",
+      "Sono riconosciuti dalle proteine della lamina nucleare",
+      "Non vengono rimossi al termine del processo",
+      "Legano sequenze GF delle proteine del poro nucleare"
+    ],
+    "correta": 3,
+    "tema": "t-organelli",
+    "licao": "l-nucleo",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "segnale di localizzazione nucleare",
+    "resolucao": [
+      "Identifique o destino do próprio sinal depois da travessia.",
+      "NLS e NES geralmente seguem na proteína, permitindo novos ciclos de tráfego. D é a resposta.",
+      "RanGAP e RanGEF mantêm a assimetria do ciclo Ran (A), e a composição dos sinais não corresponde à regra proposta em B.",
+      "Importinas e exportinas reconhecem a carga, ao contrário de C. São elas que interagem com as repetições FG do poro, o que invalida E."
+    ],
+    "pegadinha": "O sinal pertencente à carga e a barreira do poro são reconhecidos por interfaces diferentes.",
+    "ex": "Os sinais nucleares normalmente permanecem na proteína transportada."
+  },
+  {
+    "id": "q-mur-2025-1-15",
+    "fonte": "MUR 2025 · 1º appello · Q15",
+    "ordem_original": false,
+    "tipo": "mc",
+    "q": "Os cromossomos são constituídos por:",
+    "q_it": "I cromosomi sono costituiti da",
+    "opts": [
+      "RNA e proteínas",
+      "Apenas DNA",
+      "DNA e proteínas",
+      "DNA e lipídios",
+      "Apenas RNA"
+    ],
+    "opts_it": [
+      "RNA e proteine",
+      "Solo DNA",
+      "DNA e proteine",
+      "DNA e lipidi",
+      "Solo RNA"
+    ],
+    "correta": 2,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "cromosomi",
+    "resolucao": [
+      "Pense na composição estrutural de um cromossomo celular.",
+      "O DNA carrega a informação, e as proteínas organizam e compactam o polímero. Isso corresponde a C.",
+      "A e E põem RNA no lugar do DNA genômico. B omite as proteínas.",
+      "D troca as proteínas estruturais por lipídios, que são típicos das membranas."
+    ],
+    "pegadinha": "A presença de DNA não dispensa as proteínas de empacotamento.",
+    "ex": "A cromatina cromossômica tem DNA associado a proteínas."
+  },
+  {
+    "id": "q-mur-2025-1-16",
+    "fonte": "MUR 2025 · 1º appello · Q16",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Na espécie Homo sapiens, a dissomia do cromossomo Y (47,XYY) está geralmente associada a um fenótipo masculino ___",
+    "q_it": "Nella specie Homo sapiens la disomia del cromosoma Y (47,XYY) è generalmente associata a un fenotipo maschile ___",
+    "acc": [
+      "assintomático"
+    ],
+    "acc_it": [
+      "asintomatico"
+    ],
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "asintomatico",
+    "resolucao": [
+      "Compare 47,XYY com o cariótipo usual 46,XY. Há um Y adicional.",
+      "A fonte indica asintomatico e informa que não dispunha de chave oficial para esta questão.",
+      "Muitas pessoas passam sem diagnóstico, mas podem ocorrer características físicas ou do neurodesenvolvimento. O termo esperado é uma simplificação."
+    ],
+    "pegadinha": "O gabarito do material é provisório e a apresentação clínica varia.",
+    "ex": "O material de correção espera asintomatico. A apresentação de 47,XYY é variável."
+  },
+  {
+    "id": "q-mur-2025-1-17",
+    "fonte": "MUR 2025 · 1º appello · Q17",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "O nucleotídeo denominado dAMP é composto por uma molécula de 2′-desoxi-D-ribose, uma molécula de ___ e um grupo fosfato.",
+    "q_it": "Il nucleotide denominato dAMP è composto da una molecola di 2’-deossi-D-ribosio, una molecola di ___ ed un gruppo fosfato.",
+    "acc": [
+      "adenina"
+    ],
+    "acc_it": [
+      "adenina"
+    ],
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "adenina",
+    "resolucao": [
+      "Separe os três componentes de um nucleotídeo.",
+      "A desoxirribose já está dada. O prefixo d indica esse açúcar, e MP indica um fosfato.",
+      "Falta a base adenina. Sua combinação com o açúcar formaria o nucleosídeo desoxiadenosina."
+    ],
+    "pegadinha": "Adenosina contém açúcar, enquanto adenina nomeia só a base.",
+    "ex": "O A de dAMP remete à base adenina."
+  },
+  {
+    "id": "q-mur-2025-1-18",
+    "fonte": "MUR 2025 · 1º appello · Q18",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "A translocação pelo complexo TIM23 de proteínas através da membrana interna mitocondrial é favorecida pelo potencial dessa membrana porque aminoácidos carregados ___ estão presentes na sequência-sinal das proteínas a translocar.",
+    "q_it": "La traslocazione da parte del complesso TIM23 di proteine attraverso la membrana interna mitocondriale è favorita dal potenziale di membrana della membrana interna perché amminoacidi carichi ___ sono presenti nella sequenza segnale delle proteine da traslocare.",
+    "acc": [
+      "positivamente"
+    ],
+    "acc_it": [
+      "positivamente"
+    ],
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "positivamente",
+    "resolucao": [
+      "A pergunta liga uma propriedade da pré-sequência ao potencial da membrana interna.",
+      "A matriz é eletricamente mais negativa que o espaço intermembranar.",
+      "Resíduos básicos dão carga positiva ao sinal, favorecendo sua passagem pelo sistema TIM23."
+    ],
+    "pegadinha": "Pense no sinal do potencial do lado da matriz.",
+    "ex": "A pré-sequência positiva é favorecida pelo potencial negativo do lado da matriz."
+  },
+  {
+    "id": "q-mur-2025-1-19",
+    "fonte": "MUR 2025 · 1º appello · Q19",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Nas células eucarióticas, a duplicação do DNA ocorre durante a fase ___ do ciclo celular.",
+    "q_it": "Nelle cellule eucariotiche, la duplicazione del DNA si verifica durante la fase ___ del ciclo cellulare.",
+    "acc": [
+      "S"
+    ],
+    "acc_it": [
+      "S"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "fase S",
+    "resolucao": [
+      "Distinga a cópia do DNA da distribuição de suas cópias.",
+      "A letra S identifica a etapa de síntese, entre G1 e G2.",
+      "Na mitose as cromátides já formadas são distribuídas às células-filhas."
+    ],
+    "pegadinha": "Cromossomos que se separam em M já foram duplicados em S.",
+    "ex": "A fase S é a etapa de síntese do DNA durante a interfase."
+  },
+  {
+    "id": "q-mur-2025-1-20",
+    "fonte": "MUR 2025 · 1º appello · Q20",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Proteínas recém-sintetizadas destinadas aos ___ são translocadas depois de concluída sua síntese, mas antes de adquirirem a estrutura tridimensional correta.",
+    "q_it": "Le proteine neosintetizzate destinate ai ___ sono traslocate una volta ultimata la loro sintesi ma prima di avere acquisito la corretta struttura tridimensionale.",
+    "acc": [
+      "mitocôndrias"
+    ],
+    "acc_it": [
+      "mitocondri"
+    ],
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "mitocondri",
+    "resolucao": [
+      "Procure uma organela cujo maquinário transloque precursores vindos do citosol.",
+      "Na via clássica à matriz mitocondrial, chaperonas mantêm essas cadeias aptas a atravessar TOM e TIM.",
+      "A proteína pode adquirir estrutura funcional após a passagem. Peroxissomos são conhecidos por importar inclusive cargas dobradas."
+    ],
+    "pegadinha": "Compare a exigência de desdobramento mitocondrial com a importação peroxissomal.",
+    "ex": "Muitos precursores mitocondriais são importados depois da tradução e ainda desdobrados."
+  },
+  {
+    "id": "q-mur-2025-1-21",
+    "fonte": "MUR 2025 · 1º appello · Q21",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Na replicação do DNA, a enzima que sintetiza os fragmentos curtos de RNA chamados primers, que servem de ponto de partida para a ação da DNA polimerase, é a ___.",
+    "q_it": "Nella replicazione del DNA l’enzima che sintetizza brevi frammenti di RNA, detti primer, che servono come innesco per l'azione della DNA polimerasi, è la ___",
+    "acc": [
+      "primase"
+    ],
+    "acc_it": [
+      "primasi"
+    ],
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "primasi",
+    "resolucao": [
+      "Procure a enzima que inicia uma cadeia sem depender de um 3′-OH preexistente.",
+      "A primase começa um pequeno RNA complementar ao molde.",
+      "Seu 3′-OH fornece o ponto de extensão para a DNA polimerase."
+    ],
+    "pegadinha": "Criar o iniciador e alongá-lo são funções diferentes.",
+    "ex": "A primase fornece o iniciador de RNA que a DNA polimerase vai estender."
+  },
+  {
+    "id": "q-mur-2025-1-22",
+    "fonte": "MUR 2025 · 1º appello · Q22",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "As poucas proteínas de membrana codificadas pelo DNA mitocondrial e traduzidas na matriz são inseridas na membrana interna pelo complexo de translocação ___ (use a sigla).",
+    "q_it": "Le poche proteine di membrana codificate dal DNA mitocondriale e tradotte nella matrice mitocondriale sono inserite nella membrana interna del mitocondrio grazie al complesso di traslocazione ___ (usare l’acronimo).",
+    "acc": [
+      "OXA"
+    ],
+    "acc_it": [
+      "OXA"
+    ],
+    "tema": "t-mitocondri",
+    "licao": "l-mitocondri",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "OXA",
+    "resolucao": [
+      "Identifique em qual lado da membrana está o polipeptídeo recém-sintetizado.",
+      "Como a tradução ocorreu na matriz, não há passagem inicial por TOM a partir do citosol.",
+      "A inserção pelo lado da matriz aponta para o complexo OXA, também referido como OXA1."
+    ],
+    "pegadinha": "As cadeias já nascem no interior da mitocôndria.",
+    "ex": "A via OXA insere proteínas na membrana interna pelo lado da matriz."
+  },
+  {
+    "id": "q-mur-2025-1-23",
+    "fonte": "MUR 2025 · 1º appello · Q23",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Nas células germinativas humanas maduras há ___ cromossomos com uma única cromátide.",
+    "q_it": "Nelle cellule germinali umane mature sono presenti ___ cromosomi monocromatidici.",
+    "acc": [
+      "23"
+    ],
+    "acc_it": [
+      "23"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "cromosomi monocromatidici",
+    "resolucao": [
+      "A questão pede a contagem no produto maduro da meiose humana.",
+      "A primeira divisão separa os pares homólogos, reduzindo a ploidia a n = 23.",
+      "A segunda separa as cromátides irmãs. Cada produto final tem 23 cromossomos monocromatídicos."
+    ],
+    "pegadinha": "Conte um representante de cada par, com uma cromátide após a segunda divisão.",
+    "ex": "O número esperado para um gameta humano ao fim da meiose é 23."
+  },
+  {
+    "id": "q-mur-2025-1-24",
+    "fonte": "MUR 2025 · 1º appello · Q24",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "O ácido ___ é uma macromolécula da matriz extracelular que pertence à família dos glicosaminoglicanos.",
+    "q_it": "L’acido ___ è una macromolecola della matrice extracellulare che appartiene alla famiglia dei glicosamminoglicani.",
+    "acc": [
+      "hialurônico"
+    ],
+    "acc_it": [
+      "ialuronico"
+    ],
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "ialuronico",
+    "resolucao": [
+      "Identifique o polissacarídeo descrito por sua localização e sua família.",
+      "O hialuronano forma cadeias longas capazes de reter água na matriz.",
+      "O nome pedido no espaço é hialurônico, ou ialuronico em italiano."
+    ],
+    "pegadinha": "O italiano ialuronico começa com i.",
+    "ex": "O ácido hialurônico é um glicosaminoglicano da matriz."
+  },
+  {
+    "id": "q-mur-2025-1-25",
+    "fonte": "MUR 2025 · 1º appello · Q25",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "A sequência-sinal, geralmente situada a montante de um gene, que permite o início da transcrição é o ___.",
+    "q_it": "La sequenza segnale, tipicamente presente a monte di un gene, che consente l’inizio della trascrizione è il ___",
+    "acc": [
+      "promotor"
+    ],
+    "acc_it": [
+      "promotore"
+    ],
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "promotore",
+    "resolucao": [
+      "Leia a pista “início da transcrição” como referência ao DNA.",
+      "A maquinaria de iniciação reconhece elementos do promotor nas proximidades do ponto de partida.",
+      "Essa região estabelece o local e a orientação da produção de RNA."
+    ],
+    "pegadinha": "A transcrição reconhece um promotor, enquanto a tradução lê um códon de início.",
+    "ex": "O promotor posiciona a maquinaria que inicia a síntese de RNA."
+  },
+  {
+    "id": "q-mur-2025-1-26",
+    "fonte": "MUR 2025 · 1º appello · Q26",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Em eucariotos, a região do promotor que oferece um sítio para fatores gerais de transcrição e facilita o recrutamento da RNA polimerase II é chamada de box ___.",
+    "q_it": "Negli eucarioti, la regione del promotore di un gene che fornisce un sito di legame per i fattori generali di trascrizione facilitando il reclutamento della RNA polimerasi II viene definita ___ box.",
+    "acc": [
+      "TATA"
+    ],
+    "acc_it": [
+      "TATA"
+    ],
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "TATA box",
+    "resolucao": [
+      "O enunciado pede o nome de um elemento específico do promotor.",
+      "Quando presente, a sequência TATA é reconhecida pela proteína TBP.",
+      "Esse reconhecimento favorece o recrutamento da maquinaria da polimerase II."
+    ],
+    "pegadinha": "Nem todo promotor da polimerase II possui TATA box.",
+    "ex": "Em promotores com TATA, TBP reconhece o elemento e favorece a montagem da iniciação."
+  },
+  {
+    "id": "q-mur-2025-1-27",
+    "fonte": "MUR 2025 · 1º appello · Q27",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Na transdução de sinal, um ligante extracelular liga-se a um receptor específico, desencadeando uma ___ de eventos intracelulares que convertem o sinal externo numa resposta biológica específica.",
+    "q_it": "Nel processo di trasduzione del segnale, un ligando extracellulare si lega a un recettore specifico, innescando una ___ di eventi intracellulari che convertono il segnale esterno in una risposta biologica specifica.",
+    "acc": [
+      "cascata"
+    ],
+    "acc_it": [
+      "cascata"
+    ],
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "cascata",
+    "resolucao": [
+      "Separe a recepção na superfície da propagação intracelular.",
+      "O receptor ativo modifica ou recruta um primeiro efetor, que pode atuar sobre o seguinte.",
+      "A sequência encadeada chama-se cascata e pode amplificar o estímulo."
+    ],
+    "pegadinha": "O ligante pode ficar fora da célula enquanto seu efeito avança por etapas internas.",
+    "ex": "O receptor inicia uma cascata de eventos dentro da célula."
+  },
+  {
+    "id": "q-mur-2025-1-28",
+    "fonte": "MUR 2025 · 1º appello · Q28",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Diz-se que uma célula está em ___ quando seus cromossomos se alinham na placa equatorial.",
+    "q_it": "Si dice che una cellula è in ___ quando i cromosomi sono allineati in piastra equatoriale.",
+    "acc": [
+      "metáfase"
+    ],
+    "acc_it": [
+      "metafase"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "metafase",
+    "resolucao": [
+      "Use a posição dos cromossomos como marcador da etapa.",
+      "O alinhamento no plano mediano precede a separação das cromátides.",
+      "A fase pedida é a metáfase."
+    ],
+    "pegadinha": "O movimento em direção aos polos indica a etapa seguinte.",
+    "ex": "A placa equatorial é característica da metáfase."
+  },
+  {
+    "id": "q-mur-2025-1-29",
+    "fonte": "MUR 2025 · 1º appello · Q29",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Na apoptose, a célula destinada a morrer é reconhecida e removida por macrófagos graças à exposição, na superfície externa da membrana plasmática, da ___, um sinal “coma-me”.",
+    "q_it": "Durante l’apoptosi, la cellula destinata a morire viene riconosciuta e rimossa dai macrofagi grazie all’esposizione, sulla superficie esterna della membrana plasmatica, della ___, un segnale “eat me”.",
+    "acc": [
+      "fosfatidilserina"
+    ],
+    "acc_it": [
+      "fosfatidilserina"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "fosfatidilserina",
+    "resolucao": [
+      "Identifique o sinal acessível do lado de fora da célula.",
+      "Em células viáveis, a fosfatidilserina fica preferencialmente no folheto citosólico.",
+      "Durante a apoptose sua exposição externa ajuda a acionar a remoção por fagócitos."
+    ],
+    "pegadinha": "O que muda para o reconhecimento é o lado em que o lipídio está exposto.",
+    "ex": "A exposição de fosfatidilserina sinaliza que a célula apoptótica deve ser removida."
+  },
+  {
+    "id": "q-mur-2025-1-30",
+    "fonte": "MUR 2025 · 1º appello · Q30",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "Fosfatidilcolina e esfingomielina são lipídios fortemente enriquecidos no folheto ___ da membrana das hemácias.",
+    "q_it": "Fosfatidilcolina e Sfingomielina sono lipidi fortemente arricchiti nel foglietto ___ della membrana dei globuli rossi.",
+    "acc": [
+      "externo",
+      "exterior"
+    ],
+    "acc_it": [
+      "esterno"
+    ],
+    "tema": "t-membrane",
+    "licao": "l-lipidi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "esterno",
+    "resolucao": [
+      "Leia “enriquecidos” como uma preferência de distribuição entre os dois lados.",
+      "Fosfatidilcolina e esfingomielina predominam no lado voltado ao meio extracelular.",
+      "Assim, o adjetivo esperado é externo, ou esterno."
+    ],
+    "pegadinha": "O folheto citosólico é enriquecido em fosfatidilserina.",
+    "ex": "O folheto externo concentra fosfatidilcolina e esfingomielina."
+  },
+  {
+    "id": "q-mur-2025-1-31",
+    "fonte": "MUR 2025 · 1º appello · Q31",
+    "ordem_original": false,
+    "tipo": "cp",
+    "q": "A frequência com que um genótipo determina a expressão do fenótipo correspondente é definida como ___.",
+    "q_it": "La frequenza con cui un genotipo determina l’espressione del corrispondente fenotipo è definita ___",
+    "acc": [
+      "penetrância"
+    ],
+    "acc_it": [
+      "penetranza"
+    ],
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "penetranza",
+    "resolucao": [
+      "Use como denominador as pessoas com o genótipo indicado.",
+      "Conte, nesse conjunto, quantas realmente exibem o traço fenotípico.",
+      "A proporção resultante mede penetrância, independentemente da intensidade do traço nos indivíduos afetados."
+    ],
+    "pegadinha": "Expressividade mede a forma ou intensidade do fenótipo já presente.",
+    "ex": "Penetrância é a proporção de portadores que manifestam o fenótipo."
+  },
+  {
+    "id": "q-mur-2025-2-1",
+    "fonte": "MUR 2025 · 2º appello · Q1",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Os processos de fagocitose e autofagia:",
+    "q_it": "I processi di fagocitosi e autofagia:",
+    "opts": [
+      "Contribuem para proteger a célula de parasitas extracelulares e intracelulares",
+      "São o mesmo processo indicado por termos diferentes",
+      "Ocorrem apenas em células especializadas",
+      "O primeiro envolve lisossomos, o segundo não",
+      "São processos alternativos, ocorrendo um ou outro nas células"
+    ],
+    "opts_it": [
+      "contribuiscono a proteggere la cellula da parassiti extracellulari e intracellulari",
+      "sono lo stesso processo indicato con termini diversi",
+      "avvengono solo in cellule specializzate",
+      "il primo coinvolge lisosomi, il secondo no",
+      "sono processi alternativi, nelle cellule avviene o l’uno o l’altro"
+    ],
+    "correta": 0,
+    "tema": "t-organelli",
+    "licao": "l-esocitosi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "autofagia",
+    "resolucao": [
+      "Pergunte de onde vem o material eliminado em cada caso.",
+      "Fagocitose internaliza partículas do meio. Autofagia pode isolar componentes internos, inclusive invasores, sustentando A.",
+      "B confunde as origens do material. C ignora que a autofagia basal ocorre em tipos celulares diversos.",
+      "D ignora a fusão de autofagossomos com lisossomos. E propõe exclusão mútua onde as vias podem coexistir."
+    ],
+    "pegadinha": "As duas rotas começam em lugares diferentes e convergem na degradação lisossômica.",
+    "ex": "A fagocitose captura material externo e a autofagia remove componentes internos. Ambas podem contribuir para a defesa."
+  },
+  {
+    "id": "q-mur-2025-2-2",
+    "fonte": "MUR 2025 · 2º appello · Q2",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Um gene é:",
+    "q_it": "Un gene è:",
+    "opts": [
+      "Uma proteína que controla as características hereditárias",
+      "Uma sequência de DNA que contém informação apenas para RNAs não codificantes",
+      "Uma molécula de RNA que transporta informação genética da célula ao núcleo",
+      "Uma sequência de DNA que regula exclusivamente a expressão de outras sequências de DNA, sem codificar proteínas",
+      "Uma sequência de DNA que contém informação para a síntese de uma cadeia polipeptídica ou de uma molécula de RNA"
+    ],
+    "opts_it": [
+      "Una proteina che controlla le caratteristiche ereditarie",
+      "Una sequenza di DNA che contiene le informazioni solo per RNA non codificanti",
+      "Una molecola di RNA che trasporta informazioni genetiche dalla cellula al nucleo",
+      "Una sequenza di DNA che regola esclusivamente l'espressione di altre sequenze di DNA, senza codificare proteine",
+      "Una sequenza di DNA che contiene le informazioni per la sintesi di una catena polipeptidica o di una molecola di RNA"
+    ],
+    "correta": 4,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "gene",
+    "resolucao": [
+      "Busque uma definição que inclua genes codificantes e genes de RNA funcional.",
+      "A opção E cobre tanto a produção de polipeptídeos via mRNA quanto a de RNAs funcionais.",
+      "A confunde a informação com um de seus produtos. B exclui os genes codificantes.",
+      "C apresenta um RNA e inverte a rota esperada do mRNA nuclear. D reduz genes a elementos regulatórios."
+    ],
+    "pegadinha": "Genes existem também para RNAs que funcionam sem serem traduzidos.",
+    "ex": "Um gene pode dar origem a um produto proteico ou a um RNA funcional."
+  },
+  {
+    "id": "q-mur-2025-2-3",
+    "fonte": "MUR 2025 · 2º appello · Q3",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "O nível máximo de compactação da cromatina é constituído por:",
+    "q_it": "Il massimo livello di compattamento della cromatina è costituito da:",
+    "opts": [
+      "Fibra de 300 nm",
+      "Fibra de 30 nm",
+      "Fibra de 11 nm",
+      "Solenoide",
+      "Cromossomo metafásico"
+    ],
+    "opts_it": [
+      "Fibra da 300 nm",
+      "Fibra da 30 nm",
+      "Fibra da 11 nm",
+      "Solenoide",
+      "Cromosoma metafasico"
+    ],
+    "correta": 4,
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "cromosoma metafasico",
+    "resolucao": [
+      "Localize o estágio da divisão em que os cromossomos aparecem como unidades compactas.",
+      "A forma metafásica individualiza e condensa cada cromossomo, correspondendo a E.",
+      "A é um nível intermediário no modelo clássico. B e D representam arranjos clássicos de ordem inferior.",
+      "C se refere ao arranjo aberto de nucleossomos, entre os níveis menos compactos da lista."
+    ],
+    "pegadinha": "Compare uma estrutura mitótica completa aos níveis de dobramento do modelo clássico.",
+    "ex": "O cromossomo metafásico representa o extremo de compactação na classificação da prova."
+  },
+  {
+    "id": "q-mur-2025-2-4",
+    "fonte": "MUR 2025 · 2º appello · Q4",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Em qual ou quais dos compartimentos de uma célula eucariótica animal se produz RNA ribossômico?",
+    "q_it": "In quale/i dei seguenti comparti di una cellula eucariotica animale è prodotto l’RNA ribosomale?",
+    "opts": [
+      "No retículo endoplasmático rugoso",
+      "No nucléolo e nas mitocôndrias",
+      "No citoplasma e no nucléolo",
+      "No retículo endoplasmático liso",
+      "Nas mitocôndrias e no retículo endoplasmático liso"
+    ],
+    "opts_it": [
+      "Nel reticolo endoplasmatico rugoso",
+      "Nel nucleolo e nei mitocondri",
+      "Nel citoplasma e nel nucleolo",
+      "Nel reticolo endoplasmatico liscio",
+      "Nei mitocondri e nel reticolo endoplasmatico liscio"
+    ],
+    "correta": 1,
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "RNA ribosomiale",
+    "resolucao": [
+      "Procure os locais de transcrição, e não apenas os locais onde atuam ribossomos.",
+      "O precursor dos rRNAs 18S, 5,8S e 28S é transcrito no nucléolo. Os rRNAs mitocondriais vêm do mtDNA. Isso leva a B.",
+      "A e D atribuem transcrição ao retículo. E acerta a mitocôndria, mas troca o nucléolo pelo retículo liso.",
+      "C confunde citoplasma com sede da produção. Há ainda a ressalva de que o 5S nuclear é transcrito pela polimerase III, tipicamente fora do nucléolo."
+    ],
+    "pegadinha": "Ribossomos presos ao retículo são uma pista de tradução, não da transcrição de seus rRNAs.",
+    "ex": "A melhor opção é B. O nucléolo produz a maior parte do rRNA nuclear, e a mitocôndria transcreve seus rRNAs."
+  },
+  {
+    "id": "q-mur-2025-2-5",
+    "fonte": "MUR 2025 · 2º appello · Q5",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Se numa metáfase mitótica de uma célula de um organismo hipotético haploide n=12 se observam 24 cromátides irmãs, quantos pares de cromossomos homólogos estão presentes?",
+    "q_it": "Se in una metafase mitotica di una cellula di un ipotetico organismo aploide n=12 si osservano 24 cromatidi fratelli, quante coppie di cromosomi omologhi sono presenti?",
+    "opts": [
+      "12",
+      "48",
+      "36",
+      "0",
+      "24"
+    ],
+    "opts_it": [
+      "12",
+      "48",
+      "36",
+      "0",
+      "24"
+    ],
+    "correta": 3,
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "cromosomi omologhi",
+    "resolucao": [
+      "Escreva n = 12 e separe cromossomos, cromátides e pares de homólogos.",
+      "Cada cromossomo duplicado carrega duas irmãs. Isso explica 24 cromátides, sem um segundo conjunto de homólogos.",
+      "D é a resposta. A e E confundem contagens observadas de cromossomos ou cromátides com pares.",
+      "B e C superam inclusive o número de cromátides e não têm base na ploidia informada."
+    ],
+    "pegadinha": "Duplicação em S produz cromátides irmãs, sem mudar a ploidia.",
+    "ex": "A célula tem 12 cromossomos duplicados e nenhum par de homólogos."
+  },
+  {
+    "id": "q-mur-2025-2-6",
+    "fonte": "MUR 2025 · 2º appello · Q6",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Dois cromossomos homólogos de um par qualquer:",
+    "q_it": "Due cromosomi omologhi di una qualsiasi coppia:",
+    "opts": [
+      "Definem o sexo do indivíduo",
+      "Têm dimensões diferentes",
+      "Pareiam-se durante a fase S",
+      "Caracterizam-se por sequência idêntica de loci gênicos",
+      "Caracterizam-se por sequência idêntica de bases nitrogenadas no DNA"
+    ],
+    "opts_it": [
+      "Definiscono il sesso dell'individuo",
+      "Hanno dimensioni diverse",
+      "Si appaiono durante la fase S",
+      "Sono caratterizzati da identica sequenza di loci genici",
+      "Sono caratterizzati da identica sequenza di basi azotate nel loro DNA"
+    ],
+    "correta": 3,
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "loci genici",
+    "resolucao": [
+      "Compare a disposição dos genes entre os membros de um par homólogo típico.",
+      "A regra didática é a correspondência de loci na mesma ordem (D).",
+      "A vale como pista para cromossomos sexuais em certos sistemas. B descreve uma diferença que não define o par típico.",
+      "C confunde replicação em S com pareamento meiótico na prófase I. E ignora as diferenças entre alelos."
+    ],
+    "pegadinha": "Mesmo endereço cromossômico não implica mesma sequência de bases.",
+    "ex": "Em um par homólogo típico, os loci correspondem mesmo quando os alelos diferem."
+  },
+  {
+    "id": "q-mur-2025-2-7",
+    "fonte": "MUR 2025 · 2º appello · Q7",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Nos procariotos, o RNA ribossômico é representado por moléculas com os seguintes coeficientes de sedimentação:",
+    "q_it": "Nei procarioti l’RNA ribosomale è rappresentato da molecole con i seguenti coefficienti di sedimentazione",
+    "opts": [
+      "23, 16 e 5 Svedberg",
+      "18, 28 e 5 Svedberg",
+      "18, 28, 5,8 e 5 Svedberg",
+      "12 e 16 Svedberg",
+      "16 e 23 Svedberg"
+    ],
+    "opts_it": [
+      "23, 16 e 5 Svedberg",
+      "18, 28 e 5 Svedberg",
+      "18, 28, 5.8 e 5 Svedberg",
+      "12 e 16 Svedberg",
+      "16 e 23 Svedberg"
+    ],
+    "correta": 0,
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "coefficienti di sedimentazione",
+    "resolucao": [
+      "Separe os rRNAs da subunidade pequena dos da grande.",
+      "O 16S pertence à pequena. 23S e 5S pertencem à grande. A traz o conjunto.",
+      "B mistura marcadores eucarióticos e deixa faltar 5,8S. C enumera os rRNAs citosólicos eucarióticos.",
+      "D introduz 12S e deixa componentes de fora. E esquece o 5S."
+    ],
+    "pegadinha": "Os números em Svedberg de partículas associadas não se somam como massas.",
+    "ex": "O ribossomo procariótico típico contém rRNAs 16S, 23S e 5S."
+  },
+  {
+    "id": "q-mur-2025-2-8",
+    "fonte": "MUR 2025 · 2º appello · Q8",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Qual destas afirmações sobre os objetos biológicos NÃO está correta?",
+    "q_it": "Quali di queste affermazioni sugli oggetti biologici NON è corretta?",
+    "opts": [
+      "Os vírus têm um citoesqueleto ancestral",
+      "As células procarióticas não têm citoesqueleto complexo, mas possuem proteínas estruturais com funções análogas às do citoesqueleto eucariótico",
+      "O citoesqueleto é um componente estrutural de todas as células eucarióticas",
+      "Alguns organismos unicelulares sintetizam ATP usando a energia liberada pela fermentação",
+      "Algumas células procarióticas realizam fotossíntese"
+    ],
+    "opts_it": [
+      "I virus hanno un citoscheletro ancestrale",
+      "Le cellule procariotiche sono prive di citoscheletro complesso ma hanno un sistema di proteine strutturali con funzioni analoghe a quelle del citoscheletro eucariotico",
+      "Il citoscheletro è una componente strutturale presente in tutte le cellule eucariotiche",
+      "Alcuni organismi monocellulari sintetizzano molecole di ATP utilizzando l'energia liberata dalla fermentazione",
+      "Alcune cellule procariotiche possono operare la fotosintesi"
+    ],
+    "correta": 0,
+    "tema": "t-procarioti-virus",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "citoscheletro",
+    "resolucao": [
+      "Examine qual propriedade foi atribuída à categoria biológica errada.",
+      "A partícula viral tem estruturas próprias, como cápside, mas não o citoesqueleto celular alegado em A.",
+      "B é coerente com proteínas estruturais bacterianas. C descreve um componente celular eucariótico.",
+      "D descreve metabolismo fermentativo que sustenta a produção de ATP. E vale, por exemplo, para cianobactérias."
+    ],
+    "pegadinha": "A palavra NÃO inverte o objetivo da escolha.",
+    "ex": "A afirmação sobre citoesqueleto viral é a incorreta."
+  },
+  {
+    "id": "q-mur-2025-2-9",
+    "fonte": "MUR 2025 · 2º appello · Q9",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "As membranas biológicas têm permeabilidade muito baixa a:",
+    "q_it": "Le membrane biologiche sono pochissimo permeabili a:",
+    "opts": [
+      "N₂",
+      "O₂",
+      "H₂O",
+      "CO₂",
+      "Íons Ca²⁺"
+    ],
+    "opts_it": [
+      "N2",
+      "O2",
+      "H2O",
+      "CO2",
+      "Ioni Ca2+"
+    ],
+    "correta": 4,
+    "tema": "t-membrane",
+    "licao": "l-diffusione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ioni calcio",
+    "resolucao": [
+      "Ordene as opções pela facilidade de partição no interior apolar da membrana.",
+      "Ca²⁺ permanece fortemente hidratado e tem carga. A travessia depende tipicamente de proteínas, o que indica E.",
+      "N₂, O₂ e CO₂ (A, B e D) são gases pequenos que difundem pela bicamada.",
+      "A água de C é polar, mas pequena e sem carga líquida. Aquaporinas podem aumentar seu fluxo."
+    ],
+    "pegadinha": "A carga do soluto pesa mais aqui do que seu tamanho isolado.",
+    "ex": "O Ca²⁺ atravessa mal o núcleo hidrofóbico da bicamada sem uma via proteica."
+  },
+  {
+    "id": "q-mur-2025-2-10",
+    "fonte": "MUR 2025 · 2º appello · Q10",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "As moléculas sinalizadoras que agem por meio de receptores intracelulares são:",
+    "q_it": "Le molecole segnale che agiscono tramite recettori intracellulari sono:",
+    "opts": [
+      "Fatores de crescimento",
+      "Hormônios peptídicos",
+      "Neuro-hormônios",
+      "Hormônios esteroides",
+      "Neurotransmissores"
+    ],
+    "opts_it": [
+      "Fattori di crescita",
+      "Ormoni peptidici",
+      "Neurormoni",
+      "Ormoni steroidei",
+      "Neurotrasmettitori"
+    ],
+    "correta": 3,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "ormoni steroidei",
+    "resolucao": [
+      "Procure ligantes cuja natureza química favorece a entrada na célula.",
+      "Os esteroides lipofílicos são o exemplo clássico de sinal com receptor intracelular (D).",
+      "Fatores de crescimento e hormônios peptídicos (A e B) atuam em geral por receptores de superfície.",
+      "C classifica pela origem do sinal, sem garantir o tipo de receptor. Muitos neurotransmissores em E atuam em canais ou GPCRs de superfície."
+    ],
+    "pegadinha": "A questão classifica pelo tipo de acesso ao receptor, não pela distância do sinal.",
+    "ex": "Esteroides podem atravessar a bicamada e ligar-se a receptores intracelulares."
+  },
+  {
+    "id": "q-mur-2025-2-11",
+    "fonte": "MUR 2025 · 2º appello · Q11",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Qual das afirmações a seguir mostra uma diferença significativa entre enzimas proteicas e ribozimas?",
+    "q_it": "Quale delle seguenti affermazioni evidenzia una differenza significativa tra enzimi proteici e ribozimi?",
+    "opts": [
+      "São evolutivamente relacionadas e estruturalmente semelhantes",
+      "Atuam em compartimentos celulares separados",
+      "Sua atividade não exige energia",
+      "Exigem sítios ativos com características diferentes",
+      "Têm atividade catalítica intercambiável entre proteínas e RNA"
+    ],
+    "opts_it": [
+      "Sono evolutivamente correlati e strutturalmente simili",
+      "Agiscono in compartimenti cellulari separati",
+      "La loro attività non richiede energia",
+      "Richiedono siti attivi con caratteristiche diverse",
+      "Hanno un'attività catalitica intercambiabile tra proteine e RNA"
+    ],
+    "correta": 3,
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ribozimi",
+    "resolucao": [
+      "Compare o material que forma a região catalítica de cada classe.",
+      "Proteínas usam cadeias laterais de aminoácidos. Ribozimas usam grupos químicos do RNA e podem recrutar íons metálicos. D expressa a diferença.",
+      "A propõe semelhança geral sem base, e B impõe separação desnecessária.",
+      "C não distingue as duas classes. E confunde a possibilidade de catalisar a mesma reação com equivalência geral."
+    ],
+    "pegadinha": "RNA catalítico e proteína catalítica podem atuar no mesmo compartimento.",
+    "ex": "A natureza química do catalisador altera a composição do sítio ativo."
+  },
+  {
+    "id": "q-mur-2025-2-12",
+    "fonte": "MUR 2025 · 2º appello · Q12",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "A fibronectina é:",
+    "q_it": "La fibronectina è:",
+    "opts": [
+      "Um polissacarídeo presente na matriz extracelular",
+      "Uma glicoproteína da matriz extracelular que liga integrinas (proteínas transmembrana) a componentes da matriz, como o colágeno",
+      "Uma enzima que degrada proteínas da matriz extracelular",
+      "Uma proteína integral de membrana",
+      "Uma proteína do citoesqueleto"
+    ],
+    "opts_it": [
+      "Un polisaccaride presente nella matrice extracellulare",
+      "Una glicoproteina della matrice extracellulare che collega le integrine (proteine transmembrana) a componenti della matrice extracellulare, come il collagene",
+      "Un enzima che degrada le proteine presenti nella matrice extracellulare",
+      "Una proteina integrale di membrana",
+      "Una proteina del citoscheletro"
+    ],
+    "correta": 1,
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "fibronectina",
+    "resolucao": [
+      "Identifique onde fica a fibronectina e quais parceiros ela liga.",
+      "A glicoproteína possui regiões de ligação para integrinas e para componentes da matriz, como descreve B.",
+      "A confunde uma proteína glicosilada com um polissacarídeo. C descreve uma enzima de remodelamento.",
+      "D se aproxima da definição de integrina. E desloca a fibronectina para o citoesqueleto interno."
+    ],
+    "pegadinha": "A integrina atravessa a membrana. A fibronectina fica na matriz.",
+    "ex": "A fibronectina faz a ponte entre integrinas e componentes da matriz."
+  },
+  {
+    "id": "q-mur-2025-2-13",
+    "fonte": "MUR 2025 · 2º appello · Q13",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "O sinal de localização lisossômica de uma proteína recém-sintetizada é:",
+    "q_it": "Il segnale di localizzazione lisosomiale di una proteina neosintetizzata è:",
+    "opts": [
+      "Uma serina fosforilada",
+      "Um resíduo de manose fosforilado de uma de suas cadeias oligossacarídicas",
+      "Uma âncora lipídica à qual a proteína se liga no retículo",
+      "Uma sequência de aminoácidos na extremidade amino da proteína a direcionar",
+      "Uma tirosina fosforilada"
+    ],
+    "opts_it": [
+      "Una serina fosforilata",
+      "Un residuo di mannosio fosforilato di una sua catena oligosaccaridica",
+      "Un’ancora lipidica a cui viene legata la proteina nel reticolo",
+      "Una sequenza amminoacidica amino terminale della proteina da smistare",
+      "Una tirosina fosforilata"
+    ],
+    "correta": 1,
+    "tema": "t-organelli",
+    "licao": "l-golgi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "mannosio-6-fosfato",
+    "resolucao": [
+      "Procure a etiqueta usada no Golgi para separar hidrolases lisossômicas solúveis.",
+      "O receptor lê um resíduo de manose-6-fosfato na cadeia de açúcar. Isso corresponde a B.",
+      "A e E deslocam o fosfato para aminoácidos. C descreve ancoragem à membrana.",
+      "D lembra o sinal inicial de entrada no RE, que costuma preceder a triagem lisossômica."
+    ],
+    "pegadinha": "O fosfato está no açúcar, e não numa serina ou tirosina da cadeia.",
+    "ex": "O receptor de manose-6-fosfato reconhece uma etiqueta no glicano de hidrolases solúveis."
+  },
+  {
+    "id": "q-mur-2025-2-14",
+    "fonte": "MUR 2025 · 2º appello · Q14",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Indique qual afirmação NÃO está correta no contexto da replicação do DNA na forquilha de replicação:",
+    "q_it": "Indicare quale affermazione NON è corretta nel contesto della replicazione del DNA, a livello della forcella di replicazione:",
+    "opts": [
+      "A helicase separa as duas fitas rompendo ligações de hidrogênio entre bases complementares e criando uma estrutura em Y (forquilha)",
+      "A síntese da fita líder é contínua em 5′–3′ e a da fita atrasada é descontínua, com fragmentos de Okazaki",
+      "Proteínas SSB ligam-se às fitas separadas, evitando que se reassociem",
+      "A DNA polimerase liga-se à fita de DNA para iniciar a transcrição do DNA em RNA",
+      "Um pequeno segmento de RNA (primer) fornece a extremidade 3′-OH necessária para a DNA polimerase iniciar a síntese"
+    ],
+    "opts_it": [
+      "L'enzima elicasi separa i due filamenti del DNA rompendo i legami a idrogeno tra le basi azotate complementari e creando una struttura a Y (forcella replicativa)",
+      "La sintesi del filamento guida (leading strand) procede in maniera continua in direzione 5’-3’, mentre la sintesi del filamento ritardato (lagging strand) avviene in modo discontinuo tramite la formazione di brevi segmenti di DNA chiamati frammenti di Okazaki",
+      "Le proteine SSB si legano ai filamenti di DNA separati prevenendo la loro riassociazione",
+      "La DNA polimerasi si lega al filamento di DNA per iniziare la trascrizione del DNA in RNA",
+      "Viene sintetizzato un breve segmento di RNA (primer) che fornisce l’estremità 3’-OH necessaria per l’inizio della sintesi del DNA da parte della DNA polimerasi"
+    ],
+    "correta": 3,
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "forcella di replicazione",
+    "resolucao": [
+      "Leia cada afirmação perguntando qual produto a enzima gera.",
+      "A alternativa D troca a síntese de DNA pela produção de RNA da transcrição.",
+      "A descreve a abertura pela helicase, e C descreve a estabilização das fitas abertas.",
+      "B descreve os modos contínuo e descontínuo. E descreve a extremidade fornecida pelo iniciador."
+    ],
+    "pegadinha": "O primer de RNA na forquilha não transforma replicação em transcrição.",
+    "ex": "A DNA polimerase estende DNA. A RNA polimerase faz a transcrição."
+  },
+  {
+    "id": "q-mur-2025-2-15",
+    "fonte": "MUR 2025 · 2º appello · Q15",
+    "ordem_original": true,
+    "tipo": "mc",
+    "q": "Em que fase da meiose ocorre a separação dos cromossomos homólogos?",
+    "q_it": "In quale fase della meiosi ha luogo la separazione dei cromosomi omologhi?",
+    "opts": [
+      "Metáfase II",
+      "Anáfase II",
+      "Anáfase I",
+      "Prófase I",
+      "Metáfase I"
+    ],
+    "opts_it": [
+      "Metafase II",
+      "Anafase II",
+      "Anafase I",
+      "Profase I",
+      "Metafase I"
+    ],
+    "correta": 2,
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "anafase I",
+    "resolucao": [
+      "Ache a divisão em que cada célula recebe apenas um membro de cada par homólogo.",
+      "Os homólogos vão para polos opostos na primeira anáfase (C).",
+      "Em A os cromossomos se alinham. Em B separam-se as cromátides irmãs.",
+      "A prófase I (D) inclui pareamento e recombinação. A metáfase I (E) alinha os pares antes da separação."
+    ],
+    "pegadinha": "Identifique primeiro o que se separa, depois escolha qual divisão.",
+    "ex": "A anáfase I separa homólogos. A anáfase II separa irmãs."
+  },
+  {
+    "id": "q-mur-2025-2-16",
+    "fonte": "MUR 2025 · 2º appello · Q16",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Dois genes que ocupam o mesmo locus (posição) em cada cromossomo homólogo e diferem por uma variação mesmo mínima na sequência de nucleotídeos, como a troca de uma única base, são chamados de ……",
+    "q_it": "Due geni che occupano lo stesso locus (posizione) su ciascuno dei cromosomi omologhi e si differenziano per una variazione anche minima nella sequenza nucleotidica - come una singola sostituzione di base - vengono definiti ……",
+    "acc": [
+      "alelos"
+    ],
+    "acc_it": [
+      "alleli"
+    ],
+    "tema": "t-genetica",
+    "licao": "l-genetica",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "alleli",
+    "resolucao": [
+      "Leia a referência a dois genes como duas versões do mesmo gene.",
+      "Variações de sequência na posição correspondente definem versões alélicas.",
+      "Genes diferentes normalmente se distinguem por seus loci. Aqui, a palavra esperada é alleli."
+    ],
+    "pegadinha": "A pista decisiva é a correspondência da posição nos homólogos.",
+    "ex": "Alelos são versões do mesmo locus."
+  },
+  {
+    "id": "q-mur-2025-2-17",
+    "fonte": "MUR 2025 · 2º appello · Q17",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A metilação do DNA e as modificações das histonas constituem um tipo de regulação chamado ……",
+    "q_it": "La metilazione del DNA e le modificazioni degli istoni costituiscono un tipo di regolazione definita ……",
+    "acc": [
+      "epigenética"
+    ],
+    "acc_it": [
+      "epigenetica"
+    ],
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "epigenetica",
+    "resolucao": [
+      "Identifique o que as duas modificações têm em comum.",
+      "Ambas alteram o estado da cromatina ou as proteínas que o reconhecem.",
+      "A sequência pode permanecer igual enquanto muda a expressão. Nesse contexto a regulação é epigenética."
+    ],
+    "pegadinha": "Modificar quimicamente uma base e substituir essa base são coisas diferentes.",
+    "ex": "Marcas no DNA e nas histonas podem alterar a expressão sem trocar as bases da sequência."
+  },
+  {
+    "id": "q-mur-2025-2-18",
+    "fonte": "MUR 2025 · 2º appello · Q18",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "É verdadeiro ou falso que as repetições fenilalanina-glicina das nucleoporinas são fundamentais para garantir a direção do transporte de proteínas entre núcleo e citosol? ……",
+    "q_it": "E’ vero o falso che le ripetizioni Fenilalanina-Glicina presenti nelle nucleoporine sono fondamentali per garantire la direzionalità del trasporto di proteine nucleo/citosol? ……",
+    "acc": [
+      "falso"
+    ],
+    "acc_it": [
+      "Falso"
+    ],
+    "tema": "t-organelli",
+    "licao": "l-nucleo",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "falso",
+    "resolucao": [
+      "Separe travessia seletiva de montagem e desmontagem direcionais de complexos.",
+      "Os receptores interagem com as repetições FG durante a travessia.",
+      "Ran-GTP predomina no núcleo e muda a associação dos receptores às cargas. Por isso, o gabarito é falso."
+    ],
+    "pegadinha": "O filtro do poro e a fonte de direcionalidade desempenham papéis diferentes.",
+    "ex": "As repetições FG conferem seletividade ao poro. O gradiente de Ran sustenta a direção do tráfego dependente de carioferinas."
+  },
+  {
+    "id": "q-mur-2025-2-19",
+    "fonte": "MUR 2025 · 2º appello · Q19",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A ligação peptídica forma-se entre o grupo carboxila do aminoácido doador e o grupo amino do aminoácido aceptor, com liberação de uma molécula de …… e formação de uma ligação covalente C–N.",
+    "q_it": "Il legame peptidico si forma tra il gruppo carbossilico dell’amminoacido donatore e il gruppo amminico dell’amminoacido accettore con liberazione di una molecola di …… e la formazione di un legame covalente C-N",
+    "acc": [
+      "água",
+      "H2O",
+      "H₂O"
+    ],
+    "acc_it": [
+      "acqua"
+    ],
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "acqua",
+    "resolucao": [
+      "O enunciado contabiliza a ligação entre carboxila e amino como condensação de grupos livres.",
+      "Nessa contabilização saem OH da carboxila e H do amino, que correspondem a água. O gabarito espera acqua.",
+      "No ribossomo, o grupo amino ataca a ligação éster do peptidil-tRNA. O grupo de saída é o tRNA e essa etapa não libera água."
+    ],
+    "pegadinha": "A condensação formal e a reação entre tRNAs são descrições químicas distintas.",
+    "ex": "A condensação formal entre aminoácidos livres dá água. No ribossomo, a transferência peptídica usa um peptidil-tRNA."
+  },
+  {
+    "id": "q-mur-2025-2-20",
+    "fonte": "MUR 2025 · 2º appello · Q20",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Durante a replicação do DNA, a enzima que elimina o superenrolamento gerado pela abertura das fitas na forquilha de replicação é a ……",
+    "q_it": "Durante la replicazione del DNA, l’enzima che elimina il superavvolgimento del DNA creato dall’apertura dei filamenti nella forcella replicativa è la ……",
+    "acc": [
+      "topoisomerase"
+    ],
+    "acc_it": [
+      "topoisomerasi"
+    ],
+    "tema": "t-replicazione",
+    "licao": "l-replicazione-riparazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "topoisomerasi",
+    "resolucao": [
+      "Localize a tensão no trecho de DNA que ainda está em dupla hélice.",
+      "A abertura acumula superenrolamento adiante da forquilha.",
+      "Topoisomerases cortam transitoriamente uma ou ambas as fitas e voltam a selá-las após mudar a topologia."
+    ],
+    "pegadinha": "A helicase abre a dupla hélice, desenrolando a região local e aumentando a tensão à frente.",
+    "ex": "A topoisomerase alivia a tensão que se acumula adiante da forquilha."
+  },
+  {
+    "id": "q-mur-2025-2-21",
+    "fonte": "MUR 2025 · 2º appello · Q21",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A fração de DNA eucariótico que se renatura extremamente rápido é chamada de altamente ……",
+    "q_it": "La frazione di DNA eucariotico che si rinatura in modo estremamente rapido viene definita altamente ……",
+    "acc": [
+      "repetitiva",
+      "repetitivo"
+    ],
+    "acc_it": [
+      "ripetitiva"
+    ],
+    "tema": "t-dna-cromatina",
+    "licao": "l-genoma-cromatina",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "ripetitiva",
+    "resolucao": [
+      "Imagine os fragmentos separados em fitas simples e depois livres para se reassociar.",
+      "Sequências abundantes oferecem muito mais parceiros complementares por volume.",
+      "A reassociação rápida indica a fração altamente repetitiva."
+    ],
+    "pegadinha": "O feminino ripetitiva concorda com frazione no original.",
+    "ex": "As sequências com muitas cópias encontram parceiros complementares mais depressa."
+  },
+  {
+    "id": "q-mur-2025-2-22",
+    "fonte": "MUR 2025 · 2º appello · Q22",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "O motivo estrutural denominado “coiled-coil”, que caracteriza muitos domínios proteicos, é geralmente constituído por duas a quatro …… que se enrolam umas nas outras, formando uma superestrutura estável por interações hidrofóbicas.",
+    "q_it": "Il motivo strutturale denominato “coiled-coil” che caratterizza molti domini proteici è generalmente costituito da due a quattro …… che si avvolgono l’una attorno all’altra formando una sovrastruttura stabile attraverso interazioni idrofobiche.",
+    "acc": [
+      "hélices",
+      "alfa-hélices"
+    ],
+    "acc_it": [
+      "eliche"
+    ],
+    "tema": "t-traduzione",
+    "licao": "l-folding",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "eliche",
+    "resolucao": [
+      "Identifique a estrutura secundária de cada uma das cadeias que se enrolam.",
+      "Superfícies das hélices com resíduos hidrofóbicos se encaixam e estabilizam o conjunto.",
+      "O espaço pede hélices, em italiano eliche."
+    ],
+    "pegadinha": "A super-hélice é formada pelo arranjo das próprias hélices alfa.",
+    "ex": "Duas ou mais hélices alfa podem se associar em um coiled-coil."
+  },
+  {
+    "id": "q-mur-2025-2-23",
+    "fonte": "MUR 2025 · 2º appello · Q23",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Nos eucariotos, o fator de transcrição que possui atividade enzimática (quinase e helicase) é o fator ……",
+    "q_it": "Negli eucarioti, il fattore di trascrizione che ha attività enzimatica (chinasica ed elicasica) è il fattore ……",
+    "acc": [
+      "TFIIH"
+    ],
+    "acc_it": [
+      "TFIIH"
+    ],
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "TFIIH",
+    "resolucao": [
+      "Procure um fator geral da iniciação pela RNA polimerase II que reúna as duas funções.",
+      "A subunidade XPB usa ATP para contribuir para a abertura do promotor. A atividade quinase vem de CDK7.",
+      "A associação dessas subunidades ao TFIIH identifica o fator solicitado."
+    ],
+    "pegadinha": "As atividades do complexo estão distribuídas entre subunidades.",
+    "ex": "O TFIIH combina abertura do promotor dependente de ATP e atividade quinase."
+  },
+  {
+    "id": "q-mur-2025-2-24",
+    "fonte": "MUR 2025 · 2º appello · Q24",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A necrose induz um fenômeno …… local porque o conteúdo da célula é liberado no ambiente ao redor.",
+    "q_it": "Il processo di necrosi induce un fenomeno …… locale perché il contenuto della cellula viene rilasciato nell’ambiente circostante.",
+    "acc": [
+      "inflamatório"
+    ],
+    "acc_it": [
+      "infiammatorio"
+    ],
+    "tema": "t-ciclo",
+    "licao": "l-ciclo-morte",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "infiammatorio",
+    "resolucao": [
+      "Identifique o efeito no tecido ao redor da célula necrótica.",
+      "Moléculas do interior da célula tornam-se sinais de dano quando chegam ao meio extracelular.",
+      "A resposta local a esses sinais é inflamatória."
+    ],
+    "pegadinha": "A pista é a perda de integridade da membrana e a exposição de material intracelular.",
+    "ex": "A liberação do conteúdo celular pode desencadear inflamação local."
+  },
+  {
+    "id": "q-mur-2025-2-25",
+    "fonte": "MUR 2025 · 2º appello · Q25",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A matriz extracelular é degradada por enzimas produzidas pelas células chamadas ……",
+    "q_it": "La matrice extracellulare viene degradata da enzimi prodotti dalle cellule che sono chiamati ……",
+    "acc": [
+      "metaloproteases",
+      "metaloproteinases"
+    ],
+    "acc_it": [
+      "metalloproteasi"
+    ],
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "metalloproteasi",
+    "resolucao": [
+      "Procure a família de enzimas que remodela a rede extracelular.",
+      "As metaloproteinases da matriz usam um metal catalítico, tipicamente zinco.",
+      "A clivagem de proteínas da matriz explica o nome esperado, metalloproteasi."
+    ],
+    "pegadinha": "Metaloprotease nomeia a enzima. O colágeno é um de seus substratos.",
+    "ex": "Metaloproteinases da matriz clivam proteínas extracelulares e remodelam o tecido."
+  },
+  {
+    "id": "q-mur-2025-2-26",
+    "fonte": "MUR 2025 · 2º appello · Q26",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "A cauda citosólica da proteína transmembrana SREBP, sigla de Sterol Response Element Binding Protein, é separada por proteólise do restante no complexo de Golgi e transportada ao ……",
+    "q_it": "La coda citosolica della proteina transmembrana SREBP, acronimo per Sterol Response Element Binding Protein, viene separata proteoliticamente dal resto della proteina nel complesso di Golgi e trasportata al ……",
+    "acc": [
+      "núcleo"
+    ],
+    "acc_it": [
+      "nucleo"
+    ],
+    "tema": "t-traduzione",
+    "licao": "l-nucleo",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "nucleo",
+    "resolucao": [
+      "Siga apenas a parte separada da proteína após a clivagem.",
+      "O domínio liberado atua como fator de transcrição.",
+      "Para alcançar os genes-alvo ele entra no núcleo. Em italiano, nucleo."
+    ],
+    "pegadinha": "O Golgi é o local da clivagem, enquanto o núcleo é o destino do fragmento.",
+    "ex": "O fragmento liberado de SREBP vai ao núcleo e regula a transcrição."
+  },
+  {
+    "id": "q-mur-2025-2-27",
+    "fonte": "MUR 2025 · 2º appello · Q27",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Durante a transdução do sinal, os segundos ……, como cAMP, IP3, DAG e Ca²⁺, contribuem para amplificar o sinal, permitindo que um único evento de ligação ligante-receptor ative múltiplas respostas intracelulares.",
+    "q_it": "Durante la trasduzione del segnale, i secondi …… come cAMP, IP3, DAG e Ca2+ contribuiscono all’amplificazione del segnale, permettendo a un singolo evento di legame ligando-recettore di attivare molteplici risposte intracellulari.",
+    "acc": [
+      "mensageiros"
+    ],
+    "acc_it": [
+      "messaggeri"
+    ],
+    "tema": "t-segnali-mec",
+    "licao": "l-procarioti-virus-segnali",
+    "secao": 3,
+    "nivel": "prova",
+    "palavra_it": "messaggeri",
+    "resolucao": [
+      "Classifique coletivamente as pequenas moléculas e os íons citados.",
+      "Eles aumentam ou se redistribuem em resposta à ativação da via.",
+      "Por atuarem a jusante do receptor, são segundos mensageiros, em italiano secondi messaggeri."
+    ],
+    "pegadinha": "O mensageiro secundário é distinto do ligante que inicia a resposta.",
+    "ex": "Segundos mensageiros propagam o sinal da via do lado de dentro da célula."
+  },
+  {
+    "id": "q-mur-2025-2-28",
+    "fonte": "MUR 2025 · 2º appello · Q28",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Nas células animais, síntese, modificação e transporte de proteínas e lipídios são coordenados pelo sistema de endomembranas, composto por retículo endoplasmático, aparelho de Golgi, vesículas de …… e lisossomos.",
+    "q_it": "Nelle cellule animali, la sintesi, la modificazione e il trasporto di proteine e lipidi sono processi coordinati dal sistema endomembranoso, che è composto dal reticolo endoplasmatico, dall’apparato del Golgi, dalle vescicole di …… e dai lisosomi.",
+    "acc": [
+      "transporte"
+    ],
+    "acc_it": [
+      "trasporto"
+    ],
+    "tema": "t-organelli",
+    "licao": "l-compartimenti",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "trasporto",
+    "resolucao": [
+      "Identifique os veículos que brotam de uma membrana e alcançam outra.",
+      "A carga selecionada viaja em vesículas que podem fundir-se ao compartimento de destino.",
+      "O termo geral pedido é transporte, em italiano trasporto."
+    ],
+    "pegadinha": "A vesícula leva uma carga. O retículo e o Golgi são estações da rota.",
+    "ex": "Vesículas de transporte fazem a conexão material entre compartimentos."
+  },
+  {
+    "id": "q-mur-2025-2-29",
+    "fonte": "MUR 2025 · 2º appello · Q29",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "O códon de início da tradução, AUG, liga um tRNA iniciador que transporta o aminoácido …… no sítio P do ribossomo.",
+    "q_it": "Il codone di inizio del processo della traduzione, AUG, lega un tRNA iniziatore che trasporta l’amminoacido …… nel sito P del ribosoma",
+    "acc": [
+      "metionina"
+    ],
+    "acc_it": [
+      "metionina"
+    ],
+    "tema": "t-traduzione",
+    "licao": "l-traduzione-destino",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "metionina",
+    "resolucao": [
+      "Leia AUG como códon inicial no contexto didático eucariótico.",
+      "O anticódon do tRNA iniciador reconhece AUG, e o tRNA carrega metionina.",
+      "Esse alinhamento no sítio P estabelece a fase de leitura. Em bactérias, o iniciador tipicamente carrega formilmetionina."
+    ],
+    "pegadinha": "A posição inicial do tRNA é P, enquanto os tRNAs seguintes chegam ao sítio A.",
+    "ex": "Na iniciação eucariótica citosólica, o tRNA iniciador traz metionina ao sítio P."
+  },
+  {
+    "id": "q-mur-2025-2-30",
+    "fonte": "MUR 2025 · 2º appello · Q30",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Os genes eucarióticos contêm regiões codificantes (éxons) e regiões não codificantes (íntrons), enquanto nos genes procarióticos não estão presentes os ……",
+    "q_it": "I geni eucariotici contengono regioni codificanti (esoni) e regioni non codificanti (introni) mentre nei geni procariotici non sono presenti gli ……",
+    "acc": [
+      "íntrons"
+    ],
+    "acc_it": [
+      "introni"
+    ],
+    "tema": "t-trascrizione",
+    "licao": "l-trascrizione-maturazione",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "introni",
+    "resolucao": [
+      "Identifique o nome dos segmentos removidos do RNA precursor no splicing.",
+      "O termo esperado é introni. A comparação usa a arquitetura frequente dos genes nucleares eucarióticos e de muitos genes bacterianos.",
+      "A ausência em procariotos não é absoluta. Além disso, éxon quer dizer segmento retido, que pode conter região não traduzida."
+    ],
+    "pegadinha": "Éxons podem incluir regiões não traduzidas, e alguns procariotos têm íntrons.",
+    "ex": "O gabarito espera introni. A comparação descreve um padrão típico com exceções."
+  },
+  {
+    "id": "q-mur-2025-2-31",
+    "fonte": "MUR 2025 · 2º appello · Q31",
+    "ordem_original": true,
+    "tipo": "cp",
+    "q": "Síntese de hormônios esteroides, produção de partículas lipoproteicas e reações de desintoxicação são características do retículo endoplasmático ……",
+    "q_it": "Sintesi di ormoni steroidei, produzione di particelle lipoproteiche, reazioni di disintossicazione sono caratteristiche del reticolo endoplasmico ……",
+    "acc": [
+      "liso"
+    ],
+    "acc_it": [
+      "liscio"
+    ],
+    "tema": "t-organelli",
+    "licao": "l-re-ribosomi",
+    "secao": 0,
+    "nivel": "prova",
+    "palavra_it": "liscio",
+    "resolucao": [
+      "Procure o domínio do retículo rico em enzimas relacionadas a lipídios.",
+      "O retículo liso participa da síntese de lipídios e esteroides e abriga sistemas de desintoxicação em certos tecidos.",
+      "Sua superfície é pobre em ribossomos aderidos. O adjetivo esperado é liscio."
+    ],
+    "pegadinha": "As funções lipídicas ajudam a distinguir o liso do rugoso.",
+    "ex": "O retículo endoplasmático liso é associado ao metabolismo lipídico e à desintoxicação."
+  }
+]

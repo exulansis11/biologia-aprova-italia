@@ -1,0 +1,904 @@
+{
+  "id": "l-trascrizione-maturazione",
+  "versao": 2,
+  "abertura": "Distinga as polimerases, as etapas do processamento e as regiões regulatórias do DNA e do RNA.",
+  "secoes": [
+    {
+      "titulo": "Polimerases e seus produtos",
+      "titulo_it": "Polimerasi e prodotti",
+      "blocos": [
+        {
+          "texto": "A RNA polimerase (*RNA polimerasi*) sintetiza RNA 5′→3′ usando uma fita de DNA como molde. A Pol I transcreve no nucléolo o precursor dos rRNAs 28S, 18S e 5,8S. A Pol II origina mRNAs e a maioria dos snRNAs e miRNAs. A Pol III transcreve tRNAs e o rRNA 5S fora do nucléolo. A RNA polimerase mitocondrial transcreve genes do DNA mitocondrial. Bactérias têm uma RNA polimerase principal e fatores σ para reconhecer promotores."
+        },
+        {
+          "complemento": "Svedberg mede sedimentação, que depende de tamanho e forma. Os valores das subunidades não se somam aritmeticamente."
+        },
+        {
+          "complemento": "O 5S chega ao nucléolo para montagem ribossômica, apesar de ser transcrito no nucleoplasma."
+        },
+        {
+          "prova": "Compare o **nucleo** com a mitocôndria. O **nucleolo** produz o precursor dos rRNAs da Pol I. O 5S nuclear vem da Pol III."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Polimerase nuclear",
+              "Produtos típicos"
+            ],
+            "linhas": [
+              [
+                "I",
+                "Precursor de 28S, 18S e 5,8S"
+              ],
+              [
+                "II",
+                "mRNAs e a maioria dos snRNAs e miRNAs"
+              ],
+              [
+                "III",
+                "tRNAs e rRNA 5S"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Controle da iniciação",
+      "titulo_it": "Controllo dell’inizio",
+      "blocos": [
+        {
+          "texto": "No promotor (*promotore*) da Pol II, TFIID contém TBP, que reconhece a caixa TATA quando presente. TFIIH abre o promotor com a atividade ATPase da subunidade XPB e fosforila a cauda CTD da Pol II por sua quinase CDK7. Ativadores ligados a enhancers favorecem a expressão. Repressores em silencers podem reduzi-la. No operon lac, a alolactose reduz a ligação do repressor ao operador, e CAP–cAMP favorece transcrição quando a glicose é baixa."
+        },
+        {
+          "complemento": "Enhancers podem agir a distância porque o DNA se dobra e aproxima proteínas regulatórias do promotor."
+        },
+        {
+          "complemento": "Lactose disponível e glicose baixa combinam dois sinais: o operador fica acessível e há ativação por CAP–cAMP."
+        },
+        {
+          "prova": "**TFIIH** participa da abertura do DNA e da fosforilação da CTD. XPB é uma translocase da família das helicases."
+        }
+      ]
+    },
+    {
+      "titulo": "Processamento do pré-mRNA",
+      "titulo_it": "Maturazione del pre-mRNA",
+      "blocos": [
+        {
+          "texto": "O cap 5′ (*cappuccio 5′*) contém 7-metilguanosina. Na ponta oposta, o pré-mRNA é clivado e recebe a cauda poli(A) (*coda poli(A)*). O spliceossomo (*spliceosoma*) reúne snRNPs e retira íntrons, unindo éxons. A maioria dos íntrons spliceossômicos começa em GU e termina em AG. Splicing alternativo combina éxons de formas diferentes. Genes eucarióticos frequentemente têm íntrons; genes bacterianos normalmente não os têm, embora haja exceções."
+        },
+        {
+          "complemento": "No splicing, uma adenosina interna ataca o sítio 5′ e forma um laço. A ponta livre do primeiro éxon ataca o sítio 3′ e une os éxons."
+        },
+        {
+          "complemento": "Cap e cauda ajudam na estabilidade e tradução do mRNA. As UTRs 5′ e 3′ são regiões presentes no RNA maduro, fora da sequência traduzida."
+        },
+        {
+          "prova": "**Introni** são retirados pelo splicing. **Messaggeri** são os RNAs que fornecem ao ribossomo a sequência para a síntese proteica."
+        },
+        {
+          "diagrama": "l-trascrizione-maturazione-splicing"
+        }
+      ]
+    },
+    {
+      "titulo": "Compartimentos e RNA catalítico",
+      "titulo_it": "Compartimenti e RNA catalitico",
+      "blocos": [
+        {
+          "texto": "Speckles nucleares (*speckle nucleari*) concentram fatores de processamento, como a proteína SR SRSF1. O nucléolo (*nucleolo*) é especializado na produção e montagem inicial de componentes ribossômicos e contém fibrilarina. Ribozimas (*ribozimi*) têm atividade catalítica no RNA. O centro peptidil-transferase do ribossomo e o núcleo catalítico do spliceossomo dependem de RNA para catalisar reações."
+        },
+        {
+          "complemento": "Speckles são enriquecidos em fatores de splicing que podem ser recrutados a genes ativos. Localização em speckles e local de catálise não são sinônimos."
+        },
+        {
+          "complemento": "Uma ribozima pode trabalhar junto de proteínas. O que importa para a classificação é que o próprio RNA participa diretamente da catálise."
+        },
+        {
+          "prova": "**SRSF1** indica processamento de pré-mRNA. **Fibrillarina** indica o nucléolo. **Ribozima** é RNA catalítico."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "Cada polimerase nuclear tem produtos característicos.",
+    "TFIIH participa da abertura do promotor e fosforila a CTD.",
+    "O splicing une éxons e pode gerar isoformas.",
+    "Speckles e nucléolos concentram proteínas com funções diferentes."
+  ],
+  "vocabulario": [
+    [
+      "promotore",
+      "promotor",
+      "Região de montagem da maquinaria de iniciação."
+    ],
+    [
+      "RNA polimerasi I",
+      "RNA polimerase I",
+      "Transcreve o precursor de 18S, 5,8S e 28S."
+    ],
+    [
+      "RNA polimerasi II",
+      "RNA polimerase II",
+      "Origina mRNA e muitas classes de RNA regulatório."
+    ],
+    [
+      "RNA polimerasi III",
+      "RNA polimerase III",
+      "Produz tRNAs e rRNA 5S."
+    ],
+    [
+      "fattore sigma",
+      "fator sigma",
+      "Orienta o reconhecimento bacteriano de promotores."
+    ],
+    [
+      "scatola TATA",
+      "caixa TATA",
+      "Motivo reconhecido por TBP quando presente."
+    ],
+    [
+      "allolattosio",
+      "alolactose",
+      "Reduz a ligação do repressor lac ao operador."
+    ],
+    [
+      "cappuccio",
+      "cap",
+      "Cap de 7-metilguanosina na ponta 5′."
+    ],
+    [
+      "coda poli(A)",
+      "cauda poli(A)",
+      "Série de adeninas adicionada na ponta 3′."
+    ],
+    [
+      "esone",
+      "éxon",
+      "Trecho que pode permanecer no RNA maduro."
+    ],
+    [
+      "introne",
+      "íntron",
+      "Segmento removido pelo splicing."
+    ],
+    [
+      "spliceosoma",
+      "spliceossomo",
+      "Máquina que retira íntrons e une éxons."
+    ],
+    [
+      "speckle nucleari",
+      "speckles nucleares",
+      "Domínios enriquecidos em fatores de processamento de RNA."
+    ],
+    [
+      "fibrillarina",
+      "fibrilarina",
+      "Proteína nucleolar envolvida na maturação de rRNA."
+    ],
+    [
+      "ribozima",
+      "ribozima",
+      "RNA que participa diretamente da catálise."
+    ],
+    [
+      "nucleo",
+      "núcleo"
+    ],
+    [
+      "nucleolo",
+      "nucléolo"
+    ],
+    [
+      "RNA messaggero",
+      "RNA mensageiro"
+    ],
+    [
+      "fattore generale",
+      "fator geral"
+    ],
+    [
+      "potenziatore",
+      "enhancer"
+    ],
+    [
+      "silenziatore",
+      "silencer"
+    ],
+    [
+      "attivatore",
+      "ativador"
+    ],
+    [
+      "repressore",
+      "repressor"
+    ],
+    [
+      "regione non tradotta",
+      "região não traduzida"
+    ],
+    [
+      "cappio",
+      "laço"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-trascrizione-maturazione-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual RNA ribossômico nuclear é produto da Pol III?",
+      "q_it": "Quale RNA ribosomiale nucleare è prodotto dalla Pol III?",
+      "nivel": "base",
+      "opts": [
+        "5S",
+        "18S",
+        "28S",
+        "5,8S",
+        "16S"
+      ],
+      "opts_it": [
+        "5S",
+        "18S",
+        "28S",
+        "5,8S",
+        "16S"
+      ],
+      "ex": "A Pol III transcreve o 5S nuclear.",
+      "exp": [
+        "Separe o 5S dos rRNAs processados do precursor nucleolar.",
+        "O rRNA 16S é típico da subunidade pequena bacteriana.",
+        "A Pol III transcreve o 5S nuclear."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "A atividade da Pol I é bloqueada seletivamente. Qual produto primário diminui?",
+      "q_it": "Si blocca selettivamente la Pol I. Quale prodotto primario diminuisce?",
+      "nivel": "prova",
+      "opts": [
+        "Precursor de 18S, 5,8S e 28S",
+        "Precursor de tRNA",
+        "RNA mensageiro nuclear",
+        "rRNA 5S",
+        "RNA mitocondrial"
+      ],
+      "opts_it": [
+        "Precursore di 18S, 5,8S e 28S",
+        "Precursore del tRNA",
+        "RNA messaggero nucleare",
+        "rRNA 5S",
+        "RNA mitocondriale"
+      ],
+      "ex": "Diminui o precursor de 18S, 5,8S e 28S.",
+      "exp": [
+        "A Pol I atua no nucléolo.",
+        "Um precursor comum é processado em três rRNAs.",
+        "Diminui o precursor de 18S, 5,8S e 28S."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Quais rRNAs integram o ribossomo bacteriano 70S?",
+      "q_it": "Quali rRNA appartengono al ribosoma batterico 70S?",
+      "nivel": "base",
+      "opts": [
+        "23S, 16S e 5S",
+        "28S, 18S e 5S",
+        "28S, 5,8S e 5S",
+        "23S, 18S e 5S",
+        "16S, 5,8S e 5S"
+      ],
+      "opts_it": [
+        "23S, 16S e 5S",
+        "28S, 18S e 5S",
+        "28S, 5,8S e 5S",
+        "23S, 18S e 5S",
+        "16S, 5,8S e 5S"
+      ],
+      "ex": "O conjunto 70S reúne 23S, 16S e 5S.",
+      "exp": [
+        "A subunidade pequena bacteriana contém 16S.",
+        "A grande contém 23S e 5S.",
+        "O conjunto 70S reúne 23S, 16S e 5S."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "O fator bacteriano que confere especificidade de promotor à RNA polimerase é ……",
+      "q_it": "Il fattore batterico che conferisce specificità di promotore alla RNA polimerasi è ……",
+      "nivel": "base",
+      "acc": [
+        "sigma",
+        "σ"
+      ],
+      "acc_it": [
+        "sigma",
+        "σ"
+      ],
+      "ex": "**sigma** (sigma). Esse fator é sigma.",
+      "exp": [
+        "A enzima central consegue polimerizar RNA.",
+        "Um fator dissociável orienta a iniciação em promotores específicos.",
+        "Esse fator é sigma."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "A transcrição do precursor dos rRNAs 18S, 5,8S e 28S ocorre no ……",
+      "q_it": "La trascrizione del precursore degli rRNA 18S, 5,8S e 28S avviene nel ……",
+      "nivel": "base",
+      "acc": [
+        "nucléolo"
+      ],
+      "acc_it": [
+        "nucleolo"
+      ],
+      "ex": "**nucleolo** (nucléolo). A região nuclear especializada é o nucléolo.",
+      "exp": [
+        "Esses três RNAs compartilham um precursor.",
+        "O locus é transcrito pela Pol I.",
+        "A região nuclear especializada é o nucléolo."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-06",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Quando a transcrição do operon lac tende a ser mais alta?",
+      "q_it": "In quale condizione la trascrizione dell’operone lac tende a essere più alta?",
+      "nivel": "prova",
+      "opts": [
+        "Lactose presente e glicose baixa",
+        "Lactose ausente e glicose baixa",
+        "Lactose ausente e glicose alta",
+        "Lactose presente e glicose alta",
+        "Glicose alta com repressor ligado"
+      ],
+      "opts_it": [
+        "Lattosio presente e glucosio basso",
+        "Lattosio assente e glucosio basso",
+        "Lattosio assente e glucosio alto",
+        "Lattosio presente e glucosio alto",
+        "Glucosio alto con repressore legato"
+      ],
+      "ex": "A maior expressão combina desrepressão com ativação.",
+      "exp": [
+        "Alolactose alivia a repressão quando há lactose.",
+        "Glicose baixa favorece CAP–cAMP.",
+        "A maior expressão combina desrepressão com ativação."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual subunidade de TFIID reconhece TATA?",
+      "q_it": "Quale subunità di TFIID riconosce la TATA box?",
+      "nivel": "base",
+      "opts": [
+        "TBP",
+        "CDK7",
+        "XPB",
+        "CAP",
+        "σ"
+      ],
+      "opts_it": [
+        "TBP",
+        "CDK7",
+        "XPB",
+        "CAP",
+        "σ"
+      ],
+      "ex": "A subunidade é TBP.",
+      "exp": [
+        "O reconhecimento ocorre no promotor eucariótico.",
+        "TFIID contém uma proteína que interage com TATA.",
+        "A subunidade é TBP."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual alteração aponta mais diretamente para perda da atividade quinase de TFIIH?",
+      "q_it": "Quale alterazione indica più direttamente la perdita dell’attività chinasica di TFIIH?",
+      "nivel": "prova",
+      "opts": [
+        "Menor fosforilação da CTD da Pol II",
+        "Perda da ligação de CAP ao cAMP",
+        "Metilação dos éxons",
+        "Remoção do cap 5′",
+        "Redução da síntese de tRNA pela Pol III"
+      ],
+      "opts_it": [
+        "Minore fosforilazione della CTD della Pol II",
+        "Perdita del legame fra CAP e cAMP",
+        "Metilazione degli esoni",
+        "Rimozione del cappuccio 5′",
+        "Riduzione della sintesi di tRNA da parte della Pol III"
+      ],
+      "ex": "A fosforilação da CTD cai quando a atividade quinase é comprometida.",
+      "exp": [
+        "CDK7 integra TFIIH.",
+        "Seu substrato inclui a cauda CTD da Pol II.",
+        "A fosforilação da CTD cai quando a atividade quinase é comprometida."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-09",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O fator geral que reúne XPB e a quinase CDK7 é ……",
+      "q_it": "Il fattore generale che comprende XPB e la chinasi CDK7 è ……",
+      "nivel": "base",
+      "acc": [
+        "TFIIH"
+      ],
+      "acc_it": [
+        "TFIIH"
+      ],
+      "ex": "**TFIIH** (TFIIH). As duas se encontram em TFIIH.",
+      "exp": [
+        "Há uma função na abertura do promotor.",
+        "Há também uma função na modificação da Pol II.",
+        "As duas se encontram em TFIIH."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "O indutor formado a partir de lactose que se liga ao repressor lac é a ……",
+      "q_it": "L’induttore derivato dal lattosio che si lega al repressore lac è l’……",
+      "nivel": "base",
+      "acc": [
+        "alolactose"
+      ],
+      "acc_it": [
+        "allolattosio"
+      ],
+      "ex": "**allolattosio** (alolactose). O indutor fisiológico é a alolactose.",
+      "exp": [
+        "A ligação muda a conformação do repressor.",
+        "Isso reduz a ocupação do operador.",
+        "O indutor fisiológico é a alolactose."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-11",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Um mesmo pré-mRNA gera isoformas que diferem pela presença de um éxon interno. Qual mecanismo explica isso?",
+      "q_it": "Uno stesso pre-mRNA genera isoforme che differiscono per la presenza di un esone interno. Quale meccanismo lo spiega?",
+      "nivel": "prova",
+      "opts": [
+        "Splicing alternativo",
+        "Revisão da DNA polimerase",
+        "Aminoacilação do tRNA",
+        "Formação do cap",
+        "Reconhecimento do códon de parada"
+      ],
+      "opts_it": [
+        "Splicing alternativo",
+        "Correzione della DNA polimerasi",
+        "Amminoacilazione del tRNA",
+        "Formazione del cappuccio",
+        "Riconoscimento del codone di stop"
+      ],
+      "ex": "O mecanismo é splicing alternativo.",
+      "exp": [
+        "A mudança decorre de seleção de éxon no RNA.",
+        "O mesmo precursor pode ter sítios de splicing combinados de modos diferentes.",
+        "O mecanismo é splicing alternativo."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-12",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual nucleosídeo modificado integra o cap?",
+      "q_it": "Quale nucleoside modificato fa parte del cappuccio?",
+      "nivel": "base",
+      "opts": [
+        "7-metilguanosina",
+        "Adenosina",
+        "Pseudouridina",
+        "Inosina",
+        "5-metilcitosina"
+      ],
+      "opts_it": [
+        "7-metilguanosina",
+        "Adenosina",
+        "Pseudouridina",
+        "Inosina",
+        "5-metilcitosina"
+      ],
+      "ex": "O nucleosídeo é 7-metilguanosina.",
+      "exp": [
+        "O cap fica no extremo 5′.",
+        "Ele tem guanosina metilada no nitrogênio 7.",
+        "O nucleosídeo é 7-metilguanosina."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Onde fica a UTR 3′ do mRNA maduro?",
+      "q_it": "Dove si trova la UTR 3′ dell’mRNA maturo?",
+      "nivel": "base",
+      "opts": [
+        "Após o stop e antes da cauda poli(A)",
+        "Antes do AUG na ponta 5′",
+        "Dentro do laço intrônico",
+        "Entre dois códons da região traduzida",
+        "Dentro da cauda poli(A)"
+      ],
+      "opts_it": [
+        "Dopo lo stop e prima della coda poli(A)",
+        "Prima dell’AUG all’estremità 5′",
+        "Nel cappio intronico",
+        "Tra due codoni della regione tradotta",
+        "All’interno della coda poli(A)"
+      ],
+      "ex": "A UTR 3′ vai do stop até a região de clivagem e poliadenilação.",
+      "exp": [
+        "A região é transcrita e não traduzida.",
+        "O código traduzido se encerra no stop.",
+        "A UTR 3′ vai do stop até a região de clivagem e poliadenilação."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-14",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "Os segmentos removidos do pré-mRNA pelo splicing são ……",
+      "q_it": "I segmenti rimossi dal pre-mRNA tramite splicing sono gli ……",
+      "nivel": "base",
+      "acc": [
+        "íntrons",
+        "íntron"
+      ],
+      "acc_it": [
+        "introni",
+        "introne"
+      ],
+      "ex": "**introni** (íntrons). Os segmentos removidos são os íntrons.",
+      "exp": [
+        "O pré-mRNA traz éxons e íntrons.",
+        "A união conserva os éxons selecionados.",
+        "Os segmentos removidos são os íntrons."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-15",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O complexo que executa o splicing nuclear é o ……",
+      "q_it": "Il complesso che esegue lo splicing nucleare è lo ……",
+      "nivel": "base",
+      "acc": [
+        "spliceossomo"
+      ],
+      "acc_it": [
+        "spliceosoma"
+      ],
+      "ex": "**spliceosoma** (spliceossomo). A máquina é o spliceossomo.",
+      "exp": [
+        "Partículas snRNP reconhecem os sítios.",
+        "O RNA do complexo participa da catálise.",
+        "A máquina é o spliceossomo."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-16",
+      "secao": 2,
+      "tipo": "ordem",
+      "q": "Ordene os eventos do splicing de um íntron típico.",
+      "q_it": "Si ordinino gli eventi dello splicing di un introne tipico.",
+      "nivel": "base",
+      "opts": [
+        "Reconhecimento dos sítios",
+        "Ataque da adenosina ao sítio 5′",
+        "Formação de laço intrônico",
+        "União dos éxons e liberação do laço"
+      ],
+      "opts_it": [
+        "Riconoscimento dei siti",
+        "Attacco dell’adenosina al sito 5′",
+        "Formazione del cappio intronico",
+        "Unione degli esoni e rilascio del cappio"
+      ],
+      "ex": "A segunda junta os éxons e libera o íntron.",
+      "exp": [
+        "O complexo identifica os limites do íntron.",
+        "A primeira transesterificação forma o laço.",
+        "A segunda junta os éxons e libera o íntron."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-24",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "Os RNAs que levam ao ribossomo a sequência para sintetizar uma proteína são os RNAs ……",
+      "q_it": "Gli RNA che portano al ribosoma la sequenza da tradurre sono gli RNA ……",
+      "nivel": "prova",
+      "acc": [
+        "mensageiros",
+        "mensageiro"
+      ],
+      "acc_it": [
+        "messaggeri",
+        "messaggero"
+      ],
+      "ex": "**messaggeri** (mensageiros). Os RNAs mensageiros carregam essa informação.",
+      "exp": [
+        "O ribossomo precisa de uma sequência de códons.",
+        "Essa sequência foi transcrita a partir do DNA.",
+        "Os RNAs mensageiros carregam essa informação."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-17",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Um marcador fluorescente para SRSF1 se acumula em quais domínios?",
+      "q_it": "In quali domini si accumula un marcatore fluorescente per SRSF1?",
+      "nivel": "prova",
+      "opts": [
+        "Speckles nucleares",
+        "Nucléolos",
+        "Centrômeros",
+        "Matriz mitocondrial",
+        "Ribossomos citosólicos"
+      ],
+      "opts_it": [
+        "Speckle nucleari",
+        "Nucleoli",
+        "Centromeri",
+        "Matrice mitocondriale",
+        "Ribosomi citosolici"
+      ],
+      "ex": "Speckles nucleares são enriquecidos nesses fatores.",
+      "exp": [
+        "SRSF1 pertence à família SR.",
+        "Proteínas SR participam do processamento de pré-mRNA.",
+        "Speckles nucleares são enriquecidos nesses fatores."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-18",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual molécula forma o núcleo catalítico da peptidil-transferase?",
+      "q_it": "Quale molecola forma il nucleo catalitico della peptidil-transferasi?",
+      "nivel": "base",
+      "opts": [
+        "rRNA da subunidade grande",
+        "rRNA da subunidade pequena",
+        "tRNA do sítio E",
+        "mRNA",
+        "Proteína do cap"
+      ],
+      "opts_it": [
+        "rRNA della subunità maggiore",
+        "rRNA della subunità minore",
+        "tRNA del sito E",
+        "mRNA",
+        "Proteina del cappuccio"
+      ],
+      "ex": "O rRNA da subunidade grande participa da catálise.",
+      "exp": [
+        "O centro está na subunidade grande.",
+        "O tRNA fornece o substrato, e o mRNA fornece o código.",
+        "O rRNA da subunidade grande participa da catálise."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Que marcador distingue o nucléolo de um speckle rico em fatores SR?",
+      "q_it": "Quale marcatore distingue il nucleolo da uno speckle ricco di fattori SR?",
+      "nivel": "prova",
+      "opts": [
+        "Fibrilarina",
+        "SRSF1",
+        "TBP",
+        "CAP",
+        "Fator σ"
+      ],
+      "opts_it": [
+        "Fibrillarina",
+        "SRSF1",
+        "TBP",
+        "CAP",
+        "Fattore σ"
+      ],
+      "ex": "Fibrilarina é associada ao nucléolo.",
+      "exp": [
+        "Speckles concentram fatores de processamento de mRNA.",
+        "O nucléolo processa componentes ribossômicos.",
+        "Fibrilarina é associada ao nucléolo."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-20",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "Uma molécula de RNA capaz de catalisar reações é uma ……",
+      "q_it": "Una molecola di RNA capace di catalizzare reazioni è un ……",
+      "nivel": "base",
+      "acc": [
+        "ribozima",
+        "ribozimas"
+      ],
+      "acc_it": [
+        "ribozima",
+        "ribozimi"
+      ],
+      "ex": "**ribozima** (ribozima). O termo é ribozima.",
+      "exp": [
+        "A atividade pertence a uma molécula de RNA.",
+        "Ela pode agir em um complexo ribonucleoproteico.",
+        "O termo é ribozima."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-21",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A sigla do fator SR que exemplifica o enriquecimento nos speckles é ……",
+      "q_it": "La sigla del fattore SR che esemplifica l’arricchimento negli speckle è ……",
+      "nivel": "prova",
+      "acc": [
+        "SRSF1"
+      ],
+      "acc_it": [
+        "SRSF1"
+      ],
+      "ex": "**SRSF1** (SRSF1). O fator pedido é SRSF1.",
+      "exp": [
+        "Os speckles concentram proteínas de processamento.",
+        "SRSF1 é uma proteína SR.",
+        "O fator pedido é SRSF1."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "No fim do splicing, o íntron é liberado com a forma de um ……",
+      "q_it": "Alla fine dello splicing l’introne viene rilasciato sotto forma di ……",
+      "nivel": "prova",
+      "acc": [
+        "laço"
+      ],
+      "acc_it": [
+        "cappio",
+        "lariat"
+      ],
+      "ex": "**cappio** (laço). O íntron sai como laço.",
+      "exp": [
+        "A adenosina interna fornece uma ramificação.",
+        "A ligação incomum prende a extremidade 5′ ao interior.",
+        "O íntron sai como laço."
+      ]
+    },
+    {
+      "id": "q-trascrizione-maturazione-23",
+      "secao": 3,
+      "tipo": "ordem",
+      "q": "Ordene o destino do íntron após o primeiro corte do splicing.",
+      "q_it": "Si ordinino gli eventi che seguono il primo taglio dello splicing.",
+      "nivel": "prova",
+      "opts": [
+        "Laço ligado ao éxon seguinte",
+        "Ataque da ponta livre do éxon anterior",
+        "União dos éxons e liberação do laço",
+        "Desramificação do íntron"
+      ],
+      "opts_it": [
+        "Cappio legato all’esone successivo",
+        "Attacco dell’estremità libera dell’esone precedente",
+        "Unione degli esoni e rilascio del cappio",
+        "Deramificazione dell’introne"
+      ],
+      "ex": "O laço liberado pode ser desramificado antes de degradar.",
+      "exp": [
+        "A primeira reação deixa o íntron preso à sequência seguinte.",
+        "O éxon anterior usa a ponta livre na segunda reação.",
+        "O laço liberado pode ser desramificado antes de degradar."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Região de montagem da maquinaria de iniciação.",
+      "verso": "Promotor",
+      "it": "promotore"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Transcreve o precursor de 18S, 5,8S e 28S.",
+      "verso": "RNA polimerase I",
+      "it": "RNA polimerasi I"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Origina mRNA e muitas classes de RNA regulatório.",
+      "verso": "RNA polimerase II",
+      "it": "RNA polimerasi II"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Produz tRNAs e rRNA 5S.",
+      "verso": "RNA polimerase III",
+      "it": "RNA polimerasi III"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Orienta o reconhecimento bacteriano de promotores.",
+      "verso": "Fator sigma",
+      "it": "fattore sigma"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Motivo reconhecido por TBP quando presente.",
+      "verso": "Caixa TATA",
+      "it": "scatola TATA"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Reduz a ligação do repressor lac ao operador.",
+      "verso": "Alolactose",
+      "it": "allolattosio"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Cap de 7-metilguanosina na ponta 5′.",
+      "verso": "Cap",
+      "it": "cappuccio"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Série de adeninas adicionada na ponta 3′.",
+      "verso": "Cauda poli(A)",
+      "it": "coda poli(A)"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Trecho que pode permanecer no RNA maduro.",
+      "verso": "Éxon",
+      "it": "esone"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Segmento removido pelo splicing.",
+      "verso": "Íntron",
+      "it": "introne"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Máquina que retira íntrons e une éxons.",
+      "verso": "Spliceossomo",
+      "it": "spliceosoma"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Domínios enriquecidos em fatores de processamento de RNA.",
+      "verso": "Speckles nucleares",
+      "it": "speckle nucleari"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Proteína nucleolar envolvida na maturação de rRNA.",
+      "verso": "Fibrilarina",
+      "it": "fibrillarina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? RNA que participa diretamente da catálise.",
+      "verso": "Ribozima",
+      "it": "ribozima"
+    }
+  ]
+}

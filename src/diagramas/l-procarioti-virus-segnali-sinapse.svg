@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 264" role="img" aria-label="Como o cálcio dispara a secreção sináptica">
+  <title>Como o cálcio dispara a secreção sináptica</title>
+  <g font-family="inherit" fill="currentColor">
+    <rect x="5" y="5" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="30" font-size="17" font-weight="600" text-anchor="middle">Despolarização pré-sináptica</text>
+    <text x="195" y="55" font-size="14" text-anchor="middle">Abre canais de Ca²⁺ dependentes de voltagem</text>
+    <path d="M195 76v15m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <rect x="5" y="95" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="120" font-size="17" font-weight="600" text-anchor="middle">Entrada de Ca²⁺</text>
+    <text x="195" y="145" font-size="14" text-anchor="middle">A concentração aumenta perto das vesículas</text>
+    <path d="M195 166v15m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <rect x="5" y="185" width="380" height="68" rx="9" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".4"/>
+    <text x="195" y="210" font-size="17" font-weight="600" text-anchor="middle">Fusão com a membrana</text>
+    <text x="195" y="235" font-size="14" text-anchor="middle">O neurotransmissor chega à fenda sináptica</text>
+  </g>
+</svg>

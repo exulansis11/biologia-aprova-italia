@@ -1,0 +1,1039 @@
+{
+  "id": "l-golgi",
+  "versao": 2,
+  "abertura": "Acompanhe a passagem de uma carga pelo Golgi e use as faces cis e trans para prever de onde ela veio e para onde pode ir.",
+  "secoes": [
+    {
+      "titulo": "Uma pilha com direção",
+      "titulo_it": "Cisterne e vescicole",
+      "blocos": [
+        {
+          "texto": "O complexo de Golgi (*apparato di Golgi*) é formado por uma ou mais pilhas de cisternas (*cisterne*) achatadas, acompanhadas de redes membranosas e vesículas. A organela ocorre em eucariotos e seus perfis paralelos aparecem em cortes para microscopia eletrônica."
+        },
+        {
+          "texto": "A face cis (*faccia cis*) fica voltada para o retículo e recebe material. Entre a rede cis e a rede trans encontram-se cisternas cis, mediais e trans. A face trans (*faccia trans*) é o lado de saída, voltado para os destinos periféricos da célula."
+        },
+        {
+          "prova": "A referência dos slides é de **4–6 cisternas por pilha**. Identifique a polaridade pela rota da carga: **cis recebe do RE e trans distribui**."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Região",
+              "Papel no fluxo"
+            ],
+            "linhas": [
+              [
+                "Rede cis",
+                "Recebe cargas do RE e participa da recuperação de residentes"
+              ],
+              [
+                "Cisternas mediais",
+                "Etapas intermediárias de processamento de cargas"
+              ],
+              [
+                "Rede trans",
+                "Separa cargas destinadas à superfície, aos grânulos ou à via endossômica"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "Uma micrografia girada de cabeça para baixo continua mostrando a mesma polaridade. Procure a chegada de carga do retículo para localizar a face cis. A organela leva o nome de Camillo Golgi, médico italiano que a descreveu em 1898. A técnica de impregnação pela prata com que estudou o sistema nervoso também está ligada ao Nobel que dividiu com Santiago Ramón y Cajal em 1906."
+        },
+        {
+          "complemento": "Na lição de tráfego vesicular, o fluxo do RE ao Golgi é acompanhado por uma rota de volta. Proteínas residentes do RE que escapam podem ser recuperadas no Golgi e devolvidas ao retículo. Assim, a entrada de carga pela face cis convive com a recuperação de componentes em sentido inverso."
+        },
+        {
+          "diagrama": "l-golgi-polaridade"
+        },
+        {
+          "figura": "l-golgi-commons"
+        },
+        {
+          "figura": "l-golgi-leucocito-tem"
+        }
+      ]
+    },
+    {
+      "titulo": "Transformações ao longo das cisternas",
+      "titulo_it": "Modificazioni nelle cisterne",
+      "blocos": [
+        {
+          "texto": "Proteínas e lipídios vindos do retículo passam por etapas de processamento. Ao atravessar regiões com enzimas diferentes, uma glicoproteína (*glicoproteina*) pode ganhar açúcares ou ter suas cadeias já ligadas remodeladas. O Golgi também participa da glicosilação de lipídios e, em certos precursores, de clivagens proteolíticas (*tagli proteolitici*)."
+        },
+        {
+          "texto": "Em muitas células, o Golgi fica entre o núcleo e a periferia. O material ilustra um aparelho bem desenvolvido em células glandulares e neurônios e menor em exemplos musculares. Nas células secretoras, parte da carga pode se concentrar em grânulos de secreção (*granuli di secrezione*), como os que armazenam mucinas em células produtoras de muco."
+        },
+        {
+          "complemento": "Uma mesma proteína pode ter a primeira cadeia de açúcar ligada no RER e sair do Golgi com um padrão diferente. Para interpretar a localização de uma etapa, pergunte se a cadeia está começando a ser montada ou se já está sendo remodelada ao longo da pilha."
+        },
+        {
+          "complemento": "Em células caliciformes, o Golgi acrescenta numerosas cadeias de açúcar a resíduos de serina ou treonina nas mucinas. Os açúcares favorecem a hidratação dessas glicoproteínas quando elas são liberadas. Essa ligação entre estrutura molecular e retenção de água ajuda a explicar a consistência do muco."
+        },
+        {
+          "modelo": "l-golgi",
+          "etapa": 2
+        }
+      ]
+    },
+    {
+      "titulo": "Triagem, secreção e funções especializadas",
+      "titulo_it": "Smistamento e funzioni specializzate",
+      "blocos": [
+        {
+          "texto": "Na rede trans do Golgi (*rete trans del Golgi*), a carga é separada por destino. Vesículas podem levar proteínas solúveis para secreção, incorporar proteínas e lipídios à membrana plasmática ou encaminhar enzimas e componentes de membrana a compartimentos da via lisossômica. O fluxo também participa da renovação das membranas."
+        },
+        {
+          "texto": "O Golgi participa da síntese de polissacarídeos (*polisaccaridi*), inclusive componentes da parede vegetal, e do metabolismo de esfingolipídios (*sfingolipidi*). Na formação do espermatozoide, contribui para o acrossomo (*acrosoma*), compartimento especializado da cabeça com enzimas que auxiliam na fecundação."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Via de secreção",
+              "Entrega",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Constitutiva",
+                "Contínua conforme as vesículas chegam",
+                "Reposição de proteínas da superfície"
+              ],
+              [
+                "Regulada",
+                "Carga armazenada em grânulos até um sinal",
+                "Liberação de insulina em resposta à glicose"
+              ]
+            ]
+          }
+        },
+        {
+          "complemento": "A fusão de uma vesícula secretora com a superfície tem dois efeitos de uma vez. A carga solúvel é liberada fora da célula, enquanto a membrana da vesícula passa a fazer parte da membrana plasmática."
+        },
+        {
+          "complemento": "A **manose-6-fosfato** (*mannosio-6-fosfato*) funciona como endereço para muitas hidrolases lisossômicas. A marca é formada durante a passagem pelo Golgi e reconhecida por receptores na rede trans, que desviam a carga para endossomos. A lição de lisossomos mostra o que acontece quando essa marca falta."
+        },
+        {
+          "complemento": "Células beta do pâncreas guardam insulina em grânulos e aumentam sua liberação em resposta à elevação da glicose. A exocitose ocorre também continuamente na secreção constitutiva, que entrega lipídios e proteínas à superfície à medida que novas vesículas chegam."
+        },
+        {
+          "diagrama": "l-golgi-destinos"
+        },
+        {
+          "diagrama": "l-golgi-triagem-m6p"
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "A unidade estrutural do Golgi é a pilha polarizada de cisternas, com redes e vesículas associadas.",
+    "Cargas entram pela face cis, passam por processamento e são triadas na rede trans.",
+    "O Golgi participa da secreção, da renovação de membranas, da via lisossômica e da formação do acrossomo."
+  ],
+  "vocabulario": [
+    [
+      "apparato di Golgi",
+      "complexo de Golgi"
+    ],
+    [
+      "cisterna",
+      "cisterna"
+    ],
+    [
+      "pila di cisterne",
+      "pilha de cisternas"
+    ],
+    [
+      "faccia cis",
+      "face cis",
+      "Voltada para a entrada de carga do RE."
+    ],
+    [
+      "faccia trans",
+      "face trans",
+      "Lado associado à saída."
+    ],
+    [
+      "cisterna mediale",
+      "cisterna medial"
+    ],
+    [
+      "rete cis del Golgi",
+      "rede cis do Golgi",
+      "Pode aparecer como CGN."
+    ],
+    [
+      "rete trans del Golgi",
+      "rede trans do Golgi",
+      "Pode aparecer como TGN."
+    ],
+    [
+      "lume",
+      "lúmen"
+    ],
+    [
+      "vescicola di trasporto",
+      "vesícula de transporte"
+    ],
+    [
+      "vescicola secretoria",
+      "vesícula secretora"
+    ],
+    [
+      "granulo di secrezione",
+      "grânulo de secreção"
+    ],
+    [
+      "glicoproteina",
+      "glicoproteína"
+    ],
+    [
+      "glicosilazione",
+      "glicosilação"
+    ],
+    [
+      "proteolisi",
+      "proteólise"
+    ],
+    [
+      "smistamento",
+      "triagem",
+      "Também se traduz por direcionamento conforme o contexto."
+    ],
+    [
+      "secrezione",
+      "secreção"
+    ],
+    [
+      "esocitosi",
+      "exocitose"
+    ],
+    [
+      "polisaccaride",
+      "polissacarídeo"
+    ],
+    [
+      "parete cellulare",
+      "parede celular"
+    ],
+    [
+      "sfingolipide",
+      "esfingolipídio"
+    ],
+    [
+      "acrosoma",
+      "acrossomo"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "l-golgi-commons",
+      "titulo": "File:0314 Golgi Apparatus.jpg",
+      "busca": "OpenStax 0314 Golgi apparatus electron micrograph cisternae",
+      "legenda": "O painel de microscopia eletrônica mostra perfis membranosos empilhados e pequenas vesículas próximas.",
+      "alt": "Esquema e micrografia do Golgi lado a lado, com uma pilha curva de cisternas e vesículas associadas.",
+      "secao": 0
+    },
+    {
+      "id": "l-golgi-leucocito-tem",
+      "titulo": "File:Human leukocyte, showing golgi - TEM.jpg",
+      "busca": "Louisa Howard human leukocyte Golgi TEM",
+      "legenda": "Golgi em leucócito humano por microscopia eletrônica de transmissão. Procure os perfis achatados e paralelos da pilha.",
+      "alt": "Micrografia em tons de cinza com perfis de cisternas achatadas reunidas no citoplasma de um leucócito.",
+      "secao": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-biology-m-o1-2",
+      "tipo": "mc",
+      "q": "Em quais das organelas abaixo os carboidratos participam de processos importantes? 1) Mitocôndrias. 2) Complexo de Golgi. 3) Cloroplastos.",
+      "q_it": "In quali organelli i carboidrati sono coinvolti in processi rilevanti? 1) Mitocondri. 2) Apparato di Golgi. 3) Cloroplasti.",
+      "opts": [
+        "Somente 1 e 3",
+        "Somente 2",
+        "Somente 1 e 2",
+        "Somente 2 e 3",
+        "1, 2 e 3"
+      ],
+      "opts_it": [
+        "Solo 1 e 3",
+        "Solo 2",
+        "Solo 1 e 2",
+        "Solo 2 e 3",
+        "1, 2 e 3"
+      ],
+      "secao": 1,
+      "ex": "Os três participam de processos relacionados aos carboidratos.",
+      "exp": [
+        "Omitir 1 exclui o metabolismo aeróbio associado à obtenção de energia a partir de açúcares.",
+        "Omitir 2 exclui o processamento de açúcares ligados a moléculas no Golgi.",
+        "Omitir 3 exclui a fotossíntese, ligada à produção de carboidratos."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o1 n.2",
+      "correta": 4
+    },
+    {
+      "id": "q-biology-m-o1-3",
+      "tipo": "mc",
+      "q": "Acompanhe os aminoácidos desde a síntese do polipeptídeo até a maturação da glicoproteína. Os locais numerados são 1. Golgi; 2. ribossomos; 3. RER. Qual é a ordem?",
+      "q_it": "Segui gli amminoacidi a partire dalla sintesi del polipeptide fino alla maturazione della glicoproteina. Le sedi numerate sono 1. Golgi; 2. ribosomi; 3. RER. Qual è l’ordine?",
+      "opts": [
+        "3 → 1 → 2",
+        "2 → 3 → 1",
+        "1 → 2 → 3",
+        "1 → 3 → 2",
+        "2 → 1 → 3"
+      ],
+      "opts_it": [
+        "3 → 1 → 2",
+        "2 → 3 → 1",
+        "1 → 2 → 3",
+        "1 → 3 → 2",
+        "2 → 1 → 3"
+      ],
+      "secao": 1,
+      "ex": "A sequência começa na tradução e termina no Golgi.",
+      "exp": [
+        "A sequência que começa pelo RER perde a etapa de síntese no ribossomo.",
+        "As duas que começam pelo Golgi colocam a maturação antes da síntese.",
+        "Ribossomo → Golgi → RER troca a posição das etapas de processamento."
+      ],
+      "nivel": "base",
+      "origem": "IMAT · Biology-M o1 n.3",
+      "correta": 1
+    },
+    {
+      "id": "q-l-golgi-nova-01",
+      "tipo": "mc",
+      "q": "Um perfil mostra grupos de sacos achatados com pequenas vesículas nas bordas. Qual unidade estrutural está sendo contada?",
+      "q_it": "Un profilo mostra gruppi ripetuti di sacchi appiattiti con piccole vescicole ai bordi. Quale unità strutturale stai contando?",
+      "opts": [
+        "pilha de cisternas",
+        "vesícula vinda do RE",
+        "vesícula secretora",
+        "retículo rugoso",
+        "lisossomo"
+      ],
+      "opts_it": [
+        "pila di cisterne",
+        "vescicola dal RE",
+        "vescicola secretoria",
+        "reticolo rugoso",
+        "lisosoma"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "Cada grupo de sacos achatados é uma pilha de cisternas.",
+      "exp": [
+        "Cada grupo de sacos achatados é uma pilha de cisternas.",
+        "Vesícula vinda do re: Veículo de entrada com proteínas e lipídios destinados ao Golgi.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção.",
+        "Lisossomo: Compartimento que recebe enzimas destinadas à digestão."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-02",
+      "tipo": "cp",
+      "q": "Indique a faixa típica de cisternas por pilha indicada pelo material.",
+      "q_it": "Indica l’intervallo del numero tipico di cisterne per pila riportato nel materiale.",
+      "acc": [
+        "4–6"
+      ],
+      "acc_it": [
+        "4–6",
+        "4-6",
+        "4 a 6",
+        "da 4 a 6"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "Faixa indicativa do número de cisternas numa pilha.",
+      "exp": [
+        "A unidade contada é a cisterna.",
+        "A referência se aplica a uma pilha.",
+        "A célula pode ter mais de uma pilha."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-03",
+      "tipo": "mc",
+      "q": "Vesículas do retículo se acumulam junto ao polo de entrada. Qual lado está marcado?",
+      "q_it": "Vescicole provenienti dal reticolo si accumulano presso il polo di ingresso. Quale versante è segnato?",
+      "opts": [
+        "face cis",
+        "face trans",
+        "vesícula secretora",
+        "lisossomo",
+        "retículo rugoso"
+      ],
+      "opts_it": [
+        "faccia cis",
+        "faccia trans",
+        "vescicola secretoria",
+        "lisosoma",
+        "reticolo rugoso"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A face de entrada da pilha é a cis, voltada na direção do retículo.",
+      "exp": [
+        "A face de entrada da pilha é a cis, voltada na direção do retículo.",
+        "Face trans: Lado periférico do qual saem cargas distribuídas.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção.",
+        "Lisossomo: Compartimento que recebe enzimas destinadas à digestão.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-04",
+      "tipo": "mc",
+      "q": "Numa célula, o polo da pilha voltado à periferia deixa de carregar vesículas de saída. Qual face está envolvida?",
+      "q_it": "In una cellula il polo della pila rivolto verso la periferia non riesce a caricare le vescicole in uscita. Quale faccia è coinvolta?",
+      "opts": [
+        "face trans",
+        "face cis",
+        "retículo rugoso",
+        "vesícula vinda do RE",
+        "pilha de cisternas"
+      ],
+      "opts_it": [
+        "faccia trans",
+        "faccia cis",
+        "reticolo rugoso",
+        "vescicola dal RE",
+        "pila di cisterne"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "O polo periférico responsável pela distribuição é o trans.",
+      "exp": [
+        "O polo periférico responsável pela distribuição é o trans.",
+        "Face cis: Lado da pilha voltado ao RE, que recebe a carga.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção.",
+        "Vesícula vinda do re: Veículo de entrada com proteínas e lipídios destinados ao Golgi.",
+        "Pilha de cisternas: Unidade estrutural formada por sacos achatados."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-05",
+      "tipo": "mc",
+      "q": "Duas amostras da mesma glicoproteína diferem nos açúcares após passar pela pilha. Qual processo explica o contraste?",
+      "q_it": "Due campioni della stessa glicoproteina differiscono per le catene glucidiche dopo il passaggio nella pila. Quale processo spiega il contrasto?",
+      "opts": [
+        "modificação de açúcares",
+        "renovação da membrana",
+        "polissacarídeos da parede",
+        "enzimas lisossômicas",
+        "vesícula secretora"
+      ],
+      "opts_it": [
+        "modifica degli zuccheri",
+        "rinnovo della membrana",
+        "polisaccaridi della parete",
+        "enzimi lisosomiali",
+        "vescicola secretoria"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "O processamento no Golgi pode alterar os açúcares da glicoproteína durante o trânsito.",
+      "exp": [
+        "O processamento no Golgi pode alterar os açúcares da glicoproteína durante o trânsito.",
+        "Renovação da membrana: Destino que incorpora componentes transportados para membranas celulares.",
+        "Polissacarídeos da parede: Produtos do Golgi que contribuem para a parede de células vegetais.",
+        "Enzimas lisossômicas: Proteínas processadas com destino à digestão lisossômica.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-06",
+      "tipo": "mc",
+      "q": "Qual veículo estabelece a ligação de entrada do retículo à pilha?",
+      "q_it": "Quale vettore costituisce il collegamento in entrata tra reticolo e pila?",
+      "opts": [
+        "vesícula vinda do RE",
+        "vesícula secretora",
+        "lisossomo",
+        "enzimas lisossômicas",
+        "pilha de cisternas"
+      ],
+      "opts_it": [
+        "vescicola dal RE",
+        "vescicola secretoria",
+        "lisosoma",
+        "enzimi lisosomiali",
+        "pila di cisterne"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A vesícula vinda do RE transporta o material até a face de entrada.",
+      "exp": [
+        "A vesícula vinda do RE transporta o material até a face de entrada.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção.",
+        "Lisossomo: Compartimento que recebe enzimas destinadas à digestão.",
+        "Enzimas lisossômicas: Proteínas processadas com destino à digestão lisossômica.",
+        "Pilha de cisternas: Unidade estrutural formada por sacos achatados."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-07",
+      "tipo": "mc",
+      "q": "Se a carga segue a rota de secreção, qual veículo a leva para fora da face trans?",
+      "q_it": "Se il carico procede lungo il percorso della secrezione, quale vettore lo porta via dalla faccia trans?",
+      "opts": [
+        "vesícula secretora",
+        "vesícula vinda do RE",
+        "pilha de cisternas",
+        "face cis",
+        "retículo rugoso"
+      ],
+      "opts_it": [
+        "vescicola secretoria",
+        "vescicola dal RE",
+        "pila di cisterne",
+        "faccia cis",
+        "reticolo rugoso"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A vesícula secretora sai do lado trans após a triagem.",
+      "exp": [
+        "A vesícula secretora sai do lado trans após a triagem.",
+        "Vesícula vinda do re: Veículo de entrada com proteínas e lipídios destinados ao Golgi.",
+        "Pilha de cisternas: Unidade estrutural formada por sacos achatados.",
+        "Face cis: Lado da pilha voltado ao RE, que recebe a carga.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-08",
+      "tipo": "cp",
+      "q": "Complete com o nome da face do Golgi mais próxima do retículo.",
+      "q_it": "Completa con il nome della faccia del Golgi più vicina al reticolo.",
+      "acc": [
+        "face cis"
+      ],
+      "acc_it": [
+        "faccia cis",
+        "cis"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "Lado da pilha voltado ao RE, que recebe a carga.",
+      "exp": [
+        "O retículo entrega carga ao Golgi.",
+        "O polo próximo é o de entrada.",
+        "A face oposta é a trans."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-09",
+      "tipo": "ordem",
+      "q": "Ordene os locais da via secretória a partir do retículo rugoso.",
+      "q_it": "Ordina le sedi della via secretoria partendo dal reticolo rugoso.",
+      "opts": [
+        "Retículo rugoso",
+        "Vesícula de transporte do RE",
+        "Face cis",
+        "Face trans",
+        "Vesícula secretora"
+      ],
+      "opts_it": [
+        "Reticolo rugoso",
+        "Vescicola di trasporto dal RE",
+        "Faccia cis",
+        "Faccia trans",
+        "Vescicola secretoria"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "A polaridade da pilha determina a ordem da passagem.",
+      "exp": [
+        "A carga sai do RE em vesícula de transporte.",
+        "A face cis recebe, e a carga segue em direção à trans.",
+        "A face trans encaminha a vesícula secretora."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-10",
+      "tipo": "ordem",
+      "q": "Ordene os eventos a partir da chegada da carga à pilha de Golgi até a secreção.",
+      "q_it": "Ordina gli eventi a partire dall’arrivo del carico a una pila del Golgi e fino alla secrezione.",
+      "opts": [
+        "Recepção no lado cis",
+        "Processamento durante a passagem pela pilha",
+        "Triagem no lado trans",
+        "Saída da vesícula secretora",
+        "Secreção para o exterior"
+      ],
+      "opts_it": [
+        "Ricezione sul lato cis",
+        "Elaborazione durante il passaggio nella pila",
+        "Smistamento sul lato trans",
+        "Distacco della vescicola secretoria",
+        "Secrezione all’esterno"
+      ],
+      "secao": 1,
+      "nivel": "cri-cri",
+      "ex": "O processamento separa as etapas de recepção e distribuição.",
+      "exp": [
+        "O primeiro evento ocorre na face de entrada.",
+        "As cisternas processam o material antes da triagem trans.",
+        "Depois da triagem, a vesícula sai para entregar sua carga."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-11",
+      "tipo": "mc",
+      "q": "Uma enzima processada no Golgi deve alcançar o compartimento que digere material fagocitado. Qual destino é atribuído a ela?",
+      "q_it": "Un enzima elaborato al Golgi deve raggiungere il compartimento che digerisce materiale fagocitato. Quale destinazione gli è assegnata?",
+      "opts": [
+        "lisossomo",
+        "face cis",
+        "retículo rugoso",
+        "acrossomo",
+        "pilha de cisternas"
+      ],
+      "opts_it": [
+        "lisosoma",
+        "faccia cis",
+        "reticolo rugoso",
+        "acrosoma",
+        "pila di cisterne"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O lisossomo é o compartimento digestivo celular que recebe essas enzimas.",
+      "exp": [
+        "O lisossomo é o compartimento digestivo celular que recebe essas enzimas.",
+        "Face cis: Lado da pilha voltado ao RE, que recebe a carga.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção.",
+        "Acrossomo: Compartimento do espermatozoide derivado do Golgi e rico em enzimas digestivas.",
+        "Pilha de cisternas: Unidade estrutural formada por sacos achatados."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-12",
+      "tipo": "mc",
+      "q": "Qual produto do Golgi pode contribuir para a estrutura externa de uma célula vegetal?",
+      "q_it": "Quale prodotto del Golgi può contribuire alla struttura esterna di una cellula vegetale?",
+      "opts": [
+        "polissacarídeos da parede",
+        "enzimas lisossômicas",
+        "vesícula vinda do RE",
+        "acrossomo",
+        "vesícula secretora"
+      ],
+      "opts_it": [
+        "polisaccaridi della parete",
+        "enzimi lisosomiali",
+        "vescicola dal RE",
+        "acrosoma",
+        "vescicola secretoria"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Os polissacarídeos são cargas estruturais destinadas à parede vegetal.",
+      "exp": [
+        "Os polissacarídeos são cargas estruturais destinadas à parede vegetal.",
+        "Enzimas lisossômicas: Proteínas processadas com destino à digestão lisossômica.",
+        "Vesícula vinda do re: Veículo de entrada com proteínas e lipídios destinados ao Golgi.",
+        "Acrossomo: Compartimento do espermatozoide derivado do Golgi e rico em enzimas digestivas.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-13",
+      "tipo": "mc",
+      "q": "Qual estrutura especializada do espermatozoide recebe enzimas digestivas de uma rota que envolve o Golgi?",
+      "q_it": "Quale struttura specializzata dello spermatozoo eredita enzimi digestivi da un percorso che coinvolge il Golgi?",
+      "opts": [
+        "acrossomo",
+        "pilha de cisternas",
+        "retículo rugoso",
+        "lisossomo",
+        "polissacarídeos da parede"
+      ],
+      "opts_it": [
+        "acrosoma",
+        "pila di cisterne",
+        "reticolo rugoso",
+        "lisosoma",
+        "polisaccaridi della parete"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "O acrossomo, presente na cabeça do espermatozoide, é derivado do Golgi.",
+      "exp": [
+        "O acrossomo, presente na cabeça do espermatozoide, é derivado do Golgi.",
+        "Pilha de cisternas: Unidade estrutural formada por sacos achatados.",
+        "Retículo rugoso: Local de síntese das proteínas que entram no retículo para secreção.",
+        "Lisossomo: Compartimento que recebe enzimas destinadas à digestão.",
+        "Polissacarídeos da parede: Produtos do Golgi que contribuem para a parede de células vegetais."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-14",
+      "tipo": "mc",
+      "q": "Uma vesícula traz componentes a incorporar à superfície celular. Qual função do Golgi se reconhece?",
+      "q_it": "Una vescicola porta componenti che verranno incorporati alla superficie cellulare. Quale compito del Golgi si riconosce?",
+      "opts": [
+        "renovação da membrana",
+        "enzimas lisossômicas",
+        "acrossomo",
+        "polissacarídeos da parede",
+        "vesícula secretora"
+      ],
+      "opts_it": [
+        "rinnovo della membrana",
+        "enzimi lisosomiali",
+        "acrosoma",
+        "polisaccaridi della parete",
+        "vescicola secretoria"
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O objetivo é repor componentes da membrana da célula.",
+      "exp": [
+        "O objetivo é repor componentes da membrana da célula.",
+        "Enzimas lisossômicas: Proteínas processadas com destino à digestão lisossômica.",
+        "Acrossomo: Compartimento do espermatozoide derivado do Golgi e rico em enzimas digestivas.",
+        "Polissacarídeos da parede: Produtos do Golgi que contribuem para a parede de células vegetais.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-15",
+      "tipo": "cp",
+      "q": "Uma glicoproteína sai do RER com uma cadeia de açúcares e chega a um grânulo secretor com outro padrão de açúcares. Qual evento explica a diferença?",
+      "q_it": "Una glicoproteina lascia il RER con una catena di zuccheri e raggiunge un granulo di secrezione con una catena diversa. Quale evento spiega la differenza?",
+      "acc": [
+        "acrossomo"
+      ],
+      "acc_it": [
+        "acrosoma"
+      ],
+      "secao": 1,
+      "nivel": "prova",
+      "ex": "Enzimas do Golgi remodelam cadeias de açúcares já ligadas à proteína.",
+      "exp": [
+        "A tradução da cadeia proteica ocorre no ribossomo, antes da passagem pela pilha.",
+        "A presença inicial de açúcares é compatível com glicosilação no RER.",
+        "O Golgi modifica cadeias ligadas. A incorporação de lipídios à membrana do grânulo não altera esses açúcares."
+      ],
+      "opts": [
+        "Remodelamento de açúcares nas cisternas do Golgi",
+        "Tradução da proteína no grânulo",
+        "Remoção do RNA mensageiro no Golgi",
+        "Síntese do polipeptídeo pela rede trans",
+        "Incorporação de lipídios à bicamada do grânulo"
+      ],
+      "opts_it": [
+        "Rimodellamento degli zuccheri nelle cisterne del Golgi",
+        "Traduzione della proteina nel granulo",
+        "Rimozione dell’RNA messaggero nel Golgi",
+        "Sintesi del polipeptide nella rete trans",
+        "Incorporazione di lipidi nel doppio strato del granulo"
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-16",
+      "tipo": "cp",
+      "q": "Complete com o nome da classe de lipídios cuja síntese os slides associam ao Golgi.",
+      "q_it": "Completa con il nome della classe di lipidi la cui sintesi è attribuita al Golgi nei lucidi.",
+      "acc": [
+        "esfingolipídios"
+      ],
+      "acc_it": [
+        "sfingolipidi",
+        "sfingolipide"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "Classe de lipídios cuja síntese envolve o Golgi.",
+      "exp": [
+        "A questão pede uma classe de lipídios.",
+        "Polissacarídeos pertencem a outra classe.",
+        "A lise das cargas também não descreve síntese de lipídios."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-17",
+      "tipo": "mc",
+      "q": "Qual grupo de proteínas precisa ser processado para uma futura função digestiva numa organela?",
+      "q_it": "Quale gruppo di proteine deve essere elaborato per una successiva funzione digestiva in un organello?",
+      "opts": [
+        "enzimas lisossômicas",
+        "polissacarídeos da parede",
+        "esfingolipídios",
+        "vesícula secretora",
+        "vesícula vinda do RE"
+      ],
+      "opts_it": [
+        "enzimi lisosomiali",
+        "polisaccaridi della parete",
+        "sfingolipidi",
+        "vescicola secretoria",
+        "vescicola dal RE"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "A seleção de hidrolases envia enzimas à rota lisossômica.",
+      "exp": [
+        "A seleção de hidrolases envia enzimas à rota lisossômica.",
+        "Polissacarídeos da parede: Produtos do Golgi que contribuem para a parede de células vegetais.",
+        "Esfingolipídios: Classe de lipídios cuja síntese envolve o Golgi.",
+        "Vesícula secretora: Transporta para fora do Golgi material destinado à secreção.",
+        "Vesícula vinda do re: Veículo de entrada com proteínas e lipídios destinados ao Golgi."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-18",
+      "tipo": "mc",
+      "q": "Qual par descreve o complexo como um todo?",
+      "q_it": "Quale coppia descrive il complesso nel suo insieme?",
+      "opts": [
+        "Pilhas de cisternas com vesículas associadas",
+        "Túbulos lisos com cristas internas",
+        "Uma membrana com porinas",
+        "Grana e tilacoides",
+        "Cromatina e cesta nuclear"
+      ],
+      "opts_it": [
+        "Pile di cisterne con vescicole associate",
+        "Tubuli lisci con creste interne",
+        "Una sola membrana con porine",
+        "Grana e tilacoidi",
+        "Cromatina e cesto nucleare"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "As pilhas e as vesículas associadas caracterizam o complexo de Golgi.",
+      "exp": [
+        "Túbulos lisos caracterizam o REL, e cristas são mitocondriais.",
+        "Porinas pertencem à membrana externa mitocondrial.",
+        "Grana indicam cloroplasto, enquanto cromatina e cesta apontam para o núcleo."
+      ]
+    },
+    {
+      "id": "q-l-golgi-nova-19",
+      "tipo": "mc",
+      "q": "Qual das observações numéricas corresponde à estrutura de uma única pilha do Golgi na referência do material?",
+      "q_it": "Quale delle seguenti osservazioni numeriche corrisponde alla struttura di una sola pila del Golgi nel riferimento del materiale?",
+      "opts": [
+        "De quatro a seis cisternas",
+        "De quatro a seis pilhas sobrepostas",
+        "De quatro a seis núcleos por pilha",
+        "Uma cisterna e duas faces",
+        "Uma cisterna por vesícula que chega"
+      ],
+      "opts_it": [
+        "Da quattro a sei cisterne",
+        "Da quattro a sei pile sovrapposte",
+        "Da quattro a sei nuclei per pila",
+        "Una cisterna e due facce",
+        "Una cisterna per vescicola in arrivo"
+      ],
+      "secao": 0,
+      "nivel": "prova",
+      "ex": "A contagem se aplica às cisternas empilhadas, não às pilhas de uma célula.",
+      "exp": [
+        "As pilhas podem existir em mais de uma cópia na célula, mas não são a unidade pedida.",
+        "Núcleos não fazem parte da pilha.",
+        "As duas faces são polos da pilha, e as vesículas não determinam seu número de cisternas."
+      ]
+    },
+    {
+      "id": "q-l-golgi-complemento-01",
+      "tipo": "mc",
+      "secao": 0,
+      "q": "Uma proteína solúvel residente do RE foi encontrada no Golgi logo após escapar em uma vesícula. Que fluxo restaura sua distribuição?",
+      "q_it": "Una proteina solubile residente nel RE è stata rilevata nel Golgi dopo essere sfuggita in una vescicola. Quale flusso ne ripristina la distribuzione?",
+      "opts": [
+        "Tráfego retrógrado do Golgi ao RE",
+        "Tráfego anterógrado do RE ao Golgi",
+        "Envio da rede trans a endossomos",
+        "Transporte da rede trans à superfície",
+        "Reciclagem da superfície a endossomos"
+      ],
+      "opts_it": [
+        "Traffico retrogrado dal Golgi al RE",
+        "Traffico anterogrado dal RE al Golgi",
+        "Trasporto dalla rete trans agli endosomi",
+        "Trasporto dalla rete trans alla superficie",
+        "Riciclo dalla superficie agli endosomi"
+      ],
+      "nivel": "prova",
+      "ex": "O tráfego retrógrado recupera residentes que escaparam do RE.",
+      "exp": [
+        "A proteína já saiu do retículo e só volta por uma rota no sentido Golgi → RE.",
+        "O tráfego anterógrado leva cargas do RE ao Golgi.",
+        "As outras rotas levam a endossomos ou à superfície, deixando a proteína fora do retículo."
+      ]
+    },
+    {
+      "id": "q-l-golgi-complemento-02",
+      "tipo": "mc",
+      "secao": 1,
+      "q": "Uma mucina chega ao Golgi, mas recebe poucas cadeias de açúcares em serina e treonina. Que consequência é mais compatível com esse defeito?",
+      "q_it": "Una mucina raggiunge il Golgi, ma riceve poche catene di zuccheri sui residui di serina e treonina. Quale conseguenza è più coerente con questo difetto?",
+      "opts": [
+        "Menor contribuição da mucina para reter água no muco",
+        "Falha inicial da tradução no RER",
+        "Falta da marca de manose-6-fosfato que encaminha a mucina a lisossomos",
+        "Remoção de todos os açúcares ligados a asparagina no RER",
+        "Bloqueio da acidificação de todo o Golgi"
+      ],
+      "opts_it": [
+        "Minore contributo della mucina alla ritenzione di acqua nel muco",
+        "Mancato avvio della traduzione nel RER",
+        "Assenza del mannosio-6-fosfato che indirizza la mucina ai lisosomi",
+        "Rimozione di tutti gli zuccheri legati all’asparagina nel RER",
+        "Blocco dell’acidificazione dell’intero Golgi"
+      ],
+      "nivel": "prova",
+      "ex": "As cadeias de açúcares ligadas a serina e treonina favorecem a hidratação da mucina.",
+      "exp": [
+        "A alteração descrita é no processamento da mucina no Golgi. A proteína já foi traduzida.",
+        "Manose-6-fosfato orienta muitas hidrolases lisossômicas. Açúcares ligados à asparagina correspondem a outro tipo de glicosilação.",
+        "O defeito de uma carga não implica alteração do pH de toda a organela."
+      ]
+    },
+    {
+      "id": "q-l-golgi-complemento-03",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Uma hidrolase que recebeu manose-6-fosfato se acumula na via de secreção. Qual perda de função explica melhor o desvio?",
+      "q_it": "Un’idrolasi che ha ricevuto mannosio-6-fosfato si accumula nella via secretoria. Quale perdita di funzione spiega meglio questa deviazione?",
+      "opts": [
+        "Reconhecimento da marca na rede trans",
+        "Ligação inicial de um açúcar no RER",
+        "Entrada da cadeia nascente no RER",
+        "Liberação de Ca²⁺ pelo retículo sarcoplasmático",
+        "Formação do gradiente de prótons na membrana mitocondrial interna"
+      ],
+      "opts_it": [
+        "Riconoscimento del marcatore nella rete trans",
+        "Aggiunta iniziale di uno zucchero nel RER",
+        "Ingresso della catena nascente nel RER",
+        "Rilascio di Ca²⁺ dal reticolo sarcoplasmatico",
+        "Formazione del gradiente protonico nella membrana mitocondriale interna"
+      ],
+      "nivel": "prova",
+      "ex": "Com a marca presente, a falha em reconhecê-la na rede trans pode desviar a hidrolase para a secreção.",
+      "exp": [
+        "A manose-6-fosfato guia a carga por meio de um receptor de triagem.",
+        "A entrada no retículo e a modificação inicial são anteriores e compatíveis com uma hidrolase já marcada.",
+        "A liberação de Ca²⁺ muscular e o gradiente mitocondrial exercem outras funções celulares."
+      ]
+    },
+    {
+      "id": "q-l-golgi-complemento-04",
+      "tipo": "mc",
+      "secao": 2,
+      "q": "Uma célula continua repondo proteínas da superfície, mas perdeu a capacidade de fundir grânulos após um estímulo. Qual função deve ser afetada primeiro?",
+      "q_it": "Una cellula continua a rinnovare le proteine di superficie, ma ha perso la capacità di fondere i granuli dopo uno stimolo. Quale funzione dovrebbe essere compromessa per prima?",
+      "opts": [
+        "Liberação rápida de insulina já armazenada",
+        "Entrega constitutiva de novas proteínas à superfície",
+        "N-glicosilação inicial no RE",
+        "Retorno de proteínas do Golgi ao RE",
+        "Envio de hidrolases do Golgi a endossomos"
+      ],
+      "opts_it": [
+        "Rilascio rapido di insulina già immagazzinata",
+        "Trasporto costitutivo di nuove proteine alla superficie",
+        "N-glicosilazione iniziale nel RE",
+        "Ritorno di proteine dal Golgi al RE",
+        "Trasporto di idrolasi dal Golgi agli endosomi"
+      ],
+      "nivel": "prova",
+      "ex": "A insulina armazenada depende da exocitose regulada de grânulos para ser liberada rapidamente.",
+      "exp": [
+        "A reposição da superfície indica que a secreção constitutiva segue funcionando.",
+        "A fusão dos grânulos deve responder a um sinal para liberar seu conteúdo.",
+        "Glicosilação no RE, retorno ao RE e envio a endossomos não dependem da fusão de grânulos com a superfície."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Pilha de cisternas",
+      "verso": "Unidade estrutural formada por sacos achatados.",
+      "it": "pila di cisterne"
+    },
+    {
+      "frente": "4–6",
+      "verso": "Faixa indicativa do número de cisternas numa pilha.",
+      "it": "4–6"
+    },
+    {
+      "frente": "Face cis",
+      "verso": "Lado da pilha voltado ao RE, que recebe a carga.",
+      "it": "faccia cis"
+    },
+    {
+      "frente": "Face trans",
+      "verso": "Lado periférico do qual saem cargas distribuídas.",
+      "it": "faccia trans"
+    },
+    {
+      "frente": "Retículo rugoso",
+      "verso": "Local de síntese das proteínas que entram no retículo para secreção.",
+      "it": "reticolo rugoso"
+    },
+    {
+      "frente": "Vesícula secretora",
+      "verso": "Transporta para fora do Golgi material destinado à secreção.",
+      "it": "vescicola secretoria"
+    },
+    {
+      "frente": "Modificação de açúcares",
+      "verso": "Processamento dos componentes de açúcar de proteínas e lipídios no Golgi.",
+      "it": "modifica degli zuccheri"
+    },
+    {
+      "frente": "Enzimas lisossômicas",
+      "verso": "Proteínas processadas com destino à digestão lisossômica.",
+      "it": "enzimi lisosomiali"
+    },
+    {
+      "frente": "Renovação da membrana",
+      "verso": "Destino que incorpora componentes transportados para membranas celulares.",
+      "it": "rinnovo della membrana"
+    },
+    {
+      "frente": "Polissacarídeos da parede",
+      "verso": "Produtos do Golgi que contribuem para a parede de células vegetais.",
+      "it": "polisaccaridi della parete"
+    },
+    {
+      "frente": "Acrossomo",
+      "verso": "Compartimento do espermatozoide derivado do Golgi e rico em enzimas digestivas.",
+      "it": "acrosoma"
+    },
+    {
+      "frente": "Lisossomo",
+      "verso": "Compartimento que recebe enzimas destinadas à digestão.",
+      "it": "lisosoma"
+    },
+    {
+      "frente": "Em que região do Golgi ocorre a triagem de saída?",
+      "verso": "Na rede trans. Ela encaminha cargas a diferentes destinos.",
+      "it": "rete trans del Golgi"
+    },
+    {
+      "frente": "O que pode acontecer às cadeias de açúcar de uma glicoproteína no Golgi?",
+      "verso": "Enzimas podem remover ou acrescentar açúcares ao longo da passagem pelas cisternas.",
+      "it": "glicoproteina"
+    },
+    {
+      "frente": "Que dois efeitos a fusão de uma vesícula secretora pode produzir?",
+      "verso": "Libera carga solúvel no exterior e incorpora a membrana vesicular à superfície celular.",
+      "it": "esocitosi"
+    }
+  ]
+}

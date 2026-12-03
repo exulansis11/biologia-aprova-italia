@@ -1,0 +1,189 @@
+{
+  "id": "l-mitocondri",
+  "titulo": "Importação mitocondrial",
+  "titulo_it": "Importazione mitocondriale",
+  "secao": 4,
+  "percursos": {
+    "matrix": {
+      "it": "Via della matrice",
+      "pt": "Via da matriz",
+      "etapas": [
+        {
+          "id": "precursor",
+          "destaque": [
+            "signal"
+          ],
+          "it": "Gli chaperoni mantengono non ripiegato il precursore citosolico.",
+          "pt": "Chaperonas mantêm a cadeia desdobrada no citosol."
+        },
+        {
+          "id": "tom",
+          "destaque": [
+            "tom",
+            "signal"
+          ],
+          "it": "Il segnale viene riconosciuto da TOM e la catena entra nel canale.",
+          "pt": "TOM reconhece a presequência e recebe a cadeia."
+        },
+        {
+          "id": "tim23",
+          "destaque": [
+            "tim23",
+            "signal"
+          ],
+          "it": "Il potenziale favorisce l’ingresso del presegnale positivo attraverso TIM23.",
+          "pt": "A matriz é eletricamente negativa. O potencial (*potenziale di membrana*) favorece a passagem do sinal positivo por TIM23."
+        },
+        {
+          "id": "hsp",
+          "destaque": [
+            "hsp",
+            "signal"
+          ],
+          "it": "La mtHsp70 usa ATP per favorire il passaggio della catena verso la matrice.",
+          "pt": "A mtHsp70 auxilia a entrada da cadeia usando ATP."
+        },
+        {
+          "id": "cut",
+          "destaque": [
+            "cut",
+            "signal"
+          ],
+          "it": "Nella matrice una peptidasi rimuove il presegnale.",
+          "pt": "A peptidase separa a presequência que chega à matriz."
+        }
+      ]
+    },
+    "alternatives": {
+      "it": "Vie alternative",
+      "pt": "Vias alternativas",
+      "etapas": [
+        {
+          "id": "sam",
+          "destaque": [
+            "tom",
+            "sam"
+          ],
+          "it": "Dopo TOM, SAM assembla una porina a barile β nella membrana esterna.",
+          "pt": "Depois de cruzar TOM, o precursor da porina (*porina*) chega a SAM pelo espaço intermembranar."
+        },
+        {
+          "id": "tim22",
+          "destaque": [
+            "tom",
+            "tim22"
+          ],
+          "it": "Il precursore multipasso passa da TOM a TIM22 per inserirsi nella membrana interna.",
+          "pt": "O transportador multipasso cruza TOM e é inserido na interna por TIM22."
+        },
+        {
+          "id": "oxa",
+          "destaque": [
+            "oxa",
+            "matrix"
+          ],
+          "it": "OXA inserisce la proteina nella membrana interna partendo dalla matrice.",
+          "pt": "OXA atua a partir da matriz."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "outer": {
+      "id": "outer",
+      "secao": 0,
+      "it": "È la barriera che si incontra dal citosol.",
+      "pt": "A carga produzida no citosol encontra primeiro a membrana externa.",
+      "nome": "Membrana externa",
+      "nome_it": "Membrana esterna"
+    },
+    "inner": {
+      "id": "inner",
+      "secao": 0,
+      "it": "Circonda la matrice e forma le creste.",
+      "pt": "Contorna a matriz e se dobra em cristas.",
+      "nome": "Membrana interna",
+      "nome_it": "Membrana interna"
+    },
+    "space": {
+      "id": "space",
+      "secao": 0,
+      "it": "Occupa la regione delimitata dalle due membrane.",
+      "pt": "Fica entre as membranas externa e interna.",
+      "nome": "Espaço intermembrana",
+      "nome_it": "Spazio intermembrana"
+    },
+    "matrix": {
+      "id": "matrix",
+      "secao": 0,
+      "it": "È situata all’interno della membrana che forma le creste.",
+      "pt": "É o compartimento interno delimitado pela membrana interna.",
+      "nome": "Matriz",
+      "nome_it": "Matrice"
+    },
+    "signal": {
+      "id": "signal",
+      "secao": 3,
+      "it": "La via della matrice riconosce spesso un’elica anfipatica alla punta N-terminale.",
+      "pt": "Na rota à matriz, a presequência típica é N-terminal e anfipática.",
+      "nome": "Precursor e presequência",
+      "nome_it": "Precursore e presegnale"
+    },
+    "tom": {
+      "id": "tom",
+      "secao": 4,
+      "it": "Ammette nel percorso precursori che arrivano dal citosol.",
+      "pt": "TOM faz a entrada pela membrana externa.",
+      "nome": "TOM",
+      "nome_it": "TOM"
+    },
+    "tim23": {
+      "id": "tim23",
+      "secao": 4,
+      "it": "La presequenza positiva attraversa la membrana interna con il contributo del potenziale.",
+      "pt": "O potencial na membrana interna favorece a passagem da presequência positiva.",
+      "nome": "TIM23",
+      "nome_it": "TIM23"
+    },
+    "hsp": {
+      "id": "hsp",
+      "secao": 8,
+      "it": "Sul lato della matrice impiega ATP per favorire l’ingresso della catena.",
+      "pt": "Na matriz, facilita a translocação em ciclos dependentes de ATP.",
+      "nome": "mtHsp70",
+      "nome_it": "mtHsp70"
+    },
+    "cut": {
+      "id": "cut",
+      "secao": 3,
+      "it": "Una volta nella matrice, il presegnale può essere staccato dal resto della proteina.",
+      "pt": "A peptidase corta a presequência que alcança a matriz.",
+      "nome": "Peptidase",
+      "nome_it": "Peptidasi"
+    },
+    "sam": {
+      "id": "sam",
+      "secao": 9,
+      "it": "SAM assembla il barile β nella membrana esterna.",
+      "pt": "SAM insere e monta a porina na membrana externa.",
+      "nome": "SAM e porina",
+      "nome_it": "SAM e porina"
+    },
+    "tim22": {
+      "id": "tim22",
+      "secao": 11,
+      "it": "Inserisce trasportatori multipasso nella membrana interna.",
+      "pt": "TIM22 recebe esses transportadores após a travessia de TOM.",
+      "nome": "TIM22",
+      "nome_it": "TIM22"
+    },
+    "oxa": {
+      "id": "oxa",
+      "secao": 10,
+      "it": "Inserisce proteine nella membrana interna dal versante della matrice.",
+      "pt": "OXA insere proteínas na membrana pelo lado da matriz.",
+      "nome": "OXA",
+      "nome_it": "OXA"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 222" role="img" aria-label="Rotas passivas pela membrana">
+  <title>Rotas passivas pela membrana</title>
+  <desc>O oxigênio atravessa a bicamada diretamente. A água pode atravessar por aquaporina e a glicose pode usar um transportador GLUT.</desc>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="currentColor">
+
+    <text x="170" y="26" text-anchor="middle" font-size="19" font-weight="700">Rotas passivas pela membrana</text>
+    <rect x="10" y="94" width="320" height="42" rx="7" fill="currentColor" opacity=".12"/>
+    <path d="M10 94H330 M10 136H330" stroke="currentColor" opacity=".36"/>
+    <g text-anchor="middle">
+      <text x="61" y="65">O₂</text>
+      <text x="170" y="65">Água</text>
+      <text x="278" y="65">Glicose</text>
+      <text x="61" y="181">Bicamada</text>
+      <text x="170" y="181">Aquaporina</text>
+      <text x="278" y="181">GLUT</text>
+      <text x="61" y="204" font-size="13">via direta</text>
+      <text x="170" y="204" font-size="13">poro aquoso</text>
+      <text x="278" y="204" font-size="13">acesso alternante</text>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M61 75V154m-6-6 6 6 6-6"/>
+      <path d="M150 93v44m40-44v44" stroke-width="5"/>
+      <path d="M170 75V154m-6-6 6 6 6-6"/>
+      <path d="M255 98Q256 114 267 117L270 135H286L289 117Q301 112 301 98"/>
+      <path d="M278 75v29m-5-5 5 5 5-5 M278 140v14m-5-5 5 5 5-5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,394 @@
+[
+  {
+    "id": "t-mitocondri",
+    "ordem": 1,
+    "titulo": "Mitocôndria: estrutura, função e endossimbiose",
+    "titulo_it": "Mitocondrio: struttura, funzione ed endosimbiosi",
+    "resumo": [
+      "Relacione as duas membranas, as cristas e a matriz ao ciclo de Krebs, à cadeia respiratória e à ATP sintase.",
+      "Reconheça as evidências de endossimbiose e interprete DNA mitocondrial, heteroplasmia e herança materna.",
+      "Distinga as rotas TOM, TIM e OXA e ligue a mitocôndria à mitofagia e à apoptose."
+    ],
+    "licoes": [
+      "l-mitocondri-struttura",
+      "l-mitocondri"
+    ],
+    "treino": {
+      "principal": [
+        "l-mitocondri-struttura",
+        "l-mitocondri"
+      ],
+      "secoes": {},
+      "questoes": [
+        "q-genetica-11",
+        "q-ciclo-morte-17",
+        "q-ciclo-morte-19",
+        "q-ciclo-morte-20"
+      ]
+    },
+    "peso": 6,
+    "incidencia": {
+      "appello1": 3,
+      "appello2": 0,
+      "simulado": 3
+    }
+  },
+  {
+    "id": "t-dna-cromatina",
+    "ordem": 2,
+    "titulo": "DNA, genoma, cromatina e epigenética",
+    "titulo_it": "DNA, genoma, cromatina ed epigenetica",
+    "resumo": [
+      "Identifique a composição dos nucleotídeos, dos cromossomos e do nucleossomo.",
+      "Compare DNA repetitivo e de cópia única pela velocidade de renaturação.",
+      "Relacione compactação, acetilação de histonas e metilação do DNA à acessibilidade dos genes."
+    ],
+    "licoes": [
+      "l-genoma-cromatina"
+    ],
+    "treino": {
+      "principal": [
+        "l-genoma-cromatina"
+      ],
+      "secoes": {},
+      "questoes": []
+    },
+    "peso": 9,
+    "incidencia": {
+      "appello1": 3,
+      "appello2": 4,
+      "simulado": 2
+    }
+  },
+  {
+    "id": "t-replicazione",
+    "ordem": 3,
+    "titulo": "Replicação, telômeros, mutações e reparo",
+    "titulo_it": "Replicazione, telomeri, mutazioni e riparazione",
+    "resumo": [
+      "Ordene os eventos da forquilha e diferencie os papéis de helicase, primase, polimerase e ligase.",
+      "Entenda como topoisomerases aliviam a tensão e como a telomerase estende as extremidades.",
+      "Classifique trocas de base e deslocamentos de leitura e reconheça as vias de reparo."
+    ],
+    "licoes": [
+      "l-replicazione-riparazione"
+    ],
+    "treino": {
+      "principal": [
+        "l-replicazione-riparazione"
+      ],
+      "secoes": {},
+      "questoes": []
+    },
+    "peso": 7,
+    "incidencia": {
+      "appello1": 2,
+      "appello2": 2,
+      "simulado": 3
+    }
+  },
+  {
+    "id": "t-trascrizione",
+    "ordem": 4,
+    "titulo": "Transcrição e processamento do RNA",
+    "titulo_it": "Trascrizione e maturazione degli RNA",
+    "resumo": [
+      "Associe cada RNA polimerase aos seus produtos e separe precursores nucleolares de rRNAs mitocondriais.",
+      "Identifique promotor, TATA, fatores gerais e etapas da abertura do DNA.",
+      "Distinga cap, cauda poli(A), splicing e splicing alternativo."
+    ],
+    "licoes": [
+      "l-trascrizione-maturazione",
+      "l-nucleo-involucro"
+    ],
+    "treino": {
+      "principal": [
+        "l-trascrizione-maturazione"
+      ],
+      "secoes": {
+        "l-nucleo": [
+          1
+        ],
+        "l-nucleo-involucro": [
+          0
+        ]
+      },
+      "questoes": []
+    },
+    "peso": 10,
+    "incidencia": {
+      "appello1": 3,
+      "appello2": 5,
+      "simulado": 2
+    }
+  },
+  {
+    "id": "t-traduzione",
+    "ordem": 5,
+    "titulo": "Tradução, código genético e destino das proteínas",
+    "titulo_it": "Traduzione, codice genetico e destino delle proteine",
+    "resumo": [
+      "Acompanhe o carregamento do tRNA, a leitura dos códons e as mudanças nos sítios A, P e E.",
+      "Compare iniciação, alongamento e terminação, incluindo o reconhecimento de códons de parada.",
+      "Relacione dobramento, modificações, ubiquitinação e proteassomo ao destino da cadeia."
+    ],
+    "licoes": [
+      "l-traduzione-destino",
+      "l-folding",
+      "l-re-ribosomi"
+    ],
+    "treino": {
+      "principal": [
+        "l-traduzione-destino"
+      ],
+      "secoes": {
+        "l-re-ribosomi": [
+          1
+        ],
+        "l-folding": [
+          0,
+          1,
+          2,
+          8
+        ]
+      },
+      "questoes": []
+    },
+    "peso": 9,
+    "incidencia": {
+      "appello1": 2,
+      "appello2": 4,
+      "simulado": 3
+    }
+  },
+  {
+    "id": "t-genetica",
+    "ordem": 6,
+    "titulo": "Genética, heredogramas e cariótipos",
+    "titulo_it": "Genetica, alberi genealogici e cariotipi",
+    "resumo": [
+      "Diferencie alelo, genótipo e fenótipo e reconheça codominância, pleiotropia e penetrância.",
+      "Resolva cruzamentos mendelianos simples e identifique os principais padrões em heredogramas.",
+      "Interprete cariótipos e distinga aneuploidias de rearranjos cromossômicos."
+    ],
+    "licoes": [
+      "l-genetica"
+    ],
+    "treino": {
+      "principal": [
+        "l-genetica"
+      ],
+      "secoes": {},
+      "questoes": [
+        "q-lipidi-14",
+        "q-lipidi-27"
+      ]
+    },
+    "peso": 6,
+    "incidencia": {
+      "appello1": 3,
+      "appello2": 2,
+      "simulado": 1
+    }
+  },
+  {
+    "id": "t-ciclo",
+    "ordem": 7,
+    "titulo": "Ciclo celular, mitose, meiose e morte celular",
+    "titulo_it": "Ciclo cellulare, mitosi, meiosi e morte cellulare",
+    "resumo": [
+      "Conte cromossomos e cromátides e localize a separação de homólogos e de irmãs.",
+      "Relacione ciclinas, CDKs, Rb, securina e separase ao avanço do ciclo.",
+      "Compare apoptose e necrose e acompanhe a citocinese mediada por actina e miosina."
+    ],
+    "licoes": [
+      "l-ciclo-morte",
+      "l-genetica",
+      "l-citoscheletro"
+    ],
+    "treino": {
+      "principal": [
+        "l-ciclo-morte"
+      ],
+      "secoes": {
+        "l-genetica": [
+          2
+        ]
+      },
+      "questoes": [
+        "q-lipidi-26",
+        "q-biology-m-o2-8",
+        "q-biology-m-o2-9",
+        "q-l-citoscheletro-complemento-01",
+        "q-l-citoscheletro-complemento-04"
+      ]
+    },
+    "peso": 13,
+    "incidencia": {
+      "appello1": 5,
+      "appello2": 3,
+      "simulado": 5
+    }
+  },
+  {
+    "id": "t-segnali-mec",
+    "ordem": 8,
+    "titulo": "Sinalização, junções e matriz extracelular",
+    "titulo_it": "Segnalazione, giunzioni e matrice extracellulare",
+    "resumo": [
+      "Classifique os sinais pela distância e pela forma de contato com a célula-alvo.",
+      "Siga receptor, segundos mensageiros e amplificação e interprete o papel do cálcio nas sinapses.",
+      "Compare junções, integrinas, fibronectina e proteínas que remodelam a matriz."
+    ],
+    "licoes": [
+      "l-procarioti-virus-segnali",
+      "l-potenziali",
+      "l-mosaico"
+    ],
+    "treino": {
+      "principal": [],
+      "secoes": {
+        "l-procarioti-virus-segnali": [
+          2,
+          3
+        ],
+        "l-potenziali": [
+          8,
+          9,
+          11
+        ],
+        "l-traffico-golgi": [
+          3
+        ],
+        "l-lipidi": [
+          8,
+          10
+        ]
+      },
+      "questoes": []
+    },
+    "peso": 11,
+    "incidencia": {
+      "appello1": 4,
+      "appello2": 4,
+      "simulado": 3
+    }
+  },
+  {
+    "id": "t-procarioti-virus",
+    "ordem": 9,
+    "titulo": "Procariotos, vírus e transferência gênica",
+    "titulo_it": "Procarioti, virus e trasferimento genico",
+    "resumo": [
+      "Distinga os envoltórios de bactérias Gram-positivas e Gram-negativas.",
+      "Reconheça os mecanismos de transferência gênica horizontal pelo veículo do DNA.",
+      "Separe genoma, capsídeo e envelope viral e identifique a contribuição da célula hospedeira."
+    ],
+    "licoes": [
+      "l-procarioti-virus-segnali"
+    ],
+    "treino": {
+      "principal": [
+        "l-procarioti-virus-segnali"
+      ],
+      "secoes": {},
+      "questoes": []
+    },
+    "peso": 5,
+    "incidencia": {
+      "appello1": 2,
+      "appello2": 1,
+      "simulado": 2
+    }
+  },
+  {
+    "id": "t-organelli",
+    "ordem": 10,
+    "titulo": "Organelas e endomembranas",
+    "titulo_it": "Organelli e sistema endomembranoso",
+    "resumo": [
+      "Siga as rotas de proteínas entre retículo, Golgi, superfície e lisossomos.",
+      "Diferencie reciclagem endossomal, autofagia e as funções do peroxissomo.",
+      "Identifique os sinais de transporte nuclear e explique a direção conferida por Ran."
+    ],
+    "licoes": [
+      "l-compartimenti",
+      "l-re-ribosomi",
+      "l-golgi",
+      "l-lisosomi-perossisomi",
+      "l-perossisomi",
+      "l-nucleo",
+      "l-nucleo-involucro",
+      "l-folding",
+      "l-traffico-golgi",
+      "l-esocitosi",
+      "l-plastidi",
+      "l-citoscheletro"
+    ],
+    "treino": {
+      "principal": [
+        "l-compartimenti",
+        "l-re-ribosomi",
+        "l-golgi",
+        "l-lisosomi-perossisomi",
+        "l-perossisomi",
+        "l-nucleo",
+        "l-nucleo-involucro",
+        "l-folding",
+        "l-traffico-golgi",
+        "l-esocitosi",
+        "l-plastidi",
+        "l-citoscheletro"
+      ],
+      "secoes": {},
+      "questoes": [
+        "q-procarioti-virus-segnali-23",
+        "q-procarioti-virus-segnali-24",
+        "q-procarioti-virus-segnali-25",
+        "q-lipidi-01",
+        "q-lipidi-16"
+      ]
+    },
+    "peso": 15,
+    "incidencia": {
+      "appello1": 3,
+      "appello2": 5,
+      "simulado": 7
+    }
+  },
+  {
+    "id": "t-membrane",
+    "ordem": 11,
+    "titulo": "Membranas e transporte",
+    "titulo_it": "Membrane e trasporto",
+    "resumo": [
+      "Relacione composição, fluidez e assimetria às propriedades da bicamada.",
+      "Preveja a passagem de água, gases e íons e compare difusão, canais e transportadores.",
+      "Identifique o uso de energia em bombas e a relação dos gradientes com o potencial de membrana."
+    ],
+    "licoes": [
+      "l-lipidi",
+      "l-mosaico",
+      "l-diffusione",
+      "l-trasportatori",
+      "l-potenziali"
+    ],
+    "treino": {
+      "principal": [
+        "l-lipidi",
+        "l-mosaico",
+        "l-diffusione",
+        "l-trasportatori",
+        "l-potenziali"
+      ],
+      "secoes": {},
+      "questoes": []
+    },
+    "peso": 2,
+    "incidencia": {
+      "appello1": 1,
+      "appello2": 1,
+      "simulado": 0
+    }
+  }
+]

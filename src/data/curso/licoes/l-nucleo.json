@@ -1,0 +1,1203 @@
+{
+  "id": "l-nucleo",
+  "versao": 2,
+  "abertura": "O núcleo (*nucleo*) precisa receber proteínas produzidas no citosol e enviar RNAs e subunidades ribossômicas de volta. Acompanhe como o poro seleciona as cargas e como a célula controla o destino de cada uma.",
+  "secoes": [
+    {
+      "titulo": "Duas membranas delimitam o núcleo",
+      "titulo_it": "L’involucro nucleare",
+      "blocos": [
+        {
+          "texto": "O envoltório nuclear (*involucro nucleare*) tem duas membranas que se unem nas bordas dos poros. A interna contém proteínas que ancoram regiões da cromatina e a lâmina nuclear (*lamina nucleare*), uma rede de laminas que dá suporte mecânico ao núcleo. A membrana externa é contínua com o retículo endoplasmático (RE) e pode ter ribossomos voltados para o citosol."
+        },
+        {
+          "complemento": "O espaço perinuclear comunica-se com o lúmen do RE. Uma proteína produzida por um ribossomo da membrana externa com destino ao lúmen entra, portanto, em um compartimento contínuo com o do retículo."
+        },
+        {
+          "complemento": "Compare um poro com a borda de um furo em uma bolsa de parede dupla. A membrana interna e a externa se unem na borda, e o canal comunica citosol e nucleoplasma. O espaço entre as membranas continua separado do trajeto pelo canal."
+        },
+        {
+          "figura": "envoltorio-e-nucleolo"
+        }
+      ]
+    },
+    {
+      "titulo": "O nucléolo e a montagem de subunidades ribossômicas",
+      "titulo_it": "Il nucleolo",
+      "blocos": [
+        {
+          "texto": "O nucléolo (*nucleolo*) é um condensado sem membrana. Proteínas e RNAs se concentram em torno de regiões cromossômicas que contêm genes de RNA ribossômico (rRNA). O pré-rRNA é produzido junto ao limite do centro fibrilar. Parte de seu processamento ocorre na região fibrilar densa adjacente. Na região granular (*componente granulare*), amadurecem partículas que reúnem rRNA e proteínas ribossômicas. Participam do processo complexos snoRNP e fatores de montagem como ATPases, GTPases e helicases."
+        },
+        {
+          "texto": "O nucléolo também participa da maturação de RNAs como U6 e de etapas de montagem de partículas como a telomerase e a partícula de reconhecimento de sinal (SRP). Em leveduras, certos processamentos de tRNA se associam ao nucléolo. Entre outros condensados do núcleo estão os corpos de Cajal, relacionados à maturação de ribonucleoproteínas, os speckles ricos em fatores de splicing e os corpos PML."
+        },
+        {
+          "complemento": "A estrutura nucleolar se desfaz temporariamente na mitose e se recompõe na telófase perto das regiões cromossômicas com genes de rRNA. Pequenos nucléolos que se formam ali podem se fundir. Células com grande demanda de síntese proteica podem ter nucléolos especialmente volumosos, chegando perto de um quarto do volume nuclear em exemplos da aula."
+        },
+        {
+          "complemento": "O nucléolo concentra etapas da produção de ribossomos. O rRNA 5S é uma exceção útil para entender essa organização. Ele é transcrito fora do nucléolo e se junta ali aos outros componentes da futura subunidade grande."
+        },
+        {
+          "figura": "nucleolo-em-micrografia"
+        }
+      ]
+    },
+    {
+      "titulo": "Poros nucleares e seleção de cargas",
+      "titulo_it": "I pori nucleari",
+      "blocos": [
+        {
+          "texto": "Proteínas como histonas e RNA polimerases chegam ao núcleo pelos complexos de poro nuclear (NPC, *complesso del poro nucleare*). Em sentido oposto saem RNAs selecionados e subunidades ribossômicas. Para montar essas subunidades, proteínas sintetizadas no citosol entram, associam-se ao rRNA e saem já incorporadas às partículas."
+        },
+        {
+          "texto": "O NPC tem simetria de oito raios. Cerca de 30 tipos de nucleoporinas (*nucleoporine*) aparecem em múltiplas cópias, somando centenas de moléculas por poro. Algumas ancoram o poro ao envoltório, outras formam a armação e outras revestem o canal com regiões flexíveis ricas em repetições fenilalanina–glicina (FG). Fibrilas se projetam para o citosol e, no lado nuclear, formam uma cesta."
+        },
+        {
+          "texto": "Moléculas pequenas atravessam por difusão. A passagem passiva fica mais lenta com o tamanho da carga. Valores da aula como 5 kDa para difusão fácil, cerca de 60 kDa como referência para transporte assistido e até cerca de mil macromoléculas por segundo por poro são ordens de grandeza, dependentes da carga e das condições."
+        },
+        {
+          "complemento": "As subunidades ribossômicas saem separadamente pelo NPC. O ribossomo completo se forma no citosol durante a tradução. O poro pode admitir cargas volumosas e dobradas quando elas interagem com o sistema de transporte."
+        },
+        {
+          "complemento": "Compare a importação nuclear com a rota até a matriz mitocondrial. No poro nuclear, uma proteína pode chegar dobrada e ainda ligada à importina. Na rota clássica por TOM e TIM23, a cadeia atravessa os translocadores em estado desdobrado."
+        }
+      ]
+    },
+    {
+      "titulo": "Sinais de localização nuclear",
+      "titulo_it": "Segnali di localizzazione nucleare",
+      "blocos": [
+        {
+          "texto": "O sinal de localização nuclear (NLS, *segnale di localizzazione nucleare*) clássico contém um ou dois trechos ricos em lisina e arginina. Pode estar em diferentes posições da proteína, desde que fique exposto ao receptor. Em um complexo, o sinal de uma subunidade pode permitir a entrada do conjunto dobrado. Outros tipos de NLS também existem."
+        },
+        {
+          "prova": "No exemplo do antígeno T, substituir uma lisina do NLS por treonina comprometeu a importação. O ponto do experimento é que o reconhecimento depende das propriedades do sinal acessível."
+        },
+        {
+          "complemento": "Em um experimento com partículas de ouro portando NLS, o microscópio eletrônico localizou as partículas primeiro perto das fibrilas citosólicas, depois no canal e no lado nuclear. O resultado ilustra a passagem de uma carga montada por um poro aquoso."
+        },
+        {
+          "complemento": "O reconhecimento de um NLS também aparece na infecção pelo vírus da gripe. A nucleoproteína viral é reconhecida por importinas da célula hospedeira, que participam de seu transporte ao núcleo. O exemplo mostra que a maquinaria celular responde a sinais presentes na carga."
+        }
+      ]
+    },
+    {
+      "titulo": "Importinas, exportinas e a barreira FG",
+      "titulo_it": "Importine, esportine e nucleoporine FG",
+      "blocos": [
+        {
+          "texto": "Importinas (*importine*) reconhecem sinais de entrada diretamente ou com auxílio de adaptadores. Exportinas (*esportine*) reconhecem sinais de saída. Muitos desses receptores pertencem à família das carioferinas (*carioferine*). Um mesmo poro pode receber complexos de importação e de exportação."
+        },
+        {
+          "texto": "Repetições FG formam uma barreira seletiva e oferecem pontos de ligação transitória aos receptores. Um modelo para a travessia descreve o complexo receptor–carga interagindo sucessivamente com regiões FG enquanto avança pelo canal."
+        },
+        {
+          "complemento": "Uma proteína pode ter NLS e continuar no citosol se o sinal estiver encoberto. O receptor precisa alcançar o sinal antes de usar as interações com FG para favorecer a travessia."
+        },
+        {
+          "complemento": "Imagine duas proteínas grandes com o mesmo tamanho, uma com sinal exposto e outra com sinal mascarado. A primeira pode se ligar ao receptor e explorar a barreira FG. A segunda tem dificuldade para recrutar a mesma via, apesar de ter as mesmas dimensões."
+        }
+      ]
+    },
+    {
+      "titulo": "Ran estabelece a direção do transporte",
+      "titulo_it": "La funzione direzionale di Ran",
+      "blocos": [
+        {
+          "texto": "Ran é uma GTPase que alterna entre formas ligadas a GDP e GTP. No núcleo, Ran-GEF, associada à cromatina, promove a troca de GDP por GTP. No citosol, Ran-GAP acelera a hidrólise do GTP ligado a Ran."
+        },
+        {
+          "prova": "Ran-GTP predomina no núcleo e Ran-GDP no citosol. A GEF troca o nucleotídeo. A GAP acelera a hidrólise."
+        },
+        {
+          "complemento": "O poro é usado nos dois sentidos. A NTF2 ajuda a trazer Ran-GDP de volta ao núcleo para que ele passe pela troca de nucleotídeo. A distribuição de Ran dá direção ao transporte porque muda a afinidade dos receptores pela carga de maneira diferente em cada compartimento."
+        },
+        {
+          "complemento": "Se a distribuição de Ran-GTP entre citosol e núcleo se perder, os receptores deixam de encontrar as condições apropriadas para montar ou desmontar complexos em cada lado. A assimetria química faz o mesmo poro sustentar fluxos dirigidos em sentidos opostos."
+        },
+        {
+          "diagrama": "l-nucleo-ran"
+        },
+        {
+          "modelo": "l-nucleo",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Como funciona a importação nuclear",
+      "titulo_it": "Il ciclo di importazione nucleare",
+      "blocos": [
+        {
+          "lista": [
+            "No citosol, a importina se associa à carga com NLS, diretamente ou por um adaptador.",
+            "O complexo atravessa o poro por interações com as nucleoporinas FG.",
+            "No núcleo, Ran-GTP liga-se ao receptor de importação e a carga é liberada.",
+            "O receptor volta ligado a Ran-GTP. A hidrólise estimulada por Ran-GAP no citosol separa os dois, deixando a importina disponível."
+          ]
+        },
+        {
+          "complemento": "Pense na entrega da carga e na reciclagem do receptor como dois eventos separados. A entrega ocorre no núcleo, e a importina fica disponível para nova captura no citosol."
+        },
+        {
+          "complemento": "Uma carga liberada no nucleoplasma pode usar o mesmo sinal em outra rodada de importação, pois o NLS em geral permanece na proteína. Na rota clássica para a matriz mitocondrial, a presequência costuma ser removida por uma peptidase."
+        },
+        {
+          "modelo": "l-nucleo",
+          "etapa": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Como funciona a exportação nuclear",
+      "titulo_it": "Il ciclo di esportazione nucleare",
+      "blocos": [
+        {
+          "texto": "O sinal de exportação nuclear (NES, *segnale di esportazione nucleare*) clássico é rico em resíduos hidrofóbicos, como leucina, e pode ser reconhecido por CRM1 (exportina 1). No núcleo, Ran-GTP favorece a montagem do complexo exportina–carga. No citosol, a hidrólise do GTP desfaz o complexo, liberando a carga. A exportina retorna para outro ciclo."
+        },
+        {
+          "prova": "No núcleo, Ran-GTP favorece a entrega pela importina e a captura pela exportina. A hidrólise no citosol contribui para a reciclagem em ambos os ciclos."
+        },
+        {
+          "complemento": "Se o complexo de exportação chega ao citosol e a hidrólise falha, a carga pode permanecer ligada. Cruzar o poro é apenas uma das etapas necessárias para a exportação."
+        },
+        {
+          "complemento": "Uma proteína com NLS e NES pode circular continuamente. Se, em certa condição, o NES ficar exposto e a exportação passar a superar a importação, a maior parte da proteína tende a se encontrar no citosol."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Evento",
+              "Importação clássica",
+              "Exportação dependente de Ran"
+            ],
+            "linhas": [
+              [
+                "Montagem",
+                "No citosol, a importina se associa à carga com NLS.",
+                "No núcleo, a exportina reúne a carga com NES e Ran-GTP."
+              ],
+              [
+                "Entrega da carga",
+                "No núcleo, Ran-GTP se liga à importina e promove a liberação.",
+                "No citosol, a hidrólise de GTP em Ran favorece a dissociação do complexo."
+              ],
+              [
+                "Receptor disponível de novo",
+                "A importina é liberada no citosol após a hidrólise de GTP em Ran.",
+                "A exportina livre retorna ao núcleo."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Exportação de mRNA e outros RNAs",
+      "titulo_it": "Esportazione degli RNA",
+      "blocos": [
+        {
+          "texto": "Exportinas dependentes de Ran participam da saída de RNAs como tRNAs, precursores de miRNAs e certos snRNAs. O mRNA segue principalmente outra via. Ele se associa a proteínas e forma uma partícula ribonucleoproteica mensageira (mRNP). O processamento adequado favorece a seleção dessa partícula para exportação."
+        },
+        {
+          "texto": "Na face citosólica do poro, o remodelamento da mRNP depende de hidrólise de ATP. Proteínas que acompanham o mRNA são retiradas ou substituídas, o que favorece a liberação e limita a volta da partícula. Componentes liberados podem retornar ao núcleo para ser reutilizados."
+        },
+        {
+          "complemento": "Ran pode contribuir indiretamente, por exemplo, ao facilitar a importação de proteínas usadas nas mRNPs. O consumo imediato de ATP na face citosólica distingue a etapa de remodelamento do mRNA do ciclo de carga das exportinas."
+        },
+        {
+          "complemento": "Quando o mRNA cruza o poro, o transcrito viaja associado a proteínas. Na saída, o remodelamento desse conjunto pode remover fatores de exportação e favorecer sua liberação, antes do uso do mRNA na tradução citosólica."
+        }
+      ]
+    },
+    {
+      "titulo": "Controle do acesso ao núcleo: NFAT",
+      "titulo_it": "Regolazione dell’importazione: NFAT",
+      "blocos": [
+        {
+          "texto": "Proteínas que circulam entre núcleo e citosol podem mudar de localização quando uma fosforilação ou a ligação de uma parceira altera a exposição de NLS ou NES. No exemplo de NFAT, em células T, o aumento de Ca²⁺ ativa a fosfatase calcineurina (*calcineurina*). A desfosforilação expõe o sinal de entrada e a associação à calcineurina ajuda a bloquear o sinal de saída. NFAT se acumula no núcleo e regula genes."
+        },
+        {
+          "complemento": "Quando o Ca²⁺ cai, NFAT pode ser fosforilado novamente e voltar ao citosol. O sinal de cálcio muda o endereço de proteínas já existentes e permite uma resposta sem esperar pela síntese de mais NFAT."
+        },
+        {
+          "complemento": "A ciclosporina, usada como imunossupressor, age em complexo com a ciclofilina e inibe a calcineurina. Isso reduz a desfosforilação de NFAT e sua entrada no núcleo, ilustrando como bloquear uma etapa intermediária pode diminuir a resposta gênica."
+        }
+      ]
+    },
+    {
+      "titulo": "SREBP e SCAP ligam o colesterol ao acesso nuclear",
+      "titulo_it": "Regolazione dell’importazione: SREBP e SCAP",
+      "blocos": [
+        {
+          "texto": "SREBP nasce como proteína de membrana do RE. Quando há colesterol, SCAP e Insig retêm o complexo no retículo. Com a queda dos níveis de colesterol, SCAP permite o transporte vesicular de SREBP até o Golgi. Ali, a protease S1P faz o primeiro corte e S2P corta dentro da membrana, liberando o domínio N-terminal para entrar no núcleo."
+        },
+        {
+          "texto": "O fragmento ativo liga-se a elementos SRE do DNA. SREBP1 atua sobretudo em genes de síntese de ácidos graxos e triglicerídeos. SREBP2 regula principalmente a síntese e a captação de colesterol, incluindo genes como os da HMG-CoA redutase e do receptor de LDL. Quando o colesterol é reposto, a retenção no RE limita a ativação adicional."
+        },
+        {
+          "complemento": "Nesse caso, o fator de transcrição só fica disponível após ser separado da membrana. O rótulo italiano *fattore di rilascio* na figura da aula refere-se ao fragmento de SREBP liberado pelos cortes."
+        },
+        {
+          "complemento": "Na lição de tráfego pelo Golgi, o transporte em vesículas coloca a carga em contato com enzimas de outro compartimento. SREBP é um exemplo regulatório. A chegada ao Golgi permite os cortes que liberam o fragmento capaz de entrar no núcleo."
+        },
+        {
+          "diagrama": "l-nucleo-srebp"
+        }
+      ]
+    },
+    {
+      "titulo": "Receptores nucleares ativados por ligantes",
+      "titulo_it": "Regolazione dell’importazione: recettori nucleari",
+      "blocos": [
+        {
+          "texto": "Receptores nucleares (*recettori nucleari*) respondem a ligantes como esteroides, hormônios tireoidianos, retinoides e calcitriol. Esteroides como cortisol, testosterona e estradiol derivam do colesterol e podem atravessar a membrana. Hormônios tireoidianos derivam de tirosina e podem depender de transportadores como MCT8. Retinoides derivam da vitamina A. A vitamina D produzida na pele passa por hidroxilações no fígado e nos rins até formar calcitriol, que participa da regulação do cálcio."
+        },
+        {
+          "texto": "O receptor de cortisol pode migrar do citosol para o núcleo após ligação do hormônio. Receptores para hormônios tireoidianos e retinoides podem já estar associados ao DNA. Esses receptores têm regiões para ligar ligante e DNA e para regular a transcrição. Podem atuar como dímeros. A ligação do sinal muda a conformação e as interações com coativadores ou correpressores."
+        },
+        {
+          "complemento": "No receptor de ácido retinoico, o deslocamento de uma hélice muda a superfície disponível para proteínas reguladoras. Há ainda receptores órfãos, cujo ligante natural não foi identificado, e receptores como PPAR, que respondem a metabólitos lipídicos."
+        },
+        {
+          "complemento": "Alguns efeitos de hormônios mediados por receptores nucleares dependem da transcrição e da produção de novas proteínas. Compare com um receptor que abre um canal em uma sinapse, onde a passagem de íons altera a voltagem em uma escala de tempo mais curta."
+        }
+      ]
+    },
+    {
+      "titulo": "NF-κB: do estímulo externo à transcrição",
+      "titulo_it": "Regolazione dell’importazione: NF-κB",
+      "blocos": [
+        {
+          "texto": "NF-κB participa da regulação da resposta inflamatória, da imunidade inata e de processos de desenvolvimento. Em repouso, IκB mantém o fator no citosol. TNFα ativa seu receptor e desencadeia a sinalização até o complexo IKK. IKKβ fosforila IκB, que é ubiquitinada e degradada pelo proteassoma. NF-κB então entra no núcleo e regula genes."
+        },
+        {
+          "texto": "Entre os genes ativados está o que codifica IκBα, cuja reposição limita a resposta. Um estímulo breve pode gerar um pulso de NF-κB nuclear. Em alguns regimes prolongados, ciclos de síntese e degradação de IκB podem produzir oscilações e favorecer conjuntos diferentes de genes."
+        },
+        {
+          "complemento": "O inibidor produzido em resposta ao próprio NF-κB é um exemplo de retroalimentação negativa. A mesma família de fatores também inclui Dorsal, que participa da formação do eixo dorsoventral de Drosophila."
+        },
+        {
+          "complemento": "A degradação do inibidor IκB expõe o sinal de localização de NF-κB já presente na célula. Compare com NFAT, cujo acesso ao núcleo depende da desfosforilação. Os dois mecanismos regulam o acesso do fator ao núcleo depois que ele já foi produzido."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "O envoltório nuclear tem duas membranas. A externa continua no retículo endoplasmático.",
+    "O nucléolo concentra maquinaria de processamento de rRNA e montagem das subunidades ribossômicas.",
+    "Os NPCs permitem difusão de solutos pequenos e transporte seletivo de cargas maiores, inclusive dobradas.",
+    "Ran-GTP nuclear favorece a liberação na importação e a montagem do complexo de exportação.",
+    "NFAT, SREBP e NF-κB ilustram como sinais celulares alteram o acesso de reguladores da transcrição ao núcleo."
+  ],
+  "vocabulario": [
+    [
+      "involucro nucleare",
+      "envoltório nuclear"
+    ],
+    [
+      "spazio perinucleare",
+      "espaço perinuclear"
+    ],
+    [
+      "lamina nucleare",
+      "lâmina nuclear"
+    ],
+    [
+      "nucleolo",
+      "nucléolo"
+    ],
+    [
+      "componente granulare",
+      "componente granular"
+    ],
+    [
+      "RNA ribosomiale",
+      "RNA ribossômico"
+    ],
+    [
+      "complesso del poro nucleare",
+      "complexo do poro nuclear",
+      "Também aparece como NPC."
+    ],
+    [
+      "nucleoporina",
+      "nucleoporina"
+    ],
+    [
+      "ripetizioni FG",
+      "repetições FG"
+    ],
+    [
+      "segnale di localizzazione nucleare",
+      "sinal de localização nuclear",
+      "Abreviado como NLS."
+    ],
+    [
+      "segnale di esportazione nucleare",
+      "sinal de exportação nuclear",
+      "Abreviado como NES."
+    ],
+    [
+      "importina",
+      "importina"
+    ],
+    [
+      "esportina",
+      "exportina"
+    ],
+    [
+      "carioferina",
+      "carioferina"
+    ],
+    [
+      "carico",
+      "carga",
+      "Molécula ou complexo transportado."
+    ],
+    [
+      "scambio di nucleotidi",
+      "troca de nucleotídeos"
+    ],
+    [
+      "idrolisi",
+      "hidrólise"
+    ],
+    [
+      "complesso ribonucleoproteico",
+      "complexo ribonucleoproteico"
+    ],
+    [
+      "rimodellamento",
+      "remodelamento"
+    ],
+    [
+      "calcineurina",
+      "calcineurina"
+    ],
+    [
+      "recettore nucleare",
+      "receptor nuclear"
+    ],
+    [
+      "fattore di rilascio",
+      "fator de liberação",
+      "Na figura de SREBP, refere-se ao fragmento liberado da membrana."
+    ],
+    [
+      "retroazione negativa",
+      "retroalimentação negativa"
+    ]
+  ],
+  "img_pedidos": [
+    {
+      "id": "envoltorio-e-nucleolo",
+      "titulo": "File:Diagram human cell nucleus pt.svg",
+      "busca": "LadyofHats human cell nucleus Portuguese envelope nucleolus",
+      "legenda": "O esquema destaca o nucléolo, os poros e a continuidade entre a membrana nuclear externa e o retículo endoplasmático.",
+      "alt": "Corte do núcleo com duas membranas, poros, retículo endoplasmático e nucléolo no interior.",
+      "secao": 0
+    },
+    {
+      "id": "nucleolo-em-micrografia",
+      "titulo": "File:Nucleus&Nucleolus.gif",
+      "busca": "NIGMS nucleus nucleolus electron micrograph",
+      "legenda": "Micrografia do núcleo e do nucléolo. Compare a região densa interna com o nucléolo destacado no esquema do envoltório nuclear.",
+      "alt": "Corte de um núcleo com o nucléolo visível como uma região densa no interior.",
+      "secao": 1
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-nucleo-01",
+      "tipo": "mc",
+      "q": "Em que membrana do envoltório nuclear se prendem os ribossomos voltados para o citosol?",
+      "q_it": "A quale componente dell’involucro appartengono i ribosomi associati dal lato citosolico?",
+      "opts": [
+        "Membrana nuclear externa",
+        "Membrana nuclear interna",
+        "Lâmina nuclear",
+        "Canal do poro",
+        "Nucléolo"
+      ],
+      "opts_it": [
+        "Membrana nucleare esterna",
+        "Membrana nucleare interna",
+        "Lamina nucleare",
+        "Canale del poro",
+        "Nucleolo"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "A membrana externa continua no RE.",
+      "exp": [
+        "Membrana nuclear externa — apresenta superfície citosólica.",
+        "Membrana nuclear interna — interage com a lâmina e a cromatina.",
+        "Lâmina nuclear — fica no interior do núcleo.",
+        "Canal do poro — permite trânsito entre compartimentos.",
+        "Nucléolo — atua no processamento de rRNA e na montagem ribossômica."
+      ]
+    },
+    {
+      "id": "q-nucleo-02",
+      "tipo": "mc",
+      "q": "Em que região do nucléolo são montadas partículas ribossômicas após o processamento inicial do pré-rRNA?",
+      "q_it": "In quale regione nucleolare si assemblano particelle ribosomiali dopo la maturazione del pre-rRNA?",
+      "opts": [
+        "Componente granular",
+        "Componente fibrilar denso",
+        "Periferia do centro fibrilar",
+        "Lâmina nuclear",
+        "Canal do poro"
+      ],
+      "opts_it": [
+        "Componente granulare",
+        "Componente fibrillare densa",
+        "Periferia del centro fibrillare",
+        "Lamina nucleare",
+        "Canale del poro"
+      ],
+      "secao": 1,
+      "nivel": "base",
+      "ex": "A compartimentação do nucléolo separa diferentes fases.",
+      "exp": [
+        "Componente granular — corresponde à fase de montagem.",
+        "Componente fibrilar denso — é associado à maturação.",
+        "Periferia do centro fibrilar — é onde se inicia a transcrição.",
+        "Lâmina nuclear — não pertence ao nucléolo.",
+        "Canal do poro — é uma via de transporte."
+      ]
+    },
+    {
+      "id": "q-nucleo-03",
+      "tipo": "mc",
+      "q": "Que componente do poro nuclear torna o canal seletivo para cargas grandes?",
+      "q_it": "Quale parte del poro determina direttamente la selettività del canale per i carichi grandi?",
+      "opts": [
+        "Regiões desordenadas das nucleoporinas FG",
+        "Membrana nuclear interna",
+        "Nucleoporinas de ancoragem",
+        "Lâmina nuclear",
+        "Ribossomos na membrana externa"
+      ],
+      "opts_it": [
+        "Regioni disordinate delle nucleoporine FG",
+        "Membrana nucleare interna",
+        "Nucleoporine di ancoraggio",
+        "Lamina nucleare",
+        "Ribosomi sulla membrana esterna"
+      ],
+      "secao": 2,
+      "nivel": "base",
+      "ex": "As repetições FG formam uma barreira seletiva.",
+      "exp": [
+        "Regiões desordenadas das nucleoporinas FG — formam o filtro do canal.",
+        "Membrana nuclear interna — delimita o compartimento.",
+        "Nucleoporinas de ancoragem — ajudam a fixar o complexo.",
+        "Lâmina nuclear — se associa à face interna do envoltório.",
+        "Ribossomos na membrana externa — não formam a barreira."
+      ]
+    },
+    {
+      "id": "q-nucleo-04",
+      "tipo": "mc",
+      "q": "Que troca de aminoácidos pode prejudicar o reconhecimento do NLS clássico no exemplo do antígeno T?",
+      "q_it": "Quale sostituzione può compromettere direttamente il riconoscimento di un NLS classico, come nell’esempio dell’antigene T?",
+      "opts": [
+        "Lisina por treonina no sinal",
+        "Treonina por lisina no sinal",
+        "Leucina por treonina em um NES",
+        "Glicina por fenilalanina em uma nucleoporina",
+        "Lisina por treonina fora do sinal"
+      ],
+      "opts_it": [
+        "Lisina con treonina nel segnale",
+        "Treonina con lisina nel segnale",
+        "Leucina con treonina in un NES",
+        "Glicina con fenilalanina in una nucleoporina",
+        "Lisina con treonina fuori dal segnale"
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "A perda de um resíduo básico no sinal pode impedir o acúmulo nuclear.",
+      "exp": [
+        "Lisina por treonina no sinal — retira uma carga básica no exemplo da aula.",
+        "Treonina por lisina no sinal — é a troca inversa.",
+        "Leucina por treonina em um NES — mudaria um sinal de exportação.",
+        "Glicina por fenilalanina em uma nucleoporina — altera o filtro, não o sinal da carga.",
+        "Lisina por treonina fora do sinal — não reproduz a alteração específica do exemplo."
+      ]
+    },
+    {
+      "id": "q-nucleo-05",
+      "tipo": "mc",
+      "q": "Nas condições descritas na lição, qual complexo pode entrar no núcleo depois de montado?",
+      "q_it": "Quale complesso già assemblato può essere importato secondo il modello della lezione?",
+      "opts": [
+        "Um complexo com NLS exposto em uma única subunidade",
+        "Apenas um complexo com NLS em todas as subunidades",
+        "Um complexo com apenas o NES exposto",
+        "Um complexo com todos os NLS enterrados e inacessíveis",
+        "Apenas um complexo que primeiro se dissocia no citosol"
+      ],
+      "opts_it": [
+        "Un complesso con NLS esposto su una sola subunità",
+        "Solo un complesso con NLS su tutte le subunità",
+        "Un complesso con il solo NES esposto",
+        "Un complesso con tutti i NLS sepolti e inaccessibili",
+        "Solo un complesso che prima si dissocia nel citosol"
+      ],
+      "secao": 3,
+      "nivel": "cri-cri",
+      "ex": "Um NLS acessível pode dirigir o complexo inteiro ao núcleo.",
+      "exp": [
+        "Um complexo com NLS exposto em uma única subunidade — pode ser reconhecido como carga.",
+        "Apenas um complexo com NLS em todas as subunidades — impõe uma condição desnecessária.",
+        "Um complexo com apenas o NES exposto — oferece um sinal de exportação.",
+        "Um complexo com todos os NLS enterrados e inacessíveis — não expõe o sinal ao receptor.",
+        "Apenas um complexo que primeiro se dissocia no citosol — a via aceita complexos montados."
+      ]
+    },
+    {
+      "id": "q-nucleo-06",
+      "tipo": "mc",
+      "q": "Como uma importina ligada à carga atravessa a barreira seletiva do poro nuclear?",
+      "q_it": "Che cosa permette a un’importina con il suo carico di attraversare la barriera del poro?",
+      "opts": [
+        "Interações transitórias com repetições FG",
+        "Hidrólise de GTP no centro do canal por Ran-GEF",
+        "Reconhecimento de NES pela importina",
+        "Corte obrigatório do NLS",
+        "Inserção estável da carga na membrana interna"
+      ],
+      "opts_it": [
+        "Interazioni transitorie con le ripetizioni FG",
+        "Idrolisi di GTP nel centro del canale da parte della Ran-GEF",
+        "Riconoscimento di un NES da parte dell’importina",
+        "Taglio obbligatorio del NLS",
+        "Inserzione stabile del carico nella membrana interna"
+      ],
+      "secao": 4,
+      "nivel": "base",
+      "ex": "O receptor interage com elementos da barreira ao longo do percurso.",
+      "exp": [
+        "Interações transitórias com repetições FG — permitem o trânsito no canal.",
+        "Hidrólise de GTP no centro do canal por Ran-GEF — atribui local e função incorretos à GEF.",
+        "Reconhecimento de NES pela importina — confunde o sinal usado nessa direção.",
+        "Corte obrigatório do NLS — não é a etapa que permite a passagem.",
+        "Inserção estável da carga na membrana interna — desloca a passagem do canal para a bicamada."
+      ]
+    },
+    {
+      "id": "q-nucleo-07",
+      "tipo": "mc",
+      "q": "Em que compartimentos atuam Ran-GEF e Ran-GAP, respectivamente?",
+      "q_it": "Quale coppia localizza correttamente i regolatori di Ran?",
+      "opts": [
+        "Ran-GEF no núcleo e Ran-GAP no citosol",
+        "Ran-GAP no núcleo e Ran-GEF no citosol",
+        "Ambas no citosol",
+        "Ambas no nucléolo",
+        "Ran-GEF no lúmen do RE e Ran-GAP na lâmina"
+      ],
+      "opts_it": [
+        "Ran-GEF nel nucleo e Ran-GAP nel citosol",
+        "Ran-GAP nel nucleo e Ran-GEF nel citosol",
+        "Entrambe nel citosol",
+        "Entrambe nel nucleolo",
+        "Ran-GEF nel lume del RE e Ran-GAP alla lamina"
+      ],
+      "secao": 5,
+      "nivel": "prova",
+      "ex": "GEF favorece Ran-GTP no núcleo. GAP acelera a hidrólise no citosol.",
+      "exp": [
+        "Ran-GEF no núcleo e Ran-GAP no citosol — sustenta a distribuição observada de Ran.",
+        "Ran-GAP no núcleo e Ran-GEF no citosol — inverte os locais.",
+        "Ambas no citosol — omite a troca nuclear.",
+        "Ambas no nucléolo — não representa a hidrólise no citosol.",
+        "Ran-GEF no lúmen do RE e Ran-GAP na lâmina — troca os compartimentos funcionais."
+      ]
+    },
+    {
+      "id": "q-nucleo-08",
+      "tipo": "mc",
+      "q": "Que etapa do transporte nuclear é afetada diretamente quando Ran-GAP deixa de estimular a hidrólise no citosol?",
+      "q_it": "Se Ran-GAP citosolica non accelera più l’idrolisi, quale evento è compromesso più direttamente?",
+      "opts": [
+        "Conversão de Ran-GTP em Ran-GDP no citosol",
+        "Troca nuclear de GDP por GTP",
+        "Reconhecimento de NLS pela importina",
+        "Organização do nucléolo",
+        "Ancoragem do poro ao envoltório"
+      ],
+      "opts_it": [
+        "Conversione di Ran-GTP in Ran-GDP nel citosol",
+        "Scambio nucleare di GDP con GTP",
+        "Riconoscimento del NLS da parte dell’importina",
+        "Organizzazione del nucleolo",
+        "Ancoraggio del poro all’involucro"
+      ],
+      "secao": 5,
+      "nivel": "cri-cri",
+      "ex": "O GTP ligado a Ran é hidrolisado com auxílio de GAP no citosol.",
+      "exp": [
+        "Conversão de Ran-GTP em Ran-GDP no citosol — é a reação cuja aceleração se perdeu.",
+        "Troca nuclear de GDP por GTP — é regulada por GEF.",
+        "Reconhecimento de NLS pela importina — é a etapa de captura.",
+        "Organização do nucléolo — diz respeito ao compartimento de biogênese ribossômica.",
+        "Ancoragem do poro ao envoltório — depende da estrutura de nucleoporinas."
+      ]
+    },
+    {
+      "id": "q-nucleo-09",
+      "tipo": "mc",
+      "q": "Quando o complexo importina–carga chega ao núcleo, o que desencadeia a liberação da carga?",
+      "q_it": "Un complesso importina–carico attraversa il poro. Quale incontro libera il carico nel nucleo?",
+      "opts": [
+        "Ligação de Ran-GTP à importina",
+        "Ligação de Ran-GDP à importina",
+        "Ligação de Ran-GTP ao NES da carga",
+        "Interação com Ran-GAP citosólica",
+        "Interação inicial com fibrilas citosólicas"
+      ],
+      "opts_it": [
+        "Legame di Ran-GTP all’importina",
+        "Legame di Ran-GDP all’importina",
+        "Legame di Ran-GTP al NES del carico",
+        "Interazione con Ran-GAP citosolica",
+        "Interazione iniziale con le fibrille del lato citosolico"
+      ],
+      "secao": 6,
+      "nivel": "prova",
+      "ex": "Ran-GTP se liga ao receptor e promove a dissociação da carga importada.",
+      "exp": [
+        "Ligação de Ran-GTP à importina — é o gatilho da liberação.",
+        "Ligação de Ran-GDP à importina — troca o nucleotídeo relevante.",
+        "Ligação de Ran-GTP ao NES da carga — mistura etapas de importação e exportação.",
+        "Interação com Ran-GAP citosólica — ocorre depois do retorno do receptor.",
+        "Interação inicial com fibrilas citosólicas — antecede a passagem pelo poro."
+      ]
+    },
+    {
+      "id": "q-nucleo-10",
+      "tipo": "mc",
+      "q": "Qual é o efeito de Ran-GTP sobre a associação da carga com a importina e com a exportina?",
+      "q_it": "Quale relazione tra Ran-GTP e il legame del carico distingue importazione ed esportazione?",
+      "opts": [
+        "Favorece soltura da importina e carregamento da exportina",
+        "Carrega a importina e descarrega a exportina no núcleo",
+        "Descarrega ambos os receptores no núcleo",
+        "Carrega ambos os receptores no núcleo",
+        "Age só após o retorno ao citosol"
+      ],
+      "opts_it": [
+        "Favorisce il rilascio dall’importina e il caricamento dell’esportina",
+        "Carica l’importina e scarica l’esportina nel nucleo",
+        "Scarica entrambi i recettori nel nucleo",
+        "Carica entrambi i recettori nel nucleo",
+        "Agisce solo dopo il ritorno al citosol"
+      ],
+      "secao": 7,
+      "nivel": "prova",
+      "ex": "A mesma forma de Ran tem papéis opostos na montagem dos dois complexos de carga.",
+      "exp": [
+        "Favorece soltura da importina e carregamento da exportina — corresponde aos dois ciclos nucleares.",
+        "Carrega a importina e descarrega a exportina no núcleo — inverte ambos os efeitos.",
+        "Descarrega ambos os receptores no núcleo — contradiz a formação do complexo de exportação.",
+        "Carrega ambos os receptores no núcleo — contradiz a soltura da carga importada.",
+        "Age só após o retorno ao citosol — omite as duas ações nucleares."
+      ]
+    },
+    {
+      "id": "q-nucleo-11",
+      "tipo": "mc",
+      "q": "Um complexo com carga portadora de NES chega ao citosol. O que desencadeia a liberação dessa carga?",
+      "q_it": "Un carico con NES arriva al citosol legato al suo recettore. Quale evento permette il rilascio?",
+      "opts": [
+        "Hidrólise do GTP ligado a Ran",
+        "Troca de GDP por GTP no núcleo",
+        "Ligação de uma segunda Ran-GTP no citosol",
+        "Reconhecimento de NLS pela exportina",
+        "Formação do complexo exportina–NES no núcleo"
+      ],
+      "opts_it": [
+        "Idrolisi del GTP legato a Ran",
+        "Scambio di GDP con GTP nel nucleo",
+        "Legame di una seconda Ran-GTP nel citosol",
+        "Riconoscimento di un NLS da parte dell’esportina",
+        "Formazione del complesso esportina–NES nel nucleo"
+      ],
+      "secao": 7,
+      "nivel": "cri-cri",
+      "ex": "A hidrólise de GTP desfaz o complexo exportado.",
+      "exp": [
+        "Hidrólise do GTP ligado a Ran — desestabiliza o complexo no destino.",
+        "Troca de GDP por GTP no núcleo — sustenta a montagem, não a desmontagem citosólica.",
+        "Ligação de uma segunda Ran-GTP no citosol — não corresponde à desmontagem por hidrólise.",
+        "Reconhecimento de NLS pela exportina — atribui ao receptor o sinal incorreto.",
+        "Formação do complexo exportina–NES no núcleo — acontece antes do trânsito."
+      ]
+    },
+    {
+      "id": "q-nucleo-12",
+      "tipo": "mc",
+      "q": "Que etapa distingue a exportação de mRNA da via de exportação de vários RNAs pequenos?",
+      "q_it": "Quale meccanismo distingue l’esportazione dell’mRNA da quella di diversi piccoli RNA?",
+      "opts": [
+        "Remodelamento de mRNP dependente de ATP",
+        "Montagem direta com exportina e Ran-GTP como etapa única",
+        "Reconhecimento de NLS clássico no mRNA",
+        "Difusão livre de uma mRNP grande",
+        "Corte da mRNP por uma peptidase mitocondrial"
+      ],
+      "opts_it": [
+        "Rimodellamento ATP-dipendente di una mRNP",
+        "Assemblaggio diretto con esportina e Ran-GTP come unica tappa",
+        "Riconoscimento di un NLS classico sull’mRNA",
+        "Diffusione libera di una mRNP grande",
+        "Taglio della mRNP da una peptidasi mitocondriale"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "O mRNA viaja como mRNP e passa por remodelamento dependente de ATP.",
+      "exp": [
+        "Remodelamento de mRNP dependente de ATP — caracteriza a rota de mRNA.",
+        "Montagem direta com exportina e Ran-GTP como etapa única — confunde a rota com a de RNAs menores.",
+        "Reconhecimento de NLS clássico no mRNA — NLS são sinais proteicos de importação.",
+        "Difusão livre de uma mRNP grande — ignora seu processamento e transporte.",
+        "Corte da mRNP por uma peptidase mitocondrial — pertence a outro trajeto celular."
+      ]
+    },
+    {
+      "id": "q-nucleo-13",
+      "tipo": "mc",
+      "q": "O Ca²⁺ sobe, mas a calcineurina continua inativa. Que resposta de NFAT fica prejudicada?",
+      "q_it": "Se la calcineurina non si attiva nonostante l’aumento di Ca²⁺, quale risposta di NFAT è ostacolata?",
+      "opts": [
+        "Desfosforilação e acúmulo nuclear",
+        "Refosforilação quando o cálcio cai",
+        "Ativação de IKKβ por TNFα",
+        "Clivagem de SREBP no Golgi",
+        "Ligação de Ran-GEF à cromatina"
+      ],
+      "opts_it": [
+        "Defosforilazione e accumulo nucleare",
+        "Rifosforilazione quando il calcio diminuisce",
+        "Attivazione di IKKβ da TNFα",
+        "Clivaggio di SREBP nel Golgi",
+        "Legame di Ran-GEF alla cromatina"
+      ],
+      "secao": 9,
+      "nivel": "prova",
+      "ex": "A calcineurina expõe o NLS de NFAT por desfosforilação.",
+      "exp": [
+        "Desfosforilação e acúmulo nuclear — são parte da resposta ao Ca²⁺.",
+        "Refosforilação quando o cálcio cai — pertence ao retorno ao citosol.",
+        "Ativação de IKKβ por TNFα — regula NF-κB.",
+        "Clivagem de SREBP no Golgi — depende de SCAP e colesterol.",
+        "Ligação de Ran-GEF à cromatina — é parte da organização do gradiente de Ran."
+      ]
+    },
+    {
+      "id": "q-nucleo-14",
+      "tipo": "mc",
+      "q": "O colesterol cai e SREBP chega ao Golgi, mas S2P está inativa. Que evento é bloqueado?",
+      "q_it": "Il colesterolo cala e SREBP giunge al Golgi, ma S2P è inattiva. Quale tappa è bloccata direttamente?",
+      "opts": [
+        "Liberação do domínio N-terminal após corte transmembrana",
+        "Formação de vesículas COPII no RE",
+        "Retenção inicial por Insig com colesterol alto",
+        "Corte luminal mediado por S1P",
+        "Exposição de NLS de NFAT"
+      ],
+      "opts_it": [
+        "Liberazione del dominio N-terminale dopo taglio transmembrana",
+        "Formazione delle vescicole COPII dal RE",
+        "Ritenzione iniziale da parte di Insig a colesterolo alto",
+        "Taglio luminale mediato da S1P",
+        "Esposizione del NLS di NFAT"
+      ],
+      "secao": 10,
+      "nivel": "prova",
+      "ex": "S2P corta um segmento transmembrana para liberar a parte regulatória.",
+      "exp": [
+        "Liberação do domínio N-terminal após corte transmembrana — depende de S2P.",
+        "Formação de vesículas COPII no RE — ocorreu antes da chegada.",
+        "Retenção inicial por Insig com colesterol alto — corresponde à condição oposta.",
+        "Corte luminal mediado por S1P — depende de outra protease.",
+        "Exposição de NLS de NFAT — pertence à via da calcineurina."
+      ]
+    },
+    {
+      "id": "q-nucleo-15",
+      "tipo": "mc",
+      "q": "Que propriedade do cortisol permite que ele alcance seu receptor intracelular?",
+      "q_it": "Quale proprietà rende compatibile un ligando con l’azione su un recettore intracellulare della lezione?",
+      "opts": [
+        "Lipofilia que permite atingir o receptor interno",
+        "Presença de NLS no cortisol",
+        "Obrigação de ligar uma selectina externa",
+        "Ligação exclusiva a Ran-GTP",
+        "Ausência de qualquer mudança no receptor"
+      ],
+      "opts_it": [
+        "Lipofilia che permette di raggiungere il recettore interno",
+        "Presenza di un NLS sul cortisolo",
+        "Obbligo di legarsi a una selectina esterna",
+        "Legame esclusivo con Ran-GTP",
+        "Assenza di qualunque cambiamento nel recettore"
+      ],
+      "secao": 11,
+      "nivel": "base",
+      "ex": "O cortisol é um esteroide lipofílico e pode atravessar a membrana plasmática para chegar ao receptor.",
+      "exp": [
+        "Lipofilia que permite atingir o receptor interno — é coerente com os exemplos de esteroides.",
+        "Presença de NLS no cortisol — confunde sinal proteico com ligante.",
+        "Obrigação de ligar uma selectina externa — é um modo diferente de reconhecimento.",
+        "Ligação exclusiva a Ran-GTP — não explica a especificidade do receptor hormonal.",
+        "Ausência de qualquer mudança no receptor — a ligação pode mudar sua conformação."
+      ]
+    },
+    {
+      "id": "q-nucleo-16",
+      "tipo": "mc",
+      "q": "IκB permanece ligada a NF-κB mesmo após estímulo com TNFα. Que consequência se espera?",
+      "q_it": "Se IκB rimane legata a NF-κB dopo uno stimolo TNFα, quale conseguenza è attesa?",
+      "opts": [
+        "Retenção de NF-κB no citosol",
+        "Importação acelerada de NF-κB",
+        "Corte de NF-κB por S2P",
+        "Ativação direta de NFAT no núcleo",
+        "Montagem de NF-κB com IκB como complexo de importação"
+      ],
+      "opts_it": [
+        "Ritenzione di NF-κB nel citosol",
+        "Importazione accelerata di NF-κB",
+        "Taglio di NF-κB da parte di S2P",
+        "Attivazione diretta di NFAT nel nucleo",
+        "Assemblaggio di NF-κB con IκB come complesso di importazione"
+      ],
+      "secao": 12,
+      "nivel": "base",
+      "ex": "A remoção de IκB libera NF-κB para a importação.",
+      "exp": [
+        "Retenção de NF-κB no citosol — persiste enquanto o inibidor está ligado.",
+        "Importação acelerada de NF-κB — requer liberação do inibidor.",
+        "Corte de NF-κB por S2P — atribui a essa via a protease de SREBP.",
+        "Ativação direta de NFAT no núcleo — pertence a outra via.",
+        "Montagem de NF-κB com IκB como complexo de importação — a ligação mantém NF-κB no citosol."
+      ]
+    },
+    {
+      "id": "q-nucleo-17",
+      "tipo": "cp",
+      "q": "A membrana nuclear externa é contínua com o _____ endoplasmático.",
+      "q_it": "La membrana nucleare esterna continua nel _____ endoplasmatico.",
+      "acc": [
+        "retículo"
+      ],
+      "acc_it": [
+        "reticolo"
+      ],
+      "secao": 0,
+      "nivel": "base",
+      "ex": "O envoltório tem continuidade com o retículo.",
+      "exp": [
+        "Identifique a face externa do envoltório.",
+        "Ela pode portar ribossomos.",
+        "A continuidade descrita é com o retículo endoplasmático."
+      ]
+    },
+    {
+      "id": "q-nucleo-18",
+      "tipo": "cp",
+      "q": "O sinal de localização nuclear reconhecido no ciclo de importação tem a sigla _____.",
+      "q_it": "Il segnale esposto riconosciuto dal recettore d’importazione si abbrevia _____.",
+      "acc": [
+        "NLS"
+      ],
+      "acc_it": [
+        "NLS"
+      ],
+      "secao": 3,
+      "nivel": "base",
+      "ex": "NLS indica localização nuclear.",
+      "exp": [
+        "A direção é citosol para núcleo.",
+        "Um trecho básico pode atuar como sinal.",
+        "A sigla desse sinal é NLS."
+      ]
+    },
+    {
+      "id": "q-nucleo-19",
+      "tipo": "cp",
+      "q": "A forma de Ran mais abundante no citosol é Ran-_____.",
+      "q_it": "La forma prevalente di Ran nel citosol è Ran-_____.",
+      "acc": [
+        "GDP"
+      ],
+      "acc_it": [
+        "GDP"
+      ],
+      "secao": 5,
+      "nivel": "base",
+      "ex": "GAP favorece hidrólise no citosol e deixa Ran ligada a GDP.",
+      "exp": [
+        "Localize Ran-GAP no citosol.",
+        "GAP acelera a hidrólise de GTP.",
+        "O nucleotídeo ligado após a hidrólise é GDP."
+      ]
+    },
+    {
+      "id": "q-nucleo-20",
+      "tipo": "cp",
+      "q": "No lado citosólico do poro, o remodelamento da mRNP consome _____.",
+      "q_it": "Il rimodellamento citosolico delle mRNP descritto nella lezione dipende da _____.",
+      "acc": [
+        "ATP"
+      ],
+      "acc_it": [
+        "ATP"
+      ],
+      "secao": 8,
+      "nivel": "base",
+      "ex": "ATP sustenta o remodelamento das partículas exportadas.",
+      "exp": [
+        "Identifique a via de mRNA.",
+        "O complexo exportado passa por remodelamento.",
+        "A fonte de energia indicada é ATP."
+      ]
+    },
+    {
+      "id": "q-nucleo-21",
+      "tipo": "ordem",
+      "q": "Ordene a importação nuclear, da captura da carga à reciclagem da importina.",
+      "q_it": "Ordina il ciclo di importazione dal legame del carico al riciclo dell’importina.",
+      "opts": [
+        "A importina reconhece a carga com NLS",
+        "O complexo cruza o filtro FG",
+        "Ran-GTP promove a soltura da carga no núcleo",
+        "A importina retorna com Ran-GTP",
+        "Ran-GAP favorece a hidrólise no citosol"
+      ],
+      "opts_it": [
+        "L’importina riconosce il carico con NLS",
+        "Il complesso attraversa il filtro FG",
+        "Ran-GTP fa rilasciare il carico nel nucleo",
+        "L’importina ritorna con Ran-GTP",
+        "Ran-GAP favorisce l’idrolisi nel citosol"
+      ],
+      "secao": 6,
+      "nivel": "base",
+      "ex": "O gradiente de Ran permite entregar a carga no núcleo e reutilizar o receptor no citosol.",
+      "exp": [
+        "A captura começa no citosol.",
+        "A importina interage de forma transitória com nucleoporinas.",
+        "O encontro com Ran-GTP muda a associação do receptor.",
+        "O complexo de retorno cruza o poro.",
+        "A reação permite reutilizar a importina."
+      ]
+    },
+    {
+      "id": "q-nucleo-22",
+      "tipo": "ordem",
+      "q": "Ordene a exportação de uma carga com NES, da montagem do complexo ao retorno da exportina.",
+      "q_it": "Ordina gli eventi dell’esportazione di un carico dotato di NES.",
+      "opts": [
+        "Exportina, carga e Ran-GTP se associam no núcleo",
+        "O complexo cruza o poro em direção ao citosol",
+        "A hidrólise de GTP no citosol libera a carga",
+        "A exportina livre retorna ao núcleo"
+      ],
+      "opts_it": [
+        "Esportina, carico e Ran-GTP si associano nel nucleo",
+        "Il complesso attraversa il poro verso il citosol",
+        "L’idrolisi di GTP nel citosol libera il carico",
+        "L’esportina libera rientra nel nucleo"
+      ],
+      "secao": 7,
+      "nivel": "base",
+      "ex": "O complexo se forma no núcleo e se desfaz após a hidrólise de GTP no citosol.",
+      "exp": [
+        "A montagem requer a forma nuclear de Ran.",
+        "O receptor permite a passagem do conjunto.",
+        "A atividade de GAP favorece a desmontagem.",
+        "O receptor fica disponível para outro ciclo."
+      ]
+    },
+    {
+      "id": "q-nucleo-23",
+      "tipo": "mc",
+      "q": "Uma proteína grande, já dobrada, tem um NLS acessível no citosol. Qual propriedade distingue seu caminho até o núcleo da importação clássica de uma enzima solúvel para a matriz mitocondrial?",
+      "q_it": "Una grande proteina già ripiegata presenta un NLS accessibile nel citosol. Quale proprietà distingue il suo percorso verso il nucleo dall’importazione classica di un enzima solubile nella matrice mitocondriale?",
+      "opts": [
+        "A carga nuclear pode cruzar o poro ainda dobrada.",
+        "A carga nuclear precisa passar em sequência por TOM e TIM23.",
+        "O NLS é removido por uma peptidase da matriz.",
+        "A enzima da matriz cruza canais FG ligada a uma importina.",
+        "Os dois percursos dependem da clivagem do sinal antes da travessia."
+      ],
+      "opts_it": [
+        "Il carico nucleare può attraversare il poro ancora ripiegato.",
+        "Il carico nucleare deve passare in sequenza attraverso TOM e TIM23.",
+        "L’NLS è rimosso da una peptidasi della matrice.",
+        "L’enzima della matrice attraversa i canali FG legato a un’importina.",
+        "Entrambi i percorsi dipendono dal taglio del segnale prima del passaggio."
+      ],
+      "secao": 2,
+      "nivel": "prova",
+      "ex": "O poro nuclear pode transportar proteínas dobradas, enquanto a via clássica de entrada na matriz requer uma cadeia desdobrada.",
+      "exp": [
+        "O NLS acessível permite o recrutamento do receptor nuclear.",
+        "O complexo pode cruzar a barreira do poro com a carga dobrada.",
+        "Na via mitocondrial clássica, a cadeia atravessa TOM e TIM23 em estado desdobrado."
+      ]
+    },
+    {
+      "id": "q-nucleo-24",
+      "tipo": "mc",
+      "q": "Em uma célula infectada pelo vírus da gripe, a nucleoproteína viral chega ao núcleo. Que propriedade explica sua entrada pela maquinaria de importação da célula?",
+      "q_it": "In una cellula infettata dal virus dell’influenza, la nucleoproteina virale raggiunge il nucleo. Quale proprietà spiega il suo ingresso tramite il sistema di importazione cellulare?",
+      "opts": [
+        "Ela apresenta um sinal reconhecido por importinas da célula.",
+        "Ela só se liga a receptores de exportação quando chega ao núcleo.",
+        "Ela é glicosilada no Golgi e levada ao nucleoplasma por vesículas.",
+        "Ela é reconhecida por Pex5 devido à presença de um sinal peroxissomal.",
+        "Ela entra por um translocador da membrana mitocondrial externa."
+      ],
+      "opts_it": [
+        "Presenta un segnale riconosciuto dalle importine cellulari.",
+        "Si lega ai recettori di esportazione solo una volta raggiunto il nucleo.",
+        "Viene glicosilata nel Golgi e trasportata nel nucleoplasma da vescicole.",
+        "È riconosciuta da Pex5 grazie a un segnale perossisomiale.",
+        "Entra attraverso un traslocatore della membrana mitocondriale esterna."
+      ],
+      "secao": 3,
+      "nivel": "prova",
+      "ex": "As importinas da célula hospedeira conseguem reconhecer um sinal da nucleoproteína viral.",
+      "exp": [
+        "Identifique o destino da proteína, que é o núcleo.",
+        "Um sinal de localização acessível permite o reconhecimento da carga.",
+        "As importinas usam o poro nuclear para promover a entrada."
+      ]
+    },
+    {
+      "id": "q-nucleo-25",
+      "tipo": "mc",
+      "q": "No lado nuclear do poro, como Ran-GTP afeta a carga que usa uma importina e a carga com NES que usa CRM1?",
+      "q_it": "Sul lato nucleare del poro, come influisce Ran-GTP sul carico trasportato da un’importina e sul carico con NES trasportato da CRM1?",
+      "opts": [
+        "Favorece a liberação da primeira e a associação da segunda à exportina.",
+        "Favorece a associação ao receptor para ambas as cargas.",
+        "Favorece a liberação para ambas as cargas.",
+        "Favorece a associação da primeira e a liberação da segunda.",
+        "Só altera a primeira depois que Ran-GTP é hidrolisado no núcleo."
+      ],
+      "opts_it": [
+        "Favorisce il rilascio del primo e il legame del secondo all’esportina.",
+        "Favorisce il legame di entrambi i carichi al rispettivo recettore.",
+        "Favorisce il rilascio di entrambi i carichi.",
+        "Favorisce il legame del primo e il rilascio del secondo.",
+        "Agisce solo sul primo dopo che Ran-GTP è stato idrolizzato nel nucleo."
+      ],
+      "secao": 7,
+      "nivel": "prova",
+      "ex": "Ran-GTP promove a entrega da carga importada e ajuda a montar o complexo de exportação no núcleo.",
+      "exp": [
+        "Ran-GTP predomina no lado nuclear.",
+        "Ao se ligar à importina, promove a liberação da carga.",
+        "Na via de CRM1, contribui para montar o complexo com a carga que sairá."
+      ]
+    },
+    {
+      "id": "q-nucleo-26",
+      "tipo": "mc",
+      "q": "Em um linfócito, Ca²⁺ sobe normalmente, mas a ciclosporina reduz a atividade da calcineurina. O que se espera da via clássica de NFAT?",
+      "q_it": "In un linfocita, il Ca²⁺ aumenta normalmente, ma la ciclosporina riduce l’attività della calcineurina. Quale effetto è atteso nella via classica di NFAT?",
+      "opts": [
+        "Menor desfosforilação de NFAT e menor acúmulo nuclear",
+        "Maior desfosforilação de NFAT e maior acúmulo nuclear",
+        "Menor desfosforilação de NFAT e maior acúmulo nuclear",
+        "Maior desfosforilação de NFAT e menor acúmulo nuclear",
+        "Maior clivagem de NFAT no Golgi e maior acúmulo nuclear"
+      ],
+      "opts_it": [
+        "Minore defosforilazione di NFAT e minore accumulo nucleare",
+        "Maggiore defosforilazione di NFAT e maggiore accumulo nucleare",
+        "Minore defosforilazione di NFAT e maggiore accumulo nucleare",
+        "Maggiore defosforilazione di NFAT e minore accumulo nucleare",
+        "Maggiore taglio proteolitico di NFAT nel Golgi e maggiore accumulo nucleare"
+      ],
+      "secao": 9,
+      "nivel": "prova",
+      "ex": "A calcineurina favorece a entrada de NFAT no núcleo ao desfosforilá-lo.",
+      "exp": [
+        "O Ca²⁺ atua antes da calcineurina nessa via.",
+        "A inibição dessa fosfatase diminui a remoção de fosfatos de NFAT.",
+        "A forma desfosforilada é a que entra com mais facilidade no núcleo."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual membrana nuclear se continua com o RE?",
+      "verso": "A membrana externa."
+    },
+    {
+      "frente": "O nucléolo tem uma membrana lipídica?",
+      "verso": "É um condensado sem membrana."
+    },
+    {
+      "frente": "O que é montado no nucléolo?",
+      "verso": "As subunidades ribossomais."
+    },
+    {
+      "frente": "Em que fase o nucléolo se forma novamente?",
+      "verso": "Na telófase."
+    },
+    {
+      "frente": "O que significa FG?",
+      "verso": "Fenilalanina e glicina."
+    },
+    {
+      "frente": "Quais resíduos são comuns nos NLS clássicos?",
+      "verso": "Lisina e arginina."
+    },
+    {
+      "frente": "Qual resíduo é típico dos NES clássicos?",
+      "verso": "Leucina."
+    },
+    {
+      "frente": "Uma só subunidade com NLS pode direcionar um complexo?",
+      "verso": "Sim, o complexo pode entrar montado."
+    },
+    {
+      "frente": "Qual regulador mantém Ran-GTP no núcleo?",
+      "verso": "Ran-GEF, favorecendo a troca do nucleotídeo."
+    },
+    {
+      "frente": "Qual regulador favorece a hidrólise de Ran-GTP no citosol?",
+      "verso": "Ran-GAP."
+    },
+    {
+      "frente": "Quando a importina solta a carga?",
+      "verso": "No núcleo após se ligar à Ran-GTP."
+    },
+    {
+      "frente": "Que fonte de energia sustenta o remodelamento das mRNPs?",
+      "verso": "ATP."
+    },
+    {
+      "frente": "O que desfosforila NFAT?",
+      "verso": "A calcineurina."
+    },
+    {
+      "frente": "Onde as proteases liberam o domínio ativo de SREBP?",
+      "verso": "No Golgi."
+    },
+    {
+      "frente": "Qual inibidor é produzido novamente no feedback de NF-κB?",
+      "verso": "IκBα."
+    }
+  ]
+}

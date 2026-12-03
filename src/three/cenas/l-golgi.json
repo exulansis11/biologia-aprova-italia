@@ -1,0 +1,126 @@
+{
+  "id": "l-golgi",
+  "titulo": "Uma pilha do Golgi e suas saídas",
+  "titulo_it": "Una pila del Golgi e le sue uscite",
+  "secao": 1,
+  "percursos": {
+    "via": {
+      "it": "Carico nella pila",
+      "pt": "Carga na pilha",
+      "etapas": [
+        {
+          "id": "arrival",
+          "destaque": [
+            "cis",
+            "arr"
+          ],
+          "it": "La vescicola in arrivo dal RE incontra la faccia cis. Il modello mostra cinque cisterne.",
+          "pt": "A vesícula vinda do RE chega à face cis. O modelo representa cinco cisternas."
+        },
+        {
+          "id": "process",
+          "destaque": [
+            "stack",
+            "glyco"
+          ],
+          "it": "Nel percorso attraverso le cisterne si modificano gli zuccheri legati al carico.",
+          "pt": "A passagem pelas cisternas permite modificar os açúcares ligados à carga."
+        },
+        {
+          "id": "sort",
+          "destaque": [
+            "trans",
+            "secret",
+            "lyso",
+            "mem"
+          ],
+          "it": "Sul lato trans, individua le uscite verso secrezione, lisosoma e membrana.",
+          "pt": "No lado trans, identifique as saídas para secreção, lisossomo e membrana."
+        },
+        {
+          "id": "acrosome",
+          "destaque": [
+            "acro",
+            "trans"
+          ],
+          "it": "L’acrosoma, ricco di enzimi digestivi, è un esempio di struttura derivata dal Golgi.",
+          "pt": "O acrossomo contém enzimas digestivas e exemplifica uma estrutura derivada do Golgi."
+        }
+      ]
+    }
+  },
+  "estruturas": {
+    "cis": {
+      "id": "cis",
+      "secao": 1,
+      "it": "Il lato del Golgi rivolto al reticolo riceve vescicole.",
+      "pt": "O lado voltado ao retículo recebe vesículas.",
+      "nome": "Face cis",
+      "nome_it": "Faccia cis"
+    },
+    "trans": {
+      "id": "trans",
+      "secao": 1,
+      "it": "Il versante rivolto alla periferia smista carichi diversi.",
+      "pt": "O lado voltado para a periferia distribui cargas variadas.",
+      "nome": "Face trans",
+      "nome_it": "Faccia trans"
+    },
+    "stack": {
+      "id": "stack",
+      "secao": 1,
+      "it": "Le cisterne della pila elaborano il materiale in transito.",
+      "pt": "As cisternas da pilha processam o material em trânsito.",
+      "nome": "Cisternas intermediárias",
+      "nome_it": "Cisterne intermedie"
+    },
+    "arr": {
+      "id": "arr",
+      "secao": 1,
+      "it": "Il carico entra dal lato cis.",
+      "pt": "A carga entra pelo lado cis.",
+      "nome": "Vesícula do RE",
+      "nome_it": "Vescicola dal RE"
+    },
+    "glyco": {
+      "id": "glyco",
+      "secao": 1,
+      "it": "Il carico proteico può acquisire o modificare zuccheri mentre attraversa la pila.",
+      "pt": "A proteína pode ganhar açúcares ou tê-los modificados ao atravessar a pilha.",
+      "nome": "Glicoproteína",
+      "nome_it": "Glicoproteina"
+    },
+    "secret": {
+      "id": "secret",
+      "secao": 2,
+      "it": "Una vescicola in uscita porta materiale destinato all’esterno.",
+      "pt": "Uma vesícula de saída leva carga destinada ao exterior.",
+      "nome": "Secreção",
+      "nome_it": "Secrezione"
+    },
+    "lyso": {
+      "id": "lyso",
+      "secao": 2,
+      "it": "Questo percorso consegna enzimi al compartimento digestivo.",
+      "pt": "Essa rota leva enzimas ao compartimento digestivo.",
+      "nome": "Rota lisossômica",
+      "nome_it": "Via lisosomiale"
+    },
+    "mem": {
+      "id": "mem",
+      "secao": 2,
+      "it": "Il materiale consegnato può contribuire al rinnovo della membrana.",
+      "pt": "A carga entregue pode participar da renovação da membrana.",
+      "nome": "Membrana celular",
+      "nome_it": "Membrana cellulare"
+    },
+    "acro": {
+      "id": "acro",
+      "secao": 2,
+      "it": "Struttura della testa dello spermatozoo derivata dal Golgi.",
+      "pt": "Estrutura da cabeça do espermatozoide que deriva do Golgi.",
+      "nome": "Acrossomo",
+      "nome_it": "Acrosoma"
+    }
+  }
+}

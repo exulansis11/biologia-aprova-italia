@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 249" role="img" aria-label="Destino do peróxido" focusable="false">
+  <title>Destino do peróxido</title>
+  <desc>Oxidases geram peróxido a partir de um substrato orgânico e oxigênio. A catalase usa peróxido para oxidar outro substrato ou o decompõe em água e oxigênio.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif">
+    <g stroke="none"><text x="160" y="23" font-size="18" font-weight="650" text-anchor="middle" fill="currentColor">Destino do peróxido</text></g>
+    <rect x="96" y="40" width="128" height="34" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="96" y="40" width="128" height="34" rx="8"/><text stroke="none" x="160.0" y="62.0" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Oxidases</text>
+    <path d="M160 75 L160 92 M164 85 L160 92 L156 85"/>
+    <rect x="72" y="93" width="176" height="34" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="72" y="93" width="176" height="34" rx="8"/><text stroke="none" x="160.0" y="115.0" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">H₂O₂ formado</text>
+    <path d="M160 128 L160 146 M164 139 L160 146 L156 139"/>
+    <rect x="96" y="147" width="128" height="31" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="96" y="147" width="128" height="31" rx="8"/><text stroke="none" x="160.0" y="167.5" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Catalase</text>
+    <path d="M160 178v16H81m79 0h79"/>
+    <path d="M81 194 L81 207 M85 200 L81 207 L77 200"/>
+    <path d="M239 194 L239 207 M243 200 L239 207 L235 200"/>
+    <rect x="7" y="208" width="148" height="36" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="7" y="208" width="148" height="36" rx="8"/><text stroke="none" x="81.0" y="231.0" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Oxida um substrato</text>
+    <rect x="165" y="208" width="148" height="36" rx="8" fill="currentColor" fill-opacity=".07"/><rect x="165" y="208" width="148" height="36" rx="8"/><text stroke="none" x="239.0" y="231.0" font-size="15" font-weight="400" text-anchor="middle" fill="currentColor">Gera H₂O + O₂</text>
+  </g>
+</svg>

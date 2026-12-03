@@ -1,0 +1,140 @@
+{
+  "id": "l-replicazione-riparazione",
+  "titulo": "Forquilha de replicação",
+  "titulo_it": "Forcella di replicazione",
+  "secao": 0,
+  "estruturas": {
+    "molde": {
+      "id": "molde",
+      "nome": "DNA molde",
+      "nome_it": "DNA stampo",
+      "secao": 0,
+      "pt": "As fitas parentais são antiparalelas. A forquilha se desloca para a direita no modelo."
+    },
+    "topo": {
+      "id": "topo",
+      "nome": "Topoisomerase",
+      "nome_it": "Topoisomerasi",
+      "secao": 0,
+      "pt": "Alivia torção no DNA de dupla fita à frente da helicase."
+    },
+    "helicase": {
+      "id": "helicase",
+      "nome": "Helicase",
+      "nome_it": "Elicasi",
+      "secao": 0,
+      "pt": "Abre a dupla fita no avanço da forquilha."
+    },
+    "ssb": {
+      "id": "ssb",
+      "nome": "SSB ou RPA",
+      "nome_it": "SSB o RPA",
+      "secao": 0,
+      "pt": "Mantém as fitas simples acessíveis. RPA é a proteína eucariótica de fita simples."
+    },
+    "primase": {
+      "id": "primase",
+      "nome": "Primase",
+      "nome_it": "Primasi",
+      "secao": 1,
+      "pt": "Sintetiza um primer de RNA."
+    },
+    "primer": {
+      "id": "primer",
+      "nome": "Primer",
+      "nome_it": "Innesco",
+      "secao": 1,
+      "pt": "Fornece a ponta 3′-OH que inicia a extensão."
+    },
+    "pol-lider": {
+      "id": "pol-lider",
+      "nome": "Polimerase líder",
+      "nome_it": "Polimerasi del filamento guida",
+      "secao": 1,
+      "pt": "Copia de forma contínua em direção à abertura."
+    },
+    "pol-retardada": {
+      "id": "pol-retardada",
+      "nome": "Polimerase retardada",
+      "nome_it": "Polimerasi del filamento ritardato",
+      "secao": 1,
+      "pt": "Estende cada fragmento em sentido oposto ao da abertura."
+    },
+    "lider": {
+      "id": "lider",
+      "nome": "Fita líder",
+      "nome_it": "Filamento guida",
+      "secao": 1,
+      "pt": "É sintetizada continuamente no sentido em que a forquilha avança."
+    },
+    "okazaki": {
+      "id": "okazaki",
+      "nome": "Fragmentos de Okazaki",
+      "nome_it": "Frammenti di Okazaki",
+      "secao": 1,
+      "pt": "Trechos sintetizados separadamente na fita retardada."
+    },
+    "ligase": {
+      "id": "ligase",
+      "nome": "DNA ligase",
+      "nome_it": "DNA ligasi",
+      "secao": 1,
+      "pt": "Sela a junção após remoção e substituição do primer por DNA."
+    }
+  },
+  "percursos": {
+    "principal": {
+      "pt": "Forquilha de replicação",
+      "it": "Forcella di replicazione",
+      "etapas": [
+        {
+          "id": "abertura",
+          "destaque": [
+            "molde",
+            "topo",
+            "helicase",
+            "ssb"
+          ],
+          "pt": "À direita, a topoisomerase alivia tensão. A helicase abre e SSB ou RPA estabiliza as fitas.",
+          "it": "A destra la topoisomerasi riduce la torsione. L’elicasi apre il DNA e SSB o RPA stabilizza i filamenti."
+        },
+        {
+          "id": "lider",
+          "destaque": [
+            "pol-lider",
+            "lider"
+          ],
+          "pt": "A DNA polimerase estende a fita líder 5′→3′ em direção à abertura.",
+          "it": "La DNA polimerasi estende il filamento guida 5′→3′ verso l’apertura."
+        },
+        {
+          "id": "iniciadores",
+          "destaque": [
+            "primase",
+            "primer"
+          ],
+          "pt": "A fita retardada recebe novos primers perto da forquilha.",
+          "it": "Il filamento ritardato riceve nuovi inneschi vicino alla forcella."
+        },
+        {
+          "id": "okazaki",
+          "destaque": [
+            "pol-retardada",
+            "okazaki"
+          ],
+          "pt": "Os fragmentos de Okazaki crescem 5′→3′ para longe da abertura.",
+          "it": "I frammenti di Okazaki crescono 5′→3′ allontanandosi dall’apertura."
+        },
+        {
+          "id": "ligacao",
+          "destaque": [
+            "ligase",
+            "okazaki"
+          ],
+          "pt": "Quando o RNA foi substituído por DNA, a ligase sela a ligação final do esqueleto.",
+          "it": "Una volta sostituito l’RNA con DNA, la ligasi salda la giunzione finale."
+        }
+      ]
+    }
+  }
+}

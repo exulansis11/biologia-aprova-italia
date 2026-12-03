@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronograma — Biologia Aprova Itália</title>
+<style>
+  @page { size: A4; margin: 9mm 10mm; }
+  body { margin: 0; color: #142327; background: #fff; font: 9pt/1.25 "DejaVu Sans", sans-serif; }
+  main { max-width: 190mm; margin: auto; }
+  h1, p { margin: 0; }
+  h1 { font-size: 17pt; }
+  header { margin-bottom: 2mm; }
+  header p { margin-top: 1mm; }
+  table { width: 100%; margin: 0 0 2mm; table-layout: fixed; border-collapse: collapse; font-size: 7.4pt; line-height: 1.17; }
+  caption { text-align: left; font-size: 9pt; font-weight: bold; margin-bottom: 0.7mm; }
+  th, td { padding: 0.55mm 1mm; border-bottom: 0.2mm solid #cad5d8; vertical-align: top; text-align: left; }
+  thead { background: #e7edf0; }
+  tbody th span { color: #364854; font-weight: normal; }
+  tr { break-inside: avoid; }
+  td:first-child { border-left: 0.75mm solid #8063be; white-space: nowrap; }
+  .revisao td:first-child { border-left-color: #22815f; }
+  .simulado td:first-child { border-left-color: #236caa; }
+  .leve td:first-child { border-left-color: #b37b26; }
+  .prova td:first-child { border-left-color: #b74366; }
+  .date { width: 10mm; }
+  .title { width: 37mm; }
+  .focus { width: 43mm; }
+  .target { width: 11mm; }
+  .number { text-align: center; }
+  .print { display: none; }
+  @media screen {
+    main { padding: 1rem; box-sizing: content-box; }
+    .sheet { min-width: 174mm; }
+    .sheet + .sheet { margin-top: 1rem; }
+    .print { display: inline-block; margin-top: 0.4rem; }
+  }
+  @media print { .sheet + .sheet { break-before: page; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="sheet">
+    <header>
+      <h1>Cronograma de Biologia</h1>
+      <p>Appello de 11/01/2027 · Conteúdo fecha em 06/01 · Meta em questões</p>
+      <button class="print" onclick="window.print()">Imprimir</button>
+    </header>
+    <table>
+  <caption>03/12 a 06/12</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>03/12</td>
+      <th scope="row"><span>Tema</span><br>Mitocôndria — estrutura e energia</th>
+      <td>Membranas, cristas e matriz · Ciclo de Krebs · Cadeia respiratória e ATP sintase</td>
+      <td><div>□ Aula sobre membranas, cristas e matriz</div><div>□ Resolver 20 questões do tema, começando pelas oficiais de estrutura e energia</div><div>□ Rever os erros e 10 termos italianos da aula</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="tema">
+      <td>04/12</td>
+      <th scope="row"><span>Tema</span><br>Mitocôndria — mtDNA e importação</th>
+      <td>mtDNA, heteroplasmia e herança materna · Evidências de endossimbiose · Importação por TOM, TIM e OXA</td>
+      <td><div>□ Traçar a rota de uma proteína nuclear até a matriz</div><div>□ Resolver mais 20 questões do tema</div><div>□ Rever os erros de herança e importação</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="tema">
+      <td>05/12</td>
+      <th scope="row"><span>Tema</span><br>Mitocôndria — mitofagia e citocromo c</th>
+      <td>Mitofagia · Citocromo c na apoptose · Integração entre estrutura e função</td>
+      <td><div>□ Explicar a diferença entre mitofagia e apoptose</div><div>□ Resolver as 21 questões restantes e conferir as 61 do tema</div><div>□ Refazer os erros e rever 15 flashcards</div></td>
+      <td class="number">21</td>
+    </tr>
+    <tr class="tema">
+      <td>06/12</td>
+      <th scope="row"><span>Tema</span><br>DNA — nucleotídeos, genes e alelos</th>
+      <td>Estrutura dos nucleotídeos · Gene e alelo</td>
+      <td><div>□ Comparar gene, alelo e sequência regulatória</div><div>□ Resolver 8 questões de DNA e genoma</div></td>
+      <td class="number">8</td>
+    </tr>
+  </tbody>
+</table>
+    <table>
+  <caption>07/12 a 13/12</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>07/12</td>
+      <th scope="row"><span>Tema</span><br>Cromatina — nucleossomos e compactação</th>
+      <td>Histonas e nucleossomo · Níveis de compactação · Eucromatina e heterocromatina</td>
+      <td><div>□ Desenhar um nucleossomo e identificar seus componentes</div><div>□ Resolver 8 questões de cromatina e compactação</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>08/12</td>
+      <th scope="row"><span>Tema</span><br>Epigenética — acetilação e metilação</th>
+      <td>Acetilação de histonas · Metilação do DNA · Acessibilidade da cromatina</td>
+      <td><div>□ Explicar como acetilação e metilação afetam a expressão</div><div>□ Resolver 8 questões de epigenética</div><div>□ Rever 10 termos italianos de cromatina</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>09/12</td>
+      <th scope="row"><span>Tema</span><br>Genoma — DNA repetitivo</th>
+      <td>DNA de cópia única e repetitivo · Renaturação do DNA</td>
+      <td><div>□ Comparar as curvas de renaturação</div><div>□ Resolver 9 questões, incluindo oficiais ainda pendentes</div><div>□ Refazer os erros do tema</div></td>
+      <td class="number">9</td>
+    </tr>
+    <tr class="simulado">
+      <td>10/12</td>
+      <th scope="row"><span>Simulado</span><br>Simulado no dia do 1º appello</th>
+      <td>15 questões de múltipla escolha · 16 completamentos em italiano</td>
+      <td><div>□ Fazer o Formato prova (15 + 16) no horário do 1º appello</div><div>□ Corrigir o simulado e refazer os erros no Caderno de erros</div></td>
+      <td class="number">31</td>
+    </tr>
+    <tr class="tema">
+      <td>11/12</td>
+      <th scope="row"><span>Tema</span><br>Replicação — forquilha e enzimas</th>
+      <td>Helicase, primase e DNA polimerase · Fitas líder e tardia · Fragmentos de Okazaki</td>
+      <td><div>□ Marcar os sentidos 5′ e 3′ em uma forquilha</div><div>□ Resolver 8 questões de replicação</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>12/12</td>
+      <th scope="row"><span>Tema</span><br>Replicação — topologia e telômeros</th>
+      <td>Topoisomerases · Telômeros e telomerase</td>
+      <td><div>□ Explicar o problema da replicação das extremidades</div><div>□ Resolver 8 questões de enzimas e telômeros</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>13/12</td>
+      <th scope="row"><span>Tema</span><br>Mutações — tipos e consequências</th>
+      <td>Substituições de bases · Inserções, deleções e mudança de quadro</td>
+      <td><div>□ Classificar exemplos de mutações em sequências</div><div>□ Resolver 8 questões de mutações</div></td>
+      <td class="number">8</td>
+    </tr>
+  </tbody>
+</table>
+    <table>
+  <caption>14/12 a 20/12</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>14/12</td>
+      <th scope="row"><span>Tema</span><br>Reparo — reconhecimento e correção</th>
+      <td>Revisão da polimerase e mismatch repair · Excisão de bases e de nucleotídeos</td>
+      <td><div>□ Associar cada lesão à via de reparo</div><div>□ Resolver 8 questões e refazer os erros do tema</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>15/12</td>
+      <th scope="row"><span>Tema</span><br>Transcrição — promotor e iniciação</th>
+      <td>Promotor e caixa TATA · Fatores gerais e TFIIH</td>
+      <td><div>□ Ordenar a montagem do complexo de iniciação</div><div>□ Resolver 10 questões de promotores e fatores</div></td>
+      <td class="number">10</td>
+    </tr>
+    <tr class="tema">
+      <td>16/12</td>
+      <th scope="row"><span>Tema</span><br>Transcrição — RNA polimerases e rRNA</th>
+      <td>Polimerases I, II e III · Nucléolo e rRNA 5S · rRNA nuclear e mitocondrial</td>
+      <td><div>□ Montar uma tabela de polimerases e produtos</div><div>□ Resolver 10 questões, incluindo as oficiais de rRNA</div></td>
+      <td class="number">10</td>
+    </tr>
+    <tr class="tema">
+      <td>17/12</td>
+      <th scope="row"><span>Tema</span><br>RNA — cap, cauda poli(A) e splicing</th>
+      <td>Cap 5′ e cauda poli(A) · Íntrons e éxons · Spliceossomo</td>
+      <td><div>□ Anotar as três etapas de maturação de um pré-mRNA</div><div>□ Resolver 11 questões de processamento de RNA</div></td>
+      <td class="number">11</td>
+    </tr>
+    <tr class="tema">
+      <td>18/12</td>
+      <th scope="row"><span>Tema</span><br>RNA — splicing alternativo e revisão</th>
+      <td>Splicing alternativo · Produtos das polimerases · Íntrons e éxons</td>
+      <td><div>□ Comparar dois mRNAs derivados do mesmo pré-mRNA</div><div>□ Resolver 10 questões e refazer os erros do tema</div></td>
+      <td class="number">10</td>
+    </tr>
+    <tr class="tema">
+      <td>19/12</td>
+      <th scope="row"><span>Tema</span><br>Tradução — código genético e tRNA</th>
+      <td>Códon e anticódon · Degenerescência do código · Aminoacil-tRNA sintetases</td>
+      <td><div>□ Usar a tabela do código genético em três exemplos</div><div>□ Resolver 12 questões de código genético e tRNA</div></td>
+      <td class="number">12</td>
+    </tr>
+    <tr class="tema">
+      <td>20/12</td>
+      <th scope="row"><span>Tema</span><br>Tradução — ribossomo e fatores</th>
+      <td>Sítios A, P e E · Iniciação e alongamento · Códons de parada e fatores de liberação</td>
+      <td><div>□ Acompanhar o tRNA pelos sítios A, P e E</div><div>□ Resolver 15 questões, incluindo as oficiais sobre o ribossomo</div></td>
+      <td class="number">15</td>
+    </tr>
+  </tbody>
+</table>
+  </section>
+  <section class="sheet">
+    <table>
+  <caption>21/12 a 27/12</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>21/12</td>
+      <th scope="row"><span>Tema</span><br>Proteínas — dobramento e modificações</th>
+      <td>Dobramento e chaperonas · Modificações pós-traducionais</td>
+      <td><div>□ Distinguir dobramento, clivagem e modificações químicas</div><div>□ Resolver 13 questões de destino das proteínas</div></td>
+      <td class="number">13</td>
+    </tr>
+    <tr class="tema">
+      <td>22/12</td>
+      <th scope="row"><span>Tema</span><br>Proteínas — ubiquitina e proteassomo</th>
+      <td>Marcação por ubiquitina · Degradação pelo proteassomo</td>
+      <td><div>□ Explicar como a ubiquitinação sinaliza a degradação</div><div>□ Resolver 13 questões e refazer os erros do tema</div></td>
+      <td class="number">13</td>
+    </tr>
+    <tr class="revisao">
+      <td>23/12</td>
+      <th scope="row"><span>Revisão</span><br>Revisão do bloco DNA e RNA</th>
+      <td>Cromatina e replicação · Transcrição e processamento de RNA · Tradução e destino proteico</td>
+      <td><div>□ Refazer os erros dos quatro temas do bloco DNA/RNA</div><div>□ Fazer o simulado curto de DNA/RNA, com 10 questões</div></td>
+      <td class="number">10</td>
+    </tr>
+    <tr class="leve">
+      <td>24/12</td>
+      <th scope="row"><span>Estudo leve</span><br>Natal — flashcards de DNA</th>
+      <td>Cromatina e epigenética · Replicação e reparo</td>
+      <td><div>□ Rever flashcards e palavras italianas de DNA por 20 minutos</div></td>
+      <td class="number">—</td>
+    </tr>
+    <tr class="leve">
+      <td>25/12</td>
+      <th scope="row"><span>Estudo leve</span><br>Natal — flashcards de RNA</th>
+      <td>Processamento de RNA · Tradução</td>
+      <td><div>□ Rever flashcards e palavras italianas de RNA por 20 minutos</div></td>
+      <td class="number">—</td>
+    </tr>
+    <tr class="tema">
+      <td>26/12</td>
+      <th scope="row"><span>Tema</span><br>Genética — alelos e Mendel</th>
+      <td>Segregação mendeliana · Genótipo e fenótipo · Codominância</td>
+      <td><div>□ Resolver dois cruzamentos mendelianos simples</div><div>□ Resolver 9 questões de alelos e herança</div></td>
+      <td class="number">9</td>
+    </tr>
+    <tr class="tema">
+      <td>27/12</td>
+      <th scope="row"><span>Tema</span><br>Genética — heredogramas e expressão</th>
+      <td>Herança dominante e recessiva em heredogramas · Penetrância · Pleiotropia</td>
+      <td><div>□ Identificar o padrão de herança em dois heredogramas</div><div>□ Resolver 8 questões de heredogramas e expressão</div></td>
+      <td class="number">8</td>
+    </tr>
+  </tbody>
+</table>
+    <table>
+  <caption>28/12 a 03/01</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>28/12</td>
+      <th scope="row"><span>Tema</span><br>Genética — cariótipo e aneuploidias</th>
+      <td>Leitura de cariótipos · Trissomias e monossomias · Não disjunção</td>
+      <td><div>□ Interpretar cariótipos de exemplo</div><div>□ Resolver 8 questões e refazer os erros de genética</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="tema">
+      <td>29/12</td>
+      <th scope="row"><span>Tema</span><br>Ciclo celular — fases e controle</th>
+      <td>Fases e pontos de controle · Ciclinas, CDKs e Rb</td>
+      <td><div>□ Ordenar as fases do ciclo e indicar onde atua Rb</div><div>□ Resolver 18 questões de ciclo celular</div></td>
+      <td class="number">18</td>
+    </tr>
+    <tr class="tema">
+      <td>30/12</td>
+      <th scope="row"><span>Tema</span><br>Divisão celular — mitose, meiose e contagens</th>
+      <td>Separação de homólogos e de cromátides · Contagem de cromossomos e cromátides · Citocinese</td>
+      <td><div>□ Fazer uma tabela de contagens na mitose e na meiose</div><div>□ Resolver 19 questões de divisão celular</div></td>
+      <td class="number">19</td>
+    </tr>
+    <tr class="tema">
+      <td>31/12</td>
+      <th scope="row"><span>Tema</span><br>Morte celular — meio período</th>
+      <td>Apoptose e necrose · Caspases e citocromo c</td>
+      <td><div>□ Comparar os sinais de apoptose e necrose</div><div>□ Resolver 8 questões de morte celular e rever os erros</div></td>
+      <td class="number">8</td>
+    </tr>
+    <tr class="leve">
+      <td>01/01</td>
+      <th scope="row"><span>Estudo leve</span><br>Ano novo — flashcards</th>
+      <td>Contagens na meiose · Termos italianos do ciclo celular</td>
+      <td><div>□ Rever 10 flashcards de divisão e morte celular</div></td>
+      <td class="number">—</td>
+    </tr>
+    <tr class="tema">
+      <td>02/01</td>
+      <th scope="row"><span>Tema</span><br>Sinalização, junções e matriz extracelular</th>
+      <td>Tipos de sinal e segundos mensageiros · Cálcio na sinapse · Junções, integrinas e matriz extracelular</td>
+      <td><div>□ Comparar receptores, junções e proteínas da matriz</div><div>□ Resolver 20 questões, incluindo as oficiais do tema</div><div>□ Rever 10 palavras italianas do tema</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="tema">
+      <td>03/01</td>
+      <th scope="row"><span>Tema</span><br>Procariotos, vírus e transferência gênica</th>
+      <td>Envoltórios Gram-positivos e Gram-negativos · Conjugação, transdução e transformação · Genoma, capsídeo e envelope viral</td>
+      <td><div>□ Rever os envoltórios celulares e virais no guia</div><div>□ Resolver as 17 questões do tema e corrigir os erros</div></td>
+      <td class="number">17</td>
+    </tr>
+  </tbody>
+</table>
+    <table>
+  <caption>04/01 a 10/01</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="tema">
+      <td>04/01</td>
+      <th scope="row"><span>Tema</span><br>Organelas — retículo, Golgi e tráfego</th>
+      <td>Rota RE–Golgi–membrana · Triagem lisossomal · Reciclagem endossomal</td>
+      <td><div>□ Traçar o trajeto de uma proteína secretada e de uma hidrolase</div><div>□ Resolver 20 questões, começando pelas oficiais de tráfego</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="tema">
+      <td>05/01</td>
+      <th scope="row"><span>Tema</span><br>Organelas — lisossomos, peroxissomos e núcleo</th>
+      <td>Lisossomos e autofagia · Peroxissomos · Poros nucleares, sinais e Ran</td>
+      <td><div>□ Comparar as funções de lisossomos e peroxissomos</div><div>□ Resolver 20 questões de organelas e rever os erros</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="tema">
+      <td>06/01</td>
+      <th scope="row"><span>Tema</span><br>Membranas e transporte — último conteúdo novo</th>
+      <td>Fluidez e assimetria da bicamada · Difusão, osmose e canais · Transportadores, bombas e gradientes</td>
+      <td><div>□ Rever os mecanismos de passagem pela membrana</div><div>□ Resolver 20 questões, incluindo as oficiais do tema</div><div>□ Rever 10 termos italianos de transporte</div></td>
+      <td class="number">20</td>
+    </tr>
+    <tr class="simulado">
+      <td>07/01</td>
+      <th scope="row"><span>Simulado</span><br>Simulado em formato prova</th>
+      <td>15 questões de múltipla escolha · 16 completamentos em italiano</td>
+      <td><div>□ Fazer o Formato prova (15 + 16) em 50 minutos</div><div>□ Corrigir o simulado e refazer os erros no Caderno de erros</div></td>
+      <td class="number">31</td>
+    </tr>
+    <tr class="revisao">
+      <td>08/01</td>
+      <th scope="row"><span>Revisão</span><br>DNA e RNA — oficiais e erros</th>
+      <td>Cromatina, replicação e reparo · Polimerases e maturação do RNA · Ribossomo e destino proteico</td>
+      <td><div>□ Resolver as 25 oficiais dos quatro temas de DNA/RNA</div><div>□ Refazer os erros desses temas no Caderno de erros</div></td>
+      <td class="number">25</td>
+    </tr>
+    <tr class="simulado">
+      <td>09/01</td>
+      <th scope="row"><span>Simulado</span><br>Último simulado em formato prova</th>
+      <td>15 questões de múltipla escolha · 16 completamentos em italiano</td>
+      <td><div>□ Fazer o Formato prova (15 + 16) em 50 minutos</div><div>□ Corrigir o simulado e refazer os erros no Caderno de erros</div></td>
+      <td class="number">31</td>
+    </tr>
+    <tr class="leve">
+      <td>10/01</td>
+      <th scope="row"><span>Estudo leve</span><br>Véspera — italiano e Caderno de erros</th>
+      <td>Vocabulário de completamento · Erros recorrentes dos simulados</td>
+      <td><div>□ Escrever de memória 15 respostas de completamento em italiano</div><div>□ Rever os erros recorrentes no Caderno de erros</div></td>
+      <td class="number">—</td>
+    </tr>
+  </tbody>
+</table>
+    <table>
+  <caption>11/01</caption>
+  <colgroup><col class="date"><col class="title"><col class="focus"><col><col class="target"></colgroup>
+  <thead><tr><th>Data</th><th>Estudo</th><th>Foco</th><th>Tarefas</th><th>Meta</th></tr></thead>
+  <tbody>
+    <tr class="prova">
+      <td>11/01</td>
+      <th scope="row"><span>Prova</span><br>Prova — appello de 11/01</th>
+      <td>Múltipla escolha · Completamentos em italiano</td>
+      <td><div>□ Conferir local, horário e documento</div><div>□ Comparecer ao appello</div></td>
+      <td class="number">—</td>
+    </tr>
+  </tbody>
+</table>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,939 @@
+{
+  "id": "l-traduzione-destino",
+  "versao": 2,
+  "abertura": "Siga a leitura do mRNA no ribossomo e as modificações que determinam o destino das proteínas.",
+  "secoes": [
+    {
+      "titulo": "Código e carregamento do tRNA",
+      "titulo_it": "Codice e caricamento del tRNA",
+      "blocos": [
+        {
+          "texto": "O código genético (*codice genetico*) é formado por 64 tripletes: 61 especificam aminoácidos e UAA, UAG e UGA são paradas no código padrão. AUG especifica metionina e é o início mais comum, fixando a fase de leitura. O código é degenerado, pois vários códons podem especificar o mesmo aminoácido, e quase universal, com exceções como algumas atribuições mitocondriais. Aminoacil-tRNA sintetases (*amminoacil-tRNA sintetasi*) usam ATP para associar cada aminoácido a seu tRNA correspondente."
+        },
+        {
+          "complemento": "A região de três bases do tRNA é o anticódon, que se emparelha com o códon do mRNA. A outra ponta carrega o aminoácido."
+        },
+        {
+          "complemento": "Se o tRNA estiver carregado com um aminoácido incorreto, a correspondência códon–anticódon pode continuar perfeita. Por isso a seletividade das sintetases é decisiva."
+        },
+        {
+          "prova": "**Metionina** é o aminoácido indicado por AUG no código padrão. Em bactérias, o tRNA iniciador normalmente carrega formilmetionina."
+        }
+      ]
+    },
+    {
+      "titulo": "Iniciação e os sítios do ribossomo",
+      "titulo_it": "Inizio e siti del ribosoma",
+      "blocos": [
+        {
+          "texto": "Ribossomos citosólicos eucarióticos 80S reúnem 40S e 60S. Os bacterianos 70S reúnem 30S e 50S. Na iniciação eucariótica dependente de cap, eIF4E liga o cap 5′. A subunidade 40S com o tRNA iniciador escaneia a UTR até reconhecer um AUG em contexto adequado de Kozak, frequentemente o primeiro. O tRNA iniciador com Met entra no sítio P. A subunidade 60S se junta para formar o ribossomo competente."
+        },
+        {
+          "complemento": "Um grampo estável na UTR 5′ pode dificultar o escaneamento. O mRNA pode existir em abundância e mesmo assim produzir pouca proteína."
+        },
+        {
+          "complemento": "Um primeiro AUG em contexto fraco pode ser ignorado. O contexto de Kozak ajuda a distinguir um início funcional de um AUG qualquer."
+        },
+        {
+          "prova": "**P** recebe o tRNA iniciador com metionina. Os próximos aminoacil-tRNAs são acomodados no sítio **A**."
+        },
+        {
+          "tabela": {
+            "cab": [
+              "Sítio",
+              "Papel"
+            ],
+            "linhas": [
+              [
+                "A",
+                "Entrada do aminoacil-tRNA ou do fator de liberação no stop"
+              ],
+              [
+                "P",
+                "Posição do peptidil-tRNA e do tRNA iniciador"
+              ],
+              [
+                "E",
+                "Saída do tRNA descarregado"
+              ]
+            ]
+          }
+        },
+        {
+          "modelo": "l-traduzione-destino",
+          "etapa": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Alongamento e terminação",
+      "titulo_it": "Allungamento e terminazione",
+      "blocos": [
+        {
+          "texto": "No alongamento, EF-Tu bacteriano ou eEF1A eucariótico entrega o aminoacil-tRNA com GTP. A peptidil-transferase (*peptidil-transferasi*) transfere a cadeia de P ao aminoácido em A, formando ligação peptídica por aminólise do éster do peptidil-tRNA. Na translocação, o tRNA peptidil passa de A para P, e o descarregado passa de P para E. Quando um stop chega a A, fatores de liberação (*fattori di rilascio*) promovem a hidrólise do peptidil-tRNA e soltam a cadeia."
+        },
+        {
+          "complemento": "Em uma condensação entre dois aminoácidos livres o balanço formal libera água. No ribossomo, a cadeia está ligada a tRNA por um éster: no alongamento sai o tRNA descarregado. Na terminação entra água como reagente da hidrólise."
+        },
+        {
+          "complemento": "Em polissomos, vários ribossomos traduzem ao mesmo tempo regiões diferentes de um mesmo mRNA. Tetraciclina atua na 30S bacteriana, dificultando a entrada do tRNA, e cloranfenicol atua no centro peptidil-transferase da 50S."
+        },
+        {
+          "prova": "Na prova (2º appello 2025) a ligação peptídica é tratada como **condensação**: une o carboxila de um aminoácido ao amino do seguinte e libera uma molécula de **acqua**. Responda *acqua*. Na terminação, o stop no sítio A é reconhecido pelos **fattori di rilascio**."
+        },
+        {
+          "modelo": "l-traduzione-destino",
+          "etapa": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Dobramento e destino",
+      "titulo_it": "Ripiegamento e destino",
+      "blocos": [
+        {
+          "texto": "Chaperonas (*chaperoni*) auxiliam o dobramento. O sistema ubiquitina–proteassomo remove muitas proteínas regulatórias, danificadas ou mal dobradas. Quinases adicionam fosfato, e fosfatases removem. Acetiltransferases e desacetilases regulam acetilação. Ubiquitina-ligases conjugam ubiquitina, e desubiquitinases a removem. Quando o colesterol celular cai, SREBP pode seguir do retículo ao Golgi, onde clivagens liberam seu domínio regulador para o núcleo."
+        },
+        {
+          "complemento": "Chaperonas favorecem o dobramento sem virar parte da estrutura final. Se a recuperação falha, algumas proteínas acabam encaminhadas ao proteassomo."
+        },
+        {
+          "complemento": "Nem toda ubiquitinação sinaliza degradação. O efeito depende do tipo de marca e dos leitores que a reconhecem."
+        },
+        {
+          "prova": "**Fosfatasi** remove fosfato. O motivo **coiled-coil** é formado por 2–4 **eliche** (α-hélices) enroladas umas nas outras por interações hidrofóbicas (2º appello 2025). Em SREBP, o processamento é no Golgi e o fragmento regulador atua no **nucleo**."
+        }
+      ]
+    }
+  ],
+  "resumo": [
+    "AUG em contexto favorável define a fase de leitura.",
+    "O tRNA iniciador ocupa o sítio P.",
+    "Fatores de liberação reconhecem o stop e promovem hidrólise.",
+    "Modificações e proteólise regulam o destino das proteínas."
+  ],
+  "vocabulario": [
+    [
+      "codone",
+      "códon",
+      "Triplete do mRNA que especifica um aminoácido ou uma parada."
+    ],
+    [
+      "anticodone",
+      "anticódon",
+      "Triplete do tRNA que reconhece um códon complementar."
+    ],
+    [
+      "cornice di lettura",
+      "fase de leitura",
+      "Agrupamento dos nucleotídeos em tripletes sucessivos."
+    ],
+    [
+      "metionina",
+      "metionina",
+      "É codificada por AUG no código padrão."
+    ],
+    [
+      "amminoacil-tRNA sintetasi",
+      "aminoacil-tRNA sintetase",
+      "Liga um aminoácido ao tRNA apropriado."
+    ],
+    [
+      "scansione",
+      "escaneamento",
+      "Movimento da subunidade pequena até o sítio de início."
+    ],
+    [
+      "forcina",
+      "grampo",
+      "Uma estrutura estável na UTR pode prejudicar a iniciação."
+    ],
+    [
+      "contesto di Kozak",
+      "contexto de Kozak",
+      "Bases ao redor do AUG que favorecem seu reconhecimento."
+    ],
+    [
+      "peptidil-transferasi",
+      "peptidil-transferase",
+      "Centro ribossômico que catalisa a transferência da cadeia."
+    ],
+    [
+      "fattore di rilascio",
+      "fator de liberação",
+      "Reconhece stop e promove hidrólise do peptidil-tRNA."
+    ],
+    [
+      "polisoma",
+      "polissomo",
+      "Vários ribossomos traduzindo um mesmo mRNA."
+    ],
+    [
+      "chaperone",
+      "chaperona",
+      "Auxilia o dobramento proteico."
+    ],
+    [
+      "fosfatasi",
+      "fosfatase",
+      "Remove grupos fosfato de substratos."
+    ],
+    [
+      "deubiquitinasi",
+      "desubiquitinase",
+      "Remove ubiquitina de uma proteína conjugada."
+    ],
+    [
+      "proteasoma",
+      "proteassomo",
+      "Complexo que degrada substratos proteicos selecionados."
+    ],
+    [
+      "inizio",
+      "iniciação"
+    ],
+    [
+      "allungamento",
+      "alongamento"
+    ],
+    [
+      "terminazione",
+      "terminação"
+    ],
+    [
+      "traslocazione",
+      "translocação"
+    ],
+    [
+      "subunità maggiore",
+      "subunidade grande"
+    ],
+    [
+      "subunità minore",
+      "subunidade pequena"
+    ],
+    [
+      "acqua",
+      "água"
+    ],
+    [
+      "chinasi",
+      "quinase"
+    ],
+    [
+      "acetiltransferasi",
+      "acetiltransferase"
+    ],
+    [
+      "ubiquitina ligasi",
+      "ubiquitina-ligase"
+    ]
+  ],
+  "img_pedidos": [],
+  "quiz": [
+    {
+      "id": "q-traduzione-destino-01",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "O que quer dizer degeneração do código genético?",
+      "q_it": "Che cosa indica la degenerazione del codice genetico?",
+      "nivel": "base",
+      "opts": [
+        "Mais de um códon pode designar o mesmo aminoácido",
+        "Um códon sempre designa vários aminoácidos",
+        "A fase muda a cada códon",
+        "O anticódon é sempre idêntico ao códon",
+        "Todo aminoácido tem o mesmo número de códons"
+      ],
+      "opts_it": [
+        "Più codoni possono indicare lo stesso amminoacido",
+        "Un codone indica sempre più amminoacidi",
+        "La cornice cambia a ogni codone",
+        "L’anticodone è sempre identico al codone",
+        "Tutti gli amminoacidi hanno lo stesso numero di codoni"
+      ],
+      "ex": "Isso é degeneração do código.",
+      "exp": [
+        "Compare códons diferentes com seus produtos.",
+        "A redundância é no sentido de vários códons por aminoácido.",
+        "Isso é degeneração do código."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-02",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Se a sintetase carrega um tRNA com o aminoácido errado, qual etapa perdeu fidelidade?",
+      "q_it": "Se una sintetasi carica un tRNA con l’amminoacido sbagliato, quale tappa ha perso fedeltà?",
+      "nivel": "prova",
+      "opts": [
+        "Aminoacilação",
+        "Leitura do stop",
+        "Translocação",
+        "Transcrição",
+        "Hidrólise de terminação"
+      ],
+      "opts_it": [
+        "Amminoacilazione",
+        "Lettura dello stop",
+        "Traslocazione",
+        "Trascrizione",
+        "Idrolisi di terminazione"
+      ],
+      "ex": "A falha é na aminoacilação.",
+      "exp": [
+        "O erro já existe antes da entrada do tRNA.",
+        "O anticódon pode continuar correto.",
+        "A falha é na aminoacilação."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-03",
+      "secao": 0,
+      "tipo": "mc",
+      "q": "Qual é o número de tripletes possíveis com quatro bases?",
+      "q_it": "Quante triplette sono possibili con quattro basi?",
+      "nivel": "base",
+      "opts": [
+        "64",
+        "61",
+        "20",
+        "16",
+        "32"
+      ],
+      "opts_it": [
+        "64",
+        "61",
+        "20",
+        "16",
+        "32"
+      ],
+      "ex": "Há 64 códons, incluindo os de parada.",
+      "exp": [
+        "Cada posição admite quatro bases.",
+        "O cálculo é 4 × 4 × 4.",
+        "Há 64 códons, incluindo os de parada."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-04",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "No código padrão, o aminoácido especificado por AUG é ……",
+      "q_it": "Nel codice standard l’amminoacido specificato da AUG è la ……",
+      "nivel": "base",
+      "acc": [
+        "metionina"
+      ],
+      "acc_it": [
+        "metionina"
+      ],
+      "ex": "**metionina** (metionina). Seu significado padrão é metionina.",
+      "exp": [
+        "AUG pode marcar o início da tradução.",
+        "Esse mesmo códon também pode aparecer no meio da região codificadora.",
+        "Seu significado padrão é metionina."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-05",
+      "secao": 0,
+      "tipo": "cp",
+      "q": "O triplete do tRNA complementar a um códon é o ……",
+      "q_it": "La tripletta del tRNA complementare a un codone è l’……",
+      "nivel": "base",
+      "acc": [
+        "anticódon"
+      ],
+      "acc_it": [
+        "anticodone"
+      ],
+      "ex": "**anticodone** (anticódon). Essa região é o anticódon.",
+      "exp": [
+        "O códon fica no mRNA.",
+        "O tRNA tem três bases que o reconhecem.",
+        "Essa região é o anticódon."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-06",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "O que pode acontecer se um grampo estável surgir entre o cap e o AUG?",
+      "q_it": "Che cosa può accadere se compare una forcina stabile tra il cappuccio e AUG?",
+      "nivel": "prova",
+      "opts": [
+        "Menor iniciação por dificuldade de escaneamento",
+        "Menor transcrição por inibição da Pol I",
+        "Parada imediata em UGA",
+        "Mais carregamento do tRNA iniciador",
+        "Substituição de 40S por 30S"
+      ],
+      "opts_it": [
+        "Minore inizio per ostacolo alla scansione",
+        "Minore trascrizione per inibizione della Pol I",
+        "Arresto immediato su UGA",
+        "Più caricamento del tRNA iniziatore",
+        "Sostituzione di 40S con 30S"
+      ],
+      "ex": "Um grampo estável pode reduzir a iniciação.",
+      "exp": [
+        "A alteração ocorre antes do AUG.",
+        "A 40S precisa alcançar o sítio de início.",
+        "Um grampo estável pode reduzir a iniciação."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-07",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual fator se liga diretamente ao cap 5′?",
+      "q_it": "Quale fattore lega direttamente il cappuccio 5′?",
+      "nivel": "base",
+      "opts": [
+        "eIF4E",
+        "eEF1A",
+        "eRF1",
+        "EF-Tu",
+        "SRSF1"
+      ],
+      "opts_it": [
+        "eIF4E",
+        "eEF1A",
+        "eRF1",
+        "EF-Tu",
+        "SRSF1"
+      ],
+      "ex": "eIF4E é o fator que reconhece o cap.",
+      "exp": [
+        "O cap precisa ser reconhecido para recrutamento do complexo de iniciação.",
+        "Fatores de alongamento e liberação vêm depois.",
+        "eIF4E é o fator que reconhece o cap."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-08",
+      "secao": 1,
+      "tipo": "mc",
+      "q": "Qual par forma o ribossomo citosólico eucariótico?",
+      "q_it": "Quale coppia forma il ribosoma citosolico eucariotico?",
+      "nivel": "base",
+      "opts": [
+        "40S e 60S",
+        "30S e 50S",
+        "40S e 50S",
+        "30S e 60S",
+        "18S e 28S"
+      ],
+      "opts_it": [
+        "40S e 60S",
+        "30S e 50S",
+        "40S e 50S",
+        "30S e 60S",
+        "18S e 28S"
+      ],
+      "ex": "As subunidades do 80S são 40S e 60S.",
+      "exp": [
+        "A montagem envolve duas subunidades completas.",
+        "18S e 28S são rRNAs, não subunidades inteiras.",
+        "As subunidades do 80S são 40S e 60S."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-09",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "Na iniciação, o tRNA iniciador ocupa o sítio ……",
+      "q_it": "Durante l’inizio il tRNA iniziatore occupa il sito ……",
+      "nivel": "base",
+      "acc": [
+        "P"
+      ],
+      "acc_it": [
+        "P"
+      ],
+      "ex": "**P** (P). O iniciador ocupa P.",
+      "exp": [
+        "O tRNA iniciador define a posição do AUG.",
+        "O próximo aminoacil-tRNA vai ao sítio A.",
+        "O iniciador ocupa P."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-10",
+      "secao": 1,
+      "tipo": "cp",
+      "q": "A sequência que favorece reconhecimento eucariótico de AUG leva o nome de ……",
+      "q_it": "La sequenza che favorisce il riconoscimento eucariotico di AUG prende il nome di ……",
+      "nivel": "base",
+      "acc": [
+        "Kozak"
+      ],
+      "acc_it": [
+        "Kozak"
+      ],
+      "ex": "**Kozak** (Kozak). Esse contexto é chamado de Kozak.",
+      "exp": [
+        "A identidade do triplete sozinha não explica a escolha do início.",
+        "As bases vizinhas afetam o reconhecimento.",
+        "Esse contexto é chamado de Kozak."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-11",
+      "secao": 1,
+      "tipo": "ordem",
+      "q": "Ordene da ligação ao cap à montagem do ribossomo 80S.",
+      "q_it": "Si ordinino gli eventi dal legame al cappuccio alla formazione del ribosoma 80S.",
+      "nivel": "prova",
+      "opts": [
+        "Ligação de eIF4E ao cap",
+        "Recrutamento do complexo com 40S e tRNA iniciador",
+        "Escaneamento até o AUG",
+        "Reconhecimento do AUG no sítio P",
+        "Associação da 60S"
+      ],
+      "opts_it": [
+        "Legame di eIF4E al cappuccio",
+        "Reclutamento del complesso con 40S e tRNA iniziatore",
+        "Scansione fino ad AUG",
+        "Riconoscimento di AUG nel sito P",
+        "Associazione della 60S"
+      ],
+      "ex": "A 60S se associa após o reconhecimento.",
+      "exp": [
+        "A iniciação dependente de cap começa no extremo 5′.",
+        "O complexo 40S escaneia e fixa o início no sítio P.",
+        "A 60S se associa após o reconhecimento."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-17",
+      "secao": 1,
+      "tipo": "ordem",
+      "q": "Ordene do escaneamento à primeira ligação peptídica.",
+      "q_it": "Si ordinino le tappe dalla scansione al primo legame peptidico.",
+      "nivel": "prova",
+      "opts": [
+        "Escaneamento da UTR 5′",
+        "Pareamento do tRNA iniciador com AUG",
+        "Associação da subunidade 60S",
+        "Chegada de aminoacil-tRNA ao sítio A",
+        "Transferência ao aminoácido em A"
+      ],
+      "opts_it": [
+        "Scansione della UTR 5′",
+        "Appaiamento del tRNA iniziatore con AUG",
+        "Associazione della subunità 60S",
+        "Arrivo dell’amminoacil-tRNA nel sito A",
+        "Trasferimento all’amminoacido in A"
+      ],
+      "ex": "O pareamento em AUG fixa o início. A 60S se associa antes da chegada do primeiro tRNA de alongamento.",
+      "exp": [
+        "O complexo percorre a UTR e o tRNA iniciador reconhece AUG.",
+        "A 60S se junta e completa o ribossomo competente para alongamento.",
+        "O próximo tRNA chega a A e recebe a cadeia."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-12",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "O que ocupa A quando um UAG chega ao ribossomo que usa o código padrão?",
+      "q_it": "Che cosa occupa A quando arriva un UAG in un ribosoma che usa il codice standard?",
+      "nivel": "prova",
+      "opts": [
+        "Fator de liberação",
+        "tRNA iniciador",
+        "tRNA de triptofano",
+        "DNA polimerase",
+        "eIF4E"
+      ],
+      "opts_it": [
+        "Fattore di rilascio",
+        "tRNA iniziatore",
+        "tRNA del triptofano",
+        "DNA polimerasi",
+        "eIF4E"
+      ],
+      "ex": "O fator de liberação promove a saída da cadeia.",
+      "exp": [
+        "UAG é stop em condições usuais.",
+        "O sítio A recebe uma proteína que reconhece esse sinal.",
+        "O fator de liberação promove a saída da cadeia."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-13",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual reação libera a cadeia completa do tRNA no sítio P?",
+      "q_it": "Quale reazione libera la catena completa dal tRNA nel sito P?",
+      "nivel": "prova",
+      "opts": [
+        "Hidrólise de um éster",
+        "Hidrólise de todas as ligações peptídicas",
+        "Fosforilação de uma serina",
+        "Aminoacilação com ATP",
+        "Desaminação do aminoácido terminal"
+      ],
+      "opts_it": [
+        "Idrolisi di un estere",
+        "Idrolisi di tutti i legami peptidici",
+        "Fosforilazione di una serina",
+        "Amminoacilazione con ATP",
+        "Deamminazione dell’amminoacido terminale"
+      ],
+      "ex": "Ocorre hidrólise do éster.",
+      "exp": [
+        "O peptídeo está ancorado ao tRNA por éster.",
+        "Na terminação, água reage para separar a cadeia do tRNA.",
+        "Ocorre hidrólise do éster."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-14",
+      "secao": 2,
+      "tipo": "mc",
+      "q": "Qual alvo explica a ação do cloranfenicol?",
+      "q_it": "Quale bersaglio spiega l’azione del cloramfenicolo?",
+      "nivel": "base",
+      "opts": [
+        "Centro peptidil-transferase da 50S",
+        "Sítio de ligação ao cap",
+        "Sítio de entrada de tRNA na 30S",
+        "DNA girase",
+        "RNA polimerase II"
+      ],
+      "opts_it": [
+        "Centro peptidil-transferasico della 50S",
+        "Sito di legame al cappuccio",
+        "Sito d’ingresso del tRNA nella 30S",
+        "DNA girasi",
+        "RNA polimerasi II"
+      ],
+      "ex": "O cloranfenicol afeta a peptidil-transferase.",
+      "exp": [
+        "É um inibidor da síntese proteica bacteriana.",
+        "Seu alvo fica na subunidade grande.",
+        "O cloranfenicol afeta a peptidil-transferase."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-15",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "Na formação da ligação peptídica, a carboxila de um aminoácido reage com o grupo amino do seguinte; como em toda condensação, é liberada uma molécula de ……",
+      "q_it": "Nella formazione del legame peptidico, il carbossile di un amminoacido reagisce con il gruppo amminico del successivo; come in ogni condensazione, si libera una molecola di ……",
+      "nivel": "base",
+      "acc": [
+        "água",
+        "H2O"
+      ],
+      "acc_it": [
+        "acqua",
+        "H2O"
+      ],
+      "ex": "**acqua** (água). A ligação peptídica é uma ligação amídica C–N formada por condensação, com saída de água.",
+      "exp": [
+        "A carboxila (–COOH) perde –OH e o amino (–NH₂) perde um H.",
+        "Esses átomos saem juntos como H₂O: é uma reação de condensação.",
+        "Forma-se uma ligação covalente C–N, a ligação peptídica.",
+        "No ribossomo, o processo é catalisado pela peptidil-transferase da subunidade maior (um rRNA: ribozima).",
+        "Para a prova, responda acqua."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-16",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "O sítio que recebe o fator de liberação diante de um stop é ……",
+      "q_it": "Il sito che accoglie il fattore di rilascio davanti a uno stop è ……",
+      "nivel": "base",
+      "acc": [
+        "A"
+      ],
+      "acc_it": [
+        "A"
+      ],
+      "ex": "**A** (A). O fator ocupa A.",
+      "exp": [
+        "O stop chega ao sítio de decodificação.",
+        "O fator entra onde chegaria um aminoacil-tRNA durante alongamento.",
+        "O fator ocupa A."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-24",
+      "secao": 2,
+      "tipo": "cp",
+      "q": "As proteínas que reconhecem um stop e promovem a hidrólise são fatores de ……",
+      "q_it": "Le proteine che riconoscono uno stop e promuovono l’idrolisi sono fattori di ……",
+      "nivel": "prova",
+      "acc": [
+        "liberação"
+      ],
+      "acc_it": [
+        "rilascio"
+      ],
+      "ex": "**rilascio** (liberação). São fatores de liberação.",
+      "exp": [
+        "O stop ocupa o sítio A.",
+        "A proteína promove a separação da cadeia de seu tRNA.",
+        "São fatores de liberação."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-18",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual enzima remove um fosfato covalente de uma proteína?",
+      "q_it": "Quale enzima rimuove un fosfato covalente da una proteina?",
+      "nivel": "base",
+      "opts": [
+        "Fosfatase",
+        "Quinase",
+        "Desacetilase",
+        "Ubiquitina-ligase",
+        "Protease"
+      ],
+      "opts_it": [
+        "Fosfatasi",
+        "Chinasi",
+        "Deacetilasi",
+        "Ubiquitina ligasi",
+        "Proteasi"
+      ],
+      "ex": "A remoção cabe à fosfatase.",
+      "exp": [
+        "A modificação a remover é um fosfato.",
+        "Uma quinase geralmente adiciona esse grupo ao substrato.",
+        "A remoção cabe à fosfatase."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-19",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Em que compartimento é clivado SREBP durante sua ativação clássica?",
+      "q_it": "In quale compartimento viene tagliato SREBP durante la sua attivazione classica?",
+      "nivel": "prova",
+      "opts": [
+        "Golgi",
+        "Proteassomo citosólico",
+        "Membrana plasmática",
+        "Nucléolo",
+        "Matriz mitocondrial"
+      ],
+      "opts_it": [
+        "Golgi",
+        "Proteasoma citosolico",
+        "Membrana plasmatica",
+        "Nucleolo",
+        "Matrice mitocondriale"
+      ],
+      "ex": "A clivagem ocorre no Golgi.",
+      "exp": [
+        "SREBP é precursor de membrana do RE.",
+        "O transporte o leva até as proteases que liberam seu domínio regulatório.",
+        "A clivagem ocorre no Golgi."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-20",
+      "secao": 3,
+      "tipo": "mc",
+      "q": "Qual enzima desfaz a conjugação de ubiquitina?",
+      "q_it": "Quale enzima rimuove l’ubiquitina coniugata?",
+      "nivel": "prova",
+      "opts": [
+        "Desubiquitinase",
+        "Ubiquitina-ligase",
+        "Quinase",
+        "Acetiltransferase",
+        "Fosfatase"
+      ],
+      "opts_it": [
+        "Deubiquitinasi",
+        "Ubiquitina ligasi",
+        "Chinasi",
+        "Acetiltransferasi",
+        "Fosfatasi"
+      ],
+      "ex": "A desubiquitinase remove ubiquitina do conjugado.",
+      "exp": [
+        "A marca é uma pequena proteína covalentemente ligada.",
+        "A ligase favorece a conjugação.",
+        "A desubiquitinase remove ubiquitina do conjugado."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-21",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "A enzima que remove fosfato de uma proteína é a ……",
+      "q_it": "L’enzima che rimuove un fosfato da una proteina è la ……",
+      "nivel": "base",
+      "acc": [
+        "fosfatase",
+        "fosfatases"
+      ],
+      "acc_it": [
+        "fosfatasi"
+      ],
+      "ex": "**fosfatasi** (fosfatase). A enzima é uma fosfatase.",
+      "exp": [
+        "Identifique a modificação como fosforilação.",
+        "A reação pedida desfaz essa marca.",
+        "A enzima é uma fosfatase."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-22",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O complexo que degrada muitas proteínas marcadas com cadeias de ubiquitina é o ……",
+      "q_it": "Il complesso che degrada molte proteine marcate con catene di ubiquitina è il ……",
+      "nivel": "base",
+      "acc": [
+        "proteassomo",
+        "proteassoma"
+      ],
+      "acc_it": [
+        "proteasoma"
+      ],
+      "ex": "**proteasoma** (proteassomo). Trata-se do proteassomo.",
+      "exp": [
+        "Cadeias apropriadas de ubiquitina são reconhecidas por uma máquina proteolítica.",
+        "O substrato é desenovelado e degradado no núcleo catalítico do complexo.",
+        "Trata-se do proteassomo."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-23",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "O domínio regulador de SREBP liberado por clivagem se dirige ao ……",
+      "q_it": "Il dominio regolatore di SREBP liberato dal taglio raggiunge il ……",
+      "nivel": "base",
+      "acc": [
+        "núcleo"
+      ],
+      "acc_it": [
+        "nucleo"
+      ],
+      "ex": "**nucleo** (núcleo). O domínio vai ao núcleo.",
+      "exp": [
+        "O fragmento liberado atua como fator de transcrição.",
+        "Seu destino tem os genes-alvo.",
+        "O domínio vai ao núcleo."
+      ]
+    },
+    {
+      "id": "q-traduzione-destino-coiled",
+      "secao": 3,
+      "tipo": "cp",
+      "q": "Na queratina e na miosina, cadeias vizinhas se torcem juntas num coiled-coil, um feixe que costuma reunir de duas a quatro α-……",
+      "q_it": "Nella cheratina e nella miosina catene vicine si attorcigliano in un coiled-coil, un fascio che di solito riunisce da due a quattro α-……",
+      "nivel": "prova",
+      "acc": [
+        "hélices",
+        "hélices alfa",
+        "alfa-hélices",
+        "hélice"
+      ],
+      "acc_it": [
+        "eliche",
+        "eliche alfa",
+        "alfa eliche",
+        "α-eliche",
+        "elica"
+      ],
+      "ex": "**eliche** (hélices α). Coiled-coil = 2–4 α-hélices enroladas como uma corda.",
+      "exp": [
+        "É um motivo de estrutura secundária/terciária de proteínas, não do DNA.",
+        "Cada fita é uma α-hélice anfipática: resíduos hidrofóbicos a cada 3–4 posições ficam voltados para a hélice vizinha.",
+        "As hélices se enrolam entre si (super-hélice) e o núcleo hidrofóbico estabiliza o conjunto.",
+        "Exemplos: queratina e outros filamentos intermediários, miosina, fatores de transcrição com zíper de leucina.",
+        "Pegadinha: não confunda com a dupla hélice (doppia elica) do DNA."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "Qual termo descreve o conceito? Triplete do mRNA que especifica um aminoácido ou uma parada.",
+      "verso": "Códon",
+      "it": "codone"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Triplete do tRNA que reconhece um códon complementar.",
+      "verso": "Anticódon",
+      "it": "anticodone"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Agrupamento dos nucleotídeos em tripletes sucessivos.",
+      "verso": "Fase de leitura",
+      "it": "cornice di lettura"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? É codificada por AUG no código padrão.",
+      "verso": "Metionina",
+      "it": "metionina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Liga um aminoácido ao tRNA apropriado.",
+      "verso": "Aminoacil-tRNA sintetase",
+      "it": "amminoacil-tRNA sintetasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Movimento da subunidade pequena até o sítio de início.",
+      "verso": "Escaneamento",
+      "it": "scansione"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Uma estrutura estável na UTR pode prejudicar a iniciação.",
+      "verso": "Grampo",
+      "it": "forcina"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Bases ao redor do AUG que favorecem seu reconhecimento.",
+      "verso": "Contexto de Kozak",
+      "it": "contesto di Kozak"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Centro ribossômico que catalisa a transferência da cadeia.",
+      "verso": "Peptidil-transferase",
+      "it": "peptidil-transferasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Reconhece stop e promove hidrólise do peptidil-tRNA.",
+      "verso": "Fator de liberação",
+      "it": "fattore di rilascio"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Vários ribossomos traduzindo um mesmo mRNA.",
+      "verso": "Polissomo",
+      "it": "polisoma"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Auxilia o dobramento proteico.",
+      "verso": "Chaperona",
+      "it": "chaperone"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Remove grupos fosfato de substratos.",
+      "verso": "Fosfatase",
+      "it": "fosfatasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Remove ubiquitina de uma proteína conjugada.",
+      "verso": "Desubiquitinase",
+      "it": "deubiquitinasi"
+    },
+    {
+      "frente": "Qual termo descreve o conceito? Complexo que degrada substratos proteicos selecionados.",
+      "verso": "Proteassomo",
+      "it": "proteasoma"
+    }
+  ]
+}

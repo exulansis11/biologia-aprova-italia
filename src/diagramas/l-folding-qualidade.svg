@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="328" viewBox="0 0 340 328" role="img" aria-label="Triagem de glicoproteínas">
+  <title>Triagem de glicoproteínas</title>
+  <desc>O substrato monoglicosilado liga calnexina ou calreticulina. Após perda da glicose, a carga pode sair, ganhar glicose para outro ciclo ou, se o defeito persistir, seguir para ERAD.</desc>
+  <defs>
+    <marker id="l-folding-qualidade-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--hema, #d0c1ff)"/></marker>
+    <marker id="l-folding-qualidade-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ok, #9bd9bf)"/></marker>
+    <marker id="l-folding-qualidade-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--eosin, #f395b1)"/></marker>
+  </defs>
+  <rect x="1" y="1" width="338" height="326" rx="14" fill="var(--panel, #162225)" stroke="var(--line, #34464d)"/>
+  <g fill="currentColor" text-anchor="middle" font-family="inherit" font-size="14">
+    <text x="170" y="27" font-size="17" font-weight="700">Triagem de glicoproteínas</text>
+    <g>
+    <rect x="51" y="46" width="238" height="52" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="68" font-weight="650">Calnexina ou calreticulina</text>
+    <text x="170" y="86" fill="var(--muted, #b3c4c7)" font-size="12">ligação ao glicano com 1 glicose</text>
+  </g>
+    <path d="M170 99V132" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-folding-qualidade-v)"/>
+    <g>
+    <rect x="90" y="134" width="160" height="51" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--hema, #d0c1ff)"/>
+    <text x="170" y="155.5" font-weight="650">Glicoproteína liberada</text>
+    <text x="170" y="173.5" fill="var(--muted, #b3c4c7)" font-size="12">retirada da glicose terminal</text>
+  </g>
+    <path d="M110 186L75 231" fill="none" stroke="var(--ok, #9bd9bf)" stroke-width="1.8" marker-end="url(#l-folding-qualidade-g)"/>
+    <path d="M230 186L267 231" fill="none" stroke="var(--eosin, #f395b1)" stroke-width="1.8" marker-end="url(#l-folding-qualidade-r)"/>
+    <g>
+    <rect x="16" y="234" width="137" height="50" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--ok, #9bd9bf)"/>
+    <text x="84.5" y="255" font-weight="650">Dobramento correto</text>
+    <text x="84.5" y="273" fill="var(--muted, #b3c4c7)" font-size="12">saída para o Golgi</text>
+  </g>
+    <g>
+    <rect x="187" y="234" width="137" height="50" rx="10" fill="var(--surface, #1d2b2f)" stroke="var(--eosin, #f395b1)"/>
+    <text x="255.5" y="255" font-weight="650">Erro persistente</text>
+    <text x="255.5" y="273" fill="var(--muted, #b3c4c7)" font-size="12">ERAD e proteassoma</text>
+  </g>
+    <path d="M251 156H314V74H291" fill="none" stroke="var(--hema, #d0c1ff)" stroke-width="1.8" marker-end="url(#l-folding-qualidade-v)"/>
+    <text x="169" y="306" font-size="12" fill="var(--muted, #b3c4c7)">Erro reversível: recolocar glicose e repetir o ciclo</text>
+  </g>
+</svg>

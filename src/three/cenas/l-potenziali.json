@@ -1,0 +1,172 @@
+{
+  "id": "l-potenziali",
+  "titulo": "Propagação axonal e transmissão sináptica",
+  "licao": "l-potenziali",
+  "secao": 2,
+  "estruturas": {
+    "axonio": {
+      "id": "axonio",
+      "secao": 7,
+      "nome": "Axônio",
+      "nome_it": "assone",
+      "pt": "A frente de despolarização se regenera ao abrir canais na região vizinha."
+    },
+    "canal-na": {
+      "id": "canal-na",
+      "secao": 7,
+      "nome": "Canal de Na⁺",
+      "nome_it": "canale del sodio",
+      "pt": "O canal abre rapidamente com a despolarização e em seguida se inativa."
+    },
+    "canal-k": {
+      "id": "canal-k",
+      "secao": 7,
+      "nome": "Canal de K⁺",
+      "nome_it": "canale del potassio",
+      "pt": "A abertura retardada favorece a repolarização pela saída de K⁺."
+    },
+    "curva": {
+      "id": "curva",
+      "secao": 2,
+      "nome": "Curva de Vm",
+      "nome_it": "curva del potenziale",
+      "pt": "O ponto marca a fase no trecho indicado do axônio. Os valores ilustram um impulso neuronal típico."
+    },
+    "terminal": {
+      "id": "terminal",
+      "secao": 8,
+      "nome": "Terminal pré-sináptico",
+      "nome_it": "terminale presinaptico",
+      "pt": "A chegada do impulso despolariza a membrana do terminal."
+    },
+    "canal-ca": {
+      "id": "canal-ca",
+      "secao": 8,
+      "nome": "Canal de Ca²⁺",
+      "nome_it": "canale del calcio",
+      "pt": "A despolarização abre o canal e permite a entrada de cálcio."
+    },
+    "calcio": {
+      "id": "calcio",
+      "secao": 8,
+      "nome": "Cálcio",
+      "nome_it": "calcio",
+      "pt": "O aumento local de Ca²⁺ desencadeia a fusão de vesículas."
+    },
+    "vesicula": {
+      "id": "vesicula",
+      "secao": 8,
+      "nome": "Vesícula sináptica",
+      "nome_it": "vescicola sinaptica",
+      "pt": "Armazena neurotransmissor e o libera por exocitose."
+    },
+    "transmissor": {
+      "id": "transmissor",
+      "secao": 8,
+      "nome": "Neurotransmissor",
+      "nome_it": "neurotrasmettitore",
+      "pt": "Difunde pela fenda e se liga ao receptor na célula seguinte."
+    },
+    "receptor": {
+      "id": "receptor",
+      "secao": 8,
+      "nome": "Receptor ionotrópico",
+      "nome_it": "recettore ionotropico",
+      "pt": "O exemplo mostra um receptor excitatório controlado por ligante."
+    },
+    "pos": {
+      "id": "pos",
+      "secao": 9,
+      "nome": "Membrana pós-sináptica",
+      "nome_it": "membrana postsinaptica",
+      "pt": "A ocupação de receptores pode provocar uma alteração local e graduada de Vm."
+    }
+  },
+  "percursos": {
+    "impulso": {
+      "pt": "Do axônio à sinapse",
+      "etapas": [
+        {
+          "id": "repouso",
+          "destaque": [
+            "axonio",
+            "curva"
+          ],
+          "pt": "Os três trechos do axônio estão em repouso. A curva representa Vm no trecho central, identificado pelo marcador abaixo do axônio."
+        },
+        {
+          "id": "inicio",
+          "destaque": [
+            "axonio",
+            "canal-na",
+            "curva"
+          ],
+          "pt": "A despolarização começa no trecho à esquerda. O trecho central ainda está próximo ao repouso."
+        },
+        {
+          "id": "subida",
+          "destaque": [
+            "axonio",
+            "canal-na",
+            "curva"
+          ],
+          "pt": "A frente chega ao trecho central. Canais de Na⁺ abrem, e a entrada de Na⁺ acompanha a subida de Vm no gráfico."
+        },
+        {
+          "id": "repolarizacao",
+          "destaque": [
+            "axonio",
+            "canal-k",
+            "curva"
+          ],
+          "pt": "A frente alcança o trecho à direita. No trecho central, Na⁺ inativa e K⁺ sai, fazendo Vm cair."
+        },
+        {
+          "id": "retorno",
+          "destaque": [
+            "axonio",
+            "canal-k",
+            "curva"
+          ],
+          "pt": "O trecho central passa por uma breve hiperpolarização enquanto ainda há saída de K⁺. Com o fechamento desses canais, Vm volta ao repouso."
+        },
+        {
+          "id": "terminal",
+          "destaque": [
+            "terminal",
+            "canal-ca",
+            "vesicula"
+          ],
+          "pt": "O impulso chega à membrana pré-sináptica e estimula a abertura dos canais de Ca²⁺."
+        },
+        {
+          "id": "calcio",
+          "destaque": [
+            "canal-ca",
+            "calcio",
+            "vesicula"
+          ],
+          "pt": "O Ca²⁺ entra e o sinal local favorece a aproximação e fusão das vesículas na membrana."
+        },
+        {
+          "id": "exocitose",
+          "destaque": [
+            "vesicula",
+            "transmissor",
+            "receptor"
+          ],
+          "pt": "Uma vesícula funde com a membrana. Os transmissores liberados difundem pela fenda."
+        },
+        {
+          "id": "receptor",
+          "destaque": [
+            "transmissor",
+            "receptor",
+            "pos"
+          ],
+          "pt": "O transmissor ocupa receptores ionotrópicos. Neste exemplo excitatório, íons positivos entram na célula seguinte."
+        }
+      ]
+    }
+  }
+}

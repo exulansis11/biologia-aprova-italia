@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 177" role="img" aria-label="Em corte, o espaço entre as membranas do núcleo continua no lúmen da cisterna do retículo. Ribossomos aparecem no lado citosólico.">
+<title>Do envoltório nuclear ao retículo</title>
+<g font-family="system-ui, sans-serif" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 120Q19 54 74 49H124Q156 49 179 90Q201 119 226 114H292" fill="none" stroke="currentColor" stroke-width="2.5" opacity="1"/>
+<path d="M40 120Q35 64 78 64H130Q147 64 165 98Q187 132 228 128H292" fill="none" stroke="currentColor" stroke-width="2.5" opacity="1"/>
+<path d="M73 55L59 36H31" fill="none" stroke="currentColor" stroke-width="1" opacity="1"/>
+<path d="M243 121V151H185" fill="none" stroke="currentColor" stroke-width="1" opacity="1"/>
+<text x="17" y="28" font-size="14" text-anchor="start">Espaço perinuclear</text>
+<text x="59" y="106" font-size="14" text-anchor="start">Núcleo</text>
+<text x="183" y="167" font-size="14" text-anchor="start">Lúmen do retículo</text>
+<text x="231" y="67" font-size="14" text-anchor="start">Citosol</text>
+<circle cx="133" cy="43" r="3" opacity="1"/>
+<circle cx="155" cy="54" r="3" opacity="1"/>
+<circle cx="177" cy="73" r="3" opacity="1"/>
+<circle cx="198" cy="99" r="3" opacity="1"/>
+<circle cx="228" cy="105" r="3" opacity="1"/>
+<circle cx="253" cy="105" r="3" opacity="1"/>
+<circle cx="279" cy="105" r="3" opacity="1"/>
+</g>
+</svg>

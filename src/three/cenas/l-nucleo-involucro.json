@@ -1,0 +1,124 @@
+{
+  "id": "l-nucleo-involucro",
+  "titulo": "Núcleo em corte, envoltório e poros",
+  "titulo_it": "Nucleo in sezione, involucro e pori",
+  "secao": 2,
+  "percursos": {
+    "anatomia": {
+      "it": "Dal nucleoplasma al citosol",
+      "pt": "Do nucleoplasma ao citosol",
+      "etapas": [
+        {
+          "id": "interior",
+          "destaque": [
+            "nucl",
+            "chrom"
+          ],
+          "it": "Il taglio lascia visibili il nucleolo e la trama della cromatina nel nucleoplasma.",
+          "pt": "O corte expõe o nucléolo e a rede de cromatina no nucleoplasma."
+        },
+        {
+          "id": "envelope",
+          "destaque": [
+            "out",
+            "in",
+            "space",
+            "lam"
+          ],
+          "it": "Si distinguono due membrane e lo spazio perinucleare. La lamina rimane sul lato nucleare.",
+          "pt": "Distinguem-se duas membranas e o espaço perinuclear. A lâmina aparece do lado nuclear."
+        },
+        {
+          "id": "continuity",
+          "destaque": [
+            "er",
+            "out"
+          ],
+          "it": "La membrana nucleare esterna si prolunga nelle cisterne del reticolo.",
+          "pt": "A membrana nuclear externa se prolonga nas cisternas do retículo."
+        },
+        {
+          "id": "pores",
+          "destaque": [
+            "pore",
+            "out",
+            "in"
+          ],
+          "it": "I complessi dei pori collegano i due versanti dell’involucro. Il cesto è orientato verso il nucleoplasma.",
+          "pt": "Os complexos dos poros conectam os dois lados do envoltório. A cesta se volta para o nucleoplasma."
+        }
+      ]
+    }
+  },
+  "relacionada": {
+    "id": "l-nucleo",
+    "it": "Apri il modello del poro e di Ran",
+    "pt": "Abrir a cena do poro e de Ran"
+  },
+  "estruturas": {
+    "nucl": {
+      "id": "nucl",
+      "secao": 0,
+      "it": "Corpo denso riconoscibile dentro il nucleoplasma.",
+      "pt": "Corpo denso reconhecível no nucleoplasma.",
+      "nome": "Nucléolo",
+      "nome_it": "Nucleolo"
+    },
+    "chrom": {
+      "id": "chrom",
+      "secao": 0,
+      "it": "Trama filamentosa distribuita nel nucleo.",
+      "pt": "Material filamentoso distribuído no núcleo.",
+      "nome": "Cromatina",
+      "nome_it": "Cromatina"
+    },
+    "out": {
+      "id": "out",
+      "secao": 1,
+      "it": "Membrana rivolta al citosol, continua con il reticolo.",
+      "pt": "Membrana voltada para o citosol e contínua com o retículo.",
+      "nome": "Membrana externa",
+      "nome_it": "Membrana esterna"
+    },
+    "in": {
+      "id": "in",
+      "secao": 1,
+      "it": "Membrana nucleare adiacente alla lamina dal lato interno.",
+      "pt": "Membrana nuclear adjacente à lâmina do lado interno.",
+      "nome": "Membrana interna",
+      "nome_it": "Membrana interna"
+    },
+    "space": {
+      "id": "space",
+      "secao": 1,
+      "it": "Intervallo tra le due membrane dell’involucro.",
+      "pt": "Intervalo entre as duas membranas do envoltório.",
+      "nome": "Espaço perinuclear",
+      "nome_it": "Spazio perinucleare"
+    },
+    "lam": {
+      "id": "lam",
+      "secao": 1,
+      "it": "La rete corre sul lato del nucleoplasma.",
+      "pt": "A rede percorre a face voltada ao nucleoplasma.",
+      "nome": "Lâmina nuclear",
+      "nome_it": "Lamina nucleare"
+    },
+    "er": {
+      "id": "er",
+      "secao": 2,
+      "it": "Le cisterne proseguono dalla membrana esterna dell’involucro.",
+      "pt": "As cisternas são uma continuação da membrana externa do envoltório.",
+      "nome": "Retículo com ribossomos",
+      "nome_it": "Reticolo con ribosomi"
+    },
+    "pore": {
+      "id": "pore",
+      "secao": 2,
+      "it": "Il poro attraversa entrambe le membrane, con fibrille citosoliche e cesto nucleare.",
+      "pt": "O poro atravessa as duas membranas e tem fibrilas citosólicas e cesta nuclear.",
+      "nome": "Complexo do poro",
+      "nome_it": "Complesso del poro"
+    }
+  }
+}
