@@ -11,7 +11,8 @@
     "format": "prettier --write \"src/**/*.{ts,tsx,js,css}\" scripts index.html vite.config.ts",
     "test": "node scripts/verificar-interface.mjs && (test ! -f roteiro/arvore-aulas.md || node scripts/verificar-roteiro.mjs) && npm run originalidade",
     "originalidade": "node scripts/verificar-originalidade.mjs",
-    "imagens": "node scripts/baixar-imagens.mjs"
+    "imagens": "node scripts/baixar-imagens.mjs",
+    "publicar": "bash scripts/publicar.sh"
   },
   "dependencies": {
     "@react-three/drei": "9.117.3",
